@@ -4,7 +4,7 @@ Results and editing
 
 Compare alternative sizes, styles or states of one component under shared design constraints.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX144/) · [JSON](https://ai-ux.tedt.org/patterns/UX144/index.json) · Release 0.7.0+b1b7b7429d76
+[Canonical page](https://ai-ux.tedt.org/patterns/UX144/) · [JSON](https://ai-ux.tedt.org/patterns/UX144/index.json) · Release 0.8.0+f53f8fe9e7dc
 
 Reference.
 

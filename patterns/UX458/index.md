@@ -4,7 +4,7 @@ Interface components
 
 Turn entered values into removable tokens so a user can build and edit a set of labels.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX458/) · [JSON](https://ai-ux.tedt.org/patterns/UX458/index.json) · Release 0.7.0+b1b7b7429d76
+[Canonical page](https://ai-ux.tedt.org/patterns/UX458/) · [JSON](https://ai-ux.tedt.org/patterns/UX458/index.json) · Release 0.8.0+f53f8fe9e7dc
 
 Reference.
 

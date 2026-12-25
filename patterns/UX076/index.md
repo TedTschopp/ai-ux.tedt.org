@@ -4,7 +4,7 @@ Prompts and inputs
 
 Choose a role or point of view for the assistant and preview how that will change the result.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX076/) · [JSON](https://ai-ux.tedt.org/patterns/UX076/index.json) · Release 0.7.0+b1b7b7429d76
+[Canonical page](https://ai-ux.tedt.org/patterns/UX076/) · [JSON](https://ai-ux.tedt.org/patterns/UX076/index.json) · Release 0.8.0+f53f8fe9e7dc
 
 Reference.
 

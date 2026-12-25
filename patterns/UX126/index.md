@@ -4,7 +4,7 @@ Results and editing
 
 Summarize the affected objects and important changes before asking a reviewer to inspect the details.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX126/) · [JSON](https://ai-ux.tedt.org/patterns/UX126/index.json) · Release 0.7.0+b1b7b7429d76
+[Canonical page](https://ai-ux.tedt.org/patterns/UX126/) · [JSON](https://ai-ux.tedt.org/patterns/UX126/index.json) · Release 0.8.0+f53f8fe9e7dc
 
 Reference.
 

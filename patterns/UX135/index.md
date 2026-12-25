@@ -4,7 +4,7 @@ Results and editing
 
 Store a preferred set of style settings and apply it consistently to subsequent work.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX135/) · [JSON](https://ai-ux.tedt.org/patterns/UX135/index.json) · Release 0.7.0+b1b7b7429d76
+[Canonical page](https://ai-ux.tedt.org/patterns/UX135/) · [JSON](https://ai-ux.tedt.org/patterns/UX135/index.json) · Release 0.8.0+f53f8fe9e7dc
 
 Reference.
 

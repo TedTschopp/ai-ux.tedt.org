@@ -4,7 +4,7 @@ Prompts and inputs
 
 Compare models by capabilities, cost and speed, then select the model for the next task.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX070/) · [JSON](https://ai-ux.tedt.org/patterns/UX070/index.json) · Release 0.7.0+b1b7b7429d76
+[Canonical page](https://ai-ux.tedt.org/patterns/UX070/) · [JSON](https://ai-ux.tedt.org/patterns/UX070/index.json) · Release 0.8.0+f53f8fe9e7dc
 
 Reference.
 

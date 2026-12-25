@@ -4,7 +4,7 @@ Data visualization
 
 Group related indicators with shared filters and routes to investigate the underlying records.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX468/) · [JSON](https://ai-ux.tedt.org/patterns/UX468/index.json) · Release 0.7.0+b1b7b7429d76
+[Canonical page](https://ai-ux.tedt.org/patterns/UX468/) · [JSON](https://ai-ux.tedt.org/patterns/UX468/index.json) · Release 0.8.0+f53f8fe9e7dc
 
 Reference.
 

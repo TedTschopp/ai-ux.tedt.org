@@ -4,15 +4,71 @@ Delegation and permissions
 
 Report what changed, the targets, completion state and any remaining work after an agent acts.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX187/) · [JSON](https://ai-ux.tedt.org/patterns/UX187/index.json) · Release 0.7.0+b1b7b7429d76
+[Canonical page](https://ai-ux.tedt.org/patterns/UX187/) · [JSON](https://ai-ux.tedt.org/patterns/UX187/index.json) · Release 0.8.0+f53f8fe9e7dc
 
 Reference.
 
-No interactive demo, verified tests or verified component package in this release.
+[Try the comparison](https://ai-ux.tedt.org/learn/studio/?pattern=UX187)
+
+Make partial outcomes and remaining work visible.
+
+Requested → Two confirmed → One failed → Retry → Completed
+
+Announce the partial count and failed name. Include the item in the retry button’s accessible name.
+
+A read-only refresh can check all items without repeating their changes.
+
+## Portable code
+
+[ux-action-receipt](https://ai-ux.tedt.org/downloads/studio-components.zip) · [Host examples](https://ai-ux.tedt.org/downloads/studio-examples.zip)
+
+Web integrations tested with Plain JavaScript, React, Angular, Vue.
+
+The album, worker and clock are simulated. Test the real operation log and saved state in an isolated fixture.
+
+## Guidance
+
+Match each confirmed result to an item. Summarize what remains and offer a retry scoped to failures. Keep completed changes intact.
+
+## A request acknowledgment becomes a success receipt
+
+**Impact.** The owner assumes every photo moved.
+
+**How to check.** Return two completed items and one busy item. Inspect each visible result.
+
+**Correction.** List the confirmed, failed and unresolved items separately.
+
+**Regression test.** Two of three must appear filed. Pier must show a failure.
+
+**Example severity.** Medium
+
+**Check for false alarms.** A queued receipt may legitimately acknowledge acceptance with completion pending.
+
+Trust · Accessibility
+
+## Retry repeats successful work
+
+**Impact.** Already filed items may be processed twice.
+
+**How to check.** Capture the target list of the follow-up call.
+
+**Correction.** Derive the retry list from unresolved items and verify repeatability.
+
+**Regression test.** Retry the one failed item. Four total calls and zero repeated successes should result.
+
+**Example severity.** High
+
+**Check for false alarms.** A read-only refresh can check all items without repeating their changes.
+
+Trust · Autonomous agent behavior
+
+## Related patterns
+
+[UX175](../UX175/index.md) · [UX184](../UX184/index.md) · [UX188](../UX188/index.md)
 
 ## Alternate terms
 
-Action receipts and the limits of undo · Action audit and undo · Agent Ledger · Interpret the result · Hand back · Partial success · When an AI Agent Can't Take It Back, Who Agreed?
+partial action receipt · Action receipts and the limits of undo · Action audit and undo · Agent Ledger · Interpret the result · Hand back · Partial success · When an AI Agent Can't Take It Back, Who Agreed?
 
 ## Sources
 

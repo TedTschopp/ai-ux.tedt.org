@@ -4,7 +4,7 @@ Progress and monitoring
 
 Show the agent’s screen or actions live and let the user inspect earlier steps through a trace or replay.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX206/) · [JSON](https://ai-ux.tedt.org/patterns/UX206/index.json) · Release 0.7.0+b1b7b7429d76
+[Canonical page](https://ai-ux.tedt.org/patterns/UX206/) · [JSON](https://ai-ux.tedt.org/patterns/UX206/index.json) · Release 0.8.0+f53f8fe9e7dc
 
 Reference.
 

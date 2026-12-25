@@ -4,7 +4,7 @@ Prompts and inputs
 
 Use an example or a prefilled instruction to show a useful level of specificity before the first request.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX053/) · [JSON](https://ai-ux.tedt.org/patterns/UX053/index.json) · Release 0.7.0+b1b7b7429d76
+[Canonical page](https://ai-ux.tedt.org/patterns/UX053/) · [JSON](https://ai-ux.tedt.org/patterns/UX053/index.json) · Release 0.8.0+f53f8fe9e7dc
 
 Reference with illustration.
 

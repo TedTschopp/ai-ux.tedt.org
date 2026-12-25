@@ -4,7 +4,7 @@ Interface components
 
 Provide a brief description on focus or hover for an unfamiliar or space-constrained control.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX466/) · [JSON](https://ai-ux.tedt.org/patterns/UX466/index.json) · Release 0.7.0+b1b7b7429d76
+[Canonical page](https://ai-ux.tedt.org/patterns/UX466/) · [JSON](https://ai-ux.tedt.org/patterns/UX466/index.json) · Release 0.8.0+f53f8fe9e7dc
 
 Reference.
 

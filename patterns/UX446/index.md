@@ -4,7 +4,7 @@ Interface components
 
 Attach a count, state or category to an item with a compact label that remains understandable without color.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX446/) · [JSON](https://ai-ux.tedt.org/patterns/UX446/index.json) · Release 0.7.0+b1b7b7429d76
+[Canonical page](https://ai-ux.tedt.org/patterns/UX446/) · [JSON](https://ai-ux.tedt.org/patterns/UX446/index.json) · Release 0.8.0+f53f8fe9e7dc
 
 Reference.
 

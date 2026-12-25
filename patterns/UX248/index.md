@@ -4,7 +4,7 @@ Evidence and trust
 
 Let designers compare a simulation with a live run and examine failures before rolling out changes.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX248/) · [JSON](https://ai-ux.tedt.org/patterns/UX248/index.json) · Release 0.7.0+b1b7b7429d76
+[Canonical page](https://ai-ux.tedt.org/patterns/UX248/) · [JSON](https://ai-ux.tedt.org/patterns/UX248/index.json) · Release 0.8.0+f53f8fe9e7dc
 
 Reference.
 

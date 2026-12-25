@@ -4,7 +4,7 @@ Data and consent
 
 Request access when a user reaches the feature that needs it, with enough context for a meaningful choice.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX268/) · [JSON](https://ai-ux.tedt.org/patterns/UX268/index.json) · Release 0.7.0+b1b7b7429d76
+[Canonical page](https://ai-ux.tedt.org/patterns/UX268/) · [JSON](https://ai-ux.tedt.org/patterns/UX268/index.json) · Release 0.8.0+f53f8fe9e7dc
 
 Reference.
 

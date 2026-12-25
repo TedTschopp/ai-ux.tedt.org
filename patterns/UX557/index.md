@@ -4,7 +4,7 @@ Shopping and payments
 
 Separate paid placements from the generated answer and mark their commercial origin so readers can identify advertising.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX557/) · [JSON](https://ai-ux.tedt.org/patterns/UX557/index.json) · Release 0.7.0+b1b7b7429d76
+[Canonical page](https://ai-ux.tedt.org/patterns/UX557/) · [JSON](https://ai-ux.tedt.org/patterns/UX557/index.json) · Release 0.8.0+f53f8fe9e7dc
 
 Reference.
 

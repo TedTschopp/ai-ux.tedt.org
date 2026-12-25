@@ -4,7 +4,7 @@ Sign-in and security
 
 Use a face check or fingerprint prompt to authenticate a user on a supported device.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX291/) · [JSON](https://ai-ux.tedt.org/patterns/UX291/index.json) · Release 0.7.0+b1b7b7429d76
+[Canonical page](https://ai-ux.tedt.org/patterns/UX291/) · [JSON](https://ai-ux.tedt.org/patterns/UX291/index.json) · Release 0.8.0+f53f8fe9e7dc
 
 Reference.
 

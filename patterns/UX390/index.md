@@ -4,7 +4,7 @@ Operations and diagnostics
 
 Use intensity across time intervals to reveal unusually busy workers or tools and unused capacity.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX390/) · [JSON](https://ai-ux.tedt.org/patterns/UX390/index.json) · Release 0.7.0+b1b7b7429d76
+[Canonical page](https://ai-ux.tedt.org/patterns/UX390/) · [JSON](https://ai-ux.tedt.org/patterns/UX390/index.json) · Release 0.8.0+f53f8fe9e7dc
 
 Reference.
 

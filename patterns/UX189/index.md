@@ -4,15 +4,71 @@ Delegation and permissions
 
 Save safe stopping points and let users revert a run to a known state without rebuilding its inputs.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX189/) · [JSON](https://ai-ux.tedt.org/patterns/UX189/index.json) · Release 0.7.0+b1b7b7429d76
+[Canonical page](https://ai-ux.tedt.org/patterns/UX189/) · [JSON](https://ai-ux.tedt.org/patterns/UX189/index.json) · Release 0.8.0+f53f8fe9e7dc
 
 Reference.
 
-No interactive demo, verified tests or verified component package in this release.
+[Try the comparison](https://ai-ux.tedt.org/learn/studio/?pattern=UX189)
+
+Recover a named safe point with its original inputs and edits.
+
+Edited album → Save checkpoint → Archive → Preview saved values → Restore
+
+Expose each filter as text. Move focus to Restore checkpoint only after the saved state is visible.
+
+An explicit cross-album import may be authorized separately.
+
+## Portable code
+
+[ux-restore-snapshot](https://ai-ux.tedt.org/downloads/studio-components.zip) · [Host examples](https://ai-ux.tedt.org/downloads/studio-examples.zip)
+
+Web integrations tested with Plain JavaScript, React, Angular, Vue.
+
+The album, worker and clock are simulated. Test the real operation log and saved state in an isolated fixture.
+
+## Guidance
+
+Save an independent copy of the relevant settings and show what restoration will replace. Confirm the album and checkpoint identity before applying.
+
+## A restart is offered as restoration
+
+**Impact.** A user loses the edits made before the checkpoint.
+
+**How to check.** Compare the restored settings to the saved values and to a fresh import.
+
+**Correction.** Save input references and edited values separately from current state.
+
+**Regression test.** Restore Warm, Original and Cool after archiving.
+
+**Example severity.** High
+
+**Check for false alarms.** A clearly labeled restart can intentionally discard settings.
+
+Trust · Autonomous agent behavior
+
+## The wrong checkpoint is accepted
+
+**Impact.** Settings from another album can be exposed or applied.
+
+**How to check.** Supply a different album or checkpoint ID to the restore operation.
+
+**Correction.** Scope the snapshot and check access before returning its values.
+
+**Regression test.** A Coast snapshot cannot restore an album in Hills.
+
+**Example severity.** High
+
+**Check for false alarms.** An explicit cross-album import may be authorized separately.
+
+Privacy · Security
+
+## Related patterns
+
+[UX188](../UX188/index.md) · [UX190](../UX190/index.md) · [UX192](../UX192/index.md)
 
 ## Alternate terms
 
-Rollback & Version History · Checkpoints and rollback · Checkpoints and Restore · Agent Checkpoints · Steering an AI Agent While It Works
+restore saved selection · Rollback & Version History · Checkpoints and rollback · Checkpoints and Restore · Agent Checkpoints · Steering an AI Agent While It Works
 
 ## Sources
 

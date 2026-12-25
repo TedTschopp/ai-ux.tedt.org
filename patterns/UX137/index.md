@@ -4,7 +4,7 @@ Results and editing
 
 Use a continuous control to choose a point between two reference styles.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX137/) · [JSON](https://ai-ux.tedt.org/patterns/UX137/index.json) · Release 0.7.0+b1b7b7429d76
+[Canonical page](https://ai-ux.tedt.org/patterns/UX137/) · [JSON](https://ai-ux.tedt.org/patterns/UX137/index.json) · Release 0.8.0+f53f8fe9e7dc
 
 Reference.
 

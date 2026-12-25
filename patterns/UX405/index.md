@@ -4,7 +4,7 @@ Operations and diagnostics
 
 List candidate rules, highlight matched conditions and show which rule produced the outcome.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX405/) · [JSON](https://ai-ux.tedt.org/patterns/UX405/index.json) · Release 0.7.0+b1b7b7429d76
+[Canonical page](https://ai-ux.tedt.org/patterns/UX405/) · [JSON](https://ai-ux.tedt.org/patterns/UX405/index.json) · Release 0.8.0+f53f8fe9e7dc
 
 Reference.
 

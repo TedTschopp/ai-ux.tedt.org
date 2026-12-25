@@ -4,7 +4,7 @@ Evidence and trust
 
 Let people ask why an outcome occurred and inspect the important inputs or rules behind it.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX239/) · [JSON](https://ai-ux.tedt.org/patterns/UX239/index.json) · Release 0.7.0+b1b7b7429d76
+[Canonical page](https://ai-ux.tedt.org/patterns/UX239/) · [JSON](https://ai-ux.tedt.org/patterns/UX239/index.json) · Release 0.8.0+f53f8fe9e7dc
 
 Reference.
 

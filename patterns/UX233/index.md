@@ -4,7 +4,7 @@ Evidence and trust
 
 Identify claims that warrant review and suggest a concrete way to check them against independent information.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX233/) · [JSON](https://ai-ux.tedt.org/patterns/UX233/index.json) · Release 0.7.0+b1b7b7429d76
+[Canonical page](https://ai-ux.tedt.org/patterns/UX233/) · [JSON](https://ai-ux.tedt.org/patterns/UX233/index.json) · Release 0.8.0+f53f8fe9e7dc
 
 Reference.
 

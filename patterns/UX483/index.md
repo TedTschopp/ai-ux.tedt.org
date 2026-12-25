@@ -4,7 +4,7 @@ Search and understanding
 
 Connect each extracted field to the precise passage it came from and explicitly mark values that were inferred or absent.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX483/) · [JSON](https://ai-ux.tedt.org/patterns/UX483/index.json) · Release 0.7.0+b1b7b7429d76
+[Canonical page](https://ai-ux.tedt.org/patterns/UX483/) · [JSON](https://ai-ux.tedt.org/patterns/UX483/index.json) · Release 0.8.0+f53f8fe9e7dc
 
 Reference.
 

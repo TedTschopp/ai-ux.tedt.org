@@ -4,7 +4,7 @@ Interface components
 
 Display keys appropriate to the focused field and keep the input visible as the keyboard opens.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX527/) · [JSON](https://ai-ux.tedt.org/patterns/UX527/index.json) · Release 0.7.0+b1b7b7429d76
+[Canonical page](https://ai-ux.tedt.org/patterns/UX527/) · [JSON](https://ai-ux.tedt.org/patterns/UX527/index.json) · Release 0.8.0+f53f8fe9e7dc
 
 Reference.
 

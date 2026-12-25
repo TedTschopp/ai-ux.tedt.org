@@ -4,7 +4,7 @@ Prompts and inputs
 
 Limit an answer to specific documents, collections or services and show which references are available.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX066/) · [JSON](https://ai-ux.tedt.org/patterns/UX066/index.json) · Release 0.7.0+b1b7b7429d76
+[Canonical page](https://ai-ux.tedt.org/patterns/UX066/) · [JSON](https://ai-ux.tedt.org/patterns/UX066/index.json) · Release 0.8.0+f53f8fe9e7dc
 
 Reference.
 

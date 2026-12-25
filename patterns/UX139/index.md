@@ -4,7 +4,7 @@ Results and editing
 
 Separate the main subject from its surroundings and show the resulting cutout before applying it.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX139/) · [JSON](https://ai-ux.tedt.org/patterns/UX139/index.json) · Release 0.7.0+b1b7b7429d76
+[Canonical page](https://ai-ux.tedt.org/patterns/UX139/) · [JSON](https://ai-ux.tedt.org/patterns/UX139/index.json) · Release 0.8.0+f53f8fe9e7dc
 
 Reference.
 

@@ -4,7 +4,7 @@ Prompts and inputs
 
 Accept multiple records together, validate each one and surface exceptions without discarding valid entries.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX064/) · [JSON](https://ai-ux.tedt.org/patterns/UX064/index.json) · Release 0.7.0+b1b7b7429d76
+[Canonical page](https://ai-ux.tedt.org/patterns/UX064/) · [JSON](https://ai-ux.tedt.org/patterns/UX064/index.json) · Release 0.8.0+f53f8fe9e7dc
 
 Reference.
 

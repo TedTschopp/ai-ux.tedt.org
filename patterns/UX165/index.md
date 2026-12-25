@@ -4,7 +4,7 @@ Delegation and permissions
 
 Let people choose how much of a task to delegate, from asking for advice to authorizing independent action.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX165/) · [JSON](https://ai-ux.tedt.org/patterns/UX165/index.json) · Release 0.7.0+b1b7b7429d76
+[Canonical page](https://ai-ux.tedt.org/patterns/UX165/) · [JSON](https://ai-ux.tedt.org/patterns/UX165/index.json) · Release 0.8.0+f53f8fe9e7dc
 
 Reference.
 

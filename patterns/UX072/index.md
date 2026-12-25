@@ -4,7 +4,7 @@ Prompts and inputs
 
 Show which models fit the available hardware and how changing model settings affects the fit.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX072/) · [JSON](https://ai-ux.tedt.org/patterns/UX072/index.json) · Release 0.7.0+b1b7b7429d76
+[Canonical page](https://ai-ux.tedt.org/patterns/UX072/) · [JSON](https://ai-ux.tedt.org/patterns/UX072/index.json) · Release 0.8.0+f53f8fe9e7dc
 
 Reference.
 

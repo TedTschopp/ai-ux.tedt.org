@@ -4,7 +4,7 @@ Prompts and inputs
 
 Split a complicated request into short steps and preserve earlier answers as people move back and forth.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX050/) · [JSON](https://ai-ux.tedt.org/patterns/UX050/index.json) · Release 0.7.0+b1b7b7429d76
+[Canonical page](https://ai-ux.tedt.org/patterns/UX050/) · [JSON](https://ai-ux.tedt.org/patterns/UX050/index.json) · Release 0.8.0+f53f8fe9e7dc
 
 Reference.
 

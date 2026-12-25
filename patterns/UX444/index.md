@@ -4,7 +4,7 @@ Interface components
 
 Use a line, label or spacing to mark a boundary between groups of content or controls.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX444/) · [JSON](https://ai-ux.tedt.org/patterns/UX444/index.json) · Release 0.7.0+b1b7b7429d76
+[Canonical page](https://ai-ux.tedt.org/patterns/UX444/) · [JSON](https://ai-ux.tedt.org/patterns/UX444/index.json) · Release 0.8.0+f53f8fe9e7dc
 
 Reference.
 

@@ -4,7 +4,7 @@ Prompts and inputs
 
 Show relevant chips, ranges or dropdowns as the request develops, so intent can be narrowed without rewriting it.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX051/) · [JSON](https://ai-ux.tedt.org/patterns/UX051/index.json) · Release 0.7.0+b1b7b7429d76
+[Canonical page](https://ai-ux.tedt.org/patterns/UX051/) · [JSON](https://ai-ux.tedt.org/patterns/UX051/index.json) · Release 0.8.0+f53f8fe9e7dc
 
 Reference.
 

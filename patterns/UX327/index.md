@@ -4,7 +4,7 @@ Voice and multimodal interaction
 
 Use distinct short sounds to signal events such as activation, success or failure. Supply an equivalent visual cue.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX327/) · [JSON](https://ai-ux.tedt.org/patterns/UX327/index.json) · Release 0.7.0+b1b7b7429d76
+[Canonical page](https://ai-ux.tedt.org/patterns/UX327/) · [JSON](https://ai-ux.tedt.org/patterns/UX327/index.json) · Release 0.8.0+f53f8fe9e7dc
 
 Reference.
 

@@ -4,7 +4,7 @@ Delegation and permissions
 
 Explain which tool wants access to which data, why it needs it and how to decline or narrow the request.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX180/) · [JSON](https://ai-ux.tedt.org/patterns/UX180/index.json) · Release 0.7.0+b1b7b7429d76
+[Canonical page](https://ai-ux.tedt.org/patterns/UX180/) · [JSON](https://ai-ux.tedt.org/patterns/UX180/index.json) · Release 0.8.0+f53f8fe9e7dc
 
 Reference.
 

@@ -1,0 +1,202 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Organize a photo library · AI-UX · Ted Tschopp</title>
+<meta name="description" content="Explore interaction patterns, product examples and design guidance for AI applications.">
+<meta name="color-scheme" content="light dark"><meta name="referrer" content="no-referrer">
+<link rel="canonical" href="https://ai-ux.tedt.org/learn/studio/"><link rel="icon" href="../../assets/favicon.svg">
+<link rel="stylesheet" href="../../assets/header/embed.css"><link rel="stylesheet" href="../../assets/ui.css">
+<script defer src="https://tedt.org/assets/global-header/v1/header.js"></script><script defer src="../../assets/ui.js"></script><link rel="stylesheet" href="../../assets/studio/approval.css"><script defer src="../../assets/studio/load.js"></script></head>
+<body data-root="../../"><a class="skip" href="#main">Skip to content</a>
+<tedt-global-header site="ai-ux" section="tools"><nav class="tedt-header-fallback" aria-label="Primary"><a href="https://tedt.org/">Ted Tschopp</a><a href="../../index.html">Tools</a><a href="../../learn/index.html">Learn</a><a href="../../agents/index.html">AI Library</a></nav></tedt-global-header>
+<div class="local"><div class="wrap subnav"><a href="../../index.html" class="brand" aria-label="AI-UX home"><span class="mark" aria-hidden="true"><i></i><i></i><i></i></span>AI-UX</a>
+<nav aria-label="AI-UX"><a  href="../../index.html">Patterns</a><a aria-current="page" href="../../learn/index.html">Learn</a><a  href="../../sources/index.html">Sources</a><a  href="../../agents/index.html">For agents</a></nav><div class="actions"><a class="saved" href="../../index.html?saved=1" data-saved><svg class="ico" width="16" height="16" viewBox="0 0 384 512" aria-hidden="true" focusable="false"><path fill="currentColor" d="M0 64C0 28.7 28.7 0 64 0L320 0c35.3 0 64 28.7 64 64l0 417.1c0 25.6-28.5 40.8-49.8 26.6L192 412.8 49.8 507.7C28.5 521.9 0 506.6 0 481.1L0 64zM64 48c-8.8 0-16 7.2-16 16l0 387.2 117.4-78.2c16.1-10.7 37.1-10.7 53.2 0L336 451.2 336 64c0-8.8-7.2-16-16-16L64 48z"/></svg> Saved <span data-count>0</span></a>
+<a class="button primary skill" href="../../downloads/ai-ux.zip" download><svg class="ico" width="16" height="16" viewBox="0 0 448 512" aria-hidden="true" focusable="false"><path fill="currentColor" d="M256 32c0-17.7-14.3-32-32-32s-32 14.3-32 32l0 210.7-41.4-41.4c-12.5-12.5-32.8-12.5-45.3 0s-12.5 32.8 0 45.3l96 96c12.5 12.5 32.8 12.5 45.3 0l96-96c12.5-12.5 12.5-32.8 0-45.3s-32.8-12.5-45.3 0L256 242.7 256 32zM64 320c-35.3 0-64 28.7-64 64l0 32c0 35.3 28.7 64 64 64l320 0c35.3 0 64-28.7 64-64l0-32c0-35.3-28.7-64-64-64l-46.9 0-56.6 56.6c-31.2 31.2-81.9 31.2-113.1 0L110.9 320 64 320zm304 56a24 24 0 1 1 0 48 24 24 0 1 1 0-48z"/></svg> <span>Download skill</span></a></div></div></div>
+<main id="main" tabindex="-1" class="wrap"><div class="approval-lab studio-lab">
+  <div class="lab-intro">
+    <div><div class="lab-crumb"><a data-catalog href="../index.html">← Learn</a><span>Interactive comparison</span></div>
+    <h1>Organize a photo library<span class="period">.</span></h1>
+    <p>Try either side. Follow three photos as you change the agent’s instructions.</p></div>
+    <label class="run-label">Run with
+      <select id="framework"><option value="javascript">Plain JavaScript</option><option value="react">React</option><option value="angular">Angular</option><option value="vue">Vue</option></select>
+    </label>
+  </div>
+  <nav class="lab-tabs" aria-label="Photo library examples"><a data-lesson="UX171" href="?pattern=UX171">Plan</a><a data-lesson="UX172" href="?pattern=UX172">Impact</a><a data-lesson="UX173" href="?pattern=UX173">Reversibility</a><a data-lesson="UX174" href="?pattern=UX174">Warning</a><a data-lesson="UX175" href="?pattern=UX175">Delay</a><a data-lesson="UX177" href="?pattern=UX177">Escalation</a><a data-lesson="UX183" href="?pattern=UX183">Budget</a><a data-lesson="UX184" href="?pattern=UX184">Hard limit</a><a data-lesson="UX187" href="?pattern=UX187">Receipt</a><a data-lesson="UX188" href="?pattern=UX188">Undo</a><a data-lesson="UX189" href="?pattern=UX189">Restore</a><a data-lesson="UX190" href="?pattern=UX190">Branch</a><a data-lesson="UX191" href="?pattern=UX191">Take over</a><a data-lesson="UX192" href="?pattern=UX192">Pause</a></nav>
+  <label class="pick">Lesson<select id="lesson"><option value="UX171">UX171 · Plan</option><option value="UX172">UX172 · Impact</option><option value="UX173">UX173 · Reversibility</option><option value="UX174">UX174 · Warning</option><option value="UX175">UX175 · Delay</option><option value="UX177">UX177 · Escalation</option><option value="UX183">UX183 · Budget</option><option value="UX184">UX184 · Hard limit</option><option value="UX187">UX187 · Receipt</option><option value="UX188">UX188 · Undo</option><option value="UX189">UX189 · Restore</option><option value="UX190">UX190 · Branch</option><option value="UX191">UX191 · Take over</option><option value="UX192">UX192 · Pause</option></select></label>
+  <section aria-labelledby="case-title" class="scenario">
+    <h2 class="visually" id="case-title">Compare photo library actions</h2>
+    <div id="runtime"></div>
+    <noscript><p>Enable JavaScript to try the examples. The written guidance is available below.</p></noscript>
+    <details class="event-log"><summary>Review history <span id="step-count">0</span></summary>
+      <ol id="events"></ol></details>
+    <div class="lab-foot"><span>Simulation · Sample photos only</span><span id="host-version"></span></div>
+  </section>
+  <a class="coverage-link" data-catalog href="../../coverage/index.html">Web coverage for all 557 patterns →</a>
+  <section class="lab-note" data-details="UX171">
+<div><h2>Which photos will move?</h2><p>Show the goal, selected items and destination. Recompute the selection when someone changes it. If the album changes after review, require another look before execution.</p>
+<a href="../../patterns/UX171/index.html">UX171 · Preview the plan <svg class="ico" width="16" height="16" viewBox="0 0 512 512" aria-hidden="true" focusable="false"><path fill="currentColor" d="M502.6 278.6c12.5-12.5 12.5-32.8 0-45.3l-160-160c-12.5-12.5-32.8-12.5-45.3 0s-12.5 32.8 0 45.3L402.7 224 32 224c-17.7 0-32 14.3-32 32s14.3 32 32 32l370.7 0-105.4 105.4c-12.5 12.5-12.5 32.8 0 45.3s32.8 12.5 45.3 0l160-160z"/></svg></a></div>
+<div><h3>Try this sequence</h3><ol><li>Review the proposed move.</li><li>Choose Keep Pier and run the plan. Count the photos left in the library.</li><li>Reset, simulate an edit and try the old plan. Review the latest version to proceed.</li></ol></div></section><section class="lab-note" data-details="UX172" hidden>
+<div><h2>Who else can see a photo?</h2><p>Count direct and inherited viewers once. Give people a narrower option and confirm the resulting access before applying it. An unknown audience needs investigation.</p>
+<a href="../../patterns/UX172/index.html">UX172 · Impact preview <svg class="ico" width="16" height="16" viewBox="0 0 512 512" aria-hidden="true" focusable="false"><path fill="currentColor" d="M502.6 278.6c12.5-12.5 12.5-32.8 0-45.3l-160-160c-12.5-12.5-32.8-12.5-45.3 0s-12.5 32.8 0 45.3L402.7 224 32 224c-17.7 0-32 14.3-32 32s14.3 32 32 32l370.7 0-105.4 105.4c-12.5 12.5-12.5 32.8 0 45.3s32.8 12.5 45.3 0l160-160z"/></svg></a></div>
+<div><h3>Try this sequence</h3><ol><li>Check the audience for the club album.</li><li>Select Only me and compare the names.</li><li>Apply access. Count the people besides you who can view the photos.</li></ol></div></section><section class="lab-note" data-details="UX173" hidden>
+<div><h2>Can the change be reversed?</h2><p>State the deadline and affected copies next to the choice. Ask again before irreversible removal. Offer recovery only when a restorable copy exists.</p>
+<a href="../../patterns/UX173/index.html">UX173 · Reversibility label <svg class="ico" width="16" height="16" viewBox="0 0 512 512" aria-hidden="true" focusable="false"><path fill="currentColor" d="M502.6 278.6c12.5-12.5 12.5-32.8 0-45.3l-160-160c-12.5-12.5-32.8-12.5-45.3 0s-12.5 32.8 0 45.3L402.7 224 32 224c-17.7 0-32 14.3-32 32s14.3 32 32 32l370.7 0-105.4 105.4c-12.5 12.5-12.5 32.8 0 45.3s32.8 12.5 45.3 0l160-160z"/></svg></a></div>
+<div><h3>Try this sequence</h3><ol><li>Compare both removal options.</li><li>Move the photos to trash and restore all three.</li><li>Reset and review permanent removal. Cancel or confirm inside the simulation.</li></ol></div></section><section class="lab-note" data-details="UX174" hidden>
+<div><h2>When can I still intervene?</h2><p>Name the action and time left, with a reachable pause control. Coordinate the warning with the actual worker. Choose a lead time appropriate to the task.</p>
+<a href="../../patterns/UX174/index.html">UX174 · Upcoming action notice <svg class="ico" width="16" height="16" viewBox="0 0 512 512" aria-hidden="true" focusable="false"><path fill="currentColor" d="M502.6 278.6c12.5-12.5 12.5-32.8 0-45.3l-160-160c-12.5-12.5-32.8-12.5-45.3 0s-12.5 32.8 0 45.3L402.7 224 32 224c-17.7 0-32 14.3-32 32s14.3 32 32 32l370.7 0-105.4 105.4c-12.5 12.5-12.5 32.8 0 45.3s32.8 12.5 45.3 0l160-160z"/></svg></a></div>
+<div><h3>Try this sequence</h3><ol><li>Start cleanup and check where the photos are.</li><li>Pause during the warning. Verify no move.</li><li>Reset and advance the sample clock by fifteen seconds.</li></ol></div></section><section class="lab-note" data-details="UX175" hidden>
+<div><h2>Did the export leave yet?</h2><p>Hold the job before delivery. A cancellation must invalidate queued work. Decide the boundary once, and distinguish a pending export from a delivered one.</p>
+<a href="../../patterns/UX175/index.html">UX175 · Delayed execution <svg class="ico" width="16" height="16" viewBox="0 0 512 512" aria-hidden="true" focusable="false"><path fill="currentColor" d="M502.6 278.6c12.5-12.5 12.5-32.8 0-45.3l-160-160c-12.5-12.5-32.8-12.5-45.3 0s-12.5 32.8 0 45.3L402.7 224 32 224c-17.7 0-32 14.3-32 32s14.3 32 32 32l370.7 0-105.4 105.4c-12.5 12.5-12.5 32.8 0 45.3s32.8 12.5 45.3 0l160-160z"/></svg></a></div>
+<div><h3>Try this sequence</h3><ol><li>Queue the print export.</li><li>Advance five seconds and cancel. Look for zero deliveries.</li><li>Reset and advance twice. At ten seconds one export is delivered.</li></ol></div></section><section class="lab-note" data-details="UX177" hidden>
+<div><h2>Which matches need review?</h2><p>Make the rule visible. A high score alone cannot authorize an exception for protected material. Apply only confirmed changes while leaving uncertain items for review.</p>
+<a href="../../patterns/UX177/index.html">UX177 · Confidence-based escalation <svg class="ico" width="16" height="16" viewBox="0 0 512 512" aria-hidden="true" focusable="false"><path fill="currentColor" d="M502.6 278.6c12.5-12.5 12.5-32.8 0-45.3l-160-160c-12.5-12.5-32.8-12.5-45.3 0s-12.5 32.8 0 45.3L402.7 224 32 224c-17.7 0-32 14.3-32 32s14.3 32 32 32l370.7 0-105.4 105.4c-12.5 12.5-12.5 32.8 0 45.3s32.8 12.5 45.3 0l160-160z"/></svg></a></div>
+<div><h3>Try this sequence</h3><ol><li>Check the three duplicate matches.</li><li>Compare the 64% result with the 94% favorite.</li><li>Keep both, then reset and explicitly archive only the uncertain match.</li></ol></div></section><section class="lab-note" data-details="UX183" hidden>
+<div><h2>What can this run spend?</h2><p>State the unit, scope and expected cost. Bind the chosen allowance to a specific run and reserve the next unit before dispatch.</p>
+<a href="../../patterns/UX183/index.html">UX183 · Action budget <svg class="ico" width="16" height="16" viewBox="0 0 512 512" aria-hidden="true" focusable="false"><path fill="currentColor" d="M502.6 278.6c12.5-12.5 12.5-32.8 0-45.3l-160-160c-12.5-12.5-32.8-12.5-45.3 0s-12.5 32.8 0 45.3L402.7 224 32 224c-17.7 0-32 14.3-32 32s14.3 32 32 32l370.7 0-105.4 105.4c-12.5 12.5-12.5 32.8 0 45.3s32.8 12.5 45.3 0l160-160z"/></svg></a></div>
+<div><h3>Try this sequence</h3><ol><li>Set the tagging budget.</li><li>Choose two calls for three photos and run the tagger.</li><li>Reset and approve three calls. Compare completed items.</li></ol></div></section><section class="lab-note" data-details="UX184" hidden>
+<div><h2>What happens at the cap?</h2><p>Stop before the next call would exceed the allowance. Show spent units, remaining work and the exact increase. Let the user finish without granting more.</p>
+<a href="../../patterns/UX184/index.html">UX184 · Hard usage limit <svg class="ico" width="16" height="16" viewBox="0 0 512 512" aria-hidden="true" focusable="false"><path fill="currentColor" d="M502.6 278.6c12.5-12.5 12.5-32.8 0-45.3l-160-160c-12.5-12.5-32.8-12.5-45.3 0s-12.5 32.8 0 45.3L402.7 224 32 224c-17.7 0-32 14.3-32 32s14.3 32 32 32l370.7 0-105.4 105.4c-12.5 12.5-12.5 32.8 0 45.3s32.8 12.5 45.3 0l160-160z"/></svg></a></div>
+<div><h3>Try this sequence</h3><ol><li>Try the third photo with both calls already used.</li><li>Finish at the cap. Confirm that the third item remains pending.</li><li>Reset and approve exactly one additional call.</li></ol></div></section><section class="lab-note" data-details="UX187" hidden>
+<div><h2>What actually changed?</h2><p>Match each confirmed result to an item. Summarize what remains and offer a retry scoped to failures. Keep completed changes intact.</p>
+<a href="../../patterns/UX187/index.html">UX187 · Action receipt <svg class="ico" width="16" height="16" viewBox="0 0 512 512" aria-hidden="true" focusable="false"><path fill="currentColor" d="M502.6 278.6c12.5-12.5 12.5-32.8 0-45.3l-160-160c-12.5-12.5-32.8-12.5-45.3 0s-12.5 32.8 0 45.3L402.7 224 32 224c-17.7 0-32 14.3-32 32s14.3 32 32 32l370.7 0-105.4 105.4c-12.5 12.5-12.5 32.8 0 45.3s32.8 12.5 45.3 0l160-160z"/></svg></a></div>
+<div><h3>Try this sequence</h3><ol><li>File the three photos.</li><li>Find the busy photo and check the completed count.</li><li>Retry that item. Compare the number of attempts and repeated successes.</li></ol></div></section><section class="lab-note" data-details="UX188" hidden>
+<div><h2>Can I reverse just one change?</h2><p>Preview the item’s previous state. Check the version that produced it, then reverse only the selected change. Preserve independent and more recent work.</p>
+<a href="../../patterns/UX188/index.html">UX188 · Undo an agent action <svg class="ico" width="16" height="16" viewBox="0 0 512 512" aria-hidden="true" focusable="false"><path fill="currentColor" d="M502.6 278.6c12.5-12.5 12.5-32.8 0-45.3l-160-160c-12.5-12.5-32.8-12.5-45.3 0s-12.5 32.8 0 45.3L402.7 224 32 224c-17.7 0-32 14.3-32 32s14.3 32 32 32l370.7 0-105.4 105.4c-12.5 12.5-12.5 32.8 0 45.3s32.8 12.5 45.3 0l160-160z"/></svg></a></div>
+<div><h3>Try this sequence</h3><ol><li>Archive all three photos.</li><li>Choose Undo Pier, then confirm. Inspect the two siblings.</li><li>Reset, simulate an edit after selecting a photo and try the stale undo.</li></ol></div></section><section class="lab-note" data-details="UX189" hidden>
+<div><h2>Which state will return?</h2><p>Save an independent copy of the relevant settings and show what restoration will replace. Confirm the album and checkpoint identity before applying.</p>
+<a href="../../patterns/UX189/index.html">UX189 · Restore a checkpoint <svg class="ico" width="16" height="16" viewBox="0 0 512 512" aria-hidden="true" focusable="false"><path fill="currentColor" d="M502.6 278.6c12.5-12.5 12.5-32.8 0-45.3l-160-160c-12.5-12.5-32.8-12.5-45.3 0s-12.5 32.8 0 45.3L402.7 224 32 224c-17.7 0-32 14.3-32 32s14.3 32 32 32l370.7 0-105.4 105.4c-12.5 12.5-12.5 32.8 0 45.3s32.8 12.5 45.3 0l160-160z"/></svg></a></div>
+<div><h3>Try this sequence</h3><ol><li>Save the displayed filters as a checkpoint.</li><li>Archive all three and preview the restore.</li><li>Restore and compare the original filter names.</li></ol></div></section><section class="lab-note" data-details="UX190" hidden>
+<div><h2>Can both edits survive?</h2><p>Copy the saved state into a new revision. Keep the original addressable. Switching the visible version must leave both histories unchanged.</p>
+<a href="../../patterns/UX190/index.html">UX190 · Fork from a checkpoint <svg class="ico" width="16" height="16" viewBox="0 0 512 512" aria-hidden="true" focusable="false"><path fill="currentColor" d="M502.6 278.6c12.5-12.5 12.5-32.8 0-45.3l-160-160c-12.5-12.5-32.8-12.5-45.3 0s-12.5 32.8 0 45.3L402.7 224 32 224c-17.7 0-32 14.3-32 32s14.3 32 32 32l370.7 0-105.4 105.4c-12.5 12.5-12.5 32.8 0 45.3s32.8 12.5 45.3 0l160-160z"/></svg></a></div>
+<div><h3>Try this sequence</h3><ol><li>Save a checkpoint and make version A monochrome.</li><li>Start version B and make it brighter.</li><li>View A again. Switch back to B to confirm both survive.</li></ol></div></section><section class="lab-note" data-details="UX191" hidden>
+<div><h2>Who controls the next edit?</h2><p>Change write ownership before announcing the handoff. Reject old worker commands even if they arrive later. Return control only when the person chooses.</p>
+<a href="../../patterns/UX191/index.html">UX191 · Take over directly <svg class="ico" width="16" height="16" viewBox="0 0 512 512" aria-hidden="true" focusable="false"><path fill="currentColor" d="M502.6 278.6c12.5-12.5 12.5-32.8 0-45.3l-160-160c-12.5-12.5-32.8-12.5-45.3 0s-12.5 32.8 0 45.3L402.7 224 32 224c-17.7 0-32 14.3-32 32s14.3 32 32 32l370.7 0-105.4 105.4c-12.5 12.5-12.5 32.8 0 45.3s32.8 12.5 45.3 0l160-160z"/></svg></a></div>
+<div><h3>Try this sequence</h3><ol><li>Run the sorter and take control.</li><li>Try the queued edit. Check the number of late writes.</li><li>Keep the first photo and explicitly return control.</li></ol></div></section><section class="lab-note" data-details="UX192" hidden>
+<div><h2>Did the worker really stop?</h2><p>Pause the worker and invalidate old tasks. Save the last completed item and resume at the next one. Explain whether in-flight operations can still finish.</p>
+<a href="../../patterns/UX192/index.html">UX192 · Pause and resume <svg class="ico" width="16" height="16" viewBox="0 0 512 512" aria-hidden="true" focusable="false"><path fill="currentColor" d="M502.6 278.6c12.5-12.5 12.5-32.8 0-45.3l-160-160c-12.5-12.5-32.8-12.5-45.3 0s-12.5 32.8 0 45.3L402.7 224 32 224c-17.7 0-32 14.3-32 32s14.3 32 32 32l370.7 0-105.4 105.4c-12.5 12.5-12.5 32.8 0 45.3s32.8 12.5 45.3 0l160-160z"/></svg></a></div>
+<div><h3>Try this sequence</h3><ol><li>Start sorting and pause after the first photo.</li><li>Try a queued step. Compare the write counts.</li><li>Resume and file the two remaining photos. Count repeated work.</li></ol></div></section>
+  <section class="code-area" id="reuse" aria-label="Reusable studio controls">
+    <div class="code-head"><div><h2>Use these components</h2>
+      <p>Keep your existing controls or use the fourteen portable components. The host supplies outcomes and owns all service calls.</p></div>
+      <div class="lab-downloads"><a data-catalog class="button primary" href="../../downloads/studio-components.zip" download>↓ Components</a>
+      <a data-catalog class="button" href="../../downloads/studio-examples.zip" download>↓ Example apps</a></div>
+    </div>
+    <details data-host-code="javascript"><summary>View the running host code</summary>
+<div class="code-top"><span>examples/javascript.js</span><button class="button" data-copy-source="src-javascript">Select code</button></div>
+<pre tabindex="0"><code id="src-javascript">import {session,start} from &#x27;../lab/ui.js&#x27;;
+const host=session(),root=document.querySelector(&#x27;#runtime&#x27;);
+const toolbar=document.createElement(&#x27;studio-controls&#x27;);
+root.append(toolbar);
+const panels=[&#x27;bad&#x27;,&#x27;good&#x27;].map(side=&gt;{
+ const panel=document.createElement(&#x27;studio-panel&#x27;);
+ panel.dataset.side=side;root.append(panel);return panel;
+});
+function render(v){
+ toolbar.view=v;
+ for(const panel of panels){
+  panel.view=v;
+  if(v.closed){panel.replaceChildren();continue}
+  if(!panel.firstElementChild)panel.append(document.createElement(v.tag));
+  panel.firstElementChild.model=v[panel.dataset.side];
+ }
+}
+root.addEventListener(&#x27;ux-studio&#x27;,e=&gt;{
+ const side=e.target.closest(&#x27;studio-panel&#x27;)?.dataset.side||e.detail.side;
+ render(host.dispatch({...e.detail,side}));
+});
+render(host.view());
+start(&#x27;javascript&#x27;,&#x27;Browser APIs&#x27;);
+</code></pre></details><details data-host-code="react" hidden><summary>View the running host code</summary>
+<div class="code-top"><span>examples/react.jsx</span><button class="button" data-copy-source="src-react">Select code</button></div>
+<pre tabindex="0"><code id="src-react">import React,{useState} from &#x27;react&#x27;;
+import {createRoot} from &#x27;react-dom/client&#x27;;
+import {session,start} from &#x27;../lab/ui.js&#x27;;
+function AlbumExample(){
+ const [host]=useState(session);
+ const [v,setView]=useState(()=&gt;host.view());
+ const act=side=&gt;event=&gt;setView(host.dispatch({...event.detail,side:side||event.detail.side}));
+ const Control=v.tag;
+ return &lt;&gt;
+   &lt;studio-controls view={v} onux-studio={act()}/&gt;
+   {[&#x27;bad&#x27;,&#x27;good&#x27;].map(side=&gt;
+    &lt;studio-panel key={side} data-side={side} view={v} onux-studio={act(side)}&gt;
+     {!v.closed&amp;&amp;&lt;Control model={v[side]}/&gt;}
+    &lt;/studio-panel&gt;)}
+ &lt;/&gt;;
+}
+createRoot(document.getElementById(&#x27;runtime&#x27;)).render(&lt;AlbumExample/&gt;);
+start(&#x27;react&#x27;,&#x27;React &#x27;+React.version);
+</code></pre></details><details data-host-code="angular" hidden><summary>View the running host code</summary>
+<div class="code-top"><span>examples/angular.ts</span><button class="button" data-copy-source="src-angular">Select code</button></div>
+<pre tabindex="0"><code id="src-angular">import {Component,CUSTOM_ELEMENTS_SCHEMA,signal,VERSION,provideZonelessChangeDetection} from &#x27;@angular/core&#x27;;
+import {bootstrapApplication} from &#x27;@angular/platform-browser&#x27;;
+import {session,start} from &#x27;../lab/ui.js&#x27;;
+
+@Component({
+ standalone:true,selector:&#x27;#runtime&#x27;,schemas:[CUSTOM_ELEMENTS_SCHEMA],
+ template:`
+   &lt;studio-controls [view]=&quot;view()&quot; (ux-studio)=&quot;act($event)&quot;&gt;&lt;/studio-controls&gt;
+   @for(side of sides;track side){
+     &lt;studio-panel [attr.data-side]=&quot;side&quot; [view]=&quot;view()&quot; (ux-studio)=&quot;act($event,side)&quot;&gt;
+       @if(!view().closed){
+          @switch(view().id){
+            @case (&quot;UX171&quot;) { &lt;ux-plan-preview [model]=&quot;view()[side]&quot;&gt;&lt;/ux-plan-preview&gt; }
+            @case (&quot;UX172&quot;) { &lt;ux-impact-preview [model]=&quot;view()[side]&quot;&gt;&lt;/ux-impact-preview&gt; }
+            @case (&quot;UX173&quot;) { &lt;ux-reversibility [model]=&quot;view()[side]&quot;&gt;&lt;/ux-reversibility&gt; }
+            @case (&quot;UX174&quot;) { &lt;ux-action-notice [model]=&quot;view()[side]&quot;&gt;&lt;/ux-action-notice&gt; }
+            @case (&quot;UX175&quot;) { &lt;ux-delayed-action [model]=&quot;view()[side]&quot;&gt;&lt;/ux-delayed-action&gt; }
+            @case (&quot;UX177&quot;) { &lt;ux-review-threshold [model]=&quot;view()[side]&quot;&gt;&lt;/ux-review-threshold&gt; }
+            @case (&quot;UX183&quot;) { &lt;ux-action-budget [model]=&quot;view()[side]&quot;&gt;&lt;/ux-action-budget&gt; }
+            @case (&quot;UX184&quot;) { &lt;ux-usage-limit [model]=&quot;view()[side]&quot;&gt;&lt;/ux-usage-limit&gt; }
+            @case (&quot;UX187&quot;) { &lt;ux-action-receipt [model]=&quot;view()[side]&quot;&gt;&lt;/ux-action-receipt&gt; }
+            @case (&quot;UX188&quot;) { &lt;ux-undo-change [model]=&quot;view()[side]&quot;&gt;&lt;/ux-undo-change&gt; }
+            @case (&quot;UX189&quot;) { &lt;ux-restore-snapshot [model]=&quot;view()[side]&quot;&gt;&lt;/ux-restore-snapshot&gt; }
+            @case (&quot;UX190&quot;) { &lt;ux-fork-snapshot [model]=&quot;view()[side]&quot;&gt;&lt;/ux-fork-snapshot&gt; }
+            @case (&quot;UX191&quot;) { &lt;ux-manual-handoff [model]=&quot;view()[side]&quot;&gt;&lt;/ux-manual-handoff&gt; }
+            @case (&quot;UX192&quot;) { &lt;ux-pause-run [model]=&quot;view()[side]&quot;&gt;&lt;/ux-pause-run&gt; }
+          }
+       }
+     &lt;/studio-panel&gt;
+   }`
+})
+class AlbumExample{
+ private host=session();
+ readonly sides=[&#x27;bad&#x27;,&#x27;good&#x27;] as const;
+ readonly view=signal(this.host.view());
+ act(event:Event,side?:string){
+   const detail=(event as CustomEvent).detail;
+   this.view.set(this.host.dispatch({...detail,side:side||detail.side}));
+ }
+}
+bootstrapApplication(AlbumExample,{providers:[provideZonelessChangeDetection()]})
+ .then(()=&gt;start(&#x27;angular&#x27;,&#x27;Angular &#x27;+VERSION.full));
+</code></pre></details><details data-host-code="vue" hidden><summary>View the running host code</summary>
+<div class="code-top"><span>examples/vue.js</span><button class="button" data-copy-source="src-vue">Select code</button></div>
+<pre tabindex="0"><code id="src-vue">import {createApp,h,shallowRef,version} from &#x27;vue&#x27;;
+import {session,start} from &#x27;../lab/ui.js&#x27;;
+createApp({
+ setup(){
+  const host=session(),view=shallowRef(host.view());
+  const act=side=&gt;event=&gt;{
+    const detail=event.detail;
+    view.value=host.dispatch({...detail,side:side||detail.side});
+  };
+  return ()=&gt;{
+   const v=view.value;
+   return [h(&#x27;studio-controls&#x27;,{view:v,onUxStudio:act()}),
+    ...[&#x27;bad&#x27;,&#x27;good&#x27;].map(side=&gt;h(&#x27;studio-panel&#x27;,
+      {key:side,&#x27;data-side&#x27;:side,view:v,onUxStudio:act(side)},
+      v.closed?[]:[h(v.tag,{model:v[side]})]))];
+  };
+ }
+}).mount(&#x27;#runtime&#x27;);
+start(&#x27;vue&#x27;,&#x27;Vue &#x27;+version);
+</code></pre></details>
+    <p class="fine">These drawings, edits, service calls and time steps are simulated. No photos are accessed. Check actual permissions and worker state before adapting the examples.</p>
+    <a href="../../assets/studio/notices.txt">Third-party notices</a>
+  </section>
+</div>
+</main>
+<footer><div class="wrap foot"><span>AI-UX &nbsp; / &nbsp; <a href="https://tedt.org/">Ted Tschopp</a></span>
+<a href="../../sources/index.html">Sources</a><a href="../../patterns.json" download>JSON index</a><a href="../../llms.txt">llms.txt</a>
+<span class="version">v0.8.0+f53f8fe9e7dc</span></div></footer>
+<div class="toast" role="status" aria-live="polite"></div></body></html>

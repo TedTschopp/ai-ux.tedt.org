@@ -4,7 +4,7 @@ Collaboration and knowledge
 
 Group items in named collections, then drill down into the items and actions belonging to one folder.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX426/) · [JSON](https://ai-ux.tedt.org/patterns/UX426/index.json) · Release 0.7.0+b1b7b7429d76
+[Canonical page](https://ai-ux.tedt.org/patterns/UX426/) · [JSON](https://ai-ux.tedt.org/patterns/UX426/index.json) · Release 0.8.0+f53f8fe9e7dc
 
 Reference.
 

@@ -4,7 +4,7 @@ Evidence and trust
 
 Attach an indicator to generated material so its origin can remain apparent when the item leaves the app.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX225/) · [JSON](https://ai-ux.tedt.org/patterns/UX225/index.json) · Release 0.7.0+b1b7b7429d76
+[Canonical page](https://ai-ux.tedt.org/patterns/UX225/) · [JSON](https://ai-ux.tedt.org/patterns/UX225/index.json) · Release 0.8.0+f53f8fe9e7dc
 
 Reference.
 

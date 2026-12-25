@@ -4,7 +4,7 @@ Interface components
 
 Combine text entry with a filtered list for finding one option within a large set.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX456/) · [JSON](https://ai-ux.tedt.org/patterns/UX456/index.json) · Release 0.7.0+b1b7b7429d76
+[Canonical page](https://ai-ux.tedt.org/patterns/UX456/) · [JSON](https://ai-ux.tedt.org/patterns/UX456/index.json) · Release 0.8.0+f53f8fe9e7dc
 
 Reference.
 
