@@ -1,0 +1,19 @@
+# UX542 · Side-by-side apps
+
+Interface components
+
+Keep two independent applications visible together so someone can reference one while acting in the other.
+
+[Canonical page](https://ai-ux.tedt.org/patterns/UX542/) · [JSON](https://ai-ux.tedt.org/patterns/UX542/index.json) · Release 0.1.0+75c92a5fcb87
+
+Reference.
+
+No interactive demo, verified tests or verified component package in this release.
+
+## Alternate terms
+
+iOS 27 Split View
+
+## Sources
+
+[AI UX Playground · iOS 27 Split View](<https://aiuxplayground.com/kits/ios-27/split-view>) · Public — Prototype component from AI UX Playground’s independent UI kit.

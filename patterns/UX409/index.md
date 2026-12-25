@@ -1,0 +1,15 @@
+# UX409 · Guardrail funnel
+
+Operations and diagnostics
+
+Show how many requests pass, stop or change at each stage of policy enforcement.
+
+[Canonical page](https://ai-ux.tedt.org/patterns/UX409/) · [JSON](https://ai-ux.tedt.org/patterns/UX409/index.json) · Release 0.1.0+75c92a5fcb87
+
+Reference.
+
+No interactive demo, verified tests or verified component package in this release.
+
+## Sources
+
+[affectUI · Guardrail Funnel](<https://www.affectui.com/components/guardrail-funnel>) · Pro code — Public visual reference. Code requires Pro.

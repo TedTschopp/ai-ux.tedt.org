@@ -1,0 +1,21 @@
+# UX118 · Result-to-task shortcuts
+
+Results and editing
+
+Turn a response into the next step, such as creating a ticket or preparing a draft, without manual copying.
+
+[Canonical page](https://ai-ux.tedt.org/patterns/UX118/) · [JSON](https://ai-ux.tedt.org/patterns/UX118/index.json) · Release 0.1.0+75c92a5fcb87
+
+Reference.
+
+No interactive demo, verified tests or verified component package in this release.
+
+## Alternate terms
+
+Chained action · Result Actions
+
+## Sources
+
+[The Shape of AI · Chained action](<https://www.shapeof.ai/patterns/chained-action>) · Public — The Examples section follows the pattern guidance.
+
+[AI UX Patterns · Result Actions](<https://www.aiuxpatterns.com/pattern-result-actions.html>) · Public

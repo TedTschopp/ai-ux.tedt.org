@@ -1,0 +1,19 @@
+# UX541 · Navigation rail
+
+Interface components
+
+Move destinations or common actions into a narrow vertical column to preserve working space on a wide display.
+
+[Canonical page](https://ai-ux.tedt.org/patterns/UX541/) · [JSON](https://ai-ux.tedt.org/patterns/UX541/index.json) · Release 0.1.0+75c92a5fcb87
+
+Reference.
+
+No interactive demo, verified tests or verified component package in this release.
+
+## Alternate terms
+
+iOS 27 Side rail
+
+## Sources
+
+[AI UX Playground · iOS 27 Side rail](<https://aiuxplayground.com/kits/ios-27/rail>) · Public — Prototype component from AI UX Playground’s independent UI kit.
