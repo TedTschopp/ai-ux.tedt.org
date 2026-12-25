@@ -17,6 +17,7 @@ def package(put,dest):
     families={'approval':(WEB,['components/approval.js','components/approval-gate.js','components/focus-group.js',
                               'components/plan-change.js','tests/approval.test.mjs']),
               'privacy':(WEB/'privacy',['components/state.js','components/controls.js','lab/privacy.css','tests/privacy.test.mjs']),
+              'sharing':(WEB/'sharing',['components/state.js','components/controls.js','lab/sharing.css','tests/sharing.test.mjs']),
               'recovery':(WEB/'recovery',['components/state.js','components/controls.js','lab/clock.js','lab/recovery.css','tests/recovery.test.mjs']),
               'evidence':(WEB/'evidence',['components/state.js','components/controls.js','lab/evidence.css','tests/evidence.test.mjs']),
               'permissions':(WEB/'permissions',['components/state.js','components/controls.js','lab/permissions.css','tests/permissions.test.mjs'])}
@@ -44,6 +45,12 @@ def activity(row):
 <p>{prompt} This is a fictional order.</p><div class="try-inner"></div>
 <noscript>Enable JavaScript to try this example.</noscript>
 <div class="t-foot"><output></output><a href="../../learn/recovery/index.html?pattern={key}">Compare both versions {icon("ArrowRight")}</a></div></div>"""
+    if key in catalog.SHARING_IDS:
+        prompt=e(row['web']['steps'][0])
+        return f"""<div class="try-case sharing-inline" data-try="{key}"><div class="t-top"><strong>Try it</strong><button class="button" type="button" data-reset>Reset</button></div>
+<p>{prompt} This is a fictional trip.</p><div class="try-inner"></div>
+<noscript>Enable JavaScript to try this example.</noscript>
+<div class="t-foot"><output></output><a href="../../learn/sharing/index.html?pattern={key}">Compare both versions {icon("ArrowRight")}</a></div></div>"""
     if key in catalog.EVIDENCE_IDS:
         prompt='Open each citation. Reverse the claims and find the bicycle rule again.' if key=='UX230' else 'Check the departure time. Change the evidence and compare what it supports.'
         return f"""<div class="try-case evidence-inline" data-try="{key}"><div class="t-top"><strong>Try it</strong><button class="button" type="button" data-reset>Reset</button></div>

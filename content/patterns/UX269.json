@@ -72,5 +72,59 @@
     }
   ],
   "sites": 3,
-  "sources": 3
+  "sources": 3,
+  "aliases": [
+    "separate marketing permission"
+  ],
+  "related": [
+    "UX270",
+    "UX271",
+    "UX274"
+  ],
+  "guidance": "Use a separate setting for each purpose. The saved choice should match the controls even when users turn one choice off again.",
+  "web": {
+    "lesson": "Can a traveler say yes to one use?",
+    "purpose": "Keep independent choices when a service has more than one optional use for the same contact channel.",
+    "component": "ux-purpose-choices",
+    "states": [
+      "Optional uses off",
+      "Toggle each purpose",
+      "Review saved choices"
+    ],
+    "keyboard": "Tab between the two toggles and press Space. Announce the pressed state of each purpose independently. Save using Enter.",
+    "exceptions": "Two steps inseparable from a single requested transaction may share one control. A separate marketing purpose still needs an independent choice.",
+    "steps": [
+      "Turn on trip updates only.",
+      "Save and compare the marketing setting.",
+      "Reset, turn on offers only and save again. Verify the reverse case."
+    ]
+  },
+  "failures": [
+    {
+      "name": "Updates also enable marketing",
+      "impact": "A useful notification becomes permission for unrelated messages.",
+      "detect": "Select trip updates alone and inspect the two stored choices.",
+      "exception": "A service disruption notice may belong to the requested trip service.",
+      "repair": "Give each purpose its own stored value and visible setting.",
+      "test": "Save updates alone. Expect marketing off, then test the opposite selection.",
+      "areas": [
+        "Consent",
+        "Privacy"
+      ],
+      "severity": "high"
+    },
+    {
+      "name": "Two toggles share one pressed state",
+      "impact": "People using keyboard or assistive technology cannot tell what changed.",
+      "detect": "Press Space on one option and compare both pressed states.",
+      "exception": "A disclosed select-all control may intentionally update several settings.",
+      "repair": "Expose the current state and label of each independent button.",
+      "test": "Toggle offers twice. The trip update state must never change.",
+      "areas": [
+        "Accessibility",
+        "Trust"
+      ],
+      "severity": "medium"
+    }
+  ]
 }

@@ -34,5 +34,60 @@
   ],
   "cases": [],
   "sites": 3,
-  "sources": 3
+  "sources": 3,
+  "aliases": [
+    "why ask for data"
+  ],
+  "related": [
+    "UX268",
+    "UX269",
+    "UX276"
+  ],
+  "guidance": "A departure search needs a day. Tell the traveler what that date enables and let them enter it without connecting a calendar.",
+  "web": {
+    "lesson": "Why does the planner need this?",
+    "purpose": "Explain a data dependency before a request reaches the user, especially when the task can work with less information.",
+    "component": "ux-purpose-request",
+    "states": [
+      "Date needed",
+      "Calendar or manual date",
+      "Departures and access count"
+    ],
+    "keyboard": "Tab between entering the day and reading the event date. Read the resulting calendar field count aloud with assistive technology.",
+    "exceptions": "An ongoing calendar sync may need more than one date. Explain that separate job and its scope before connecting it.",
+    "steps": [
+      "Use the date already shown without importing an event.",
+      "Compare how many calendar fields the planner reads.",
+      "Reset and try the event date. Check that other fields stay private."
+    ]
+  },
+  "failures": [
+    {
+      "name": "A generic request hides the purpose",
+      "impact": "A traveler has to guess what granting access will enable.",
+      "detect": "Open the request without preceding help and read its accessible description.",
+      "exception": "A visible, associated explanation can supply the purpose outside the button.",
+      "repair": "State the needed item and the feature it enables before requesting access.",
+      "test": "Confirm that the notice identifies one date and a departure search.",
+      "areas": [
+        "Trust",
+        "Consent",
+        "Accessibility"
+      ],
+      "severity": "medium"
+    },
+    {
+      "name": "Manual entry still imports a calendar",
+      "impact": "Unrelated meetings enter the planner even though a typed date suffices.",
+      "detect": "Count the fields read on the manual path and check the source of each.",
+      "exception": "Existing local date values do not prove a new calendar read.",
+      "repair": "Give the manual route its own path with no calendar operation.",
+      "test": "Select the typed date. Expect zero calendar fields and usable departures.",
+      "areas": [
+        "Privacy",
+        "Autonomous agent behavior"
+      ],
+      "severity": "high"
+    }
+  ]
 }

@@ -5,7 +5,7 @@ permissions:
 jobs:
   review:
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 45
     steps:
       - uses: actions/checkout@v4
         with:
@@ -24,14 +24,17 @@ jobs:
           node --test web/permissions/tests/permissions.test.mjs
           node --test web/evidence/tests/evidence.test.mjs
           node --test web/recovery/tests/recovery.test.mjs
+          node --test web/sharing/tests/sharing.test.mjs
       - name: Build and compare all records
         run: |
           python3 build.py
           python3 build.py --candidate
           python3 tools/review.py
+      - name: Install Chromium and WebKit dependencies
+        timeout-minutes: 30
+        run: web/node_modules/.bin/playwright install --with-deps chromium webkit
       - name: Check the local preview
         run: |
-          web/node_modules/.bin/playwright install --with-deps chromium webkit
           export NODE_PATH="$PWD/web/node_modules"
           python3 -m http.server 8641 --directory dist --bind 127.0.0.1 &
           server=$!
@@ -53,6 +56,9 @@ jobs:
           node web/recovery/tests/hosts.cjs
           AIUX_BASE=http://127.0.0.1:8641/learn/recovery/ node web/recovery/tests/hosts.cjs
           node tests/recovery.cjs
+          node web/sharing/tests/hosts.cjs
+          AIUX_BASE=http://127.0.0.1:8641/learn/sharing/ node web/sharing/tests/hosts.cjs
+          node tests/sharing.cjs
       - name: Write review summary
         run: |
           echo '### AI-UX verification' >> "$GITHUB_STEP_SUMMARY"

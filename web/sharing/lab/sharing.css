@@ -1,0 +1,36 @@
+.sharing-lab .lab-tabs{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:0 6px;padding:6px 0;border-top:1px solid var(--line)}
+.sharing-lab .lab-tabs a{justify-content:center;border-radius:5px}
+.sharing-lab .lab-tabs a:hover,.sharing-lab .lab-tabs a[aria-current]{background:var(--tint)}
+.sharing-lab .lab-tabs a[aria-current]::after{left:14px;right:14px;bottom:0;height:3px}
+.sharing-lab .lab-tabs a{font-size:14px;min-height:36px;white-space:nowrap}
+.sharing-lab .pick{display:none}
+.sharing-lab sharing-controls,.sharing-lab .instruction,.sharing-lab .controls label{display:flex;align-items:center}
+.sharing-lab sharing-controls{gap:12px;grid-column:1/-1;justify-content:space-between;padding:17px 0}
+.sharing-lab .instruction{gap:13px;font-size:15px;line-height:1.5}
+.sharing-lab .instruction span{flex:none;white-space:nowrap;font:650 13px ui-monospace,monospace;color:var(--blue);border-radius:5px;background:var(--tint);padding:6px 8px}
+.sharing-lab .instruction strong{font-weight:570}
+.sharing-lab .controls label,.sharing-lab .pick{gap:8px;color:var(--dim);font-weight:590;font-size:14px}
+.sharing-lab .controls select,.sharing-lab .pick select{font:inherit;font-weight:540;min-height:40px;color:var(--ink);background:var(--box);border:1px solid var(--border);border-radius:7px;padding:6px 10px}
+.sharing-lab .controls{flex-shrink:0}
+.sharing-lab .controls .button{font-size:14px;min-height:40px}
+.sharing-lab select:focus-visible{outline:3px solid var(--focus);outline-offset:3px}
+.sharing-lab .coverage-link{display:inline-block;font-weight:570;font-size:14px;margin-top:16px}
+.sharing-inline{--ux-subtle:var(--subtle);--ux-error:var(--warn);--ux-link:var(--blue)}
+@media(max-width:960px){
+ .sharing-lab .lab-tabs{display:none}
+ .sharing-lab .pick{display:flex;align-items:center;border-block-end:1px solid var(--line);padding:0 0 16px}
+ .sharing-lab .pick select{max-width:100%;min-width:0}
+}
+@media(max-width:900px){
+ .sharing-lab sharing-controls{flex-direction:column;align-items:start}
+}
+@media(max-width:735px){
+ .sharing-lab .instruction{align-items:baseline;gap:8px;font-size:14px}
+ .sharing-lab .instruction span{font-size:12px}
+ .sharing-lab .pick select{flex:1}
+ .sharing-lab sharing-controls{padding-bottom:0}
+ .sharing-lab .controls{width:100%}
+ .sharing-lab .controls label{margin-right:auto}
+ .sharing-lab .controls select{padding-inline:6px}
+ .sharing-lab .controls .button{padding-inline:9px;font-size:13px}
+}

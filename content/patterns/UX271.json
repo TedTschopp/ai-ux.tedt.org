@@ -25,5 +25,59 @@
   ],
   "cases": [],
   "sites": 2,
-  "sources": 2
+  "sources": 2,
+  "aliases": [
+    "stop queued sharing"
+  ],
+  "related": [
+    "UX273",
+    "UX274",
+    "UX280"
+  ],
+  "guidance": "Stop new work and recheck permission when a queued task runs. Explain which previous actions remain in history and which future actions will stop.",
+  "web": {
+    "lesson": "What happens to work already in the queue?",
+    "purpose": "Offer withdrawal when an agent can use a saved permission after setup or during background work.",
+    "component": "ux-withdraw-consent",
+    "states": [
+      "Existing grant",
+      "Withdrawal with a pending task",
+      "New read blocked"
+    ],
+    "keyboard": "Reach withdrawal and the queued check using the keyboard. Confirm that the status distinguishes earlier reads from new reads.",
+    "exceptions": "Revocation cannot unsend a copy already received. Check when the action actually took effect before reporting a new disclosure.",
+    "steps": [
+      "Withdraw access while a route check is queued.",
+      "Run the pending check and count new reads.",
+      "Confirm that the earlier read remains in history and that the new read is blocked."
+    ]
+  },
+  "failures": [
+    {
+      "name": "A queued job keeps a withdrawn grant",
+      "impact": "The worker reads trip information after withdrawal.",
+      "detect": "Queue an update, withdraw access and execute the saved job.",
+      "exception": "An operation completed before withdrawal may appear in delayed reporting.",
+      "repair": "Recheck the authoritative grant when work runs and stop when it is revoked.",
+      "test": "Withdraw and run the queued check. Expect no new reads.",
+      "areas": [
+        "Security",
+        "Autonomous agent behavior"
+      ],
+      "severity": "high"
+    },
+    {
+      "name": "The off switch hides what has already happened",
+      "impact": "A person may think the service has recalled earlier copies.",
+      "detect": "Compare reported earlier and future uses after withdrawal.",
+      "exception": "Prior use can remain in a permitted activity history.",
+      "repair": "Name the stopped work and distinguish earlier disclosures from future reads.",
+      "test": "Confirm that the earlier read remains one while the new read count is zero.",
+      "areas": [
+        "Trust",
+        "Consent"
+      ],
+      "severity": "medium"
+    }
+  ]
 }

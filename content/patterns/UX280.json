@@ -16,5 +16,62 @@
   ],
   "cases": [],
   "sites": 1,
-  "sources": 1
+  "sources": 1,
+  "aliases": [
+    "expired link"
+  ],
+  "related": [
+    "UX271",
+    "UX272",
+    "UX274",
+    "UX507"
+  ],
+  "guidance": "Give both people the same deadline. Check current time and revocation on every open. A cached preview or a previously valid link cannot renew the grant.",
+  "web": {
+    "lesson": "Can an old link still open the plan?",
+    "purpose": "Use an expiring share when a recipient needs temporary access to a changing resource.",
+    "component": "ux-expiring-share",
+    "states": [
+      "Temporary link",
+      "Viewer access",
+      "Cutoff reached or stopped early",
+      "Old link blocked"
+    ],
+    "keyboard": "Use Enter to open as viewer and advance the test clock. Keep the cutoff and outcome available in text and announce the blocked state.",
+    "exceptions": "A recipient may retain a previously downloaded file. Distinguish access to a saved copy from a new request to the service.",
+    "steps": [
+      "Create the temporary link and open it as the viewer.",
+      "Advance to 10:30 and reopen the same link at the cutoff.",
+      "Reset and stop access early. Check that the old link fails immediately."
+    ]
+  },
+  "failures": [
+    {
+      "name": "The viewer keeps access at the cutoff",
+      "impact": "A link remains usable beyond its stated lifetime.",
+      "detect": "Compare a viewer open one instant before and exactly at expiration.",
+      "exception": "A local copy may still be readable with no new request.",
+      "repair": "Show the same end time on both sides and enforce an exclusive upper bound on every read.",
+      "test": "Open at 10:00, advance to 10:30 and verify the old link is blocked.",
+      "areas": [
+        "Security",
+        "Trust"
+      ],
+      "severity": "high"
+    },
+    {
+      "name": "Early withdrawal leaves a cached link active",
+      "impact": "A recipient can reopen the plan despite a stop request.",
+      "detect": "Revoke before expiry and reuse the previously issued link.",
+      "exception": "An offline screenshot cannot be recalled by closing a link.",
+      "repair": "Resolve every open against the current grant, including its withdrawal state.",
+      "test": "Create a link, stop early and try the same link again. Deny it immediately.",
+      "areas": [
+        "Privacy",
+        "Consent",
+        "Autonomous agent behavior"
+      ],
+      "severity": "high"
+    }
+  ]
 }

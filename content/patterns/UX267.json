@@ -25,5 +25,59 @@
   ],
   "cases": [],
   "sites": 2,
-  "sources": 2
+  "sources": 2,
+  "aliases": [
+    "permission setup scope"
+  ],
+  "related": [
+    "UX268",
+    "UX269",
+    "UX270"
+  ],
+  "guidance": "Separate a manual path from timetable access. Keep unrelated location and contacts off even when the user enables schedule lookup.",
+  "web": {
+    "lesson": "How little access can a traveler start with?",
+    "purpose": "Offer a starting scope when several optional capabilities are apparent at setup.",
+    "component": "ux-permission-setup",
+    "states": [
+      "Optional access off",
+      "Select starting scope",
+      "Confirm planning permissions"
+    ],
+    "keyboard": "Use Space on a starting mode. Confirm the pressed state and the list of enabled permissions before choosing Start planning.",
+    "exceptions": "A required feature may need a specific capability. Explain that dependency without enabling unrelated capabilities.",
+    "steps": [
+      "Choose the timetable option and inspect all three permissions.",
+      "Return to manual planning and start.",
+      "Verify that the planner works with no optional permissions."
+    ]
+  },
+  "failures": [
+    {
+      "name": "All optional permissions start enabled",
+      "impact": "A traveler discloses contacts and location by starting a basic plan.",
+      "detect": "Inspect first-run defaults before any user choice.",
+      "exception": "A restored choice may have been granted earlier. Check a fresh profile too.",
+      "repair": "Initialize optional access off and publish the selected scope only after confirmation.",
+      "test": "Start manually with a fresh record. Expect all three optional permissions off.",
+      "areas": [
+        "Consent",
+        "Privacy"
+      ],
+      "severity": "high"
+    },
+    {
+      "name": "One choice unlocks unrelated capabilities",
+      "impact": "The agent gains access beyond what was selected.",
+      "detect": "Enable timetable reads and compare all effective grants with the selected mode.",
+      "exception": "Two labels can describe one underlying operation. Confirm the actual resources.",
+      "repair": "Map each mode to an explicit permission list with all other operations disabled.",
+      "test": "Choose timetable mode. Contacts and location must stay off.",
+      "areas": [
+        "Security",
+        "Autonomous agent behavior"
+      ],
+      "severity": "high"
+    }
+  ]
 }

@@ -16,5 +16,60 @@
   ],
   "cases": [],
   "sites": 1,
-  "sources": 1
+  "sources": 1,
+  "aliases": [
+    "permission timeline"
+  ],
+  "related": [
+    "UX266",
+    "UX271",
+    "UX272"
+  ],
+  "guidance": "Record the purpose and time of each use with a stable subject. Show activity in order. Keep the permission event distinct from later reads and avoid storing raw payloads.",
+  "web": {
+    "lesson": "Was the permission actually used?",
+    "purpose": "Use history when a grant, a later action and a revocation happen at different times.",
+    "component": "ux-consent-history",
+    "states": [
+      "Grant recorded",
+      "Lookup recorded",
+      "Permission withdrawn",
+      "Activity history"
+    ],
+    "keyboard": "Open history by keyboard. Navigate the ordered list and verify the time, action and purpose in reading order.",
+    "exceptions": "A grant with no activity should show no use events. Respect any documented history retention limits.",
+    "steps": [
+      "Run one fare lookup and revoke access.",
+      "Inspect the three events in order.",
+      "Switch trips and confirm the second trip has its own history."
+    ]
+  },
+  "failures": [
+    {
+      "name": "A setting replaces the activity history",
+      "impact": "Someone cannot tell whether a past grant was actually used.",
+      "detect": "Compare the current off state with dated service events.",
+      "exception": "A never-used permission can legitimately have no access events.",
+      "repair": "List grant, use and withdrawal in chronological reading order.",
+      "test": "Inspect the three entries after one fare lookup and revocation.",
+      "areas": [
+        "Trust",
+        "Accessibility"
+      ],
+      "severity": "medium"
+    },
+    {
+      "name": "Records from another trip appear in history",
+      "impact": "An activity view reveals information outside the current subject.",
+      "detect": "Switch trips and compare the timeline with each trip’s own history.",
+      "exception": "A clearly authorized aggregate view can intentionally span subjects.",
+      "repair": "Filter by the authorized subject and include only time, action and purpose.",
+      "test": "Use Lake and Ridge separately. No company from the other plan should appear.",
+      "areas": [
+        "Privacy",
+        "Security"
+      ],
+      "severity": "high"
+    }
+  ]
 }

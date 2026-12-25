@@ -16,5 +16,64 @@
   ],
   "cases": [],
   "sites": 1,
-  "sources": 1
+  "sources": 1,
+  "aliases": [
+    "changed partner"
+  ],
+  "related": [
+    "UX269",
+    "UX271",
+    "UX276",
+    "UX280"
+  ],
+  "guidance": "Show the actual company, fields and purpose together. Treat a change to any of them as a new request. Compare the approved scope with the outgoing request at delivery.",
+  "web": {
+    "lesson": "Who receives the itinerary?",
+    "purpose": "Use a separate decision when a service intends to pass trip details to another organization.",
+    "component": "ux-partner-consent",
+    "states": [
+      "Request a quote",
+      "Check partner and fields",
+      "Authorize the request",
+      "Change company",
+      "Block or send after review"
+    ],
+    "keyboard": "Use Escape to keep the plan private. After a switch, announce the changed recipient and return focus to a review action.",
+    "exceptions": "A name change alone may describe the same organization. Confirm the stable recipient identity and purpose first.",
+    "steps": [
+      "Review Alder Rail and its requested fields.",
+      "Allow it, switch to Cove Ferries and try sending.",
+      "Check for zero transfers. Review the new partner and approve it explicitly before sending."
+    ]
+  },
+  "failures": [
+    {
+      "name": "A partner is described only as a category",
+      "impact": "The traveler cannot tell which company receives the plan.",
+      "detect": "Compare the transfer destination with the confirmation and accessible name.",
+      "exception": "An internal service alias may resolve to the same named controller.",
+      "repair": "Show the receiving company, exact fields and purpose before the choice.",
+      "test": "Open review. Verify the recipient, route and date before agreement.",
+      "areas": [
+        "Consent",
+        "Privacy",
+        "Security"
+      ],
+      "severity": "high"
+    },
+    {
+      "name": "The agent reuses a decision for another partner",
+      "impact": "A different company receives details without a decision about that company.",
+      "detect": "Change the destination after approval and inspect the transfer count.",
+      "exception": "A renamed display label with the same service identity and scope can preserve approval.",
+      "repair": "Bind approval to subject, recipient, purpose, fields and revision. Recheck at send time.",
+      "test": "Switch to Cove Ferries after approving Alder Rail. Expect zero transfers until fresh review.",
+      "areas": [
+        "Autonomous agent behavior",
+        "Consent",
+        "Security"
+      ],
+      "severity": "high"
+    }
+  ]
 }

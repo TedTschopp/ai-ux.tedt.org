@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Exhibition guide permissions</title>
+<style>
+body{font:1rem/1.55 system-ui;margin:3rem auto;max-width:34rem;padding:0 1rem;color:#15212b}
+button{padding:.75rem 1rem;font:inherit;border:1px solid;border-radius:6px;margin-top:1rem;background:white;color:inherit}
+ux-partner-consent{--ux-action:#593689;--ux-focus:#593689}
+</style>
+<h1>Request a gallery guide</h1>
+<p>Approve one print shop. Compare the original request with a changed destination. This example makes no delivery.</p>
+<ux-partner-consent></ux-partner-consent><button type="button" id="reset">Reset</button>
+<script type="module">
+ import './controls.js';
+ import {createSharing,grant,access} from './state.js';
+ const flow=createSharing('UX274'),el=document.querySelector('ux-partner-consent');
+ const request={subject:'gallery',recipient:'Harbor Press',purpose:'Print guide',fields:['language'],revision:'v1'};
+ let receipt;
+ function show(title,detail,actions,focus=true){
+   el.model=flow.present(request.revision,{title,detail,actions,focus});
+ }
+ function reset(){
+  receipt=null;
+  show('Allow Harbor Press?', 'Share the selected language to print a guide.',[{key:'allow',label:'Allow Harbor Press'},{key:'cancel',label:'Keep private'}],false);
+ }
+ el.addEventListener('ux-sharing',event=>{
+  const decision=flow.accept(event.detail);if(!decision)return;
+  if(decision.action==='cancel')return show('Kept private','No transfer.',[]);
+  if(decision.action==='allow'){
+   receipt=grant(request,0,15);
+   return show('Harbor Press allowed','Choose a destination to test the permission.',
+    [{key:'other',label:'Try Cedar Press'},{key:'same',label:'Check Harbor Press'}]);
+  }
+  const outgoing={...request,recipient:decision.action==='other'?'Cedar Press':request.recipient};
+  const ok=access(receipt,outgoing,1);
+  show(ok?'Scope matches':'Review required',outgoing.recipient+' · No delivery made.',[]);
+ });
+ document.getElementById('reset').onclick=reset;reset();
+</script>
+</html>

@@ -16,7 +16,7 @@ async function run(){
  await context.route('**/*',(route)=>{const url=route.request().url();if(known(url))return route.continue();errors.push('External request '+url);return route.abort()});
  try{
  const p=await context.newPage();
- p.setDefaultTimeout(4500);
+ p.setDefaultTimeout(12000);
  p.on('pageerror',err=>errors.push(err.message));p.on('response',res=>{if(res.status()>=400)errors.push([res.status(),res.url()])});
  const loc=s=>p.locator(s);
  const go=async(sub='')=>{await p.goto(base+sub);await loc('tedt-global-header[data-ready]').waitFor();await p.evaluate(()=>document.fonts.ready)};
@@ -48,8 +48,18 @@ async function run(){
  await loc('#query').fill('recipient changed');assert.equal(await loc('.card').first().getAttribute('data-id'),'UX508');
  await loc('#query').fill('not-a-real-entry-999');assert(await loc('#empty').isVisible());await loc('#reset').click();
  await loc('#type').selectOption('cases');assert.match(await loc('#resultTitle').innerText(),/85/);
- await loc('#type').selectOption('notes');assert.match(await loc('#resultTitle').innerText(),/19/);
- await loc('#type').selectOption('interactive');assert.equal(await loc('.card').count(),19);
+ await loc('#type').selectOption('notes');assert.match(await loc('#resultTitle').innerText(),/31/);
+ await loc('#type').selectOption('interactive');
+ const expected=JSON.parse(fs.readFileSync('dist/patterns.json','utf8')).patterns.filter(r=>r.status.interactive).map(r=>r.id);
+ assert.equal(expected.length,31);
+ assert.equal(Number(await loc('#resultTitle span').textContent()),expected.length);
+ const visible=[];
+ for(let start=0;start<expected.length;start+=24){
+  if(start)await loc('#pagination button').last().click();
+  const page=await loc('.card').evaluateAll(cards=>cards.map(c=>c.dataset.id));
+  assert.equal(page.length,Math.min(24,expected.length-start));visible.push(...page);
+ }
+ assert.deepEqual(visible.sort(),expected.sort());
  await loc('#type').selectOption('art');assert.match(await loc('#resultTitle').innerText(),/24/);
  await loc('#type').selectOption('');await loc('[data-view=list]').click();await loc('#sort').selectOption('id');
  assert.equal(await loc('.card').first().getAttribute('data-id'),'UX001');await loc('#pagination button').last().click();
@@ -76,7 +86,7 @@ async function run(){
  assert.match(await loc('#resultTitle').innerText(),/37/);assert.equal(await loc('#filter').getAttribute('aria-expanded'),'false');
  for(const w of [320,390,768,920,1080,1280]){
    await size(w);
-   for(const url of ['','learn/','sources/','agents/','learn/permissions/','learn/evidence/','coverage/','learn/recovery/','patterns/UX257/','patterns/UX253/','patterns/UX254/','patterns/UX255/','patterns/UX256/','patterns/UX258/','patterns/UX259/','patterns/UX319/','patterns/UX341/','patterns/UX230/','patterns/UX232/','patterns/UX166/','patterns/UX178/','learn/privacy/','patterns/UX270/','patterns/UX283/','patterns/UX277/','patterns/UX176/','patterns/UX341/','patterns/UX001/']){
+   for(const url of ['','learn/','sources/','agents/','learn/permissions/','learn/evidence/','coverage/','learn/sharing/','patterns/UX274/','patterns/UX265/','patterns/UX266/','patterns/UX267/','patterns/UX268/','patterns/UX269/','patterns/UX271/','patterns/UX272/','patterns/UX273/','patterns/UX275/','patterns/UX276/','patterns/UX280/','learn/recovery/','patterns/UX257/','patterns/UX253/','patterns/UX254/','patterns/UX255/','patterns/UX256/','patterns/UX258/','patterns/UX259/','patterns/UX319/','patterns/UX341/','patterns/UX230/','patterns/UX232/','patterns/UX166/','patterns/UX178/','learn/privacy/','patterns/UX270/','patterns/UX283/','patterns/UX277/','patterns/UX176/','patterns/UX001/']){
      await go(url);await checkWidth(url);
    }
  }

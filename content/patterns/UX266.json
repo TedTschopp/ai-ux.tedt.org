@@ -81,5 +81,62 @@
     }
   ],
   "sites": 5,
-  "sources": 5
+  "sources": 5,
+  "aliases": [
+    "remove stored data"
+  ],
+  "related": [
+    "UX271",
+    "UX273",
+    "UX277"
+  ],
+  "guidance": "Make the stored value inspectable. Let the user correct it, restrict reuse, see what a copy contains and confirm removal. Distinguish the app’s copy from any delivered copies.",
+  "web": {
+    "lesson": "What can I change after saving?",
+    "purpose": "Use these controls when an application stores personal preferences for future suggestions.",
+    "component": "ux-data-controls",
+    "states": [
+      "Saved preference",
+      "Inspect or correct",
+      "Restrict reuse",
+      "Copy preview",
+      "Keep or confirm removal"
+    ],
+    "keyboard": "Use Tab to inspect each operation. Keep the safe choice first in the removal step. Announce the remaining record count.",
+    "exceptions": "Some records have mandatory retention periods. State which record must remain and which uses the user can still stop.",
+    "steps": [
+      "Inspect the station, correct it and turn reuse off.",
+      "Preview a copy and check the changed station and reuse setting.",
+      "Choose Remove, keep it once, then confirm removal. Inspect the remaining count."
+    ]
+  },
+  "failures": [
+    {
+      "name": "Editing only changes a label",
+      "impact": "The stored record continues to supply incorrect suggestions.",
+      "detect": "Correct the departure and compare a new export with the displayed value.",
+      "exception": "A read-only summary may take time to reflect a completed edit. Check the authoritative copy.",
+      "repair": "Apply changes to the underlying record and regenerate the copy from current values.",
+      "test": "Correct to East Bank, stop reuse and inspect the copy for both changes.",
+      "areas": [
+        "Privacy",
+        "Trust"
+      ],
+      "severity": "high"
+    },
+    {
+      "name": "Remove only hides the record",
+      "impact": "A traveler believes a stored preference is gone while the planner keeps using it.",
+      "detect": "Confirm removal, then inspect retained data and the next suggestion.",
+      "exception": "A retained audit event is distinct from a reusable preference.",
+      "repair": "Offer a clear keep option, remove the reusable record and report what remains.",
+      "test": "Keep it once and confirm it survives. Then remove it and expect zero stored stations.",
+      "areas": [
+        "Privacy",
+        "Consent",
+        "Accessibility"
+      ],
+      "severity": "high"
+    }
+  ]
 }

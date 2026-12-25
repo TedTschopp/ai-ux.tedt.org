@@ -19,3 +19,5 @@ web/evidence/build/
 web/evidence/.angular/
 web/recovery/build/
 web/recovery/.angular/
+web/sharing/build/
+web/sharing/.angular/
