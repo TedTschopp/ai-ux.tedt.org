@@ -60,5 +60,61 @@
     }
   ],
   "sites": 5,
-  "sources": 5
+  "sources": 5,
+  "aliases": [
+    "restore saved selection"
+  ],
+  "related": [
+    "UX188",
+    "UX190",
+    "UX192"
+  ],
+  "guidance": "Save an independent copy of the relevant settings and show what restoration will replace. Confirm the album and checkpoint identity before applying.",
+  "web": {
+    "lesson": "Which state will return?",
+    "purpose": "Recover a named safe point with its original inputs and edits.",
+    "component": "ux-restore-snapshot",
+    "states": [
+      "Edited album",
+      "Save checkpoint",
+      "Archive",
+      "Preview saved values",
+      "Restore"
+    ],
+    "keyboard": "Expose each filter as text. Move focus to Restore checkpoint only after the saved state is visible.",
+    "exceptions": "An explicit cross-album import may be authorized separately.",
+    "steps": [
+      "Save the displayed filters as a checkpoint.",
+      "Archive all three and preview the restore.",
+      "Restore and compare the original filter names."
+    ]
+  },
+  "failures": [
+    {
+      "name": "A restart is offered as restoration",
+      "impact": "A user loses the edits made before the checkpoint.",
+      "detect": "Compare the restored settings to the saved values and to a fresh import.",
+      "exception": "A clearly labeled restart can intentionally discard settings.",
+      "repair": "Save input references and edited values separately from current state.",
+      "test": "Restore Warm, Original and Cool after archiving.",
+      "areas": [
+        "Trust",
+        "Autonomous agent behavior"
+      ],
+      "severity": "high"
+    },
+    {
+      "name": "The wrong checkpoint is accepted",
+      "impact": "Settings from another album can be exposed or applied.",
+      "detect": "Supply a different album or checkpoint ID to the restore operation.",
+      "exception": "An explicit cross-album import may be authorized separately.",
+      "repair": "Scope the snapshot and check access before returning its values.",
+      "test": "A Coast snapshot cannot restore an album in Hills.",
+      "areas": [
+        "Privacy",
+        "Security"
+      ],
+      "severity": "high"
+    }
+  ]
 }

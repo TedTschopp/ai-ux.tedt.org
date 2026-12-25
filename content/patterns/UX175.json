@@ -16,5 +16,60 @@
   ],
   "cases": [],
   "sites": 1,
-  "sources": 1
+  "sources": 1,
+  "aliases": [
+    "cancel queued export"
+  ],
+  "related": [
+    "UX173",
+    "UX174",
+    "UX187"
+  ],
+  "guidance": "Hold the job before delivery. A cancellation must invalidate queued work. Decide the boundary once, and distinguish a pending export from a delivered one.",
+  "web": {
+    "lesson": "Did the export leave yet?",
+    "purpose": "Keep cancellation effective until a disclosed release time.",
+    "component": "ux-delayed-action",
+    "states": [
+      "Queued",
+      "Pending",
+      "Cancel or advance",
+      "Delivered or canceled"
+    ],
+    "keyboard": "Offer Cancel first. Escape cancels while pending. Announce the terminal state without moving focus off the comparison.",
+    "exceptions": "Multiple progress messages may describe a single transfer.",
+    "steps": [
+      "Queue the print export.",
+      "Advance five seconds and cancel. Look for zero deliveries.",
+      "Reset and advance twice. At ten seconds one export is delivered."
+    ]
+  },
+  "failures": [
+    {
+      "name": "Undo races an immediate export",
+      "impact": "The recipient gets a copy even when the sender cancels.",
+      "detect": "Measure outbound calls between queueing and the cutoff.",
+      "exception": "A local staging operation may create a file without transferring it.",
+      "repair": "Delay external delivery until the hold expires.",
+      "test": "Advance five seconds, cancel and verify no delivery.",
+      "areas": [
+        "Privacy",
+        "Consent"
+      ],
+      "severity": "high"
+    },
+    {
+      "name": "A stale job fires twice",
+      "impact": "A retry can repeat an export or send one after cancellation.",
+      "detect": "Replay the scheduled callback after canceling or delivering the job.",
+      "exception": "Multiple progress messages may describe a single transfer.",
+      "repair": "Atomically claim a pending job once and reject an earlier decision version.",
+      "test": "Replay the release at the cutoff. Count at most one successful transfer.",
+      "areas": [
+        "Security",
+        "Autonomous agent behavior"
+      ],
+      "severity": "high"
+    }
+  ]
 }

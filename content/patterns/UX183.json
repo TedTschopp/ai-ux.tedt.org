@@ -25,5 +25,61 @@
   ],
   "cases": [],
   "sites": 2,
-  "sources": 2
+  "sources": 2,
+  "aliases": [
+    "set a call allowance"
+  ],
+  "related": [
+    "UX171",
+    "UX184",
+    "UX192"
+  ],
+  "guidance": "State the unit, scope and expected cost. Bind the chosen allowance to a specific run and reserve the next unit before dispatch.",
+  "web": {
+    "lesson": "What can this run spend?",
+    "purpose": "Set the allowance and unit before autonomous work.",
+    "component": "ux-action-budget",
+    "states": [
+      "Estimate",
+      "Set allowance",
+      "Select calls",
+      "Run or cancel"
+    ],
+    "keyboard": "Expose each allowance as a pressed button. Announce the limit and used count as text.",
+    "exceptions": "A shared quota may be explicitly scoped to a team and period.",
+    "steps": [
+      "Set the tagging budget.",
+      "Choose two calls for three photos and run the tagger.",
+      "Reset and approve three calls. Compare completed items."
+    ]
+  },
+  "failures": [
+    {
+      "name": "A budget lacks a unit",
+      "impact": "Someone can mistake a call cap for a photo count or a monetary amount.",
+      "detect": "Compare the picker labels, consumption counter and requested operation size.",
+      "exception": "A clearly labeled fixed one-call-per-photo tool may use a photo count.",
+      "repair": "State the cost per operation and label the allowance in the same unit.",
+      "test": "Verify that each selected allowance announces calls before starting.",
+      "areas": [
+        "Accessibility",
+        "Trust"
+      ],
+      "severity": "medium"
+    },
+    {
+      "name": "An allowance follows the wrong run",
+      "impact": "A new task can spend an earlier task’s allocation.",
+      "detect": "Switch albums after setting an allowance and inspect the next request.",
+      "exception": "A shared quota may be explicitly scoped to a team and period.",
+      "repair": "Bind the reservation to the approved run and reject an unknown budget.",
+      "test": "Set two calls on Coast. Hills still needs its own decision.",
+      "areas": [
+        "Security",
+        "Consent",
+        "Autonomous agent behavior"
+      ],
+      "severity": "high"
+    }
+  ]
 }

@@ -21,3 +21,5 @@ web/recovery/build/
 web/recovery/.angular/
 web/sharing/build/
 web/sharing/.angular/
+web/studio/build/
+web/studio/.angular/

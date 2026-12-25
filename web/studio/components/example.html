@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Prepare a print run</title>
+<style>
+body{font:1rem/1.55 system-ui;margin:3rem auto;max-width:34rem;padding:0 1rem;color:#15212b}
+button{padding:.75rem 1rem;font:inherit;border:1px solid;border-radius:6px;margin-top:1rem;background:white;color:inherit}
+ux-plan-preview{--ux-action:#593689;--ux-focus:#593689}
+</style>
+<h1>Prepare a print run</h1>
+<p>Compare the proofs you reviewed with the current queue. This example sends nothing to a printer.</p>
+<ux-plan-preview></ux-plan-preview><button type="button" id="reset">Reset</button>
+<script type="module">
+ import './controls.js';
+ import {createStudio,plan,reviewPlan} from './state.js';
+ const flow=createStudio('UX171'),el=document.querySelector('ux-plan-preview');
+ const original=plan('proofs','v1',['A','B','C']);
+ const cancel={key:'cancel',label:'Cancel'};
+ function show(title,detail,actions,focus=true){
+   el.model=flow.present('proofs',{title,detail,actions,focus});
+ }
+ function reset(){
+  show('Three proofs ready','Check the queue before printing.',[{key:'review',label:'Review queue'},cancel],false);
+ }
+ el.addEventListener('ux-studio',event=>{
+  const decision=flow.accept(event.detail);if(!decision)return;
+  if(decision.action==='cancel')return show('Canceled','The queue is unchanged.',[]);
+  if(decision.action==='review')return show('Proofs A, B and C','Check all three, or simulate another editor removing proof C.',
+     [{key:'apply',label:'Check queue'},{key:'edit',label:'Simulate an edit'},cancel]);
+  const latest=decision.action==='edit'?plan('proofs','v2',['A','B']):original;
+  const ok=reviewPlan(original,latest);
+  show(ok?'Plan matches':'Review required',ok?'All three proofs are still here.':'Proof C has left the queue. Review the new list first.',[]);
+ });
+ document.getElementById('reset').onclick=reset;reset();
+</script>
+</html>

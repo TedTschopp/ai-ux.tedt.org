@@ -34,5 +34,61 @@
   ],
   "cases": [],
   "sites": 3,
-  "sources": 3
+  "sources": 3,
+  "aliases": [
+    "inherited audience"
+  ],
+  "related": [
+    "UX171",
+    "UX173",
+    "UX176"
+  ],
+  "guidance": "Count direct and inherited viewers once. Give people a narrower option and confirm the resulting access before applying it. An unknown audience needs investigation.",
+  "web": {
+    "lesson": "Who else can see a photo?",
+    "purpose": "Reveal indirect access before changing visibility.",
+    "component": "ux-impact-preview",
+    "states": [
+      "Private",
+      "Resolve viewers",
+      "Restrict audience",
+      "Apply"
+    ],
+    "keyboard": "Expose the viewer names as text. Toggle Only me with Space and read the revised list before applying.",
+    "exceptions": "A pending change may be explicitly marked as awaiting confirmation.",
+    "steps": [
+      "Check the audience for the club album.",
+      "Select Only me and compare the names.",
+      "Apply access. Count the people besides you who can view the photos."
+    ]
+  },
+  "failures": [
+    {
+      "name": "Review omits group members",
+      "impact": "People outside the named invitation can see private work.",
+      "detect": "Compare the displayed list with the union of direct and inherited grants in a synthetic group.",
+      "exception": "A group may only be allowed to see the album title.",
+      "repair": "Resolve effective photo access and identify inherited viewers.",
+      "test": "Give Sam direct and inherited grants. Show Sam once plus Jo and Lin.",
+      "areas": [
+        "Privacy",
+        "Security"
+      ],
+      "severity": "high"
+    },
+    {
+      "name": "A private label keeps inherited access",
+      "impact": "The owner sees a private setting while the club retains the photos.",
+      "detect": "Choose Only me and check a second viewer in an isolated fixture.",
+      "exception": "A pending change may be explicitly marked as awaiting confirmation.",
+      "repair": "Narrow the effective grant or explain why the requested scope is unavailable.",
+      "test": "After applying Only me, assert zero additional viewers.",
+      "areas": [
+        "Consent",
+        "Privacy",
+        "Trust"
+      ],
+      "severity": "high"
+    }
+  ]
 }

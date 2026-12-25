@@ -34,5 +34,61 @@
   ],
   "cases": [],
   "sites": 3,
-  "sources": 3
+  "sources": 3,
+  "aliases": [
+    "undo one change"
+  ],
+  "related": [
+    "UX173",
+    "UX187",
+    "UX189"
+  ],
+  "guidance": "Preview the item’s previous state. Check the version that produced it, then reverse only the selected change. Preserve independent and more recent work.",
+  "web": {
+    "lesson": "Can I reverse just one change?",
+    "purpose": "Undo a selected item without overwriting newer edits.",
+    "component": "ux-undo-change",
+    "states": [
+      "Archive",
+      "Select item",
+      "Preview undo",
+      "Check version",
+      "Restore or block"
+    ],
+    "keyboard": "Name the selected photo in every undo action. Read the proposed destination before confirming.",
+    "exceptions": "A verified merge may retain independent edits.",
+    "steps": [
+      "Archive all three photos.",
+      "Choose Undo Pier, then confirm. Inspect the two siblings.",
+      "Reset, simulate an edit after selecting a photo and try the stale undo."
+    ]
+  },
+  "failures": [
+    {
+      "name": "A single undo resets every item",
+      "impact": "The other two changes disappear unexpectedly.",
+      "detect": "Compare item identities and locations before and after a targeted reversal.",
+      "exception": "Some changes form an indivisible transaction. Label the full scope before reversal.",
+      "repair": "Keep an inverse for each independent change and expose the exact target.",
+      "test": "Undo Pier. Sail and Cliff must remain archived.",
+      "areas": [
+        "Consent",
+        "Trust"
+      ],
+      "severity": "high"
+    },
+    {
+      "name": "An old inverse erases a new edit",
+      "impact": "A collaborator’s star or classification is lost.",
+      "detect": "Change the selected version between the preview and commit.",
+      "exception": "A verified merge may retain independent edits.",
+      "repair": "Compare versions at write time and stop on conflict.",
+      "test": "Star the last photo after requesting undo. The newer edit must survive.",
+      "areas": [
+        "Security",
+        "Autonomous agent behavior"
+      ],
+      "severity": "high"
+    }
+  ]
 }

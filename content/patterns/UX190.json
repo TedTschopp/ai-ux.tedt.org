@@ -25,5 +25,61 @@
   ],
   "cases": [],
   "sites": 1,
-  "sources": 1
+  "sources": 1,
+  "aliases": [
+    "branch from a saved edit"
+  ],
+  "related": [
+    "UX188",
+    "UX189",
+    "UX192"
+  ],
+  "guidance": "Copy the saved state into a new revision. Keep the original addressable. Switching the visible version must leave both histories unchanged.",
+  "web": {
+    "lesson": "Can both edits survive?",
+    "purpose": "Try an alternate path from an earlier checkpoint without replacing the current one.",
+    "component": "ux-fork-snapshot",
+    "states": [
+      "Save",
+      "Finish version A",
+      "Fork from checkpoint",
+      "Edit B",
+      "Compare"
+    ],
+    "keyboard": "Name both versions in the control and heading. Make switching available without drag gestures.",
+    "exceptions": "A command explicitly labeled Duplicate current should copy A.",
+    "steps": [
+      "Save a checkpoint and make version A monochrome.",
+      "Start version B and make it brighter.",
+      "View A again. Switch back to B to confirm both survive."
+    ]
+  },
+  "failures": [
+    {
+      "name": "The second version overwrites the first",
+      "impact": "The user cannot compare alternatives.",
+      "detect": "Edit the new branch and reopen the earlier one by ID.",
+      "exception": "Renaming one draft in place is fine if no second version was promised.",
+      "repair": "Give the alternate a separate ID and an independent copy.",
+      "test": "After brightening B, version A must remain monochrome.",
+      "areas": [
+        "Trust",
+        "Autonomous agent behavior"
+      ],
+      "severity": "high"
+    },
+    {
+      "name": "A branch starts from the current draft",
+      "impact": "The comparison no longer uses the chosen starting point.",
+      "detect": "Compare B before editing to the checkpoint and later A.",
+      "exception": "A command explicitly labeled Duplicate current should copy A.",
+      "repair": "Identify the selected checkpoint and read it before creating B.",
+      "test": "B begins with the three saved filters, before any monochrome edit.",
+      "areas": [
+        "Trust",
+        "Accessibility"
+      ],
+      "severity": "medium"
+    }
+  ]
 }

@@ -27,7 +27,7 @@ def verify(folder):
     assert data==c.compile_data(c.records())
     rows=data['patterns']
     html=list(folder.rglob('*.html'))
-    assert len(html)==len(rows)+11
+    assert len(html)==len(rows)+12
     links={};ids={};external={}
     for f in html:
         text=f.read_text(encoding='utf8')
@@ -120,6 +120,14 @@ def verify(folder):
     with ZipFile(folder/'downloads/sharing-examples.zip') as z:
         for host in ('javascript','react','angular','vue'):
             assert z.read('build/'+host+'.js')==(folder/'assets/sharing'/(host+'.js')).read_bytes()
+    with ZipFile(folder/'downloads/studio-components.zip') as z:
+        assert set(z.namelist())=={'README.md','example.html','state.js','controls.js'}
+        for name in z.namelist():
+            assert z.read(name)==(ROOT/'web/studio/components'/name).read_bytes()
+            assert b'studio-failure' not in z.read(name)
+    with ZipFile(folder/'downloads/studio-examples.zip') as z:
+        for host in ('javascript','react','angular','vue'):
+            assert z.read('build/'+host+'.js')==(folder/'assets/studio'/(host+'.js')).read_bytes()
     inventory=json.loads((folder/'coverage.json').read_text())
     assert inventory['version']==data['version'] and inventory['total']==len(rows)
     assert list(inventory['counts'].values())==[len(c.WEB_IDS)]*9
@@ -145,7 +153,7 @@ def verify(folder):
         assert set(z.namelist())==set(c.skill_files(data))
         assert z.read('references/patterns.json')==(folder/'patterns.json').read_bytes()
         z.extractall(temp)
-        for q,top in [('UX176','UX176'),('ask before sending','UX176'),('review before sending','UX124'),('recipient changed','UX508'),('implied consent','UX283'),('focus ring','UX555'),('UX270','UX270'),('UX277','UX277'),('UX283','UX283'),('UX166','UX166'),('UX178','UX178'),('allow one read','UX178'),('read versus write','UX166'),('UX230','UX230'),('UX232','UX232'),('citation moved','UX230'),('weak evidence','UX232'),('UX257', 'UX257'), ('UX253', 'UX253'), ('UX254', 'UX254'), ('UX255', 'UX255'), ('UX256', 'UX256'), ('UX258', 'UX258'), ('UX259', 'UX259'), ('UX319', 'UX319'), ('UX341', 'UX341'), ('lost receipt', 'UX257'), ('barge in', 'UX319'), ('pulse timing', 'UX341'), ('agent-readable errors', 'UX259'),('UX274', 'UX274'), ('UX265', 'UX265'), ('UX266', 'UX266'), ('UX267', 'UX267'), ('UX268', 'UX268'), ('UX269', 'UX269'), ('UX271', 'UX271'), ('UX272', 'UX272'), ('UX273', 'UX273'), ('UX275', 'UX275'), ('UX276', 'UX276'), ('UX280', 'UX280'), ('changed partner', 'UX274'), ('why ask for data', 'UX265'), ('remove stored data', 'UX266'), ('permission setup scope', 'UX267'), ('permission at point of use', 'UX268'), ('separate marketing permission', 'UX269'), ('stop queued sharing', 'UX271'), ('dismiss without renewal', 'UX272'), ('permission timeline', 'UX273'), ('all travelers approval', 'UX275'), ('eligibility only', 'UX276'), ('expired link', 'UX280'),('UX999999',None)]:
+        for q,top in [('UX176','UX176'),('ask before sending','UX176'),('review before sending','UX124'),('recipient changed','UX508'),('implied consent','UX283'),('focus ring','UX555'),('UX270','UX270'),('UX277','UX277'),('UX283','UX283'),('UX166','UX166'),('UX178','UX178'),('allow one read','UX178'),('read versus write','UX166'),('UX230','UX230'),('UX232','UX232'),('citation moved','UX230'),('weak evidence','UX232'),('UX257', 'UX257'), ('UX253', 'UX253'), ('UX254', 'UX254'), ('UX255', 'UX255'), ('UX256', 'UX256'), ('UX258', 'UX258'), ('UX259', 'UX259'), ('UX319', 'UX319'), ('UX341', 'UX341'), ('lost receipt', 'UX257'), ('barge in', 'UX319'), ('pulse timing', 'UX341'), ('agent-readable errors', 'UX259'),('UX274', 'UX274'), ('UX265', 'UX265'), ('UX266', 'UX266'), ('UX267', 'UX267'), ('UX268', 'UX268'), ('UX269', 'UX269'), ('UX271', 'UX271'), ('UX272', 'UX272'), ('UX273', 'UX273'), ('UX275', 'UX275'), ('UX276', 'UX276'), ('UX280', 'UX280'), ('changed partner', 'UX274'), ('why ask for data', 'UX265'), ('remove stored data', 'UX266'), ('permission setup scope', 'UX267'), ('permission at point of use', 'UX268'), ('separate marketing permission', 'UX269'), ('stop queued sharing', 'UX271'), ('dismiss without renewal', 'UX272'), ('permission timeline', 'UX273'), ('all travelers approval', 'UX275'), ('eligibility only', 'UX276'), ('expired link', 'UX280'),('UX171', 'UX171'), ('UX172', 'UX172'), ('UX173', 'UX173'), ('UX174', 'UX174'), ('UX175', 'UX175'), ('UX177', 'UX177'), ('UX183', 'UX183'), ('UX184', 'UX184'), ('UX187', 'UX187'), ('UX188', 'UX188'), ('UX189', 'UX189'), ('UX190', 'UX190'), ('UX191', 'UX191'), ('UX192', 'UX192'), ('edit an agent plan', 'UX171'), ('inherited audience', 'UX172'), ('irreversible action label', 'UX173'), ('warning before action', 'UX174'), ('cancel queued export', 'UX175'), ('escalate uncertain match', 'UX177'), ('set a call allowance', 'UX183'), ('stop at the cap', 'UX184'), ('partial action receipt', 'UX187'), ('undo one change', 'UX188'), ('restore saved selection', 'UX189'), ('branch from a saved edit', 'UX190'), ('block a late agent edit', 'UX191'), ('resume from saved progress', 'UX192'),('UX999999',None)]:
             res=subprocess.run([sys.executable,str(Path(temp)/'scripts/find.py'),q],capture_output=True,text=True)
             result=json.loads(res.stdout)
             assert result['release']==data['version']

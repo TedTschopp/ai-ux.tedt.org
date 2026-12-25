@@ -16,5 +16,60 @@
   ],
   "cases": [],
   "sites": 1,
-  "sources": 1
+  "sources": 1,
+  "aliases": [
+    "warning before action"
+  ],
+  "related": [
+    "UX173",
+    "UX175",
+    "UX192"
+  ],
+  "guidance": "Name the action and time left, with a reachable pause control. Coordinate the warning with the actual worker. Choose a lead time appropriate to the task.",
+  "web": {
+    "lesson": "When can I still intervene?",
+    "purpose": "Warn people before a scheduled change starts.",
+    "component": "ux-action-notice",
+    "states": [
+      "Scheduled",
+      "Warning",
+      "Pause or advance",
+      "Outcome"
+    ],
+    "keyboard": "Keep Pause now reachable before the deadline. Announce the warning once and expose time as text.",
+    "exceptions": "An informational notice for a finished task needs no pause control.",
+    "steps": [
+      "Start cleanup and check where the photos are.",
+      "Pause during the warning. Verify no move.",
+      "Reset and advance the sample clock by fifteen seconds."
+    ]
+  },
+  "failures": [
+    {
+      "name": "The warning follows the write",
+      "impact": "A warning cannot prevent a move that already happened.",
+      "detect": "Compare the first warning time to the earliest worker commit.",
+      "exception": "A completion receipt can appear after an action if clearly labeled.",
+      "repair": "Reserve the warning period before the first write.",
+      "test": "At the warning, all three items must still be in Library.",
+      "areas": [
+        "Trust",
+        "Autonomous agent behavior"
+      ],
+      "severity": "high"
+    },
+    {
+      "name": "A countdown offers no usable pause",
+      "impact": "Some people cannot intervene in time.",
+      "detect": "Try pausing with only the keyboard while observing the worker queue.",
+      "exception": "An informational notice for a finished task needs no pause control.",
+      "repair": "Provide a visible pause action and propagate it to the worker.",
+      "test": "Pause during the interval and check zero archived photos at the deadline.",
+      "areas": [
+        "Accessibility",
+        "Autonomous agent behavior"
+      ],
+      "severity": "high"
+    }
+  ]
 }

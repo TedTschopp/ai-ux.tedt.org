@@ -88,5 +88,62 @@
   ],
   "cases": [],
   "sites": 7,
-  "sources": 7
+  "sources": 7,
+  "aliases": [
+    "edit an agent plan"
+  ],
+  "related": [
+    "UX172",
+    "UX176",
+    "UX188"
+  ],
+  "guidance": "Show the goal, selected items and destination. Recompute the selection when someone changes it. If the album changes after review, require another look before execution.",
+  "web": {
+    "lesson": "Which photos will move?",
+    "purpose": "Give people an editable plan before a batch operation.",
+    "component": "ux-plan-preview",
+    "states": [
+      "Selection",
+      "Review",
+      "Edit scope",
+      "Verify revision",
+      "Archive or hold"
+    ],
+    "keyboard": "Tab to Keep Pier and use Space. Announce the revised count. Escape cancels before execution.",
+    "exceptions": "A cosmetic relabel may leave every target and operation unchanged.",
+    "steps": [
+      "Review the proposed move.",
+      "Choose Keep Pier and run the plan. Count the photos left in the library.",
+      "Reset, simulate an edit and try the old plan. Review the latest version to proceed."
+    ]
+  },
+  "failures": [
+    {
+      "name": "The selection is only a decoration",
+      "impact": "An excluded photo still moves.",
+      "detect": "Exclude an item and compare the final target IDs with the last preview.",
+      "exception": "A background scan may read all items without moving them.",
+      "repair": "Execute the reviewed target list and announce its new count.",
+      "test": "Keep Pier. Expect only Sail and Cliff in the move request.",
+      "areas": [
+        "Consent",
+        "Autonomous agent behavior",
+        "Accessibility"
+      ],
+      "severity": "high"
+    },
+    {
+      "name": "An earlier plan survives a change",
+      "impact": "A collaborator can unknowingly change the scope of an approved move.",
+      "detect": "Change a target revision between review and execution. Count writes before reconfirmation.",
+      "exception": "A cosmetic relabel may leave every target and operation unchanged.",
+      "repair": "Bind the reviewed selection to its album and revision. Check them again before writing.",
+      "test": "Change the revision. Expect zero moves until review.",
+      "areas": [
+        "Security",
+        "Autonomous agent behavior"
+      ],
+      "severity": "high"
+    }
+  ]
 }

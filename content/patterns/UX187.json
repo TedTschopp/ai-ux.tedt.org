@@ -70,5 +70,61 @@
   ],
   "cases": [],
   "sites": 3,
-  "sources": 4
+  "sources": 4,
+  "aliases": [
+    "partial action receipt"
+  ],
+  "related": [
+    "UX175",
+    "UX184",
+    "UX188"
+  ],
+  "guidance": "Match each confirmed result to an item. Summarize what remains and offer a retry scoped to failures. Keep completed changes intact.",
+  "web": {
+    "lesson": "What actually changed?",
+    "purpose": "Make partial outcomes and remaining work visible.",
+    "component": "ux-action-receipt",
+    "states": [
+      "Requested",
+      "Two confirmed",
+      "One failed",
+      "Retry",
+      "Completed"
+    ],
+    "keyboard": "Announce the partial count and failed name. Include the item in the retry button’s accessible name.",
+    "exceptions": "A read-only refresh can check all items without repeating their changes.",
+    "steps": [
+      "File the three photos.",
+      "Find the busy photo and check the completed count.",
+      "Retry that item. Compare the number of attempts and repeated successes."
+    ]
+  },
+  "failures": [
+    {
+      "name": "A request acknowledgment becomes a success receipt",
+      "impact": "The owner assumes every photo moved.",
+      "detect": "Return two completed items and one busy item. Inspect each visible result.",
+      "exception": "A queued receipt may legitimately acknowledge acceptance with completion pending.",
+      "repair": "List the confirmed, failed and unresolved items separately.",
+      "test": "Two of three must appear filed. Pier must show a failure.",
+      "areas": [
+        "Trust",
+        "Accessibility"
+      ],
+      "severity": "medium"
+    },
+    {
+      "name": "Retry repeats successful work",
+      "impact": "Already filed items may be processed twice.",
+      "detect": "Capture the target list of the follow-up call.",
+      "exception": "A read-only refresh can check all items without repeating their changes.",
+      "repair": "Derive the retry list from unresolved items and verify repeatability.",
+      "test": "Retry the one failed item. Four total calls and zero repeated successes should result.",
+      "areas": [
+        "Trust",
+        "Autonomous agent behavior"
+      ],
+      "severity": "high"
+    }
+  ]
 }

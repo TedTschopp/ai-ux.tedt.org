@@ -43,5 +43,60 @@
   ],
   "cases": [],
   "sites": 4,
-  "sources": 4
+  "sources": 4,
+  "aliases": [
+    "irreversible action label"
+  ],
+  "related": [
+    "UX172",
+    "UX175",
+    "UX188"
+  ],
+  "guidance": "State the deadline and affected copies next to the choice. Ask again before irreversible removal. Offer recovery only when a restorable copy exists.",
+  "web": {
+    "lesson": "Can the change be reversed?",
+    "purpose": "Separate recoverable and permanent operations.",
+    "component": "ux-reversibility",
+    "states": [
+      "Compare",
+      "Trash or erase",
+      "Confirm erasure",
+      "Restore or finish"
+    ],
+    "keyboard": "Read the recovery terms before each action. Focus Cancel when a permanent operation needs confirmation.",
+    "exceptions": "A reversible move to trash can use an inline recovery action.",
+    "steps": [
+      "Compare both removal options.",
+      "Move the photos to trash and restore all three.",
+      "Reset and review permanent removal. Cancel or confirm inside the simulation."
+    ]
+  },
+  "failures": [
+    {
+      "name": "One undo promise covers every operation",
+      "impact": "Someone chooses permanent removal expecting to recover the originals.",
+      "detect": "Check the description for each action against its real recovery capability.",
+      "exception": "A workspace may retain every version under a verified retention policy.",
+      "repair": "Give each action its own recovery statement before confirmation.",
+      "test": "Show a thirty-day window for trash and no recovery for erasure.",
+      "areas": [
+        "Trust",
+        "Consent"
+      ],
+      "severity": "high"
+    },
+    {
+      "name": "The final warning arrives too late",
+      "impact": "People using a keyboard can commit before they hear the consequence.",
+      "detect": "Trace focus and the first write when permanent removal is chosen.",
+      "exception": "A reversible move to trash can use an inline recovery action.",
+      "repair": "Explain the loss and initially focus a safe exit.",
+      "test": "Choose Erase forever. Press Escape and verify no removal.",
+      "areas": [
+        "Accessibility",
+        "Consent"
+      ],
+      "severity": "high"
+    }
+  ]
 }

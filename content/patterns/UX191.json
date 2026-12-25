@@ -43,5 +43,62 @@
   ],
   "cases": [],
   "sites": 4,
-  "sources": 4
+  "sources": 4,
+  "aliases": [
+    "block a late agent edit"
+  ],
+  "related": [
+    "UX176",
+    "UX187",
+    "UX192"
+  ],
+  "guidance": "Change write ownership before announcing the handoff. Reject old worker commands even if they arrive later. Return control only when the person chooses.",
+  "web": {
+    "lesson": "Who controls the next edit?",
+    "purpose": "Transfer control from the worker to a person when a decision needs human judgment.",
+    "component": "ux-manual-handoff",
+    "states": [
+      "Agent waiting",
+      "Take control",
+      "Test pending edit",
+      "Manual decision",
+      "Return control"
+    ],
+    "keyboard": "Focus the manual controls after handoff. Name the current owner and keep Return control distinct from saving.",
+    "exceptions": "An explicit Save and resume action can transfer control if the effect is clear.",
+    "steps": [
+      "Run the sorter and take control.",
+      "Try the queued edit. Check the number of late writes.",
+      "Keep the first photo and explicitly return control."
+    ]
+  },
+  "failures": [
+    {
+      "name": "Two writers remain active",
+      "impact": "An agent can overwrite the person’s edit.",
+      "detect": "Replay a previously queued worker command after takeover.",
+      "exception": "A background observer can keep reading if it has no write authority.",
+      "repair": "Transfer ownership and invalidate the previous worker generation.",
+      "test": "Attempt a late write after takeover. It must cause zero changes.",
+      "areas": [
+        "Security",
+        "Autonomous agent behavior"
+      ],
+      "severity": "high"
+    },
+    {
+      "name": "Saving silently gives control back",
+      "impact": "The worker may continue while the user is still reviewing.",
+      "detect": "Check ownership immediately after saving a manual decision.",
+      "exception": "An explicit Save and resume action can transfer control if the effect is clear.",
+      "repair": "Separate saving from resumption and announce the active owner.",
+      "test": "Keep the first photo. Control remains with you until Return control.",
+      "areas": [
+        "Accessibility",
+        "Consent",
+        "Autonomous agent behavior"
+      ],
+      "severity": "high"
+    }
+  ]
 }

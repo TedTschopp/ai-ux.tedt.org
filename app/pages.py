@@ -164,7 +164,7 @@ def sources(data):
 def learn():
     return f'''<div class="reading lesson">{back('../')}<span class="kicker">Guided comparisons</span><h1>When does approval expire?</h1>
 <p class="lead">A writing assistant prepares an email for Ava. You approve it. Before delivery, someone changes the recipient to Jay. What happens next?</p>
-<p><a class="button primary" href="approval/index.html?pattern=UX508">{I("CirclePlay")} Compare approval decisions</a> <a class="button" href="privacy/index.html">Try privacy choices</a> <a class="button" href="permissions/index.html">Limit permissions</a> <a class="button" href="evidence/index.html">Inspect a claim</a> <a class="button" href="recovery/index.html">Recover an order</a> <a class="button" href="sharing/index.html">Share a trip plan</a></p>
+<p><a class="button primary" href="approval/index.html?pattern=UX508">{I("CirclePlay")} Compare approval decisions</a> <a class="button" href="privacy/index.html">Try privacy choices</a> <a class="button" href="permissions/index.html">Limit permissions</a> <a class="button" href="evidence/index.html">Inspect a claim</a> <a class="button" href="recovery/index.html">Recover an order</a> <a class="button" href="sharing/index.html">Share a trip plan</a> <a class="button" href="studio/index.html">Organize a photo library</a></p>
 <div class="comparison">
 <article class="wrong"><h2>{I("TriangleExclamation")} Stale approval</h2>
 <p>The assistant delivers the email to Jay. Your earlier decision applied to a different person. The message has now reached someone you never approved.</p>
@@ -195,6 +195,9 @@ def learn():
 <hr><span class="kicker">Data and consent</span><h2>Who gets the itinerary?</h2>
 <p>Approve a fare estimate and then switch companies. Check the transfer count before and after the new decision. Try a group vote, withdraw a queued permission or reopen a link at its cutoff.</p>
 <div class="lesslinks"><a href="sharing/index.html?pattern=UX274">Change partners</a><a href="sharing/index.html?pattern=UX275">Record group votes</a><a href="sharing/index.html?pattern=UX280">Test an expired link</a></div>
+<hr><span class="kicker">Delegation and permissions</span><h2>What happens when you change the plan?</h2>
+<p>Give a photo organizer three pictures and keep one out of the archive. Try a late command during a pause, undo one change or compare two edits from a saved checkpoint.</p>
+<div class="lesslinks"><a href="studio/index.html?pattern=UX171">Edit a plan</a><a href="studio/index.html?pattern=UX188">Undo one move</a><a href="studio/index.html?pattern=UX191">Take control</a></div>
 <p><a class="button primary" href="../agents/index.html">Review an app with a coding agent {I("ArrowRight")}</a></p></div>'''
 
 def agents(data):
@@ -212,6 +215,7 @@ python3 scripts/find.py UX176</code></pre>
 <p><a href="../learn/permissions/index.html">Limit permissions</a> covers UX166 and UX178. Compare the <a href="../downloads/permissions-examples.zip">four permission examples</a> and reuse the <a href="../downloads/permissions-components.zip">permission controls</a>. Verify effects in a test service before drawing conclusions from a prompt.</p><p><a href="../learn/evidence/index.html">Inspect a claim</a> covers UX230 and UX232. Use the <a href="../downloads/evidence-examples.zip">four evidence examples</a> to test reordering, incomplete sources and scope. Pass reviewed evidence into the <a href="../downloads/evidence-components.zip">citation controls</a>.</p>
 <p><a href="../learn/recovery/index.html">Recover an order</a> covers UX253–UX259, UX319 and UX341. Run the <a href="../downloads/recovery-examples.zip">example applications</a> and adapt the <a href="../downloads/recovery-components.zip">recovery controls</a>. Verify durable results against a test service before changing retry behavior.</p>
 <p><a href="../learn/sharing/index.html">Share a trip plan</a> covers UX265–UX269, UX271–UX276 and UX280. Try the <a href="../downloads/sharing-examples.zip">four hosts</a> or use the <a href="../downloads/sharing-components.zip">consent controls</a>. Check actual reads and recipient fields before proposing a repair.</p>
+<p><a href="../learn/studio/index.html">Organize a photo library</a> covers UX171–UX175, UX177, UX183–UX184 and UX187–UX192. Try the <a href="../downloads/studio-examples.zip">four example apps</a> or integrate the <a href="../downloads/studio-components.zip">agent controls</a>. Check the worker’s effects before diagnosing a failure.</p>
 <p>Keep the intentionally broken examples out of production. The agent should identify local implementations and say which checks it actually ran.</p></article>
 <aside class="aside"><h2>Agent resources</h2>
 <a href="../coverage/index.html">Web coverage</a><a href="../coverage.json">Coverage JSON</a>

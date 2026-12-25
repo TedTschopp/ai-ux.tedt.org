@@ -95,5 +95,61 @@
     }
   ],
   "sites": 5,
-  "sources": 5
+  "sources": 5,
+  "aliases": [
+    "resume from saved progress"
+  ],
+  "related": [
+    "UX184",
+    "UX189",
+    "UX191"
+  ],
+  "guidance": "Pause the worker and invalidate old tasks. Save the last completed item and resume at the next one. Explain whether in-flight operations can still finish.",
+  "web": {
+    "lesson": "Did the worker really stop?",
+    "purpose": "Suspend a run without losing its last confirmed position.",
+    "component": "ux-pause-run",
+    "states": [
+      "Start",
+      "Pause",
+      "Check worker",
+      "Resume",
+      "Finish remaining items"
+    ],
+    "keyboard": "Use separate Pause and Resume labels. Keep the saved count visible and announce the resumed position.",
+    "exceptions": "An idempotent read may recheck the previous result without writing.",
+    "steps": [
+      "Start sorting and pause after the first photo.",
+      "Try a queued step. Compare the write counts.",
+      "Resume and file the two remaining photos. Count repeated work."
+    ]
+  },
+  "failures": [
+    {
+      "name": "Only the animation pauses",
+      "impact": "Background edits continue during review.",
+      "detect": "Observe confirmed effects while a queued task tries to advance the paused worker.",
+      "exception": "A disclosed noninterruptible step may settle before the pause is confirmed.",
+      "repair": "Acknowledge pause only after new writes are blocked. Invalidate old tickets.",
+      "test": "Try a queued step after pause. The corrected count stays at one.",
+      "areas": [
+        "Security",
+        "Autonomous agent behavior"
+      ],
+      "severity": "high"
+    },
+    {
+      "name": "Resume replays a completed item",
+      "impact": "Repeated writes make progress unreliable.",
+      "detect": "Compare the saved cursor with the first target selected on resumption.",
+      "exception": "An idempotent read may recheck the previous result without writing.",
+      "repair": "Persist the confirmed position and advance only with a fresh ticket.",
+      "test": "Finish a three-photo run after pausing once. Expect exactly three writes.",
+      "areas": [
+        "Trust",
+        "Autonomous agent behavior"
+      ],
+      "severity": "high"
+    }
+  ]
 }

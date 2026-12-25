@@ -18,10 +18,10 @@ const linker = {name:'angular-linker',setup(builder){
     return {contents:linked.code,loader:'js'};
   });
 }};
-for(const folder of ['.','privacy','permissions','evidence','recovery','sharing']){
+for(const folder of ['.','privacy','permissions','evidence','recovery','sharing','studio']){
  if(!existsSync(folder+'/lab/lesson.html'))continue;
  const prefix=folder==='.'?'':folder+'/';
- const group=['sharing','recovery','evidence','permissions','privacy'].find(key=>existsSync(prefix+'lab/'+key+'.css'))||'approval';
+ const group=['studio','sharing','recovery','evidence','permissions','privacy'].find(key=>existsSync(prefix+'lab/'+key+'.css'))||'approval';
  execFileSync(process.execPath,['node_modules/@angular/compiler-cli/bundles/src/bin/ngc.js','-p',prefix+'tsconfig.json'],{stdio:'inherit'});
  mkdirSync(prefix+'build',{recursive:true});
  await build({

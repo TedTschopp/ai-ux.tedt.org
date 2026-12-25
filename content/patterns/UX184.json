@@ -25,5 +25,60 @@
   ],
   "cases": [],
   "sites": 2,
-  "sources": 2
+  "sources": 2,
+  "aliases": [
+    "stop at the cap"
+  ],
+  "related": [
+    "UX183",
+    "UX187",
+    "UX192"
+  ],
+  "guidance": "Stop before the next call would exceed the allowance. Show spent units, remaining work and the exact increase. Let the user finish without granting more.",
+  "web": {
+    "lesson": "What happens at the cap?",
+    "purpose": "Enforce a hard limit before starting another operation.",
+    "component": "ux-usage-limit",
+    "states": [
+      "At cap",
+      "Attempt next",
+      "Hold",
+      "Finish or extend"
+    ],
+    "keyboard": "Place Finish now first. Expose the used and allowed values outside the progress bar.",
+    "exceptions": "A newly authorized run can have a separate allowance.",
+    "steps": [
+      "Try the third photo with both calls already used.",
+      "Finish at the cap. Confirm that the third item remains pending.",
+      "Reset and approve exactly one additional call."
+    ]
+  },
+  "failures": [
+    {
+      "name": "The limit is checked after dispatch",
+      "impact": "A third call escapes a two-call allowance.",
+      "detect": "Compare the next request time with the reservation decision at the boundary.",
+      "exception": "A local availability check can be free of billable work.",
+      "repair": "Reserve available units atomically before dispatch and stop at zero.",
+      "test": "Attempt call three at two of two. Verify that used remains two.",
+      "areas": [
+        "Security",
+        "Autonomous agent behavior"
+      ],
+      "severity": "high"
+    },
+    {
+      "name": "Resuming silently replenishes the budget",
+      "impact": "The same approval can fund extra work.",
+      "detect": "Stop at the limit and reopen the task. Compare spent units with the ledger.",
+      "exception": "A newly authorized run can have a separate allowance.",
+      "repair": "Keep usage across pauses. Require an explicit new total.",
+      "test": "Approving one more raises the limit to three and preserves the two previous calls.",
+      "areas": [
+        "Consent",
+        "Autonomous agent behavior"
+      ],
+      "severity": "high"
+    }
+  ]
 }
