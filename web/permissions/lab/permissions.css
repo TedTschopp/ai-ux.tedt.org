@@ -1,0 +1,29 @@
+.permissions-lab .controls label{display:flex;align-items:center;gap:9px;font-size:13px;font-weight:600;color:var(--dim)}
+.permissions-lab .controls select{font:inherit;font-size:14px;font-weight:530;min-height:40px;border:1px solid var(--border);background:var(--box);color:var(--ink);padding:7px 10px;border-radius:7px;max-width:100%}
+.permissions-lab permission-controls{display:flex;grid-column:1/-1;align-items:center;justify-content:space-between;gap:15px;padding:18px 0;min-width:0}
+.permissions-lab .instruction{max-width:59ch}
+.permissions-lab .controls{flex-shrink:0}
+.permissions-lab .controls button{font-size:14px}
+.permissions-lab .controls select:focus-visible{outline:3px solid var(--focus);outline-offset:3px}
+.permissions-lab .instruction em{font-style:normal}
+.permissions-lab .mobile-result{display:none}
+@media(max-height:900px) and (min-width:951px){.permissions-lab permission-controls{padding:12px 0}}
+@media(max-width:1030px){
+ .permissions-lab permission-controls{align-items:start;flex-direction:column;gap:11px}
+ .permissions-lab .controls{flex-shrink:1}
+}
+@media(max-width:735px){
+ .permissions-lab .controls label{flex:1;min-width:0}
+ .permissions-lab .controls select{font-size:13px;min-width:0;flex:1}
+ .permissions-lab .controls{width:100%}
+ .permissions-lab permission-controls{padding-bottom:0}
+ .permissions-lab .controls .button{font-size:13px}
+ .permissions-lab .mobile-result:not(:empty){display:block;font-size:14px;line-height:1.5;font-weight:600;color:var(--good)}
+}
+@media(max-width:450px){.permissions-lab .controls label span{position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden}}
+.permissions-inline{--ux-subtle:var(--subtle)}
+.permissions-inline .try-inner{display:block}
+
+.permissions-inline [data-next]{margin-top:12px}
+.permissions-lab .controls{min-width:0}
+@media(max-width:470px){.permissions-lab .controls label{min-width:124px}}

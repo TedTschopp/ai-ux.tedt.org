@@ -27,7 +27,7 @@ def verify(folder):
     assert data==c.compile_data(c.records())
     rows=data['patterns']
     html=list(folder.rglob('*.html'))
-    assert len(html)==len(rows)+6
+    assert len(html)==len(rows)+7
     links={};ids={};external={}
     for f in html:
         text=f.read_text(encoding='utf8')
@@ -88,6 +88,14 @@ def verify(folder):
     with ZipFile(folder/'downloads/privacy-examples.zip') as z:
         for host in ('javascript','react','angular','vue'):
             assert z.read('build/'+host+'.js')==(folder/'assets/privacy'/(host+'.js')).read_bytes()
+    with ZipFile(folder/'downloads/permissions-components.zip') as z:
+        assert set(z.namelist())=={'README.md','example.html','state.js','controls.js'}
+        for name in z.namelist():
+            assert z.read(name)==(ROOT/'web/permissions/components'/name).read_bytes()
+            assert b'permission-failure' not in z.read(name)
+    with ZipFile(folder/'downloads/permissions-examples.zip') as z:
+        for host in ('javascript','react','angular','vue'):
+            assert z.read('build/'+host+'.js')==(folder/'assets/permissions'/(host+'.js')).read_bytes()
     with (folder/'downloads/patterns.csv').open(encoding='utf-8-sig',newline='') as stream:
         table=list(csv.DictReader(stream))
     assert [x['Pattern ID'] for x in table]==[x['id'] for x in rows]
@@ -102,7 +110,7 @@ def verify(folder):
         assert set(z.namelist())==set(c.skill_files(data))
         assert z.read('references/patterns.json')==(folder/'patterns.json').read_bytes()
         z.extractall(temp)
-        for q,top in [('UX176','UX176'),('ask before sending','UX176'),('review before sending','UX124'),('recipient changed','UX508'),('implied consent','UX283'),('focus ring','UX555'),('UX270','UX270'),('UX277','UX277'),('UX283','UX283'),('UX999999',None)]:
+        for q,top in [('UX176','UX176'),('ask before sending','UX176'),('review before sending','UX124'),('recipient changed','UX508'),('implied consent','UX283'),('focus ring','UX555'),('UX270','UX270'),('UX277','UX277'),('UX283','UX283'),('UX166','UX166'),('UX178','UX178'),('allow one read','UX178'),('read versus write','UX166'),('UX999999',None)]:
             res=subprocess.run([sys.executable,str(Path(temp)/'scripts/find.py'),q],capture_output=True,text=True)
             result=json.loads(res.stdout)
             assert result['release']==data['version']

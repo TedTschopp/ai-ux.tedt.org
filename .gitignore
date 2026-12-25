@@ -12,3 +12,6 @@ web/build/
 web/.angular/
 web/privacy/build/
 web/privacy/.angular/
+
+web/permissions/build/
+web/permissions/.angular/

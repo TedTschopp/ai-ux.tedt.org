@@ -16,7 +16,8 @@ def package(put,dest):
             'lab/load.js','lab/session.js','lab/ui.js','lab/inline.js','tests/hosts.cjs']+['examples/'+v for v in SOURCES.values()]
     families={'approval':(WEB,['components/approval.js','components/approval-gate.js','components/focus-group.js',
                               'components/plan-change.js','tests/approval.test.mjs']),
-              'privacy':(WEB/'privacy',['components/state.js','components/controls.js','lab/privacy.css','tests/privacy.test.mjs'])}
+              'privacy':(WEB/'privacy',['components/state.js','components/controls.js','lab/privacy.css','tests/privacy.test.mjs']),
+              'permissions':(WEB/'permissions',['components/state.js','components/controls.js','lab/permissions.css','tests/permissions.test.mjs'])}
     for group,(folder,names) in families.items():
         inputs={name:WEB/name for name in shared}
         inputs.update({name:folder/name for name in common+names})
@@ -35,6 +36,13 @@ def package(put,dest):
 
 def activity(row):
     key=row['id']
+    if key in catalog.PERMISSION_IDS:
+        next_label='Read again' if key=='UX178' else 'Try write'
+        prompt='Allow a read, then choose '+next_label+'. Check the counters before making another decision. The document is fictional.'
+        return f"""<div class="try-case permissions-inline" data-try="{key}"><div class="t-top"><strong>Try it</strong><button class="button" type="button" data-reset>Reset</button></div>
+<p>{prompt}</p><div class="try-inner"></div><button class="button" type="button" data-next hidden>{next_label}</button>
+<noscript>Enable JavaScript to try this example.</noscript>
+<div class="t-foot"><output></output><a href="../../learn/permissions/index.html?pattern={key}">Compare both versions {icon("ArrowRight")}</a></div></div>"""
     if key in catalog.PRIVACY_IDS:
         prompt={'UX270':'Continue without selecting sharing. Edit the saved choice to opt in or withdraw.',
             'UX283':'This is the UX270 correction. Finish setup without enabling optional sharing and inspect the receipt.',
@@ -59,12 +67,11 @@ def specification(row):
 <h3>Keyboard and feedback</h3><p>{e(web["keyboard"])}</p><h3>Exceptions</h3><p>{e(web["exceptions"])}</p>'''
 
 def lesson(directory,group='approval'):
-    privacy=group=='privacy'
-    folder=WEB/'privacy' if privacy else WEB
-    selected='UX270' if privacy else 'UX508'
-    code_label='Select code' if privacy else 'Copy code'
+    folder=WEB if group=='approval' else WEB/group
+    selected='UX508' if group=='approval' else catalog.GROUPS[group][0]
+    code_label='Copy code' if group=='approval' else 'Select code'
     notes=''
-    for key in (catalog.PRIVACY_IDS if privacy else catalog.APPROVAL_IDS):
+    for key in catalog.GROUPS[group]:
         row=directory[key]
         web=row['web']
         steps=''.join(f'<li>{e(s)}</li>' for s in web['steps'])
@@ -82,7 +89,7 @@ def lesson(directory,group='approval'):
     return markup.replace('@@assets@@','../../assets/'+group+'/').replace('@@notes@@',notes).replace('@@examples@@',examples)
 
 def extra(route):
-    for group,ids in [('approval',catalog.APPROVAL_IDS),('privacy',catalog.PRIVACY_IDS)]:
+    for group,ids in catalog.GROUPS.items():
         if route=='learn/'+group+'/': script='load'
         elif route in [f'patterns/{k}/' for k in ids]:script='inline'
         else:continue

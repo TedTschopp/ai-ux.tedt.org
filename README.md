@@ -1,6 +1,6 @@
 # AI-UX.tedt.org
 
-AI-UX is a searchable design pattern library for people and coding agents. The catalog includes 557 reference entries, 24 illustrations and ten entries with review notes. Six entries have interactive comparisons. UX176, UX508 and UX555 cover approvals. UX270, UX283 and UX277 cover privacy. Treat UX283 as a retired failure and implement the UX270 correction. The other 551 entries remain references. See the [approval guide](web/README.md) and [privacy guide](web/privacy/README.md) for integration and testing instructions.
+AI-UX is a searchable design pattern library for people and coding agents. The catalog includes 557 reference entries, 24 illustrations and ten entries with review notes. Eight entries have interactive comparisons. UX176, UX508 and UX555 cover approvals. UX270, UX283 and UX277 cover privacy. UX166 and UX178 cover permissions. Treat UX283 as a retired failure and implement the UX270 correction. The other 549 entries remain references. See the [approval guide](web/README.md), [privacy guide](web/privacy/README.md) and [permissions guide](web/permissions/README.md) for integration and testing instructions.
 
 ## Local preview
 
@@ -12,7 +12,7 @@ python3 build.py
 python3 -m http.server 8641 --bind 127.0.0.1 --directory dist
 ```
 
-Visit [the local catalog](http://127.0.0.1:8641/), [try the approval comparison](http://127.0.0.1:8641/learn/approval/) or [compare privacy choices](http://127.0.0.1:8641/learn/privacy/). The local header uses a snapshot of TedT.org’s assets. For rehearsal, Tools, Learn and AI Library menu links go to their respective local pages. The other sites and source links are external. Browser bookmarks are stored locally when storage is available.
+Visit [the local catalog](http://127.0.0.1:8641/), [try the approval comparison](http://127.0.0.1:8641/learn/approval/), [compare privacy choices](http://127.0.0.1:8641/learn/privacy/) or [limit permissions](http://127.0.0.1:8641/learn/permissions/). The local header uses a snapshot of TedT.org’s assets. For rehearsal, Tools, Learn and AI Library menu links go to their respective local pages. The other sites and source links are external. Browser bookmarks are stored locally when storage is available.
 
 ## Author a pattern
 
@@ -43,6 +43,7 @@ For browser tests, keep the loopback server running in another terminal. Check t
 ```sh
 npm test --prefix web
 node --test web/privacy/tests/privacy.test.mjs
+node --test web/permissions/tests/permissions.test.mjs
 web/node_modules/.bin/playwright install chromium webkit
 export NODE_PATH="$PWD/web/node_modules"
 node tests/browser.cjs
@@ -53,6 +54,9 @@ node tests/decisions.cjs
 node web/privacy/tests/hosts.cjs
 AIUX_BASE=http://127.0.0.1:8641/learn/privacy/ node web/privacy/tests/hosts.cjs
 node tests/privacy.cjs
+node web/permissions/tests/hosts.cjs
+AIUX_BASE=http://127.0.0.1:8641/learn/permissions/ node web/permissions/tests/hosts.cjs
+node tests/permissions.cjs
 ```
 
 The optional host rehearsal uses a separately built TedT.org site and the downloaded AI Library archive. Set `HEADER_TEST_BUILD` and `AGENT_ARCHIVE` to those paths before running `node tests/hosts.cjs`. Browser traffic stays on test fixtures.

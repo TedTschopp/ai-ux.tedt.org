@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Review one request</title>
+<style>body{font:1rem/1.5 system-ui;margin:3vh auto;padding:1rem;max-width:32rem;color:#172838}
+button{font:inherit;padding:.6rem;cursor:pointer}output{display:block;margin:1rem 0}</style>
+<main>
+<h1>Review one request</h1>
+<p>Choose an operation for a fictional document. Only the counters on this page can change.</p>
+<ux-action-permission></ux-action-permission>
+<ux-one-time-permission hidden></ux-one-time-permission>
+<output></output>
+<button id="read">New read</button>
+<button id="write">New write</button>
+<button id="retry" disabled>Retry last</button>
+<script type="module">
+ import './controls.js';
+ import {createPermissionFlow} from './state.js';
+ const flow=createPermissionFlow(),get=key=>document.querySelector(key);
+ const views=[get('ux-action-permission'),get('ux-one-time-permission')];
+ let count=0,prior,reads=0,writes=0;
+ function render(message,focus){
+   const view=views[flow.state.request.operation==='write'?0:1];
+   views.forEach(n=>{n.hidden=n!==view;n.style.display=n.hidden?'none':''});
+   view.model=flow.state;
+   get('output').textContent=message+' · Reads '+reads+' · Writes '+writes;
+   get('#retry').disabled=!prior;
+   if(focus)view.focusFirst();
+ }
+ function ask(operation,focus=true){
+   flow.request({id:'R'+(++count),operation,actor:'Atlas',label:'Studio brief',
+    target:'brief-7',change:'Set the status to Reviewed.'});
+   render('Waiting',focus);
+ }
+ document.addEventListener('ux-permission',e=>{
+   const result=flow.decide(e.detail);
+   if(!result)return;
+   if(result.phase==='approved'){
+     prior=result.request;
+     if(prior.operation==='write')writes++;else reads++;
+   }
+   render(result.phase==='approved'?'Simulated once':'Declined');
+   get('#read').focus();
+ });
+ get('#read').onclick=()=>ask('read');
+ get('#write').onclick=()=>ask('write');
+ get('#retry').onclick=()=>{flow.request(prior);render('Retry ignored')};
+ ask('read',false);
+</script></main></html>

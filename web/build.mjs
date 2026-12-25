@@ -18,14 +18,14 @@ const linker = {name:'angular-linker',setup(builder){
     return {contents:linked.code,loader:'js'};
   });
 }};
-for(const folder of ['.','privacy']){
+for(const folder of ['.','privacy','permissions']){
  if(!existsSync(folder+'/lab/lesson.html'))continue;
  const prefix=folder==='.'?'':folder+'/';
- const privacy=existsSync(prefix+'lab/privacy.css');
+ const group=['permissions','privacy'].find(key=>existsSync(prefix+'lab/'+key+'.css'))||'approval';
  execFileSync(process.execPath,['node_modules/@angular/compiler-cli/bundles/src/bin/ngc.js','-p',prefix+'tsconfig.json'],{stdio:'inherit'});
  mkdirSync(prefix+'build',{recursive:true});
  await build({
- absWorkingDir:root+(prefix?'/privacy':''),
+ absWorkingDir:root+(prefix?'/'+folder:''),
  plugins:[linker],
  entryPoints:{inline:'lab/inline.js',javascript:'examples/javascript.js',react:'examples/react.jsx',vue:'examples/vue.js',angular:'.angular/angular.js'},
  outdir:'build',bundle:true,format:'iife',target:'es2022',minify:true,charset:'utf8',legalComments:'inline',
@@ -33,7 +33,7 @@ for(const folder of ['.','privacy']){
  logLevel:'info'
 });
 copyFileSync(prefix+'lab/load.js',prefix+'build/load.js');
-const css=read('lab/approval.css')+(privacy?'\n'+read(prefix+'lab/privacy.css'):'');
+const css=read('lab/approval.css')+(group!=='approval'?'\n'+read(prefix+'lab/'+group+'.css'):'');
 writeFileSync(prefix+'build/approval.css',css);
 const packages=['react','react-dom','scheduler','vue','@vue/shared','@vue/runtime-core','@vue/runtime-dom','@vue/reactivity','@angular/core','@angular/platform-browser','@angular/common','rxjs','tslib'];
 const licenses=packages.map(name=>{
@@ -46,5 +46,5 @@ const licenses=packages.map(name=>{
 writeFileSync(prefix+'build/notices.txt',licenses);
 
  const page=read(prefix+'lab/lesson.html').replaceAll('@@assets@@','./').replaceAll(/<[^>]+data-catalog[^>]*>[\s\S]*?<\/a>/g,'').replace('@@notes@@','').replace('@@examples@@','');
- writeFileSync(prefix+'build/index.html','<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex"><title>AI-UX '+(privacy?'privacy':'approval')+' examples</title><link rel="stylesheet" href="./approval.css"><body class="standalone"><main>'+page+'</main><script defer src="./load.js"></script></body></html>');
+ writeFileSync(prefix+'build/index.html','<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex"><title>AI-UX '+group+' examples</title><link rel="stylesheet" href="./approval.css"><body class="standalone"><main>'+page+'</main><script defer src="./load.js"></script></body></html>');
 }

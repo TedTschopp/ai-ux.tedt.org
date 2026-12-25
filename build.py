@@ -42,7 +42,11 @@ def build(dest,live=False):
 - [Reusable privacy controls](./downloads/privacy-components.zip)
 - [Privacy example applications](./downloads/privacy-examples.zip)
 
-UX176, UX508, UX555, UX270, UX283 and UX277 have interactive comparisons. UX283 is retired. Replace it with UX270 and a receipt that reports the actual choice. Never implement implied consent. Only the component archives are for reuse. The example applications contain deliberate failures.
+- [Limit permissions](./learn/permissions/)
+- [Action and one-time permission controls](./downloads/permissions-components.zip)
+- [Permission example applications](./downloads/permissions-examples.zip)
+
+UX176, UX508, UX555, UX270, UX283, UX277, UX166 and UX178 have interactive comparisons. For UX166 and UX178 test a different action, a new request, and a retry of the same request separately. The browser simulates effects. Verify service behavior independently. UX283 is retired. Replace it with UX270 and a receipt that reports the actual choice. Never implement implied consent. Only the component archives are for reuse. The example applications contain deliberate failures.
 
 Search patterns by id, name, description, category and aliases. Use each record's path plus index.json or index.md. Keep IDs and version together. Use status to distinguish illustrations and proposed checks from tested implementations. Respect the host design system. Do not implement a discouraged example.
 
@@ -52,6 +56,7 @@ Investigate before editing. When fixes are requested, repair and test confirmed 
     page('learn/','Guided comparisons',pages.learn(),'Learn')
     page('learn/approval/','Approve an agent action',approval.lesson(directory),'Learn')
     page('learn/privacy/','Make a privacy choice',approval.lesson(directory,'privacy'),'Learn')
+    page('learn/permissions/','Limit permissions',approval.lesson(directory,'permissions'),'Learn')
     page('agents/','For coding agents',pages.agents(data),'For agents')
     page('sources/','Source directory',pages.sources(data),'Sources')
     buf=io.StringIO();w=csv.writer(buf)
@@ -68,7 +73,7 @@ Investigate before editing. When fixes are requested, repair and test confirmed 
     put('downloads/patterns.csv','\ufeff'+buf.getvalue())
     cat.pack(dest/'downloads/ai-ux.zip',cat.skill_files(data))
     approval.package(put,dest)
-    urls=[cat.BASE+p for p in ('','agents/','learn/','learn/approval/','learn/privacy/','sources/')]+[r['url'] for r in directory.values()]
+    urls=[cat.BASE+p for p in ('','agents/','learn/','learn/approval/','learn/privacy/','learn/permissions/','sources/')]+[r['url'] for r in directory.values()]
     put('sitemap.xml','<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'+''.join('<url><loc>'+url+'</loc></url>\n' for url in urls)+'</urlset>')
     print(version,len(directory),'records,',len(urls),'pages')
 

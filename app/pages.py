@@ -162,7 +162,7 @@ def sources(data):
 def learn():
     return f'''<div class="reading lesson">{back('../')}<span class="kicker">Guided comparisons</span><h1>When does approval expire?</h1>
 <p class="lead">A writing assistant prepares an email for Ava. You approve it. Before delivery, someone changes the recipient to Jay. What happens next?</p>
-<p><a class="button primary" href="approval/index.html?pattern=UX508">{I("CirclePlay")} Compare approval decisions</a> <a class="button" href="privacy/index.html">Try privacy choices</a></p>
+<p><a class="button primary" href="approval/index.html?pattern=UX508">{I("CirclePlay")} Compare approval decisions</a> <a class="button" href="privacy/index.html">Try privacy choices</a> <a class="button" href="permissions/index.html">Limit permissions</a></p>
 <div class="comparison">
 <article class="wrong"><h2>{I("TriangleExclamation")} Stale approval</h2>
 <p>The assistant delivers the email to Jay. Your earlier decision applied to a different person. The message has now reached someone you never approved.</p>
@@ -178,6 +178,11 @@ def learn():
 <article class="right"><h3>Explicit opt-in</h3><p>Sharing starts off for a new account. Selecting Continue preserves the choice. A returning user who already opted in keeps that preference.</p><a href="../patterns/UX270/index.html">UX270 · Explicit opt-in</a></article></div>
 <div class="lesslinks"><a href="privacy/index.html?pattern=UX270">Try explicit opt-in</a><a href="privacy/index.html?pattern=UX283">Compare implied consent</a><a href="privacy/index.html?pattern=UX277">Test a masked copy</a></div>
 <p>Test with two accounts and compare their saved choices. A screenshot showing an enabled switch cannot establish how it was set.</p>
+<hr><span class="kicker">Delegation and permissions</span><h2>What did one read allow?</h2>
+<p>Let Atlas read a fictional brief once. Try to change the draft, read it again and retry the earlier request. Compare the completed actions.</p>
+<div class="comparison"><article class="wrong"><h3>Access carries over</h3><p>A read unlocks a write or the next request runs without asking. A duplicate submission can change the same record twice.</p></article>
+<article class="right"><h3>Check the request</h3><p>Show the action and document. Ask again on a new request and keep the earlier result when someone retries the same one.</p></article></div>
+<div class="lesslinks"><a href="permissions/index.html?pattern=UX166">UX166 · Permission by action</a><a href="permissions/index.html?pattern=UX178">UX178 · One-time permission</a></div>
 <p><a class="button primary" href="../agents/index.html">Review an app with a coding agent {I("ArrowRight")}</a></p></div>'''
 
 def agents(data):
@@ -191,7 +196,8 @@ def agents(data):
 <h2>Search without a network connection</h2><p>From the unpacked folder, run either command with Python 3.</p>
 <pre><code>python3 scripts/find.py "approval"
 python3 scripts/find.py UX176</code></pre>
-<h2>Check what is available</h2><p>A description or illustration can inform a design choice. UX176, UX508 and UX555 include <a href="../downloads/approval-components.zip">portable web components</a> and <a href="../downloads/approval-examples.zip">four tested host apps</a>. <a href="../learn/privacy/index.html">Privacy choices</a> adds UX270 and UX277 with a safe replacement for UX283. Download the <a href="../downloads/privacy-components.zip">privacy controls</a> or the <a href="../downloads/privacy-examples.zip">four privacy examples</a>. Keep the intentionally broken examples out of production. The agent should identify local implementations and say which checks it actually ran.</p></article>
+<h2>Check what is available</h2><p>A description or illustration can inform a design choice. UX176, UX508 and UX555 include <a href="../downloads/approval-components.zip">portable web components</a> and <a href="../downloads/approval-examples.zip">four tested host apps</a>. <a href="../learn/privacy/index.html">Privacy choices</a> adds UX270 and UX277 with a safe replacement for UX283. Download the <a href="../downloads/privacy-components.zip">privacy controls</a> or the <a href="../downloads/privacy-examples.zip">four privacy examples</a>.</p>
+<p><a href="../learn/permissions/index.html">Limit permissions</a> covers UX166 and UX178. Compare the <a href="../downloads/permissions-examples.zip">four permission examples</a> and reuse the <a href="../downloads/permissions-components.zip">permission controls</a>. Verify effects in a test service before drawing conclusions from a prompt.</p><p>Keep the intentionally broken examples out of production. The agent should identify local implementations and say which checks it actually ran.</p></article>
 <aside class="aside"><h2>Agent resources</h2>
 <a href="../llms.txt">{I("FileLines")} llms.txt</a><a href="../patterns.json">{I("Code")} Full JSON catalog</a>
 <a href="../patterns/UX176/index.md">{I("FileLines")} Sample Markdown</a>

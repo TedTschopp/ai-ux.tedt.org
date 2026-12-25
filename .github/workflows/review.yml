@@ -21,6 +21,7 @@ jobs:
           npm ci --prefix web --ignore-scripts --no-fund --no-audit
           npm test --prefix web
           node --test web/privacy/tests/privacy.test.mjs
+          node --test web/permissions/tests/permissions.test.mjs
       - name: Build and compare all records
         run: |
           python3 build.py
@@ -41,6 +42,9 @@ jobs:
           node web/privacy/tests/hosts.cjs
           AIUX_BASE=http://127.0.0.1:8641/learn/privacy/ node web/privacy/tests/hosts.cjs
           node tests/privacy.cjs
+          node web/permissions/tests/hosts.cjs
+          AIUX_BASE=http://127.0.0.1:8641/learn/permissions/ node web/permissions/tests/hosts.cjs
+          node tests/permissions.cjs
       - name: Write review summary
         run: |
           echo '### AI-UX verification' >> "$GITHUB_STEP_SUMMARY"

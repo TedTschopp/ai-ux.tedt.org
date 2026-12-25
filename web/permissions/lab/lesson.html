@@ -1,0 +1,33 @@
+<div class="approval-lab permissions-lab">
+  <div class="lab-intro">
+    <div><div class="lab-crumb"><a data-catalog href="../index.html">← Learn</a><span>Interactive comparison</span></div>
+    <h1>Limit permissions<span class="period">.</span></h1>
+    <p>Let Atlas read a fictional document once. Try another request and compare what runs.</p></div>
+    <label class="run-label">Run with
+      <select id="framework"><option value="javascript">Plain JavaScript</option><option value="react">React</option><option value="angular">Angular</option><option value="vue">Vue</option></select>
+    </label>
+  </div>
+  <nav aria-label="Permission examples" class="lab-tabs">
+    <a data-lesson="UX166" href="?pattern=UX166"><span>UX166</span> Permission by action</a>
+    <a data-lesson="UX178" href="?pattern=UX178"><span>UX178</span> One-time permission</a>
+  </nav>
+  <section aria-labelledby="case-title" class="scenario">
+    <h2 class="visually" id="case-title">Compare permissions</h2>
+    <div id="runtime"></div>
+    <noscript><p>Enable JavaScript to try the examples. The written guidance is available below.</p></noscript>
+    <details class="event-log"><summary>Action history <span id="step-count">0</span></summary>
+      <ol id="events"></ol></details>
+    <div class="lab-foot"><span>In memory only</span><span id="host-version"></span></div>
+  </section>
+  @@notes@@
+  <section class="code-area" id="reuse" aria-label="Reusable permission controls">
+    <div class="code-head"><div><h2>Use these components</h2>
+      <p>Use your app’s own buttons with the controller or use the two portable prompts. Keep the request history in the host when a prompt closes.</p></div>
+      <div class="lab-downloads"><a data-catalog class="button primary" href="../../downloads/permissions-components.zip" download>↓ Components</a>
+      <a data-catalog class="button" href="../../downloads/permissions-examples.zip" download>↓ Example apps</a></div>
+    </div>
+    @@examples@@
+    <p class="fine">This simulation never opens a real file. A prompt records intent. The service must check access for each operation and prevent duplicate effects.</p>
+    <a href="@@assets@@notices.txt">Third-party notices</a>
+  </section>
+</div>
