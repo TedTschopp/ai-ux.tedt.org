@@ -4,7 +4,7 @@ Operations and diagnostics
 
 Show how many requests pass, stop or change at each stage of policy enforcement.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX409/) · [JSON](https://ai-ux.tedt.org/patterns/UX409/index.json) · Release 0.1.0+75c92a5fcb87
+[Canonical page](https://ai-ux.tedt.org/patterns/UX409/) · [JSON](https://ai-ux.tedt.org/patterns/UX409/index.json) · Release 0.2.0+4bb2377a7f40
 
 Reference.
 

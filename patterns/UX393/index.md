@@ -4,7 +4,7 @@ Operations and diagnostics
 
 Align expected and actual execution so that extra steps, delays and missed work are easy to spot.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX393/) · [JSON](https://ai-ux.tedt.org/patterns/UX393/index.json) · Release 0.1.0+75c92a5fcb87
+[Canonical page](https://ai-ux.tedt.org/patterns/UX393/) · [JSON](https://ai-ux.tedt.org/patterns/UX393/index.json) · Release 0.2.0+4bb2377a7f40
 
 Reference.
 

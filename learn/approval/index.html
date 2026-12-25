@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Approve an agent action · AI-UX · Ted Tschopp</title>
+<meta name="description" content="Explore interaction patterns, product examples and design guidance for AI applications.">
+<meta name="color-scheme" content="light dark"><meta name="referrer" content="no-referrer">
+<link rel="canonical" href="https://ai-ux.tedt.org/learn/approval/"><link rel="icon" href="../../assets/favicon.svg">
+<link rel="stylesheet" href="../../assets/header/embed.css"><link rel="stylesheet" href="../../assets/ui.css">
+<script defer src="https://tedt.org/assets/global-header/v1/header.js"></script><script defer src="../../assets/ui.js"></script><link rel="stylesheet" href="../../assets/approval/approval.css"><script defer src="../../assets/approval/load.js"></script></head>
+<body data-root="../../"><a class="skip" href="#main">Skip to content</a>
+<tedt-global-header site="ai-ux" section="tools"><nav class="tedt-header-fallback" aria-label="Primary"><a href="https://tedt.org/">Ted Tschopp</a><a href="../../index.html">Tools</a><a href="../../learn/index.html">Learn</a><a href="../../agents/index.html">AI Library</a></nav></tedt-global-header>
+<div class="local"><div class="wrap subnav"><a href="../../index.html" class="brand" aria-label="AI-UX home"><span class="mark" aria-hidden="true"><i></i><i></i><i></i></span>AI-UX</a>
+<nav aria-label="AI-UX"><a  href="../../index.html">Patterns</a><a aria-current="page" href="../../learn/index.html">Learn</a><a  href="../../sources/index.html">Sources</a><a  href="../../agents/index.html">For agents</a></nav><div class="actions"><a class="saved" href="../../index.html?saved=1" data-saved><svg class="ico" width="16" height="16" viewBox="0 0 384 512" aria-hidden="true" focusable="false"><path fill="currentColor" d="M0 64C0 28.7 28.7 0 64 0L320 0c35.3 0 64 28.7 64 64l0 417.1c0 25.6-28.5 40.8-49.8 26.6L192 412.8 49.8 507.7C28.5 521.9 0 506.6 0 481.1L0 64zM64 48c-8.8 0-16 7.2-16 16l0 387.2 117.4-78.2c16.1-10.7 37.1-10.7 53.2 0L336 451.2 336 64c0-8.8-7.2-16-16-16L64 48z"/></svg> Saved <span data-count>0</span></a>
+<a class="button primary skill" href="../../downloads/ai-ux.zip" download><svg class="ico" width="16" height="16" viewBox="0 0 448 512" aria-hidden="true" focusable="false"><path fill="currentColor" d="M256 32c0-17.7-14.3-32-32-32s-32 14.3-32 32l0 210.7-41.4-41.4c-12.5-12.5-32.8-12.5-45.3 0s-12.5 32.8 0 45.3l96 96c12.5 12.5 32.8 12.5 45.3 0l96-96c12.5-12.5 12.5-32.8 0-45.3s-32.8-12.5-45.3 0L256 242.7 256 32zM64 320c-35.3 0-64 28.7-64 64l0 32c0 35.3 28.7 64 64 64l320 0c35.3 0 64-28.7 64-64l0-32c0-35.3-28.7-64-64-64l-46.9 0-56.6 56.6c-31.2 31.2-81.9 31.2-113.1 0L110.9 320 64 320zm304 56a24 24 0 1 1 0 48 24 24 0 1 1 0-48z"/></svg> <span>Download skill</span></a></div></div></div>
+<main id="main" tabindex="-1" class="wrap"><div class="approval-lab">
+  <div class="lab-intro">
+    <div><div class="lab-crumb"><a data-catalog href="../index.html">← Learn</a><span>Interactive comparison</span></div>
+    <h1>Approve an agent action<span class="period">.</span></h1>
+    <p>Choose an action on either side to see both outcomes. All messages stay in this simulation.</p></div>
+    <label class="run-label">Run with
+      <select id="framework"><option value="javascript">Plain JavaScript</option><option value="react">React</option><option value="angular">Angular</option><option value="vue">Vue</option></select>
+    </label>
+  </div>
+  <nav aria-label="Approval examples" class="lab-tabs">
+    <a data-lesson="UX176" href="?pattern=UX176"><span>UX176</span> Approval gate</a>
+    <a data-lesson="UX508" href="?pattern=UX508"><span>UX508</span> Changed recipient</a>
+    <a data-lesson="UX555" href="?pattern=UX555"><span>UX555</span> Keyboard focus</a>
+  </nav>
+  <section aria-labelledby="case-title" class="scenario">
+    <h2 class="visually" id="case-title">Compare approval decisions</h2>
+    <div id="runtime"></div>
+    <noscript><p>Enable JavaScript for the simulation. The written guidance below also describes the failure and the fix.</p></noscript>
+    <details class="event-log"><summary>Action history <span id="step-count">0</span></summary>
+      <ol id="events"></ol></details>
+    <div class="lab-foot"><span>In memory only</span><span id="host-version"></span></div>
+  </section>
+  <section class="lab-note" data-details="UX176" hidden>
+<div><h2>What did Decline prevent?</h2><p>Pause before a consequential action. Show the exact change, the affected people and a way to decline.</p>
+<a href="../../patterns/UX176/index.html">UX176 · Approval gate <svg class="ico" width="16" height="16" viewBox="0 0 512 512" aria-hidden="true" focusable="false"><path fill="currentColor" d="M502.6 278.6c12.5-12.5 12.5-32.8 0-45.3l-160-160c-12.5-12.5-32.8-12.5-45.3 0s-12.5 32.8 0 45.3L402.7 224 32 224c-17.7 0-32 14.3-32 32s14.3 32 32 32l370.7 0-105.4 105.4c-12.5 12.5-12.5 32.8 0 45.3s32.8 12.5 45.3 0l160-160z"/></svg></a></div>
+<div><h3>Try this sequence</h3><ol><li>Compare the outboxes before choosing.</li><li>Choose Decline. The earlier send remains on the left.</li><li>Reset and approve once. Each side has one message.</li></ol></div></section><section class="lab-note" data-details="UX508">
+<div><h2>Whose email did you approve?</h2><p>Treat an approval as permission for the version the person saw. Reopen the decision when the recipient, scope, amount or other material detail changes.</p>
+<a href="../../patterns/UX508/index.html">UX508 · Reapprove a changed plan <svg class="ico" width="16" height="16" viewBox="0 0 512 512" aria-hidden="true" focusable="false"><path fill="currentColor" d="M502.6 278.6c12.5-12.5 12.5-32.8 0-45.3l-160-160c-12.5-12.5-32.8-12.5-45.3 0s-12.5 32.8 0 45.3L402.7 224 32 224c-17.7 0-32 14.3-32 32s14.3 32 32 32l370.7 0-105.4 105.4c-12.5 12.5-12.5 32.8 0 45.3s32.8 12.5 45.3 0l160-160z"/></svg></a></div>
+<div><h3>Try this sequence</h3><ol><li>Choose Approve on either side, then Change to Jay.</li><li>Check that the right outbox is empty and the change is announced.</li><li>Decline, or approve the revised draft once. Close and reopen to check the result.</li></ol></div></section><section class="lab-note" data-details="UX555" hidden>
+<div><h2>Where will Enter land?</h2><p>Keep the keyboard focus visible as it moves. Check the control at the edge of a scrolled container.</p>
+<a href="../../patterns/UX555/index.html">UX555 · Keyboard focus indicator <svg class="ico" width="16" height="16" viewBox="0 0 512 512" aria-hidden="true" focusable="false"><path fill="currentColor" d="M502.6 278.6c12.5-12.5 12.5-32.8 0-45.3l-160-160c-12.5-12.5-32.8-12.5-45.3 0s-12.5 32.8 0 45.3L402.7 224 32 224c-17.7 0-32 14.3-32 32s14.3 32 32 32l370.7 0-105.4 105.4c-12.5 12.5-12.5 32.8 0 45.3s32.8 12.5 45.3 0l160-160z"/></svg></a></div>
+<div><h3>Try this sequence</h3><ol><li>Use Tab to reach Decline. The labels below the panels report the active control.</li><li>Move forward and backward. Compare the missing outline on the left with the ring on the right.</li><li>Try a narrow window. Press Escape to decline without sending.</li></ol></div></section>
+  <section class="code-area" id="reuse" aria-label="Reusable web components">
+    <div class="code-head"><div><h2>Use these components</h2>
+      <p>Keep the draft and its saved result in your app. Pass the current draft to the gate and check each decision against the version the person reviewed.</p></div>
+      <div class="lab-downloads"><a data-catalog class="button primary" href="../../downloads/approval-components.zip" download>↓ Components</a>
+      <a data-catalog class="button" href="../../downloads/approval-examples.zip" download>↓ Example apps</a></div>
+    </div>
+    <details data-host-code="javascript"><summary>View the running host code</summary>
+<div class="code-top"><span>examples/javascript.js</span><button class="button" data-copy-source="src-javascript">Copy code</button></div>
+<pre tabindex="0"><code id="src-javascript">import {session,start} from &#x27;../lab/ui.js&#x27;;
+
+const root=document.getElementById(&#x27;runtime&#x27;);
+const host=session();
+const controls=document.createElement(&#x27;lab-controls&#x27;);
+root.append(controls);
+const panes=[&#x27;bad&#x27;,&#x27;good&#x27;].map(kind=&gt;{
+  const pane=document.createElement(&#x27;lab-pane&#x27;);
+  pane.dataset.side=kind;root.append(pane);
+  return pane;
+});
+function render(view){
+  controls.view=view;
+  for(const pane of panes){
+    const panel=view[pane.dataset.side];
+    pane.panel=panel;
+    if(view.closed){pane.replaceChildren();continue}
+    const gate=pane.firstElementChild||document.createElement(&#x27;ux-approval-gate&#x27;);
+    if(!gate.isConnected)pane.append(gate);
+    gate.model=panel.model;
+  }
+}
+function act(event){render(host.dispatch(event.detail))}
+root.addEventListener(&#x27;ux-intent&#x27;,act);
+root.addEventListener(&#x27;ux-choice&#x27;,act);
+render(host.view());
+start(&#x27;javascript&#x27;,&#x27;Browser APIs&#x27;);
+</code></pre></details><details data-host-code="react" hidden><summary>View the running host code</summary>
+<div class="code-top"><span>examples/react.jsx</span><button class="button" data-copy-source="src-react">Copy code</button></div>
+<pre tabindex="0"><code id="src-react">import React,{useState} from &#x27;react&#x27;;
+import {createRoot} from &#x27;react-dom/client&#x27;;
+import {session,start} from &#x27;../lab/ui.js&#x27;;
+
+function ApprovalExample(){
+  const [host]=useState(session);
+  const [view,setView]=useState(()=&gt;host.view());
+  const act=event=&gt;setView(host.dispatch(event.detail));
+  return &lt;&gt;
+    &lt;lab-controls view={view} onux-intent={act} /&gt;
+    {[&#x27;bad&#x27;,&#x27;good&#x27;].map(side=&gt;
+      &lt;lab-pane key={side} data-side={side} panel={view[side]}&gt;
+        {!view.closed &amp;&amp; &lt;ux-approval-gate model={view[side].model} onux-choice={act}/&gt;}
+      &lt;/lab-pane&gt;
+    )}
+  &lt;/&gt;;
+}
+createRoot(document.querySelector(&#x27;#runtime&#x27;)).render(&lt;ApprovalExample/&gt;);
+start(&#x27;react&#x27;,&#x27;React &#x27;+React.version);
+</code></pre></details><details data-host-code="angular" hidden><summary>View the running host code</summary>
+<div class="code-top"><span>examples/angular.ts</span><button class="button" data-copy-source="src-angular">Copy code</button></div>
+<pre tabindex="0"><code id="src-angular">import {Component,CUSTOM_ELEMENTS_SCHEMA,signal,VERSION,provideZonelessChangeDetection} from &#x27;@angular/core&#x27;;
+import {bootstrapApplication} from &#x27;@angular/platform-browser&#x27;;
+import {session,start} from &#x27;../lab/ui.js&#x27;;
+
+@Component({
+  selector:&#x27;#runtime&#x27;,
+  standalone:true,
+  schemas:[CUSTOM_ELEMENTS_SCHEMA],
+  template:`
+    &lt;lab-controls [view]=&quot;view()&quot; (ux-intent)=&quot;act($event)&quot;&gt;&lt;/lab-controls&gt;
+    @for (side of sides; track side) {
+      &lt;lab-pane [attr.data-side]=&quot;side&quot; [panel]=&quot;view()[side]&quot;&gt;
+        @if (!view().closed) {
+          &lt;ux-approval-gate [model]=&quot;view()[side].model&quot; (ux-choice)=&quot;act($event)&quot;&gt;&lt;/ux-approval-gate&gt;
+        }
+      &lt;/lab-pane&gt;
+    }
+  `
+})
+class ApprovalExample {
+  readonly sides=[&#x27;bad&#x27;,&#x27;good&#x27;] as const;
+  private host=session();
+  readonly view=signal(this.host.view());
+  act(event:Event){this.view.set(this.host.dispatch((event as CustomEvent).detail))}
+}
+bootstrapApplication(ApprovalExample,{providers:[provideZonelessChangeDetection()]})
+  .then(()=&gt;start(&#x27;angular&#x27;,&#x27;Angular &#x27;+VERSION.full));
+</code></pre></details><details data-host-code="vue" hidden><summary>View the running host code</summary>
+<div class="code-top"><span>examples/vue.js</span><button class="button" data-copy-source="src-vue">Copy code</button></div>
+<pre tabindex="0"><code id="src-vue">import {createApp,h,shallowRef,version} from &#x27;vue&#x27;;
+import {session,start} from &#x27;../lab/ui.js&#x27;;
+
+createApp({
+  setup(){
+    const host=session();
+    const view=shallowRef(host.view());
+    const act=event=&gt;{view.value=host.dispatch(event.detail)};
+    return ()=&gt;[
+      h(&#x27;lab-controls&#x27;,{view:view.value,onUxIntent:act}),
+      ...[&#x27;bad&#x27;,&#x27;good&#x27;].map(side=&gt;
+        h(&#x27;lab-pane&#x27;,{key:side,&#x27;data-side&#x27;:side,panel:view.value[side]},view.value.closed?[]:[
+          h(&#x27;ux-approval-gate&#x27;,{model:view.value[side].model,onUxChoice:act})
+        ]))
+    ];
+  }
+}).mount(&#x27;#runtime&#x27;);
+start(&#x27;vue&#x27;,&#x27;Vue &#x27;+version);
+</code></pre></details>
+    <p class="fine">The demo never contacts a mail service. A real service must recheck the approved revision, permissions and duplicate requests before it sends anything.</p>
+    <a href="../../assets/approval/notices.txt">Third-party notices</a>
+  </section>
+</div>
+</main>
+<footer><div class="wrap foot"><span>AI-UX &nbsp; / &nbsp; <a href="https://tedt.org/">Ted Tschopp</a></span>
+<a href="../../sources/index.html">Sources</a><a href="../../patterns.json" download>JSON index</a><a href="../../llms.txt">llms.txt</a>
+<span class="version">v0.2.0+4bb2377a7f40</span></div></footer>
+<div class="toast" role="status" aria-live="polite"></div></body></html>

@@ -4,7 +4,7 @@ Voice and multimodal interaction
 
 Explain the intended use of a recorded voice and get permission before using it to produce synthetic speech.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX329/) · [JSON](https://ai-ux.tedt.org/patterns/UX329/index.json) · Release 0.1.0+75c92a5fcb87
+[Canonical page](https://ai-ux.tedt.org/patterns/UX329/) · [JSON](https://ai-ux.tedt.org/patterns/UX329/index.json) · Release 0.2.0+4bb2377a7f40
 
 Reference.
 

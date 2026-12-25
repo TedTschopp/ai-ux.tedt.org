@@ -4,7 +4,7 @@ Context and personalization
 
 Offer a temporary chat whose contents stay out of future personalization and clearly explain the limits of that choice.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX089/) · [JSON](https://ai-ux.tedt.org/patterns/UX089/index.json) · Release 0.1.0+75c92a5fcb87
+[Canonical page](https://ai-ux.tedt.org/patterns/UX089/) · [JSON](https://ai-ux.tedt.org/patterns/UX089/index.json) · Release 0.2.0+4bb2377a7f40
 
 Reference.
 

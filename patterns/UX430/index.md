@@ -4,7 +4,7 @@ Collaboration and knowledge
 
 Let users choose which events generate alerts and where they are delivered.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX430/) · [JSON](https://ai-ux.tedt.org/patterns/UX430/index.json) · Release 0.1.0+75c92a5fcb87
+[Canonical page](https://ai-ux.tedt.org/patterns/UX430/) · [JSON](https://ai-ux.tedt.org/patterns/UX430/index.json) · Release 0.2.0+4bb2377a7f40
 
 Reference.
 

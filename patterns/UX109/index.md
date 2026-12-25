@@ -4,7 +4,7 @@ Results and editing
 
 Render code separately from prose with formatting and actions for copying, running or editing it.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX109/) · [JSON](https://ai-ux.tedt.org/patterns/UX109/index.json) · Release 0.1.0+75c92a5fcb87
+[Canonical page](https://ai-ux.tedt.org/patterns/UX109/) · [JSON](https://ai-ux.tedt.org/patterns/UX109/index.json) · Release 0.2.0+4bb2377a7f40
 
 Reference.
 

@@ -4,7 +4,7 @@ Voice and multimodal interaction
 
 Keep a two-way call open with visible controls for speaking, muting, interrupting and ending the conversation.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX310/) · [JSON](https://ai-ux.tedt.org/patterns/UX310/index.json) · Release 0.1.0+75c92a5fcb87
+[Canonical page](https://ai-ux.tedt.org/patterns/UX310/) · [JSON](https://ai-ux.tedt.org/patterns/UX310/index.json) · Release 0.2.0+4bb2377a7f40
 
 Reference.
 

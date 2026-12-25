@@ -4,11 +4,27 @@ Delegation and permissions
 
 Pause before a consequential step, explain what will change and let the user approve, edit or decline the action.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX176/) · [JSON](https://ai-ux.tedt.org/patterns/UX176/index.json) · Release 0.1.0+75c92a5fcb87
+[Canonical page](https://ai-ux.tedt.org/patterns/UX176/) · [JSON](https://ai-ux.tedt.org/patterns/UX176/index.json) · Release 0.2.0+4bb2377a7f40
 
 Reference with illustration.
 
-No interactive demo, verified tests or verified component package in this release.
+[Try the comparison](https://ai-ux.tedt.org/learn/approval/?pattern=UX176)
+
+Use a review step when an assistant can affect another person, disclose information or commit a consequential change.
+
+Review the target and message → Decline or dismiss without sending → Approve once → Keep the result visible when reopened
+
+Tab reaches Decline before Approve. Escape cancels a pending review. Return focus to the trigger when the decision ends and announce the saved result.
+
+An editable local draft has no external effect. Allow people to write and preview it without repeated prompts.
+
+## Portable code
+
+[ux-approval-gate](https://ai-ux.tedt.org/downloads/approval-components.zip) · [Host examples](https://ai-ux.tedt.org/downloads/approval-examples.zip)
+
+Web integrations tested with Plain JavaScript, React, Angular, Vue.
+
+Browser simulation only. Check the current approved revision again in the service before acting.
 
 ## Guidance
 
@@ -22,7 +38,11 @@ Pause before a consequential action. Show the exact change, the affected people 
 
 **Correction.** Move the effect behind the affirmative action. Declining or closing must discard pending authorization.
 
-**Proposed regression test.** Decline and assert zero sends. Approve a fresh draft once and assert one send.
+**Regression test.** Decline and assert zero sends. Approve a fresh draft once and assert one send.
+
+**Check for false alarms.** Saving a private draft locally can precede approval. Check whether anyone else received a message.
+
+Consent · Autonomous agent behavior · Trust
 
 ## Decline is unreachable
 
@@ -32,7 +52,11 @@ Pause before a consequential action. Show the exact change, the affected people 
 
 **Correction.** Use accessible controls for both decisions and restore focus on close.
 
-**Proposed regression test.** Reach Decline without a pointer. Activate it and verify that the previous screen regains focus.
+**Regression test.** Reach Decline without a pointer. Activate it and verify that the previous screen regains focus.
+
+**Check for false alarms.** A disabled action while a task is already complete differs from a missing way to decline a pending one.
+
+Accessibility · Consent · Autonomous agent behavior
 
 ## Related patterns
 

@@ -4,7 +4,7 @@ Results and editing
 
 Present several possible answers together so users can choose a preferred result or combine useful parts.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX113/) · [JSON](https://ai-ux.tedt.org/patterns/UX113/index.json) · Release 0.1.0+75c92a5fcb87
+[Canonical page](https://ai-ux.tedt.org/patterns/UX113/) · [JSON](https://ai-ux.tedt.org/patterns/UX113/index.json) · Release 0.2.0+4bb2377a7f40
 
 Reference.
 

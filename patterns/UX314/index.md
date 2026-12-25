@@ -4,7 +4,7 @@ Voice and multimodal interaction
 
 Play a prerecorded segment and choose the next segment from the user’s spoken reply.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX314/) · [JSON](https://ai-ux.tedt.org/patterns/UX314/index.json) · Release 0.1.0+75c92a5fcb87
+[Canonical page](https://ai-ux.tedt.org/patterns/UX314/) · [JSON](https://ai-ux.tedt.org/patterns/UX314/index.json) · Release 0.2.0+4bb2377a7f40
 
 Reference.
 

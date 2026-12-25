@@ -4,7 +4,7 @@ Conversation and navigation
 
 Fork an earlier turn to explore a different request while keeping the original discussion intact.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX035/) · [JSON](https://ai-ux.tedt.org/patterns/UX035/index.json) · Release 0.1.0+75c92a5fcb87
+[Canonical page](https://ai-ux.tedt.org/patterns/UX035/) · [JSON](https://ai-ux.tedt.org/patterns/UX035/index.json) · Release 0.2.0+4bb2377a7f40
 
 Reference.
 

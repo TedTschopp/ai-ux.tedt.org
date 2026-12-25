@@ -4,7 +4,7 @@ Design system workflows
 
 Connect a series of screens with arrows and gesture markers to explain what takes someone from one state to the next.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX554/) · [JSON](https://ai-ux.tedt.org/patterns/UX554/index.json) · Release 0.1.0+75c92a5fcb87
+[Canonical page](https://ai-ux.tedt.org/patterns/UX554/) · [JSON](https://ai-ux.tedt.org/patterns/UX554/index.json) · Release 0.2.0+4bb2377a7f40
 
 Reference.
 

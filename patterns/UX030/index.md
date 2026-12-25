@@ -4,7 +4,7 @@ Conversation and navigation
 
 Find earlier messages by their content and jump to the matching turn.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX030/) · [JSON](https://ai-ux.tedt.org/patterns/UX030/index.json) · Release 0.1.0+75c92a5fcb87
+[Canonical page](https://ai-ux.tedt.org/patterns/UX030/) · [JSON](https://ai-ux.tedt.org/patterns/UX030/index.json) · Release 0.2.0+4bb2377a7f40
 
 Reference.
 
