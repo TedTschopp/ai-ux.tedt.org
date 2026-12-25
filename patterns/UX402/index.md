@@ -4,7 +4,7 @@ Operations and diagnostics
 
 Break elapsed time into active work, tool use, waiting and idle periods.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX402/) · [JSON](https://ai-ux.tedt.org/patterns/UX402/index.json) · Release 0.3.0+b7dd7d7f3628
+[Canonical page](https://ai-ux.tedt.org/patterns/UX402/) · [JSON](https://ai-ux.tedt.org/patterns/UX402/index.json) · Release 0.4.0+f63cf60f713f
 
 Reference.
 

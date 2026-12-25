@@ -4,7 +4,7 @@ Interface components
 
 Move destinations or common actions into a narrow vertical column to preserve working space on a wide display.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX541/) · [JSON](https://ai-ux.tedt.org/patterns/UX541/index.json) · Release 0.3.0+b7dd7d7f3628
+[Canonical page](https://ai-ux.tedt.org/patterns/UX541/) · [JSON](https://ai-ux.tedt.org/patterns/UX541/index.json) · Release 0.4.0+f63cf60f713f
 
 Reference.
 

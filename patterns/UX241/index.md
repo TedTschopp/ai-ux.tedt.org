@@ -4,7 +4,7 @@ Evidence and trust
 
 Provide a concise account of approach, evidence and actions, with detail available on request.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX241/) · [JSON](https://ai-ux.tedt.org/patterns/UX241/index.json) · Release 0.3.0+b7dd7d7f3628
+[Canonical page](https://ai-ux.tedt.org/patterns/UX241/) · [JSON](https://ai-ux.tedt.org/patterns/UX241/index.json) · Release 0.4.0+f63cf60f713f
 
 Reference.
 

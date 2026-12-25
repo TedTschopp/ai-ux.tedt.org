@@ -4,7 +4,7 @@ Progress and monitoring
 
 Define when a task should run, how it repeats and how to disable or change the next run.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX212/) · [JSON](https://ai-ux.tedt.org/patterns/UX212/index.json) · Release 0.3.0+b7dd7d7f3628
+[Canonical page](https://ai-ux.tedt.org/patterns/UX212/) · [JSON](https://ai-ux.tedt.org/patterns/UX212/index.json) · Release 0.4.0+f63cf60f713f
 
 Reference.
 

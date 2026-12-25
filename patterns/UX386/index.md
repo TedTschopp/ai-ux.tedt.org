@@ -4,7 +4,7 @@ Operations and diagnostics
 
 Show active agents, pending interventions and failures in a common operational view, with drill-down to one run.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX386/) · [JSON](https://ai-ux.tedt.org/patterns/UX386/index.json) · Release 0.3.0+b7dd7d7f3628
+[Canonical page](https://ai-ux.tedt.org/patterns/UX386/) · [JSON](https://ai-ux.tedt.org/patterns/UX386/index.json) · Release 0.4.0+f63cf60f713f
 
 Reference.
 

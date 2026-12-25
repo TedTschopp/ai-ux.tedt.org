@@ -4,7 +4,7 @@ Delegation and permissions
 
 Configure an agent’s job, instructions and available tools in one place before trying it.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX163/) · [JSON](https://ai-ux.tedt.org/patterns/UX163/index.json) · Release 0.3.0+b7dd7d7f3628
+[Canonical page](https://ai-ux.tedt.org/patterns/UX163/) · [JSON](https://ai-ux.tedt.org/patterns/UX163/index.json) · Release 0.4.0+f63cf60f713f
 
 Reference.
 

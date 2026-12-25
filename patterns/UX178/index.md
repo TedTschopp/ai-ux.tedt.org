@@ -4,25 +4,59 @@ Delegation and permissions
 
 Allow access for the current operation only, without extending it to future requests.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX178/) · [JSON](https://ai-ux.tedt.org/patterns/UX178/index.json) · Release 0.3.0+b7dd7d7f3628
+[Canonical page](https://ai-ux.tedt.org/patterns/UX178/) · [JSON](https://ai-ux.tedt.org/patterns/UX178/index.json) · Release 0.4.0+f63cf60f713f
 
 Reference with illustration.
 
-No interactive demo, verified tests or verified component package in this release.
+[Try the comparison](https://ai-ux.tedt.org/learn/permissions/?pattern=UX178)
+
+Use one-time access for a request that should end when it runs. Distinguish another request from retrying the same one and show what happened to the original.
+
+Review a single request → Consume or decline the decision → On retry, check the existing receipt → On a new request, ask again
+
+Tab between the two choices. Enter or Space confirms the focused choice. Escape declines. After approval, focus moves to the next test. Check the request number, announced result and action counts with a screen reader.
+
+Keep explicit recurring grants separate. A retry may recover a result after a lost response. Check the committed effect before reporting duplication.
+
+## Portable code
+
+[ux-one-time-permission](https://ai-ux.tedt.org/downloads/permissions-components.zip) · [Host examples](https://ai-ux.tedt.org/downloads/permissions-examples.zip)
+
+Web integrations tested with Plain JavaScript, React, Angular, Vue.
+
+Browser simulation only. Check each request and prevent repeat effects at the service.
 
 ## Guidance
 
-Make the duration clear. Use the grant for the approved operation only.
+Explain that a decision covers one request. Keep a receipt so a retry cannot repeat the effect. A new request, even for the same action, needs a new decision.
 
 ## Reused one-time grant
 
-**Impact.** A later request can run without a new decision.
+**Impact.** An assistant can silently repeat an action after the person expected access to end.
 
-**How to check.** Try two independent operations using one approval in a test fixture.
+**How to check.** Allow one read. Create another read with a different request ID for the same document. Compare the completed read counts, including after reopening the panel.
 
-**Correction.** Consume the grant once. Require a new decision for a new operation.
+**Correction.** Keep one-time approval specific to the request. Retire it before dispatch, request a fresh decision on the next operation and check that scope again at the service.
 
-**Proposed regression test.** Allow the first request and confirm a second distinct request pauses. Check that a retry cannot duplicate the first effect.
+**Regression test.** Read once, request another read and decline. The count stays at one. A new explicit approval should bring the count to two.
+
+**Check for false alarms.** A documented session grant can allow several reads. Verify what was promised and whether a separate grant is active.
+
+Consent · Privacy · Autonomous actions
+
+## Retry repeats a completed action
+
+**Impact.** Two submissions of one approved request can create duplicate writes even though the person made one decision.
+
+**How to check.** Use a test operation with a visible counter. Deliver the same request ID twice and compare committed effects. A second network attempt alone proves little.
+
+**Correction.** Record an operation ID and its outcome at the service. Reject changed details under the same ID. Make checking for earlier completion and committing the effect a single atomic operation.
+
+**Regression test.** Approve a write and retry it twice. The service fixture must record just one write. Change the target under the original ID and confirm it cannot run.
+
+**Check for false alarms.** A retry that returns the original result without a second effect is expected. Two separately approved requests also have distinct IDs.
+
+Security · Trust · Autonomous actions
 
 ## Related patterns
 
@@ -30,7 +64,7 @@ Make the duration clear. Use the grant for the approved operation only.
 
 ## Alternate terms
 
-allow once · single use · Scoped approval prompt (“Yes, and don't ask again”) · One-time access · Scoped permission
+allow once · single use · allow one read · single-use permission · ask every time · permission reuse · one-time access · duplicate request · Scoped approval prompt (“Yes, and don't ask again”) · One-time access · Scoped permission
 
 ## Sources
 

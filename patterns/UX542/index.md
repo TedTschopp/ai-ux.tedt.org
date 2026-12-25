@@ -4,7 +4,7 @@ Interface components
 
 Keep two independent applications visible together so someone can reference one while acting in the other.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX542/) · [JSON](https://ai-ux.tedt.org/patterns/UX542/index.json) · Release 0.3.0+b7dd7d7f3628
+[Canonical page](https://ai-ux.tedt.org/patterns/UX542/) · [JSON](https://ai-ux.tedt.org/patterns/UX542/index.json) · Release 0.4.0+f63cf60f713f
 
 Reference.
 

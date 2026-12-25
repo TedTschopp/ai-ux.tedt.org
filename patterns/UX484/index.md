@@ -4,7 +4,7 @@ Data visualization
 
 Show a plausible range around a numerical estimate or trend so readers can judge the uncertainty of a forecast.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX484/) · [JSON](https://ai-ux.tedt.org/patterns/UX484/index.json) · Release 0.3.0+b7dd7d7f3628
+[Canonical page](https://ai-ux.tedt.org/patterns/UX484/) · [JSON](https://ai-ux.tedt.org/patterns/UX484/index.json) · Release 0.4.0+f63cf60f713f
 
 Reference.
 

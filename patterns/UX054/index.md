@@ -4,7 +4,7 @@ Prompts and inputs
 
 Pass the result of one instruction to the next while retaining intermediate material for inspection.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX054/) · [JSON](https://ai-ux.tedt.org/patterns/UX054/index.json) · Release 0.3.0+b7dd7d7f3628
+[Canonical page](https://ai-ux.tedt.org/patterns/UX054/) · [JSON](https://ai-ux.tedt.org/patterns/UX054/index.json) · Release 0.4.0+f63cf60f713f
 
 Reference.
 

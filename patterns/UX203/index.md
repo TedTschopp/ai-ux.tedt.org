@@ -4,7 +4,7 @@ Progress and monitoring
 
 Indicate when an agent invokes a tool, what it is doing and whether it succeeded.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX203/) · [JSON](https://ai-ux.tedt.org/patterns/UX203/index.json) · Release 0.3.0+b7dd7d7f3628
+[Canonical page](https://ai-ux.tedt.org/patterns/UX203/) · [JSON](https://ai-ux.tedt.org/patterns/UX203/index.json) · Release 0.4.0+f63cf60f713f
 
 Reference.
 

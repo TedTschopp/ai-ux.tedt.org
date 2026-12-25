@@ -4,7 +4,7 @@ Visual feedback
 
 Move between an old and a new numeric value so a change in a metric is perceptible.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX477/) · [JSON](https://ai-ux.tedt.org/patterns/UX477/index.json) · Release 0.3.0+b7dd7d7f3628
+[Canonical page](https://ai-ux.tedt.org/patterns/UX477/) · [JSON](https://ai-ux.tedt.org/patterns/UX477/index.json) · Release 0.4.0+f63cf60f713f
 
 Reference.
 

@@ -4,7 +4,7 @@ Search and understanding
 
 Cluster related items to help people discover themes in a large collection and review exceptions.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX154/) · [JSON](https://ai-ux.tedt.org/patterns/UX154/index.json) · Release 0.3.0+b7dd7d7f3628
+[Canonical page](https://ai-ux.tedt.org/patterns/UX154/) · [JSON](https://ai-ux.tedt.org/patterns/UX154/index.json) · Release 0.4.0+f63cf60f713f
 
 Reference.
 

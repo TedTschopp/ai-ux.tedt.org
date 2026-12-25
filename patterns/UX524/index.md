@@ -4,7 +4,7 @@ Interface components
 
 Use labeled rows to combine a primary item, supporting text and an optional value or control. Group related settings together.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX524/) · [JSON](https://ai-ux.tedt.org/patterns/UX524/index.json) · Release 0.3.0+b7dd7d7f3628
+[Canonical page](https://ai-ux.tedt.org/patterns/UX524/) · [JSON](https://ai-ux.tedt.org/patterns/UX524/index.json) · Release 0.4.0+f63cf60f713f
 
 Reference.
 

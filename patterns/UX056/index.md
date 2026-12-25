@@ -4,7 +4,7 @@ Prompts and inputs
 
 When a request is ambiguous, ask a focused question with options and room for an alternative answer.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX056/) · [JSON](https://ai-ux.tedt.org/patterns/UX056/index.json) · Release 0.3.0+b7dd7d7f3628
+[Canonical page](https://ai-ux.tedt.org/patterns/UX056/) · [JSON](https://ai-ux.tedt.org/patterns/UX056/index.json) · Release 0.4.0+f63cf60f713f
 
 Reference.
 

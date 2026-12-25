@@ -4,7 +4,7 @@ Agent coordination
 
 Arrange triggers, actions and decision points visually so a user can inspect and change the process before it runs.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX359/) · [JSON](https://ai-ux.tedt.org/patterns/UX359/index.json) · Release 0.3.0+b7dd7d7f3628
+[Canonical page](https://ai-ux.tedt.org/patterns/UX359/) · [JSON](https://ai-ux.tedt.org/patterns/UX359/index.json) · Release 0.4.0+f63cf60f713f
 
 Reference.
 

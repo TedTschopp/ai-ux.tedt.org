@@ -4,7 +4,7 @@ Evidence and trust
 
 Mark specific words, claims or fields that need checking so a reviewer can focus on the uncertain parts.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX235/) · [JSON](https://ai-ux.tedt.org/patterns/UX235/index.json) · Release 0.3.0+b7dd7d7f3628
+[Canonical page](https://ai-ux.tedt.org/patterns/UX235/) · [JSON](https://ai-ux.tedt.org/patterns/UX235/index.json) · Release 0.4.0+f63cf60f713f
 
 Reference.
 

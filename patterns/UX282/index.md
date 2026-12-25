@@ -4,7 +4,7 @@ Data and consent
 
 Identify who can run a shared assistant and which knowledge or answers they may see through it.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX282/) · [JSON](https://ai-ux.tedt.org/patterns/UX282/index.json) · Release 0.3.0+b7dd7d7f3628
+[Canonical page](https://ai-ux.tedt.org/patterns/UX282/) · [JSON](https://ai-ux.tedt.org/patterns/UX282/index.json) · Release 0.4.0+f63cf60f713f
 
 Reference.
 

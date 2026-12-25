@@ -4,7 +4,7 @@ Results and editing
 
 Keep the evolving document or prototype in a dedicated work area next to the conversation that created it.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX111/) · [JSON](https://ai-ux.tedt.org/patterns/UX111/index.json) · Release 0.3.0+b7dd7d7f3628
+[Canonical page](https://ai-ux.tedt.org/patterns/UX111/) · [JSON](https://ai-ux.tedt.org/patterns/UX111/index.json) · Release 0.4.0+f63cf60f713f
 
 Reference.
 

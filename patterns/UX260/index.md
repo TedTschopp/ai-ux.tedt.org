@@ -4,7 +4,7 @@ Feedback and recovery
 
 Restate the correction, what will change and what will be preserved before acting on a complaint.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX260/) · [JSON](https://ai-ux.tedt.org/patterns/UX260/index.json) · Release 0.3.0+b7dd7d7f3628
+[Canonical page](https://ai-ux.tedt.org/patterns/UX260/) · [JSON](https://ai-ux.tedt.org/patterns/UX260/index.json) · Release 0.4.0+f63cf60f713f
 
 Reference.
 

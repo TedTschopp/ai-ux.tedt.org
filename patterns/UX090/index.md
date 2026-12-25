@@ -4,7 +4,7 @@ Context and personalization
 
 Choose whether information applies to one session, a project or the broader account.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX090/) · [JSON](https://ai-ux.tedt.org/patterns/UX090/index.json) · Release 0.3.0+b7dd7d7f3628
+[Canonical page](https://ai-ux.tedt.org/patterns/UX090/) · [JSON](https://ai-ux.tedt.org/patterns/UX090/index.json) · Release 0.4.0+f63cf60f713f
 
 Reference.
 

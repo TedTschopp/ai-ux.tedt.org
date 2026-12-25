@@ -4,7 +4,7 @@ Prompts and inputs
 
 Expose settings such as randomness, image dimensions or the number of outputs at generation time.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX075/) · [JSON](https://ai-ux.tedt.org/patterns/UX075/index.json) · Release 0.3.0+b7dd7d7f3628
+[Canonical page](https://ai-ux.tedt.org/patterns/UX075/) · [JSON](https://ai-ux.tedt.org/patterns/UX075/index.json) · Release 0.4.0+f63cf60f713f
 
 Reference.
 

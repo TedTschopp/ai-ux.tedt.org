@@ -4,7 +4,7 @@ Delegation and permissions
 
 Publish a predictable catalog of actions so a person or their agent can identify what the service offers.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX158/) · [JSON](https://ai-ux.tedt.org/patterns/UX158/index.json) · Release 0.3.0+b7dd7d7f3628
+[Canonical page](https://ai-ux.tedt.org/patterns/UX158/) · [JSON](https://ai-ux.tedt.org/patterns/UX158/index.json) · Release 0.4.0+f63cf60f713f
 
 Reference.
 

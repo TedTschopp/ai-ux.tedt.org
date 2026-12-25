@@ -4,7 +4,7 @@ Prompts and inputs
 
 Capture the goal, scope and desired outcome of an agent’s assignment before work starts.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX058/) · [JSON](https://ai-ux.tedt.org/patterns/UX058/index.json) · Release 0.3.0+b7dd7d7f3628
+[Canonical page](https://ai-ux.tedt.org/patterns/UX058/) · [JSON](https://ai-ux.tedt.org/patterns/UX058/index.json) · Release 0.4.0+f63cf60f713f
 
 Reference.
 

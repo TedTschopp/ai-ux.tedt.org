@@ -4,7 +4,7 @@ Collaboration and knowledge
 
 Keep identity information and frequently used account or workspace settings together.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX431/) · [JSON](https://ai-ux.tedt.org/patterns/UX431/index.json) · Release 0.3.0+b7dd7d7f3628
+[Canonical page](https://ai-ux.tedt.org/patterns/UX431/) · [JSON](https://ai-ux.tedt.org/patterns/UX431/index.json) · Release 0.4.0+f63cf60f713f
 
 Reference.
 

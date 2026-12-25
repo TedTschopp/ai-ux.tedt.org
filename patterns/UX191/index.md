@@ -4,7 +4,7 @@ Delegation and permissions
 
 Let a user assume control of the live tool or browser when an agent is stuck or the task becomes sensitive.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX191/) · [JSON](https://ai-ux.tedt.org/patterns/UX191/index.json) · Release 0.3.0+b7dd7d7f3628
+[Canonical page](https://ai-ux.tedt.org/patterns/UX191/) · [JSON](https://ai-ux.tedt.org/patterns/UX191/index.json) · Release 0.4.0+f63cf60f713f
 
 Reference.
 

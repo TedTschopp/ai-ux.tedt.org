@@ -4,7 +4,7 @@ Voice and multimodal interaction
 
 Accept a spoken request or transcribe it into editable text that the user can review before sending.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX305/) · [JSON](https://ai-ux.tedt.org/patterns/UX305/index.json) · Release 0.3.0+b7dd7d7f3628
+[Canonical page](https://ai-ux.tedt.org/patterns/UX305/) · [JSON](https://ai-ux.tedt.org/patterns/UX305/index.json) · Release 0.4.0+f63cf60f713f
 
 Reference.
 

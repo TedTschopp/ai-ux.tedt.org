@@ -4,7 +4,7 @@ Prompts and inputs
 
 Translate named fields, menus and constraints into a complete request. Show how each choice affects the instruction.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX049/) · [JSON](https://ai-ux.tedt.org/patterns/UX049/index.json) · Release 0.3.0+b7dd7d7f3628
+[Canonical page](https://ai-ux.tedt.org/patterns/UX049/) · [JSON](https://ai-ux.tedt.org/patterns/UX049/index.json) · Release 0.4.0+f63cf60f713f
 
 Reference.
 

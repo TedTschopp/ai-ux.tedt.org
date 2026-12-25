@@ -4,7 +4,7 @@ Collaboration and knowledge
 
 Create a dated writing surface automatically so new material has an immediate home without advance filing.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX420/) · [JSON](https://ai-ux.tedt.org/patterns/UX420/index.json) · Release 0.3.0+b7dd7d7f3628
+[Canonical page](https://ai-ux.tedt.org/patterns/UX420/) · [JSON](https://ai-ux.tedt.org/patterns/UX420/index.json) · Release 0.4.0+f63cf60f713f
 
 Reference.
 
