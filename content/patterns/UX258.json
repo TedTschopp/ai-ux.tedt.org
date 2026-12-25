@@ -34,5 +34,63 @@
   ],
   "cases": [],
   "sites": 3,
-  "sources": 3
+  "sources": 3,
+  "aliases": [
+    "automatic retries",
+    "retry budget",
+    "stop retries",
+    "bounded backoff"
+  ],
+  "related": [
+    "UX257",
+    "UX254",
+    "UX259"
+  ],
+  "guidance": "Show what the system is retrying and how many attempts remain. Respect Stop immediately and explain when a person must take over.",
+  "web": {
+    "component": "ux-automatic-recovery",
+    "lesson": "When does the agent stop trying?",
+    "purpose": "Use bounded automatic retries for temporary failures that can be safely repeated. This example only checks the pickup desk connection.",
+    "states": [
+      "Check connection",
+      "Show retry budget",
+      "Stop or exhaust the budget",
+      "Offer a manual check"
+    ],
+    "keyboard": "Activate Start check. Use Escape or the Stop retries button to cancel. Focus and status must remain usable when the timer expires. Run next attempt advances the simulation immediately.",
+    "exceptions": "Permission failures and unknown transaction outcomes require review. An ongoing subscription may intentionally poll until explicitly stopped.",
+    "steps": [
+      "Start a check. The simulated desk stays offline. Wait six seconds or advance one attempt.",
+      "Stop and wait. The attempt count must stay unchanged.",
+      "Reset, start again and let both retries run. Inspect the manual next step."
+    ]
+  },
+  "failures": [
+    {
+      "name": "An invisible retry loop never ends",
+      "impact": "An agent consumes resources and leaves the person waiting without a decision.",
+      "detect": "Keep a test dependency unavailable and count attempts, delays and the terminal state.",
+      "exception": "Documented background polling is a separate task with a visible stop control.",
+      "repair": "Show attempts remaining and the next delay. Stop at the configured limit and provide a manual option.",
+      "test": "Force every check to fail. Verify two retries, then a terminal status and no further timer.",
+      "areas": [
+        "Autonomous agent behavior",
+        "Trust"
+      ],
+      "severity": "high"
+    },
+    {
+      "name": "A cancelled retry still fires",
+      "impact": "The next operation runs after the user has withdrawn permission.",
+      "detect": "Stop during the delay and deliver the scheduled callback after cancellation.",
+      "exception": "An action already committed before cancellation may require separate reversal.",
+      "repair": "Cancel pending timers and reject callbacks with an obsolete version. Explain any effect already committed.",
+      "test": "Stop before the timer fires. Advance the clock and replay its callback. No additional attempt should be accepted.",
+      "areas": [
+        "Consent",
+        "Autonomous agent behavior"
+      ],
+      "severity": "high"
+    }
+  ]
 }

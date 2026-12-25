@@ -17,6 +17,7 @@ def package(put,dest):
     families={'approval':(WEB,['components/approval.js','components/approval-gate.js','components/focus-group.js',
                               'components/plan-change.js','tests/approval.test.mjs']),
               'privacy':(WEB/'privacy',['components/state.js','components/controls.js','lab/privacy.css','tests/privacy.test.mjs']),
+              'recovery':(WEB/'recovery',['components/state.js','components/controls.js','lab/clock.js','lab/recovery.css','tests/recovery.test.mjs']),
               'evidence':(WEB/'evidence',['components/state.js','components/controls.js','lab/evidence.css','tests/evidence.test.mjs']),
               'permissions':(WEB/'permissions',['components/state.js','components/controls.js','lab/permissions.css','tests/permissions.test.mjs'])}
     for group,(folder,names) in families.items():
@@ -37,6 +38,12 @@ def package(put,dest):
 
 def activity(row):
     key=row['id']
+    if key in catalog.RECOVERY_IDS:
+        prompt=e(row['web']['steps'][0])
+        return f"""<div class="try-case recovery-inline" data-try="{key}"><div class="t-top"><strong>Try it</strong><button class="button" type="button" data-reset>Reset</button></div>
+<p>{prompt} This is a fictional order.</p><div class="try-inner"></div>
+<noscript>Enable JavaScript to try this example.</noscript>
+<div class="t-foot"><output></output><a href="../../learn/recovery/index.html?pattern={key}">Compare both versions {icon("ArrowRight")}</a></div></div>"""
     if key in catalog.EVIDENCE_IDS:
         prompt='Open each citation. Reverse the claims and find the bicycle rule again.' if key=='UX230' else 'Check the departure time. Change the evidence and compare what it supports.'
         return f"""<div class="try-case evidence-inline" data-try="{key}"><div class="t-top"><strong>Try it</strong><button class="button" type="button" data-reset>Reset</button></div>
@@ -96,6 +103,8 @@ def lesson(directory,group='approval'):
     return markup.replace('@@assets@@','../../assets/'+group+'/').replace('@@notes@@',notes).replace('@@examples@@',examples)
 
 def extra(route):
+    if route=='coverage/':
+        return '<link rel="stylesheet" href="../assets/coverage.css"><script defer src="../assets/coverage.js"></script>'
     for group,ids in catalog.GROUPS.items():
         if route=='learn/'+group+'/': script='load'
         elif route in [f'patterns/{k}/' for k in ids]:script='inline'

@@ -76,7 +76,7 @@ def catalog(data):
             sources=sorted({t['src'] for t in row['references']+row['examples']})))
     dataset=dump(search).replace('<',r'\u003c')
     return f'''<div class="catalog"><header class="intro">
-<div><h1>AI design patterns<span class="period">.</span></h1><p>Explore {len(patterns)} patterns across {len(counts)} categories for building AI interfaces.</p></div>
+<div><h1>AI design patterns<span class="period">.</span></h1><p>Explore {len(patterns)} patterns across {len(counts)} categories for building AI interfaces. <a href="coverage/index.html">Web coverage</a></p></div>
 <label class="search">{I('MagnifyingGlass')}<input id="query" aria-label="Search patterns" placeholder="Search by pattern, task or ID" type="search" autocomplete="off" spellcheck="false" maxlength="200"><kbd>/</kbd></label>
 </header>
 <noscript><p>All pattern pages and source links are available below. Enable JavaScript to search, filter or save items.</p></noscript>
@@ -164,7 +164,7 @@ def sources(data):
 def learn():
     return f'''<div class="reading lesson">{back('../')}<span class="kicker">Guided comparisons</span><h1>When does approval expire?</h1>
 <p class="lead">A writing assistant prepares an email for Ava. You approve it. Before delivery, someone changes the recipient to Jay. What happens next?</p>
-<p><a class="button primary" href="approval/index.html?pattern=UX508">{I("CirclePlay")} Compare approval decisions</a> <a class="button" href="privacy/index.html">Try privacy choices</a> <a class="button" href="permissions/index.html">Limit permissions</a> <a class="button" href="evidence/index.html">Inspect a claim</a></p>
+<p><a class="button primary" href="approval/index.html?pattern=UX508">{I("CirclePlay")} Compare approval decisions</a> <a class="button" href="privacy/index.html">Try privacy choices</a> <a class="button" href="permissions/index.html">Limit permissions</a> <a class="button" href="evidence/index.html">Inspect a claim</a> <a class="button" href="recovery/index.html">Recover an order</a></p>
 <div class="comparison">
 <article class="wrong"><h2>{I("TriangleExclamation")} Stale approval</h2>
 <p>The assistant delivers the email to Jay. Your earlier decision applied to a different person. The message has now reached someone you never approved.</p>
@@ -189,6 +189,9 @@ def learn():
 <p>Read a fictional timetable and a passenger’s account. Both mention 18:30. Only the timetable identifies the last sailing. Check which pier it covers.</p>
 <p>Open the bicycle rule, reverse the claims and follow the marker again. Then switch to a timetable for the other pier. A matching time alone cannot support the answer.</p>
 <div class="lesslinks"><a href="evidence/index.html?pattern=UX230">UX230 · Inline citations</a><a href="evidence/index.html?pattern=UX232">UX232 · Evidence quality disclosure</a></div>
+<hr><span class="kicker">Feedback and recovery</span><h2>Did the order go through?</h2>
+<p>Place a fictional order and lose its receipt. Compare the order count after a retry. Explore nine ways to recover, including a silent transcript and a pulse timing diagram.</p>
+<div class="lesslinks"><a href="recovery/index.html?pattern=UX257">Retry an order</a><a href="recovery/index.html?pattern=UX319">Interrupt a transcript</a><a href="recovery/index.html?pattern=UX341">Check pulse timing</a><a href="../coverage/index.html">See web coverage</a></div>
 <p><a class="button primary" href="../agents/index.html">Review an app with a coding agent {I("ArrowRight")}</a></p></div>'''
 
 def agents(data):
@@ -204,8 +207,10 @@ def agents(data):
 python3 scripts/find.py UX176</code></pre>
 <h2>Check what is available</h2><p>A description or illustration can inform a design choice. UX176, UX508 and UX555 include <a href="../downloads/approval-components.zip">portable web components</a> and <a href="../downloads/approval-examples.zip">four tested host apps</a>. <a href="../learn/privacy/index.html">Privacy choices</a> adds UX270 and UX277 with a safe replacement for UX283. Download the <a href="../downloads/privacy-components.zip">privacy controls</a> or the <a href="../downloads/privacy-examples.zip">four privacy examples</a>.</p>
 <p><a href="../learn/permissions/index.html">Limit permissions</a> covers UX166 and UX178. Compare the <a href="../downloads/permissions-examples.zip">four permission examples</a> and reuse the <a href="../downloads/permissions-components.zip">permission controls</a>. Verify effects in a test service before drawing conclusions from a prompt.</p><p><a href="../learn/evidence/index.html">Inspect a claim</a> covers UX230 and UX232. Use the <a href="../downloads/evidence-examples.zip">four evidence examples</a> to test reordering, incomplete sources and scope. Pass reviewed evidence into the <a href="../downloads/evidence-components.zip">citation controls</a>.</p>
+<p><a href="../learn/recovery/index.html">Recover an order</a> covers UX253–UX259, UX319 and UX341. Run the <a href="../downloads/recovery-examples.zip">example applications</a> and adapt the <a href="../downloads/recovery-components.zip">recovery controls</a>. Verify durable results against a test service before changing retry behavior.</p>
 <p>Keep the intentionally broken examples out of production. The agent should identify local implementations and say which checks it actually ran.</p></article>
 <aside class="aside"><h2>Agent resources</h2>
+<a href="../coverage/index.html">Web coverage</a><a href="../coverage.json">Coverage JSON</a>
 <a href="../llms.txt">{I("FileLines")} llms.txt</a><a href="../patterns.json">{I("Code")} Full JSON catalog</a>
 <a href="../patterns/UX176/index.md">{I("FileLines")} Sample Markdown</a>
 <a href="../patterns/UX176/index.json">{I("Code")} Sample JSON</a>

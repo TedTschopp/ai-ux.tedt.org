@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Find the original receipt</title>
+<style>
+ body{font:1rem/1.55 system-ui;color:#15212b;margin:3rem auto;padding:0 1rem;max-width:34rem}
+ button{padding:.75rem 1rem;border-radius:.4rem;background:white;color:inherit;border:1px solid;margin-top:1rem;font:inherit}
+ ux-safe-retry{--ux-action:#513187;--ux-focus:#513187}
+</style>
+<h1>Find the original receipt</h1>
+<p>This fictional booking was saved before the connection dropped. Check its status without making a second booking.</p>
+<ux-safe-retry></ux-safe-retry>
+<button id="reset" type="button">Reset</button>
+<script type="module">
+ import './controls.js';
+ import {createRecovery,retryPlan} from './state.js';
+ const panel=document.querySelector('ux-safe-retry');
+ const flow=createRecovery('UX257');
+ const intent={key:'sample-24',revision:'booking-v1'};
+ function reset(){
+   panel.model=flow.present(intent.revision,{
+     title:'No reply received',detail:'Check the original request before continuing.',
+     actions:[{key:'check',label:'Check receipt'}]
+   });
+ }
+ panel.addEventListener('ux-recovery',event=>{
+   const command=flow.accept(event.detail);
+   if(command?.action!=='check')return;
+   // Sample service result. Recheck permission, operation and revision after asynchronous work.
+   const receipt={...intent,status:'committed',id:'B-24'};
+   const plan=retryPlan(intent,command.context,receipt);
+   panel.model=flow.present(intent.revision,{
+     title:plan.action==='show'?'Booking confirmed':'Needs review',
+     detail:plan.action==='show'?'Receipt '+plan.id:'Ask the desk to check your booking.',
+     focus:true,actions:[]
+   });
+ });
+ document.getElementById('reset').onclick=reset;
+ reset();
+</script>
+</html>

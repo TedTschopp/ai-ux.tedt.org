@@ -1,0 +1,33 @@
+.recovery-lab .lab-tabs{gap:10px 20px;justify-content:space-between}
+.recovery-lab .lab-tabs a{font-size:14px;min-height:46px;white-space:nowrap}
+.recovery-lab .pick{display:none}
+.recovery-lab recovery-controls,.recovery-lab .instruction,.recovery-lab .controls label{display:flex;align-items:center}
+.recovery-lab recovery-controls{gap:12px;grid-column:1/-1;justify-content:space-between;padding:17px 0}
+.recovery-lab .instruction{gap:13px;font-size:15px;line-height:1.5}
+.recovery-lab .instruction span{flex:none;white-space:nowrap;font:650 13px ui-monospace,monospace;color:var(--blue);border-radius:5px;background:var(--tint);padding:6px 8px}
+.recovery-lab .instruction strong{font-weight:570}
+.recovery-lab .controls label,.recovery-lab .pick{gap:8px;color:var(--dim);font-weight:590;font-size:14px}
+.recovery-lab .controls select,.recovery-lab .pick select{font:inherit;font-weight:540;min-height:40px;color:var(--ink);background:var(--box);border:1px solid var(--border);border-radius:7px;padding:6px 10px}
+.recovery-lab .controls{flex-shrink:0}
+.recovery-lab .controls .button{font-size:14px;min-height:40px}
+.recovery-lab select:focus-visible{outline:3px solid var(--focus);outline-offset:3px}
+.recovery-lab .coverage-link{display:inline-block;font-weight:570;font-size:14px;margin-top:16px}
+.recovery-inline{--ux-subtle:var(--subtle);--ux-error:var(--warn);--ux-link:var(--blue)}
+@media(max-width:1150px){
+ .recovery-lab .lab-tabs{display:none}
+ .recovery-lab .pick{display:flex;align-items:center;border-block-end:1px solid var(--line);padding:0 0 16px}
+ .recovery-lab .pick select{max-width:100%;min-width:0}
+}
+@media(max-width:900px){
+ .recovery-lab recovery-controls{flex-direction:column;align-items:start}
+}
+@media(max-width:735px){
+ .recovery-lab .instruction{align-items:baseline;gap:8px;font-size:14px}
+ .recovery-lab .instruction span{font-size:12px}
+ .recovery-lab .pick select{flex:1}
+ .recovery-lab recovery-controls{padding-bottom:0}
+ .recovery-lab .controls{width:100%}
+ .recovery-lab .controls label{margin-right:auto}
+ .recovery-lab .controls select{padding-inline:6px}
+ .recovery-lab .controls .button{padding-inline:9px;font-size:13px}
+}

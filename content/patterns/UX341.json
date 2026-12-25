@@ -25,5 +25,62 @@
   ],
   "cases": [],
   "sites": 2,
-  "sources": 2
+  "sources": 2,
+  "aliases": [
+    "haptic feedback",
+    "pulse timing",
+    "vibration confirmation"
+  ],
+  "related": [
+    "UX319",
+    "UX555",
+    "UX176"
+  ],
+  "guidance": "Keep touch acknowledgement distinct from confirmation that an action succeeded. Pair optional tactile feedback with a visible result.",
+  "web": {
+    "component": "ux-haptic-confirmation",
+    "lesson": "When should the confirmation pulse happen?",
+    "purpose": "Use a short, distinct tactile cue when attention is elsewhere. The browser draws a timing diagram and a text equivalent. It never vibrates a device.",
+    "states": [
+      "Tap to request pickup",
+      "Wait for the service",
+      "Confirm or decline",
+      "Show the result with optional pulse timing"
+    ],
+    "keyboard": "Activate Confirm pickup with Enter or Space. Select the simulated result. Read the visible status and pulse label. Repeat with pulses off. The outcome must be accessible without vibration.",
+    "exceptions": "A neutral touch cue can be appropriate when it is clearly distinct from success. Check timing, strength and platform preferences on actual hardware.",
+    "steps": [
+      "Confirm pickup. The left version pulses on touch while the right waits.",
+      "Simulate failure. Check the recorded pickup and pulse counts.",
+      "Reset and simulate success. Repeat with pulses turned off. The confirmation text must still appear."
+    ]
+  },
+  "failures": [
+    {
+      "name": "Touch is mistaken for successful completion",
+      "impact": "A person can leave before the pickup is actually recorded.",
+      "detect": "Delay or reject the response. Compare the time of the cue with the recorded result.",
+      "exception": "A clearly distinct touch acknowledgement need not signify success.",
+      "repair": "Reserve the success cue for a confirmed result. Provide a visible pending state.",
+      "test": "Reject a pickup. Expect zero success pulses. Confirm once and replay the result. Expect exactly one pulse.",
+      "areas": [
+        "Trust",
+        "Autonomous agent behavior"
+      ],
+      "severity": "high"
+    },
+    {
+      "name": "Vibration is the only feedback",
+      "impact": "People with haptics disabled or unavailable cannot tell whether the action succeeded.",
+      "detect": "Turn pulses off and complete a pickup. Check the visible result and accessible text.",
+      "exception": "A redundant cue is optional when equivalent feedback remains available.",
+      "repair": "Honor the preference and show a persistent text result and receipt count.",
+      "test": "Disable pulses and confirm. Expect one recorded pickup, no pulse and an explicit confirmation.",
+      "areas": [
+        "Accessibility",
+        "Consent"
+      ],
+      "severity": "high"
+    }
+  ]
 }

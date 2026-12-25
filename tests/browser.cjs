@@ -48,8 +48,8 @@ async function run(){
  await loc('#query').fill('recipient changed');assert.equal(await loc('.card').first().getAttribute('data-id'),'UX508');
  await loc('#query').fill('not-a-real-entry-999');assert(await loc('#empty').isVisible());await loc('#reset').click();
  await loc('#type').selectOption('cases');assert.match(await loc('#resultTitle').innerText(),/85/);
- await loc('#type').selectOption('notes');assert.match(await loc('#resultTitle').innerText(),/10/);
- await loc('#type').selectOption('interactive');assert.equal(await loc('.card').count(),10);
+ await loc('#type').selectOption('notes');assert.match(await loc('#resultTitle').innerText(),/19/);
+ await loc('#type').selectOption('interactive');assert.equal(await loc('.card').count(),19);
  await loc('#type').selectOption('art');assert.match(await loc('#resultTitle').innerText(),/24/);
  await loc('#type').selectOption('');await loc('[data-view=list]').click();await loc('#sort').selectOption('id');
  assert.equal(await loc('.card').first().getAttribute('data-id'),'UX001');await loc('#pagination button').last().click();
@@ -76,7 +76,7 @@ async function run(){
  assert.match(await loc('#resultTitle').innerText(),/37/);assert.equal(await loc('#filter').getAttribute('aria-expanded'),'false');
  for(const w of [320,390,768,920,1080,1280]){
    await size(w);
-   for(const url of ['','learn/','sources/','agents/','learn/permissions/','learn/evidence/','patterns/UX230/','patterns/UX232/','patterns/UX166/','patterns/UX178/','learn/privacy/','patterns/UX270/','patterns/UX283/','patterns/UX277/','patterns/UX176/','patterns/UX341/','patterns/UX001/']){
+   for(const url of ['','learn/','sources/','agents/','learn/permissions/','learn/evidence/','coverage/','learn/recovery/','patterns/UX257/','patterns/UX253/','patterns/UX254/','patterns/UX255/','patterns/UX256/','patterns/UX258/','patterns/UX259/','patterns/UX319/','patterns/UX341/','patterns/UX230/','patterns/UX232/','patterns/UX166/','patterns/UX178/','learn/privacy/','patterns/UX270/','patterns/UX283/','patterns/UX277/','patterns/UX176/','patterns/UX341/','patterns/UX001/']){
      await go(url);await checkWidth(url);
    }
  }

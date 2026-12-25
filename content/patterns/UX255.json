@@ -34,5 +34,62 @@
   ],
   "cases": [],
   "sites": 2,
-  "sources": 3
+  "sources": 3,
+  "aliases": [
+    "retry failed items",
+    "partial batch",
+    "keep completed work"
+  ],
+  "related": [
+    "UX254",
+    "UX257",
+    "UX258"
+  ],
+  "guidance": "Keep each item’s outcome visible. Retry only the failed items that can safely be repeated. Reconcile unknown outcomes separately.",
+  "web": {
+    "component": "ux-partial-success",
+    "lesson": "Which reservation is missing?",
+    "purpose": "Use itemized results when several independent operations may finish differently. Keep successful items stable across retries.",
+    "states": [
+      "Reserve two items",
+      "Show results by item",
+      "Retry the unresolved reservation",
+      "Check the final counts"
+    ],
+    "keyboard": "Activate Reserve items. Read the item names with their text statuses, then activate Retry missing item. Check the updated counts and final status.",
+    "exceptions": "An atomic transaction that rolls back all changes should be retried as a unit. Verify which items actually committed.",
+    "steps": [
+      "Reserve the notebook and paper. Only the notebook succeeds.",
+      "Check whether you can identify the missing item.",
+      "Retry it. The recommended side has two reserved items. The other side has three."
+    ]
+  },
+  "failures": [
+    {
+      "name": "One status hides mixed results",
+      "impact": "Readers cannot tell what is safe to repeat.",
+      "detect": "Return one completed item and one failure. Inspect the individual results after refresh.",
+      "exception": "One result is enough for an atomic operation.",
+      "repair": "Show each affected item and its outcome in text. Keep the result attached to its stable ID.",
+      "test": "Use two named lines. Expect one reserved quantity and one explicit failure before retry.",
+      "areas": [
+        "Trust",
+        "Accessibility"
+      ],
+      "severity": "medium"
+    },
+    {
+      "name": "Retry repeats successful items",
+      "impact": "Completing a batch can duplicate previous work.",
+      "detect": "Record the line IDs submitted on a partial retry.",
+      "exception": "A service that independently deduplicates the full batch may require the same payload.",
+      "repair": "Retry eligible failures only. Exclude successes, nonretryable errors and unknown states.",
+      "test": "Retry one failed line. Confirm the first quantity remains one and no unverified line is sent.",
+      "areas": [
+        "Autonomous agent behavior",
+        "Trust"
+      ],
+      "severity": "high"
+    }
+  ]
 }

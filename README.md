@@ -1,6 +1,6 @@
 # AI-UX.tedt.org
 
-AI-UX is a searchable design pattern library for people and coding agents. The catalog includes 557 reference entries, 24 illustrations and ten entries with review notes. Ten entries have interactive comparisons. UX176, UX508 and UX555 cover approvals. UX270, UX283 and UX277 cover privacy. UX166 and UX178 cover permissions. UX230 and UX232 cover citations and evidence. Treat UX283 as a retired failure and implement the UX270 correction. The other 547 entries remain references. See the [approval guide](web/README.md), [privacy guide](web/privacy/README.md), [permissions guide](web/permissions/README.md) and [evidence guide](web/evidence/README.md) for integration and testing instructions.
+AI-UX is a searchable design pattern library for people and coding agents. The catalog includes 557 reference entries, 24 illustrations and 19 entries with review notes. All 19 have interactive comparisons. UX176, UX508 and UX555 cover approvals. UX270, UX283 and UX277 cover privacy. UX166 and UX178 cover permissions. UX230 and UX232 cover citations and evidence. UX253–UX259, UX319 and UX341 cover recovery and multimodal feedback. Treat UX283 as a retired failure and implement the UX270 correction. The other 538 entries remain references. See the [approval guide](web/README.md), [privacy guide](web/privacy/README.md), [permissions guide](web/permissions/README.md), [evidence guide](web/evidence/README.md) and [recovery guide](web/recovery/README.md) for integration and testing instructions.
 
 ## Local preview
 
@@ -12,7 +12,7 @@ python3 build.py
 python3 -m http.server 8641 --bind 127.0.0.1 --directory dist
 ```
 
-Visit [the local catalog](http://127.0.0.1:8641/), [try the approval comparison](http://127.0.0.1:8641/learn/approval/), [compare privacy choices](http://127.0.0.1:8641/learn/privacy/), [limit permissions](http://127.0.0.1:8641/learn/permissions/) or [inspect a claim](http://127.0.0.1:8641/learn/evidence/). The local header uses a snapshot of TedT.org’s assets. For rehearsal, Tools, Learn and AI Library menu links go to their respective local pages. The other sites and source links are external. Browser bookmarks are stored locally when storage is available.
+Visit [the local catalog](http://127.0.0.1:8641/), [try the approval comparison](http://127.0.0.1:8641/learn/approval/), [compare privacy choices](http://127.0.0.1:8641/learn/privacy/), [limit permissions](http://127.0.0.1:8641/learn/permissions/), [inspect a claim](http://127.0.0.1:8641/learn/evidence/) or [recover an order](http://127.0.0.1:8641/learn/recovery/). [Web coverage](http://127.0.0.1:8641/coverage/) lists progress by pattern, capability and framework. The local header uses a snapshot of TedT.org’s assets. For rehearsal, Tools, Learn and AI Library menu links go to their respective local pages. The other sites and source links are external. Browser bookmarks are stored locally when storage is available.
 
 ## Author a pattern
 
@@ -45,6 +45,7 @@ npm test --prefix web
 node --test web/privacy/tests/privacy.test.mjs
 node --test web/permissions/tests/permissions.test.mjs
 node --test web/evidence/tests/evidence.test.mjs
+node --test web/recovery/tests/recovery.test.mjs
 web/node_modules/.bin/playwright install chromium webkit
 export NODE_PATH="$PWD/web/node_modules"
 node tests/browser.cjs
@@ -61,6 +62,9 @@ node tests/permissions.cjs
 node web/evidence/tests/hosts.cjs
 AIUX_BASE=http://127.0.0.1:8641/learn/evidence/ node web/evidence/tests/hosts.cjs
 node tests/evidence.cjs
+node web/recovery/tests/hosts.cjs
+AIUX_BASE=http://127.0.0.1:8641/learn/recovery/ node web/recovery/tests/hosts.cjs
+node tests/recovery.cjs
 ```
 
 The optional host rehearsal uses a separately built TedT.org site and the downloaded AI Library archive. Set `HEADER_TEST_BUILD` and `AGENT_ARCHIVE` to those paths before running `node tests/hosts.cjs`. Browser traffic stays on test fixtures.

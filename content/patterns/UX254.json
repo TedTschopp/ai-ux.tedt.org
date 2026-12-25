@@ -69,5 +69,62 @@
     }
   ],
   "sites": 5,
-  "sources": 5
+  "sources": 5,
+  "aliases": [
+    "receipt failed",
+    "order saved but email failed",
+    "explain a failure"
+  ],
+  "related": [
+    "UX257",
+    "UX255",
+    "UX207"
+  ],
+  "guidance": "Say which step failed, which changes are already durable and what the next action will repeat. Show uncertainty when the result is unknown.",
+  "web": {
+    "component": "ux-failure-disclosure",
+    "lesson": "What actually failed?",
+    "purpose": "Use separate statuses for an order and its receipt. Distinguish a confirmed failure from a missing response.",
+    "states": [
+      "Order recorded",
+      "Receipt delivery fails",
+      "Explain both outcomes",
+      "Resend only the receipt"
+    ],
+    "keyboard": "Activate Send receipt with Enter. Check that Resend receipt receives focus, the status is announced and the receipt count updates after Space.",
+    "exceptions": "When the order status itself is unknown, check it before claiming it was saved. Do not expose internal logs or personal contact details.",
+    "steps": [
+      "Send the receipt. Delivery fails after the order has been saved.",
+      "Compare what each panel says failed.",
+      "Resend the receipt and compare orders with receipts sent."
+    ]
+  },
+  "failures": [
+    {
+      "name": "A notification failure looks like a failed transaction",
+      "impact": "Someone can repeat an order to get a missing confirmation.",
+      "detect": "Fail only the notification after an order is saved. Compare the message with the service trace.",
+      "exception": "A transaction that actually rolled back can legitimately require full resubmission.",
+      "repair": "Name the successful and unsuccessful steps. Scope the retry to the notification.",
+      "test": "Simulate a lost receipt. Retry and expect one order and one delivered receipt.",
+      "areas": [
+        "Trust",
+        "Autonomous agent behavior"
+      ],
+      "severity": "high"
+    },
+    {
+      "name": "An unknown result is described as a confirmed failure",
+      "impact": "An agent can repeat a completed operation without checking it.",
+      "detect": "Drop the status response while keeping the existing receipt and inspect the wording.",
+      "exception": "A definitive rejection before any changes can be described directly.",
+      "repair": "Explain the missing confirmation and offer to check the original request.",
+      "test": "Run the linked safe retry case. A timeout must lead to reconciliation before another change.",
+      "areas": [
+        "Trust",
+        "Security"
+      ],
+      "severity": "high"
+    }
+  ]
 }

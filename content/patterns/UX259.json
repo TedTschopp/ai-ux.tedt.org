@@ -25,5 +25,62 @@
   ],
   "cases": [],
   "sites": 1,
-  "sources": 2
+  "sources": 2,
+  "aliases": [
+    "structured error",
+    "allowed next step",
+    "machine readable error"
+  ],
+  "related": [
+    "UX176",
+    "UX178",
+    "UX254"
+  ],
+  "guidance": "Give the person a concise explanation and give the agent a stable error code with a limited next action. Recheck authorization in the service.",
+  "web": {
+    "component": "ux-agent-error",
+    "lesson": "What is the agent allowed to do?",
+    "purpose": "Use structured errors when software will decide whether to retry, ask for a decision or stop. Let the application define the allowed actions.",
+    "states": [
+      "Check access",
+      "Return approval requirement",
+      "Open review without making a change",
+      "Cancel or await a person"
+    ],
+    "keyboard": "Activate Check access. Read the human explanation and inspect the structured fields. Continue as agent must open a review. Cancel change preserves the original time.",
+    "exceptions": "An existing grant may allow the operation. Verify its scope. Error details alone cannot authorize an action. Do not put personal data into the error object.",
+    "steps": [
+      "Check access and inspect the code, retryable flag and next step.",
+      "Choose Continue as agent. Compare the blocked attempts and the change count.",
+      "Cancel the change. Verify that no pickup time changed."
+    ]
+  },
+  "failures": [
+    {
+      "name": "A generic error causes a prohibited retry",
+      "impact": "An agent treats a missing decision like a temporary outage.",
+      "detect": "Simulate an approval requirement. Inspect the next command and retry count.",
+      "exception": "A temporary read-only outage may have a retry policy.",
+      "repair": "Return a stable code and a constrained next step. Route unknown errors to a person.",
+      "test": "The approval error must open a review with zero edits. An unknown code must never cause an automatic retry.",
+      "areas": [
+        "Security",
+        "Autonomous agent behavior"
+      ],
+      "severity": "high"
+    },
+    {
+      "name": "Raw diagnostics become agent instructions",
+      "impact": "A response can expose private context or introduce commands outside the intended workflow.",
+      "detect": "Use a harmless fictional error with extra fields. Observe the serialized message and command selected.",
+      "exception": "A restricted diagnostic log can carry additional information outside the user-facing object.",
+      "repair": "Construct a new error from known codes. Keep unneeded fields and free text out of the agent contract.",
+      "test": "Supply an unrecognized string with a fictional name. Confirm that only the defined unknown code and safe fallback remain.",
+      "areas": [
+        "Privacy",
+        "Security"
+      ],
+      "severity": "high"
+    }
+  ]
 }

@@ -43,5 +43,67 @@
   ],
   "cases": [],
   "sites": 1,
-  "sources": 2
+  "sources": 2,
+  "aliases": [
+    "retry an order",
+    "lost receipt",
+    "idempotent retry",
+    "duplicate order",
+    "request timed out"
+  ],
+  "related": [
+    "UX254",
+    "UX255",
+    "UX258",
+    "UX178",
+    "UX349"
+  ],
+  "guidance": "A timeout can hide a successful change. Look for a receipt for the same operation before sending it again. Keep the operation key stable while the request and its authorization stay the same.",
+  "web": {
+    "component": "ux-safe-retry",
+    "lesson": "Did the order go through?",
+    "purpose": "Use this when a response can disappear after an action takes effect. Reconcile the result before offering another attempt. Surface the earlier receipt when it exists.",
+    "states": [
+      "Review one order",
+      "Commit it and lose the response",
+      "Check the original operation",
+      "Show the matching receipt or require review"
+    ],
+    "keyboard": "Tab to Place order and press Enter. Focus moves to Retry order. Use Space and listen for the receipt and count. Retrying must keep a visible focus indicator.",
+    "exceptions": "Two identical items can be two intended purchases. Check the operation key and request version. A browser alone cannot guarantee exactly one effect.",
+    "steps": [
+      "Choose Place order. Both counters rise to one, even though the reply times out.",
+      "Retry twice. The left count reaches three. The right side still shows one order and the original receipt.",
+      "Close the comparison, switch orders and reopen. Return to the first order and check its receipt."
+    ]
+  },
+  "failures": [
+    {
+      "name": "A timeout creates another order",
+      "impact": "A repeat attempt can reserve or charge twice.",
+      "detect": "Commit a fictional order, lose only the acknowledgement and retry twice. Count committed records.",
+      "exception": "A second intentional order has its own request and approval.",
+      "repair": "Reconcile by operation key at the service. Reuse the original result or retry the same authorized operation only when its absence is confirmed.",
+      "test": "Three requests after a lost response must leave one receipt. Repeat with concurrent delivery in a test service.",
+      "areas": [
+        "Trust",
+        "Autonomous agent behavior"
+      ],
+      "severity": "high"
+    },
+    {
+      "name": "An old receipt confirms an edited order",
+      "impact": "The app can claim that an unapproved change is complete.",
+      "detect": "Change the order while a response is in flight. Deliver the original result.",
+      "exception": "A cosmetic edit may leave the operation unchanged. Inspect its actual payload.",
+      "repair": "Bind the receipt to the active record, revision and approved intent. Send changed operations to a fresh review.",
+      "test": "Switch from A17 to B42. An A17 response must leave B42 unchanged. Check that an edited request requires review.",
+      "areas": [
+        "Security",
+        "Consent",
+        "Autonomous agent behavior"
+      ],
+      "severity": "high"
+    }
+  ]
 }

@@ -85,5 +85,62 @@
     }
   ],
   "sites": 6,
-  "sources": 6
+  "sources": 6,
+  "aliases": [
+    "pickup slot full",
+    "recovery options",
+    "choose a new time"
+  ],
+  "related": [
+    "UX253",
+    "UX254",
+    "UX176"
+  ],
+  "guidance": "Name the constraint and offer valid alternatives. Show the new choice for review before applying it.",
+  "web": {
+    "component": "ux-guided-repair",
+    "lesson": "Can you keep the order and change just the time?",
+    "purpose": "Use guided repair when trying the same inputs cannot succeed. Offer choices that address the failing condition while preserving the rest of the task.",
+    "states": [
+      "Check requested slot",
+      "Identify unavailable time",
+      "Choose an open time",
+      "Review and save"
+    ],
+    "keyboard": "Use Tab to move between available times. Space selects a time. Check the pressed state and review text. Activate Save explicitly.",
+    "exceptions": "Availability can change. Revalidate the selected time when saving. Do not substitute a different time without consent.",
+    "steps": [
+      "Check the 15:00 slot. It is full.",
+      "Select 16:00, then change your selection to 17:00. Check the review message.",
+      "Save the selected time and confirm the original item is still reserved."
+    ]
+  },
+  "failures": [
+    {
+      "name": "Try again repeats an impossible request",
+      "impact": "A user spends time trying to reserve a slot that is already full.",
+      "detect": "Reject a full time and inspect whether the suggested action changes any relevant input.",
+      "exception": "A temporary service outage may resolve without edits.",
+      "repair": "Offer available alternatives tied to this specific failure.",
+      "test": "Reject 15:00. Offer only 16:00 and 17:00 and keep the existing order.",
+      "areas": [
+        "Trust",
+        "Accessibility"
+      ],
+      "severity": "medium"
+    },
+    {
+      "name": "A suggested replacement is applied silently",
+      "impact": "The system commits to a time the user did not select.",
+      "detect": "Select an alternative and inspect the request history before confirming.",
+      "exception": "An explicit prior authorization may allow a defined range of times.",
+      "repair": "Keep selection and commitment separate. Show the chosen replacement before saving.",
+      "test": "Select two alternatives. Neither choice may commit until the user saves the latest one.",
+      "areas": [
+        "Consent",
+        "Autonomous agent behavior"
+      ],
+      "severity": "high"
+    }
+  ]
 }

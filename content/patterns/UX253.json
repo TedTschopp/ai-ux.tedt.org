@@ -25,5 +25,60 @@
   ],
   "cases": [],
   "sites": 2,
-  "sources": 2
+  "sources": 2,
+  "aliases": [
+    "preserve form values",
+    "inline validation",
+    "pickup code error"
+  ],
+  "related": [
+    "UX256",
+    "UX555"
+  ],
+  "guidance": "Point to the field that needs attention. Keep unrelated values and explain the expected format in words.",
+  "web": {
+    "component": "ux-input-validation",
+    "lesson": "Which field needs fixing?",
+    "purpose": "Use this when one invalid field can block an otherwise complete form. Collect only what the task requires. Keep error feedback next to the field.",
+    "states": [
+      "Enter sample values",
+      "Submit an incomplete code",
+      "Focus the error",
+      "Correct the code and submit again"
+    ],
+    "keyboard": "Submit with Enter. Focus goes to the first invalid field. Verify the label, invalid state and error description with a screen reader. Shift+Tab returns to earlier entries.",
+    "exceptions": "A safety policy can require clearing a particular secret after a failed request. Preserve unrelated nonsensitive fields. Use only fictional codes here.",
+    "steps": [
+      "Edit the pickup name and submit the two-digit code.",
+      "Check that the recommended side keeps the name and highlights the code.",
+      "Enter 5602 and press Enter. Verify the name remains and the code is not echoed in the receipt."
+    ]
+  },
+  "failures": [
+    {
+      "name": "A vague error clears valid fields",
+      "impact": "Re-entering unrelated details slows recovery and introduces mistakes.",
+      "detect": "Submit one invalid field with another valid value. Compare the inputs after the error.",
+      "exception": "A documented policy may require resetting a sensitive field.",
+      "repair": "Preserve valid fields in memory. Associate each error with its field and give an example.",
+      "test": "Use a short code and a valid sample name. Fix the code and verify that the name survives.",
+      "areas": [
+        "Accessibility",
+        "Privacy"
+      ],
+      "severity": "medium"
+    },
+    {
+      "name": "A keyboard user cannot find the error",
+      "impact": "The submit action appears to do nothing when a message sits outside the viewport.",
+      "detect": "Submit using the keyboard and inspect the focused element and accessible description.",
+      "exception": "A focused error summary with links to invalid controls can work for a long form.",
+      "repair": "Focus the first invalid field or a linked summary. Include text and expose invalid state.",
+      "test": "Submit two empty fields. Correct the first, submit again and confirm that the second error receives focus.",
+      "areas": [
+        "Accessibility"
+      ],
+      "severity": "high"
+    }
+  ]
 }

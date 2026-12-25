@@ -16,8 +16,9 @@ APPROVAL_IDS=('UX176','UX508','UX555')
 PRIVACY_IDS=('UX270','UX283','UX277')
 PERMISSION_IDS=('UX166','UX178')
 EVIDENCE_IDS=('UX230','UX232')
-GROUPS={'approval':APPROVAL_IDS,'privacy':PRIVACY_IDS,'permissions':PERMISSION_IDS,'evidence':EVIDENCE_IDS}
-WEB_IDS=APPROVAL_IDS+PRIVACY_IDS+PERMISSION_IDS+EVIDENCE_IDS
+RECOVERY_IDS=('UX257', 'UX253', 'UX254', 'UX255', 'UX256', 'UX258', 'UX259', 'UX319', 'UX341')
+GROUPS={'approval':APPROVAL_IDS,'privacy':PRIVACY_IDS,'permissions':PERMISSION_IDS,'evidence':EVIDENCE_IDS,'recovery':RECOVERY_IDS}
+WEB_IDS=APPROVAL_IDS+PRIVACY_IDS+PERMISSION_IDS+EVIDENCE_IDS+RECOVERY_IDS
 HOSTS=('Plain JavaScript','React','Angular','Vue')
 def dump(x):
     return json.dumps(x,ensure_ascii=False,sort_keys=True,separators=(',',':'))
@@ -88,7 +89,7 @@ def records(folder=ROOT/'content/patterns'):
 def compile_data(rows):
     data=dict(schemaVersion=2,base=BASE,sources=list(SOURCES.values()),patterns=rows)
     key=hashlib.sha256(dump(data).encode()).hexdigest()[:12]
-    data['version']='0.5.0+'+key
+    data['version']='0.6.0+'+key
     return data
 
 def pack(path,files):
@@ -117,7 +118,7 @@ def markdown(r,data):
              ' → '.join(web['states']),web['keyboard'],web['exceptions'],
              ('## Correction only · use UX270' if r['discouraged'] else '## Portable code'),f"[{web['component']}]({web['components']}) · [Host examples]({web['examples']})",
              'Web integrations tested with '+', '.join(web['hosts'])+'.',
-             ('Fictional excerpts. Review claim scope and source material independently.' if web['group']=='evidence' else 'Browser simulation only. Check each request and prevent repeat effects at the service.' if web['group']=='permissions' else 'Browser simulation only. Enforce the saved preference and access controls in the service.' if web['group']=='privacy' else 'Browser simulation only. Check the current approved revision again in the service before acting.')]
+             ('The browser simulates the service, speech and haptic cues. Verify actual effects on the target platform.' if web['group']=='recovery' else 'Fictional excerpts. Review claim scope and source material independently.' if web['group']=='evidence' else 'Browser simulation only. Check each request and prevent repeat effects at the service.' if web['group']=='permissions' else 'Browser simulation only. Enforce the saved preference and access controls in the service.' if web['group']=='privacy' else 'Browser simulation only. Check the current approved revision again in the service before acting.')]
     if r['discouraged']:listing.append('**Discouraged. Do not implement as a recommended pattern.**')
     if r['guidance']: listing+=['## Guidance',clean(r['guidance'])]
     for fail in r['failures']:

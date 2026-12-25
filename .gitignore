@@ -17,3 +17,5 @@ web/permissions/build/
 web/permissions/.angular/
 web/evidence/build/
 web/evidence/.angular/
+web/recovery/build/
+web/recovery/.angular/

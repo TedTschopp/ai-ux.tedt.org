@@ -27,7 +27,7 @@ def verify(folder):
     assert data==c.compile_data(c.records())
     rows=data['patterns']
     html=list(folder.rglob('*.html'))
-    assert len(html)==len(rows)+8
+    assert len(html)==len(rows)+10
     links={};ids={};external={}
     for f in html:
         text=f.read_text(encoding='utf8')
@@ -104,6 +104,25 @@ def verify(folder):
     with ZipFile(folder/'downloads/evidence-examples.zip') as z:
         for host in ('javascript','react','angular','vue'):
             assert z.read('build/'+host+'.js')==(folder/'assets/evidence'/(host+'.js')).read_bytes()
+    with ZipFile(folder/'downloads/recovery-components.zip') as z:
+        assert set(z.namelist())=={'README.md','example.html','state.js','controls.js'}
+        for name in z.namelist():
+            assert z.read(name)==(ROOT/'web/recovery/components'/name).read_bytes()
+            assert b'recovery-failure' not in z.read(name)
+    with ZipFile(folder/'downloads/recovery-examples.zip') as z:
+        for host in ('javascript','react','angular','vue'):
+            assert z.read('build/'+host+'.js')==(folder/'assets/recovery'/(host+'.js')).read_bytes()
+    inventory=json.loads((folder/'coverage.json').read_text())
+    assert inventory['version']==data['version'] and inventory['total']==len(rows)
+    assert list(inventory['counts'].values())==[len(c.WEB_IDS)]*9
+    for item,row in zip(inventory['patterns'],rows,strict=True):
+        assert item['id']==row['id'] and item['correctionOnly']==row['discouraged']
+        assert item['status']==('complete' if row['status']['interactive'] else 'reference')
+        assert set(item['checks'].values())=={row['status']['interactive']}
+    with (folder/'downloads/web-coverage.csv').open(encoding='utf-8-sig',newline='') as stream:
+        table=list(csv.DictReader(stream))
+    assert [r['ID'] for r in table]==[x['id'] for x in rows]
+    assert [r['Web status'] for r in table]==[x['status'] for x in inventory['patterns']]
     with (folder/'downloads/patterns.csv').open(encoding='utf-8-sig',newline='') as stream:
         table=list(csv.DictReader(stream))
     assert [x['Pattern ID'] for x in table]==[x['id'] for x in rows]
@@ -118,7 +137,7 @@ def verify(folder):
         assert set(z.namelist())==set(c.skill_files(data))
         assert z.read('references/patterns.json')==(folder/'patterns.json').read_bytes()
         z.extractall(temp)
-        for q,top in [('UX176','UX176'),('ask before sending','UX176'),('review before sending','UX124'),('recipient changed','UX508'),('implied consent','UX283'),('focus ring','UX555'),('UX270','UX270'),('UX277','UX277'),('UX283','UX283'),('UX166','UX166'),('UX178','UX178'),('allow one read','UX178'),('read versus write','UX166'),('UX230','UX230'),('UX232','UX232'),('citation moved','UX230'),('weak evidence','UX232'),('UX999999',None)]:
+        for q,top in [('UX176','UX176'),('ask before sending','UX176'),('review before sending','UX124'),('recipient changed','UX508'),('implied consent','UX283'),('focus ring','UX555'),('UX270','UX270'),('UX277','UX277'),('UX283','UX283'),('UX166','UX166'),('UX178','UX178'),('allow one read','UX178'),('read versus write','UX166'),('UX230','UX230'),('UX232','UX232'),('citation moved','UX230'),('weak evidence','UX232'),('UX257', 'UX257'), ('UX253', 'UX253'), ('UX254', 'UX254'), ('UX255', 'UX255'), ('UX256', 'UX256'), ('UX258', 'UX258'), ('UX259', 'UX259'), ('UX319', 'UX319'), ('UX341', 'UX341'), ('lost receipt', 'UX257'), ('barge in', 'UX319'), ('pulse timing', 'UX341'), ('agent-readable errors', 'UX259'),('UX999999',None)]:
             res=subprocess.run([sys.executable,str(Path(temp)/'scripts/find.py'),q],capture_output=True,text=True)
             result=json.loads(res.stdout)
             assert result['release']==data['version']

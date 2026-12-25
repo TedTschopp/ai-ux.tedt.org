@@ -25,5 +25,62 @@
   ],
   "cases": [],
   "sites": 2,
-  "sources": 2
+  "sources": 2,
+  "aliases": [
+    "interrupt the assistant",
+    "barge in",
+    "stop speaking"
+  ],
+  "related": [
+    "UX307",
+    "UX323",
+    "UX334"
+  ],
+  "guidance": "Yield when the user interrupts. Pause the output, retain the last meaningful point and let the user decide whether to continue.",
+  "web": {
+    "component": "ux-voice-interruption",
+    "lesson": "Can you interrupt without losing your place?",
+    "purpose": "Use this in spoken guidance or a live assistant. The silent browser simulation advances a transcript one line at a time. It never opens a microphone.",
+    "states": [
+      "Start a transcript",
+      "Interrupt the next line",
+      "Hold the current position",
+      "Resume in context"
+    ],
+    "keyboard": "Use Enter to start and Escape or Interrupt to pause. Use Resume to continue. Keep the transcript readable without sound and avoid announcing the whole transcript on every update.",
+    "exceptions": "Some alerts must finish. Explain that exception and offer a visible way to return. Actual recognition, speech cutoff and acoustic latency require device tests.",
+    "steps": [
+      "Start the transcript. It advances every three seconds.",
+      "Interrupt while the assistant is speaking. Compare the last line on each side.",
+      "Resume. Check that the retained line stays visible and the instructions continue in order."
+    ]
+  },
+  "failures": [
+    {
+      "name": "The assistant speaks over the user",
+      "impact": "The person cannot take the turn or correct a mistake in time.",
+      "detect": "Interrupt midway through the transcript. Inspect the next line after the scheduled tick.",
+      "exception": "A required alert may need to finish before the interaction can pause.",
+      "repair": "Stop scheduled output and keep a keyboard equivalent to interruption.",
+      "test": "Interrupt on line one, advance the clock and verify that no additional line appears before Resume.",
+      "areas": [
+        "Accessibility",
+        "Consent"
+      ],
+      "severity": "high"
+    },
+    {
+      "name": "Resume loses the previous turn",
+      "impact": "Restarting or skipping a step can omit an instruction or repeat an action.",
+      "detect": "Note the last visible line before pausing and compare the next line after resuming.",
+      "exception": "Starting over is appropriate after an intentional restart or context switch.",
+      "repair": "Keep position per conversation. Resume the next line only in the same context.",
+      "test": "Pause on line two, reopen, resume and advance. The next position is line three and earlier text remains visible.",
+      "areas": [
+        "Accessibility",
+        "Trust"
+      ],
+      "severity": "medium"
+    }
+  ]
 }
