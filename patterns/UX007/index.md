@@ -4,7 +4,7 @@ Discovery and onboarding
 
 Show finished outputs beside the instructions and settings that produced them so that a user can try a similar task.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX007/) · [JSON](https://ai-ux.tedt.org/patterns/UX007/index.json) · Release 0.2.0+4bb2377a7f40
+[Canonical page](https://ai-ux.tedt.org/patterns/UX007/) · [JSON](https://ai-ux.tedt.org/patterns/UX007/index.json) · Release 0.3.0+b7dd7d7f3628
 
 Reference.
 

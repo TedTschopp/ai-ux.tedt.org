@@ -4,7 +4,7 @@ Interface components
 
 Mark a reference as a selectable destination so the user can open a related page or supporting document.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX441/) · [JSON](https://ai-ux.tedt.org/patterns/UX441/index.json) · Release 0.2.0+4bb2377a7f40
+[Canonical page](https://ai-ux.tedt.org/patterns/UX441/) · [JSON](https://ai-ux.tedt.org/patterns/UX441/index.json) · Release 0.3.0+b7dd7d7f3628
 
 Reference.
 

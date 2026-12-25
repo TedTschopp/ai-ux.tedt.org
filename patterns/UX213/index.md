@@ -4,7 +4,7 @@ Progress and monitoring
 
 Constrain permitted execution to a time range and make the next eligible period visible.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX213/) · [JSON](https://ai-ux.tedt.org/patterns/UX213/index.json) · Release 0.2.0+4bb2377a7f40
+[Canonical page](https://ai-ux.tedt.org/patterns/UX213/) · [JSON](https://ai-ux.tedt.org/patterns/UX213/index.json) · Release 0.3.0+b7dd7d7f3628
 
 Reference.
 

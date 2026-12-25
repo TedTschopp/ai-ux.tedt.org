@@ -4,7 +4,7 @@ Data visualization
 
 Arrange results or changes in time order so people can reconstruct the sequence and inspect individual events.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX473/) · [JSON](https://ai-ux.tedt.org/patterns/UX473/index.json) · Release 0.2.0+4bb2377a7f40
+[Canonical page](https://ai-ux.tedt.org/patterns/UX473/) · [JSON](https://ai-ux.tedt.org/patterns/UX473/index.json) · Release 0.3.0+b7dd7d7f3628
 
 Reference.
 

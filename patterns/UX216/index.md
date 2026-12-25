@@ -4,7 +4,7 @@ Progress and monitoring
 
 Estimate the price or credits needed for the proposed work and offer a chance to change scope first.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX216/) · [JSON](https://ai-ux.tedt.org/patterns/UX216/index.json) · Release 0.2.0+4bb2377a7f40
+[Canonical page](https://ai-ux.tedt.org/patterns/UX216/) · [JSON](https://ai-ux.tedt.org/patterns/UX216/index.json) · Release 0.3.0+b7dd7d7f3628
 
 Reference.
 

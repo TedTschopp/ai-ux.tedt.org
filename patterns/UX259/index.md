@@ -4,7 +4,7 @@ Feedback and recovery
 
 Give the agent a structured reason for failure and an allowable next step, alongside the human-facing explanation.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX259/) · [JSON](https://ai-ux.tedt.org/patterns/UX259/index.json) · Release 0.2.0+4bb2377a7f40
+[Canonical page](https://ai-ux.tedt.org/patterns/UX259/) · [JSON](https://ai-ux.tedt.org/patterns/UX259/index.json) · Release 0.3.0+b7dd7d7f3628
 
 Reference.
 

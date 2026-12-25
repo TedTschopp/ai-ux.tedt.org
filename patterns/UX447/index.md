@@ -4,7 +4,7 @@ Interface components
 
 Group information and actions about one object in a consistently structured block.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX447/) · [JSON](https://ai-ux.tedt.org/patterns/UX447/index.json) · Release 0.2.0+4bb2377a7f40
+[Canonical page](https://ai-ux.tedt.org/patterns/UX447/) · [JSON](https://ai-ux.tedt.org/patterns/UX447/index.json) · Release 0.3.0+b7dd7d7f3628
 
 Reference.
 

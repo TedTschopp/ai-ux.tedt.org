@@ -4,7 +4,7 @@ Results and editing
 
 Expose controls on the generated object itself so people can adjust a value and see the effect as they work.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX128/) · [JSON](https://ai-ux.tedt.org/patterns/UX128/index.json) · Release 0.2.0+4bb2377a7f40
+[Canonical page](https://ai-ux.tedt.org/patterns/UX128/) · [JSON](https://ai-ux.tedt.org/patterns/UX128/index.json) · Release 0.3.0+b7dd7d7f3628
 
 Reference.
 

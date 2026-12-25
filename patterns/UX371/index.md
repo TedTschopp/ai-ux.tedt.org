@@ -4,7 +4,7 @@ Agent coordination
 
 Divide a large collection into slices, repeat the same operation on each and combine the partial results.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX371/) · [JSON](https://ai-ux.tedt.org/patterns/UX371/index.json) · Release 0.2.0+4bb2377a7f40
+[Canonical page](https://ai-ux.tedt.org/patterns/UX371/) · [JSON](https://ai-ux.tedt.org/patterns/UX371/index.json) · Release 0.3.0+b7dd7d7f3628
 
 Reference.
 

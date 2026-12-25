@@ -4,7 +4,7 @@ Results and editing
 
 Reveal usable parts of an answer as they arrive. Let the reader stop generation or keep reading a previous section.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX100/) · [JSON](https://ai-ux.tedt.org/patterns/UX100/index.json) · Release 0.2.0+4bb2377a7f40
+[Canonical page](https://ai-ux.tedt.org/patterns/UX100/) · [JSON](https://ai-ux.tedt.org/patterns/UX100/index.json) · Release 0.3.0+b7dd7d7f3628
 
 Reference with illustration.
 

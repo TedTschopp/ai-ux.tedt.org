@@ -4,7 +4,7 @@ Conversation and navigation
 
 Suggest a few next questions tied to a specific answer so the user can continue without composing a new request.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX036/) · [JSON](https://ai-ux.tedt.org/patterns/UX036/index.json) · Release 0.2.0+4bb2377a7f40
+[Canonical page](https://ai-ux.tedt.org/patterns/UX036/) · [JSON](https://ai-ux.tedt.org/patterns/UX036/index.json) · Release 0.3.0+b7dd7d7f3628
 
 Reference.
 

@@ -4,7 +4,7 @@ Data visualization
 
 Use geographic areas to compare a measure across locations with a clear key and selectable regions.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX472/) · [JSON](https://ai-ux.tedt.org/patterns/UX472/index.json) · Release 0.2.0+4bb2377a7f40
+[Canonical page](https://ai-ux.tedt.org/patterns/UX472/) · [JSON](https://ai-ux.tedt.org/patterns/UX472/index.json) · Release 0.3.0+b7dd7d7f3628
 
 Reference.
 

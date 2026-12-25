@@ -1,5 +1,5 @@
 # AI-UX design patterns
-> 557 patterns by ID and user task. Catalog release 0.2.0+4bb2377a7f40. Resolve paths against the current origin.
+> 557 patterns by ID and user task. Catalog release 0.3.0+b7dd7d7f3628. Resolve paths against the current origin.
 
 - [Catalog and original sources](./patterns.json)
 - [Instructions and installation](./agents/)
@@ -11,7 +11,11 @@
 - [Reusable web components](./downloads/approval-components.zip)
 - [Four running host applications](./downloads/approval-examples.zip)
 
-UX176, UX508 and UX555 have working comparisons. Only the components archive is for reuse. The example applications also contain intentional failures.
+- [Privacy choices and masking](./learn/privacy/)
+- [Reusable privacy controls](./downloads/privacy-components.zip)
+- [Privacy example applications](./downloads/privacy-examples.zip)
+
+UX176, UX508, UX555, UX270, UX283 and UX277 have interactive comparisons. UX283 is retired. Replace it with UX270 and a receipt that reports the actual choice. Never implement implied consent. Only the component archives are for reuse. The example applications contain deliberate failures.
 
 Search patterns by id, name, description, category and aliases. Use each record's path plus index.json or index.md. Keep IDs and version together. Use status to distinguish illustrations and proposed checks from tested implementations. Respect the host design system. Do not implement a discouraged example.
 
