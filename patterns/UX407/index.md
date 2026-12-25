@@ -4,7 +4,7 @@ Operations and diagnostics
 
 Trace a failure back through possible causes, linking evidence to each contributing factor.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX407/) · [JSON](https://ai-ux.tedt.org/patterns/UX407/index.json) · Release 0.5.0+ac19a0995714
+[Canonical page](https://ai-ux.tedt.org/patterns/UX407/) · [JSON](https://ai-ux.tedt.org/patterns/UX407/index.json) · Release 0.6.0+e0b971098376
 
 Reference.
 

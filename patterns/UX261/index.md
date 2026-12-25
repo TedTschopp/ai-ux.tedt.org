@@ -4,7 +4,7 @@ Feedback and recovery
 
 Acknowledge the specific mistake and provide a remedy users can take immediately.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX261/) · [JSON](https://ai-ux.tedt.org/patterns/UX261/index.json) · Release 0.5.0+ac19a0995714
+[Canonical page](https://ai-ux.tedt.org/patterns/UX261/) · [JSON](https://ai-ux.tedt.org/patterns/UX261/index.json) · Release 0.6.0+e0b971098376
 
 Reference.
 

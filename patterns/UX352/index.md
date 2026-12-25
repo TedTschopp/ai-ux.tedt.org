@@ -4,7 +4,7 @@ Shopping and payments
 
 Align the same attributes across several products so users can compare tradeoffs without opening each item.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX352/) · [JSON](https://ai-ux.tedt.org/patterns/UX352/index.json) · Release 0.5.0+ac19a0995714
+[Canonical page](https://ai-ux.tedt.org/patterns/UX352/) · [JSON](https://ai-ux.tedt.org/patterns/UX352/index.json) · Release 0.6.0+e0b971098376
 
 Reference.
 

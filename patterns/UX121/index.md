@@ -4,7 +4,7 @@ Results and editing
 
 Offer relevant follow-up edits, such as shortening an answer or adding detail, directly alongside the result.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX121/) · [JSON](https://ai-ux.tedt.org/patterns/UX121/index.json) · Release 0.5.0+ac19a0995714
+[Canonical page](https://ai-ux.tedt.org/patterns/UX121/) · [JSON](https://ai-ux.tedt.org/patterns/UX121/index.json) · Release 0.6.0+e0b971098376
 
 Reference.
 

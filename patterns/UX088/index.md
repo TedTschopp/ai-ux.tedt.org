@@ -4,7 +4,7 @@ Context and personalization
 
 Let users decide whether a new request continues an existing thread or begins with a clean context.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX088/) · [JSON](https://ai-ux.tedt.org/patterns/UX088/index.json) · Release 0.5.0+ac19a0995714
+[Canonical page](https://ai-ux.tedt.org/patterns/UX088/) · [JSON](https://ai-ux.tedt.org/patterns/UX088/index.json) · Release 0.6.0+e0b971098376
 
 Reference.
 

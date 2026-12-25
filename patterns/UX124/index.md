@@ -4,7 +4,7 @@ Results and editing
 
 Show the proposed message and recipients in an editable draft. Keep the final send under the author’s control.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX124/) · [JSON](https://ai-ux.tedt.org/patterns/UX124/index.json) · Release 0.5.0+ac19a0995714
+[Canonical page](https://ai-ux.tedt.org/patterns/UX124/) · [JSON](https://ai-ux.tedt.org/patterns/UX124/index.json) · Release 0.6.0+e0b971098376
 
 Reference.
 

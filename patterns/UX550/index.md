@@ -4,7 +4,7 @@ Interface components
 
 Reveal secondary destinations in a slide-out panel and let the reader close it to regain the full screen.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX550/) · [JSON](https://ai-ux.tedt.org/patterns/UX550/index.json) · Release 0.5.0+ac19a0995714
+[Canonical page](https://ai-ux.tedt.org/patterns/UX550/) · [JSON](https://ai-ux.tedt.org/patterns/UX550/index.json) · Release 0.6.0+e0b971098376
 
 Reference.
 

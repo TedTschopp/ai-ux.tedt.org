@@ -4,7 +4,7 @@ Data and consent
 
 Confirm only the required fact, such as eligibility, without disclosing an entire underlying record.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX276/) · [JSON](https://ai-ux.tedt.org/patterns/UX276/index.json) · Release 0.5.0+ac19a0995714
+[Canonical page](https://ai-ux.tedt.org/patterns/UX276/) · [JSON](https://ai-ux.tedt.org/patterns/UX276/index.json) · Release 0.6.0+e0b971098376
 
 Reference.
 

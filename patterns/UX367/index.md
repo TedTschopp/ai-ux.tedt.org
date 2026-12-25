@@ -4,7 +4,7 @@ Agent coordination
 
 Map agents, tools and dependencies as nodes and connections so people can trace the route through a job.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX367/) · [JSON](https://ai-ux.tedt.org/patterns/UX367/index.json) · Release 0.5.0+ac19a0995714
+[Canonical page](https://ai-ux.tedt.org/patterns/UX367/) · [JSON](https://ai-ux.tedt.org/patterns/UX367/index.json) · Release 0.6.0+e0b971098376
 
 Reference.
 

@@ -4,7 +4,7 @@ Visual feedback
 
 Use a slowly changing gradient or grid as a background layer while maintaining readable foreground content.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX474/) · [JSON](https://ai-ux.tedt.org/patterns/UX474/index.json) · Release 0.5.0+ac19a0995714
+[Canonical page](https://ai-ux.tedt.org/patterns/UX474/) · [JSON](https://ai-ux.tedt.org/patterns/UX474/index.json) · Release 0.6.0+e0b971098376
 
 Reference.
 

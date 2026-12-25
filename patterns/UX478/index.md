@@ -4,7 +4,7 @@ Visual feedback
 
 Reveal a phrase in a controlled sequence while keeping the completed message readable.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX478/) · [JSON](https://ai-ux.tedt.org/patterns/UX478/index.json) · Release 0.5.0+ac19a0995714
+[Canonical page](https://ai-ux.tedt.org/patterns/UX478/) · [JSON](https://ai-ux.tedt.org/patterns/UX478/index.json) · Release 0.6.0+e0b971098376
 
 Reference.
 

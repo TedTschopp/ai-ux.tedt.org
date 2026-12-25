@@ -4,7 +4,7 @@ Delegation and permissions
 
 Give separate levels of authority for different operations, such as reading records versus changing them.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX166/) · [JSON](https://ai-ux.tedt.org/patterns/UX166/index.json) · Release 0.5.0+ac19a0995714
+[Canonical page](https://ai-ux.tedt.org/patterns/UX166/) · [JSON](https://ai-ux.tedt.org/patterns/UX166/index.json) · Release 0.6.0+e0b971098376
 
 Reference with illustration.
 

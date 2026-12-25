@@ -4,7 +4,7 @@ Agent coordination
 
 Choose which step follows by testing an explicit condition. Show the path taken and the reason for the choice.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX360/) · [JSON](https://ai-ux.tedt.org/patterns/UX360/index.json) · Release 0.5.0+ac19a0995714
+[Canonical page](https://ai-ux.tedt.org/patterns/UX360/) · [JSON](https://ai-ux.tedt.org/patterns/UX360/index.json) · Release 0.6.0+e0b971098376
 
 Reference.
 

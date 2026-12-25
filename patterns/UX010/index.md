@@ -4,7 +4,7 @@ Discovery and onboarding
 
 Ask what the user hopes to accomplish, then preselect relevant tools, defaults and starter content.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX010/) · [JSON](https://ai-ux.tedt.org/patterns/UX010/index.json) · Release 0.5.0+ac19a0995714
+[Canonical page](https://ai-ux.tedt.org/patterns/UX010/) · [JSON](https://ai-ux.tedt.org/patterns/UX010/index.json) · Release 0.6.0+e0b971098376
 
 Reference.
 

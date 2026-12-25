@@ -4,7 +4,7 @@ Context and personalization
 
 Compare how much information is in use with the model’s capacity. Show what can be removed to recover space.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX085/) · [JSON](https://ai-ux.tedt.org/patterns/UX085/index.json) · Release 0.5.0+ac19a0995714
+[Canonical page](https://ai-ux.tedt.org/patterns/UX085/) · [JSON](https://ai-ux.tedt.org/patterns/UX085/index.json) · Release 0.6.0+e0b971098376
 
 Reference.
 

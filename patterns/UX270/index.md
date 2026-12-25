@@ -4,7 +4,7 @@ Data and consent
 
 Start with an optional use disabled and ask for an affirmative choice before enabling it.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX270/) · [JSON](https://ai-ux.tedt.org/patterns/UX270/index.json) · Release 0.5.0+ac19a0995714
+[Canonical page](https://ai-ux.tedt.org/patterns/UX270/) · [JSON](https://ai-ux.tedt.org/patterns/UX270/index.json) · Release 0.6.0+e0b971098376
 
 Reference with illustration.
 

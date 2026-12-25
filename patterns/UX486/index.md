@@ -4,7 +4,7 @@ Progress and monitoring
 
 Start an action on arrival or departure from a chosen area and show the places where that rule applies.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX486/) · [JSON](https://ai-ux.tedt.org/patterns/UX486/index.json) · Release 0.5.0+ac19a0995714
+[Canonical page](https://ai-ux.tedt.org/patterns/UX486/) · [JSON](https://ai-ux.tedt.org/patterns/UX486/index.json) · Release 0.6.0+e0b971098376
 
 Reference.
 

@@ -4,7 +4,7 @@ Interface components
 
 Present an action as a labeled button or a familiar icon with an accessible name and clear response to activation.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX448/) · [JSON](https://ai-ux.tedt.org/patterns/UX448/index.json) · Release 0.5.0+ac19a0995714
+[Canonical page](https://ai-ux.tedt.org/patterns/UX448/) · [JSON](https://ai-ux.tedt.org/patterns/UX448/index.json) · Release 0.6.0+e0b971098376
 
 Reference with illustration.
 

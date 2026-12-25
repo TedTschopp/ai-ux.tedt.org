@@ -4,7 +4,7 @@ Interface components
 
 Order menus, popovers and dialogs so the active layer remains visible and other controls cannot cover it.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX556/) · [JSON](https://ai-ux.tedt.org/patterns/UX556/index.json) · Release 0.5.0+ac19a0995714
+[Canonical page](https://ai-ux.tedt.org/patterns/UX556/) · [JSON](https://ai-ux.tedt.org/patterns/UX556/index.json) · Release 0.6.0+e0b971098376
 
 Reference.
 

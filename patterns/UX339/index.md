@@ -4,7 +4,7 @@ Voice and multimodal interaction
 
 Let people move through a three-dimensional workspace and keep a stable reference for location and orientation.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX339/) · [JSON](https://ai-ux.tedt.org/patterns/UX339/index.json) · Release 0.5.0+ac19a0995714
+[Canonical page](https://ai-ux.tedt.org/patterns/UX339/) · [JSON](https://ai-ux.tedt.org/patterns/UX339/index.json) · Release 0.6.0+e0b971098376
 
 Reference.
 

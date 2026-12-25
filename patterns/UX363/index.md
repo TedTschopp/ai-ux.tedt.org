@@ -4,7 +4,7 @@ Agent coordination
 
 Direct an incoming request to the appropriate specialist while keeping a clear owner for the result.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX363/) · [JSON](https://ai-ux.tedt.org/patterns/UX363/index.json) · Release 0.5.0+ac19a0995714
+[Canonical page](https://ai-ux.tedt.org/patterns/UX363/) · [JSON](https://ai-ux.tedt.org/patterns/UX363/index.json) · Release 0.6.0+e0b971098376
 
 Reference.
 

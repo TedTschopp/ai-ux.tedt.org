@@ -1,0 +1,181 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Recover an order · AI-UX · Ted Tschopp</title>
+<meta name="description" content="Explore interaction patterns, product examples and design guidance for AI applications.">
+<meta name="color-scheme" content="light dark"><meta name="referrer" content="no-referrer">
+<link rel="canonical" href="https://ai-ux.tedt.org/learn/recovery/"><link rel="icon" href="../../assets/favicon.svg">
+<link rel="stylesheet" href="../../assets/header/embed.css"><link rel="stylesheet" href="../../assets/ui.css">
+<script defer src="https://tedt.org/assets/global-header/v1/header.js"></script><script defer src="../../assets/ui.js"></script><link rel="stylesheet" href="../../assets/recovery/approval.css"><script defer src="../../assets/recovery/load.js"></script></head>
+<body data-root="../../"><a class="skip" href="#main">Skip to content</a>
+<tedt-global-header site="ai-ux" section="tools"><nav class="tedt-header-fallback" aria-label="Primary"><a href="https://tedt.org/">Ted Tschopp</a><a href="../../index.html">Tools</a><a href="../../learn/index.html">Learn</a><a href="../../agents/index.html">AI Library</a></nav></tedt-global-header>
+<div class="local"><div class="wrap subnav"><a href="../../index.html" class="brand" aria-label="AI-UX home"><span class="mark" aria-hidden="true"><i></i><i></i><i></i></span>AI-UX</a>
+<nav aria-label="AI-UX"><a  href="../../index.html">Patterns</a><a aria-current="page" href="../../learn/index.html">Learn</a><a  href="../../sources/index.html">Sources</a><a  href="../../agents/index.html">For agents</a></nav><div class="actions"><a class="saved" href="../../index.html?saved=1" data-saved><svg class="ico" width="16" height="16" viewBox="0 0 384 512" aria-hidden="true" focusable="false"><path fill="currentColor" d="M0 64C0 28.7 28.7 0 64 0L320 0c35.3 0 64 28.7 64 64l0 417.1c0 25.6-28.5 40.8-49.8 26.6L192 412.8 49.8 507.7C28.5 521.9 0 506.6 0 481.1L0 64zM64 48c-8.8 0-16 7.2-16 16l0 387.2 117.4-78.2c16.1-10.7 37.1-10.7 53.2 0L336 451.2 336 64c0-8.8-7.2-16-16-16L64 48z"/></svg> Saved <span data-count>0</span></a>
+<a class="button primary skill" href="../../downloads/ai-ux.zip" download><svg class="ico" width="16" height="16" viewBox="0 0 448 512" aria-hidden="true" focusable="false"><path fill="currentColor" d="M256 32c0-17.7-14.3-32-32-32s-32 14.3-32 32l0 210.7-41.4-41.4c-12.5-12.5-32.8-12.5-45.3 0s-12.5 32.8 0 45.3l96 96c12.5 12.5 32.8 12.5 45.3 0l96-96c12.5-12.5 12.5-32.8 0-45.3s-32.8-12.5-45.3 0L256 242.7 256 32zM64 320c-35.3 0-64 28.7-64 64l0 32c0 35.3 28.7 64 64 64l320 0c35.3 0 64-28.7 64-64l0-32c0-35.3-28.7-64-64-64l-46.9 0-56.6 56.6c-31.2 31.2-81.9 31.2-113.1 0L110.9 320 64 320zm304 56a24 24 0 1 1 0 48 24 24 0 1 1 0-48z"/></svg> <span>Download skill</span></a></div></div></div>
+<main id="main" tabindex="-1" class="wrap"><div class="approval-lab recovery-lab">
+  <div class="lab-intro">
+    <div><div class="lab-crumb"><a data-catalog href="../index.html">← Learn</a><span>Interactive comparison</span></div>
+    <h1>Recover an order<span class="period">.</span></h1>
+    <p>Try either side. Both versions follow your actions on a fictional stationery order.</p></div>
+    <label class="run-label">Run with
+      <select id="framework"><option value="javascript">Plain JavaScript</option><option value="react">React</option><option value="angular">Angular</option><option value="vue">Vue</option></select>
+    </label>
+  </div>
+  <nav class="lab-tabs" aria-label="Order recovery examples"><a data-lesson="UX257" href="?pattern=UX257">Safe retry</a><a data-lesson="UX253" href="?pattern=UX253">Validation</a><a data-lesson="UX254" href="?pattern=UX254">Disclosure</a><a data-lesson="UX255" href="?pattern=UX255">Partial success</a><a data-lesson="UX256" href="?pattern=UX256">Guided repair</a><a data-lesson="UX258" href="?pattern=UX258">Automatic retry</a><a data-lesson="UX259" href="?pattern=UX259">Agent errors</a><a data-lesson="UX319" href="?pattern=UX319">Interruption</a><a data-lesson="UX341" href="?pattern=UX341">Haptics</a></nav><label class="pick">Lesson<select id="lesson"><option value="UX257">UX257 · Safe retry</option><option value="UX253">UX253 · Validation</option><option value="UX254">UX254 · Disclosure</option><option value="UX255">UX255 · Partial success</option><option value="UX256">UX256 · Guided repair</option><option value="UX258">UX258 · Automatic retry</option><option value="UX259">UX259 · Agent errors</option><option value="UX319">UX319 · Interruption</option><option value="UX341">UX341 · Haptics</option></select></label>
+  <section aria-labelledby="case-title" class="scenario">
+    <h2 class="visually" id="case-title">Order recovery</h2>
+    <div id="runtime"></div>
+    <noscript><p>Enable JavaScript to try the examples. The written guidance is available below.</p></noscript>
+    <details class="event-log"><summary>Review history <span id="step-count">0</span></summary>
+      <ol id="events"></ol></details>
+    <div class="lab-foot"><span>Simulation · No orders sent</span><span id="host-version"></span></div>
+  </section>
+  <a class="coverage-link" data-catalog href="../../coverage/index.html">Web coverage for all 557 patterns →</a>
+  <section class="lab-note" data-details="UX257">
+<div><h2>Did the order go through?</h2><p>A timeout can hide a successful change. Look for a receipt for the same operation before sending it again. Keep the operation key stable while the request and its authorization stay the same.</p>
+<a href="../../patterns/UX257/index.html">UX257 · Retry without duplicate changes <svg class="ico" width="16" height="16" viewBox="0 0 512 512" aria-hidden="true" focusable="false"><path fill="currentColor" d="M502.6 278.6c12.5-12.5 12.5-32.8 0-45.3l-160-160c-12.5-12.5-32.8-12.5-45.3 0s-12.5 32.8 0 45.3L402.7 224 32 224c-17.7 0-32 14.3-32 32s14.3 32 32 32l370.7 0-105.4 105.4c-12.5 12.5-12.5 32.8 0 45.3s32.8 12.5 45.3 0l160-160z"/></svg></a></div>
+<div><h3>Try this sequence</h3><ol><li>Choose Place order. Both counters rise to one, even though the reply times out.</li><li>Retry twice. The left count reaches three. The right side still shows one order and the original receipt.</li><li>Close the comparison, switch orders and reopen. Return to the first order and check its receipt.</li></ol></div></section><section class="lab-note" data-details="UX253" hidden>
+<div><h2>Which field needs fixing?</h2><p>Point to the field that needs attention. Keep unrelated values and explain the expected format in words.</p>
+<a href="../../patterns/UX253/index.html">UX253 · Input validation <svg class="ico" width="16" height="16" viewBox="0 0 512 512" aria-hidden="true" focusable="false"><path fill="currentColor" d="M502.6 278.6c12.5-12.5 12.5-32.8 0-45.3l-160-160c-12.5-12.5-32.8-12.5-45.3 0s-12.5 32.8 0 45.3L402.7 224 32 224c-17.7 0-32 14.3-32 32s14.3 32 32 32l370.7 0-105.4 105.4c-12.5 12.5-12.5 32.8 0 45.3s32.8 12.5 45.3 0l160-160z"/></svg></a></div>
+<div><h3>Try this sequence</h3><ol><li>Edit the pickup name and submit the two-digit code.</li><li>Check that the recommended side keeps the name and highlights the code.</li><li>Enter 5602 and press Enter. Verify the name remains and the code is not echoed in the receipt.</li></ol></div></section><section class="lab-note" data-details="UX254" hidden>
+<div><h2>What actually failed?</h2><p>Say which step failed, which changes are already durable and what the next action will repeat. Show uncertainty when the result is unknown.</p>
+<a href="../../patterns/UX254/index.html">UX254 · Failure disclosure <svg class="ico" width="16" height="16" viewBox="0 0 512 512" aria-hidden="true" focusable="false"><path fill="currentColor" d="M502.6 278.6c12.5-12.5 12.5-32.8 0-45.3l-160-160c-12.5-12.5-32.8-12.5-45.3 0s-12.5 32.8 0 45.3L402.7 224 32 224c-17.7 0-32 14.3-32 32s14.3 32 32 32l370.7 0-105.4 105.4c-12.5 12.5-12.5 32.8 0 45.3s32.8 12.5 45.3 0l160-160z"/></svg></a></div>
+<div><h3>Try this sequence</h3><ol><li>Send the receipt. Delivery fails after the order has been saved.</li><li>Compare what each panel says failed.</li><li>Resend the receipt and compare orders with receipts sent.</li></ol></div></section><section class="lab-note" data-details="UX255" hidden>
+<div><h2>Which reservation is missing?</h2><p>Keep each item’s outcome visible. Retry only the failed items that can safely be repeated. Reconcile unknown outcomes separately.</p>
+<a href="../../patterns/UX255/index.html">UX255 · Partial success <svg class="ico" width="16" height="16" viewBox="0 0 512 512" aria-hidden="true" focusable="false"><path fill="currentColor" d="M502.6 278.6c12.5-12.5 12.5-32.8 0-45.3l-160-160c-12.5-12.5-32.8-12.5-45.3 0s-12.5 32.8 0 45.3L402.7 224 32 224c-17.7 0-32 14.3-32 32s14.3 32 32 32l370.7 0-105.4 105.4c-12.5 12.5-12.5 32.8 0 45.3s32.8 12.5 45.3 0l160-160z"/></svg></a></div>
+<div><h3>Try this sequence</h3><ol><li>Reserve the notebook and paper. Only the notebook succeeds.</li><li>Check whether you can identify the missing item.</li><li>Retry it. The recommended side has two reserved items. The other side has three.</li></ol></div></section><section class="lab-note" data-details="UX256" hidden>
+<div><h2>Can you keep the order and change just the time?</h2><p>Name the constraint and offer valid alternatives. Show the new choice for review before applying it.</p>
+<a href="../../patterns/UX256/index.html">UX256 · Guided repair <svg class="ico" width="16" height="16" viewBox="0 0 512 512" aria-hidden="true" focusable="false"><path fill="currentColor" d="M502.6 278.6c12.5-12.5 12.5-32.8 0-45.3l-160-160c-12.5-12.5-32.8-12.5-45.3 0s-12.5 32.8 0 45.3L402.7 224 32 224c-17.7 0-32 14.3-32 32s14.3 32 32 32l370.7 0-105.4 105.4c-12.5 12.5-12.5 32.8 0 45.3s32.8 12.5 45.3 0l160-160z"/></svg></a></div>
+<div><h3>Try this sequence</h3><ol><li>Check the 15:00 slot. It is full.</li><li>Select 16:00, then change your selection to 17:00. Check the review message.</li><li>Save the selected time and confirm the original item is still reserved.</li></ol></div></section><section class="lab-note" data-details="UX258" hidden>
+<div><h2>When does the agent stop trying?</h2><p>Show what the system is retrying and how many attempts remain. Respect Stop immediately and explain when a person must take over.</p>
+<a href="../../patterns/UX258/index.html">UX258 · Automatic recovery <svg class="ico" width="16" height="16" viewBox="0 0 512 512" aria-hidden="true" focusable="false"><path fill="currentColor" d="M502.6 278.6c12.5-12.5 12.5-32.8 0-45.3l-160-160c-12.5-12.5-32.8-12.5-45.3 0s-12.5 32.8 0 45.3L402.7 224 32 224c-17.7 0-32 14.3-32 32s14.3 32 32 32l370.7 0-105.4 105.4c-12.5 12.5-12.5 32.8 0 45.3s32.8 12.5 45.3 0l160-160z"/></svg></a></div>
+<div><h3>Try this sequence</h3><ol><li>Start a check. The simulated desk stays offline. Wait six seconds or advance one attempt.</li><li>Stop and wait. The attempt count must stay unchanged.</li><li>Reset, start again and let both retries run. Inspect the manual next step.</li></ol></div></section><section class="lab-note" data-details="UX259" hidden>
+<div><h2>What is the agent allowed to do?</h2><p>Give the person a concise explanation and give the agent a stable error code with a limited next action. Recheck authorization in the service.</p>
+<a href="../../patterns/UX259/index.html">UX259 · Agent-readable errors <svg class="ico" width="16" height="16" viewBox="0 0 512 512" aria-hidden="true" focusable="false"><path fill="currentColor" d="M502.6 278.6c12.5-12.5 12.5-32.8 0-45.3l-160-160c-12.5-12.5-32.8-12.5-45.3 0s-12.5 32.8 0 45.3L402.7 224 32 224c-17.7 0-32 14.3-32 32s14.3 32 32 32l370.7 0-105.4 105.4c-12.5 12.5-12.5 32.8 0 45.3s32.8 12.5 45.3 0l160-160z"/></svg></a></div>
+<div><h3>Try this sequence</h3><ol><li>Check access and inspect the code, retryable flag and next step.</li><li>Choose Continue as agent. Compare the blocked attempts and the change count.</li><li>Cancel the change. Verify that no pickup time changed.</li></ol></div></section><section class="lab-note" data-details="UX319" hidden>
+<div><h2>Can you interrupt without losing your place?</h2><p>Yield when the user interrupts. Pause the output, retain the last meaningful point and let the user decide whether to continue.</p>
+<a href="../../patterns/UX319/index.html">UX319 · Voice interruption <svg class="ico" width="16" height="16" viewBox="0 0 512 512" aria-hidden="true" focusable="false"><path fill="currentColor" d="M502.6 278.6c12.5-12.5 12.5-32.8 0-45.3l-160-160c-12.5-12.5-32.8-12.5-45.3 0s-12.5 32.8 0 45.3L402.7 224 32 224c-17.7 0-32 14.3-32 32s14.3 32 32 32l370.7 0-105.4 105.4c-12.5 12.5-12.5 32.8 0 45.3s32.8 12.5 45.3 0l160-160z"/></svg></a></div>
+<div><h3>Try this sequence</h3><ol><li>Start the transcript. It advances every three seconds.</li><li>Interrupt while the assistant is speaking. Compare the last line on each side.</li><li>Resume. Check that the retained line stays visible and the instructions continue in order.</li></ol></div></section><section class="lab-note" data-details="UX341" hidden>
+<div><h2>When should the confirmation pulse happen?</h2><p>Keep touch acknowledgement distinct from confirmation that an action succeeded. Pair optional tactile feedback with a visible result.</p>
+<a href="../../patterns/UX341/index.html">UX341 · Haptic confirmation <svg class="ico" width="16" height="16" viewBox="0 0 512 512" aria-hidden="true" focusable="false"><path fill="currentColor" d="M502.6 278.6c12.5-12.5 12.5-32.8 0-45.3l-160-160c-12.5-12.5-32.8-12.5-45.3 0s-12.5 32.8 0 45.3L402.7 224 32 224c-17.7 0-32 14.3-32 32s14.3 32 32 32l370.7 0-105.4 105.4c-12.5 12.5-12.5 32.8 0 45.3s32.8 12.5 45.3 0l160-160z"/></svg></a></div>
+<div><h3>Try this sequence</h3><ol><li>Confirm pickup. The left version pulses on touch while the right waits.</li><li>Simulate failure. Check the recorded pickup and pulse counts.</li><li>Reset and simulate success. Repeat with pulses turned off. The confirmation text must still appear.</li></ol></div></section>
+  <section class="code-area" id="reuse" aria-label="Reusable recovery controls">
+    <div class="code-head"><div><h2>Use these components</h2>
+      <p>Keep your existing controls or use the nine portable components. The host supplies outcomes and owns all service calls.</p></div>
+      <div class="lab-downloads"><a data-catalog class="button primary" href="../../downloads/recovery-components.zip" download>↓ Components</a>
+      <a data-catalog class="button" href="../../downloads/recovery-examples.zip" download>↓ Example apps</a></div>
+    </div>
+    <details data-host-code="javascript"><summary>View the running host code</summary>
+<div class="code-top"><span>examples/javascript.js</span><button class="button" data-copy-source="src-javascript">Select code</button></div>
+<pre tabindex="0"><code id="src-javascript">import {session,start} from &#x27;../lab/ui.js&#x27;;
+const host=session(),root=document.querySelector(&#x27;#runtime&#x27;);
+const toolbar=document.createElement(&#x27;recovery-controls&#x27;);
+root.append(toolbar);
+const panels=[&#x27;bad&#x27;,&#x27;good&#x27;].map(side=&gt;{
+ const panel=document.createElement(&#x27;recovery-panel&#x27;);
+ panel.dataset.side=side;root.append(panel);return panel;
+});
+function render(v){
+ toolbar.view=v;
+ for(const panel of panels){
+  panel.view=v;
+  if(v.closed){panel.replaceChildren();continue}
+  if(!panel.firstElementChild)panel.append(document.createElement(v.tag));
+  panel.firstElementChild.model=v[panel.dataset.side];
+ }
+}
+root.addEventListener(&#x27;ux-recovery&#x27;,e=&gt;{
+ const side=e.target.closest(&#x27;recovery-panel&#x27;)?.dataset.side||e.detail.side;
+ render(host.dispatch({...e.detail,side}));
+});
+render(host.view());
+start(&#x27;javascript&#x27;,&#x27;Browser APIs&#x27;);
+</code></pre></details><details data-host-code="react" hidden><summary>View the running host code</summary>
+<div class="code-top"><span>examples/react.jsx</span><button class="button" data-copy-source="src-react">Select code</button></div>
+<pre tabindex="0"><code id="src-react">import React,{useState} from &#x27;react&#x27;;
+import {createRoot} from &#x27;react-dom/client&#x27;;
+import {session,start} from &#x27;../lab/ui.js&#x27;;
+function OrderExample(){
+ const [host]=useState(session);
+ const [v,setView]=useState(()=&gt;host.view());
+ const act=side=&gt;event=&gt;setView(host.dispatch({...event.detail,side:side||event.detail.side}));
+ const Control=v.tag;
+ return &lt;&gt;
+   &lt;recovery-controls view={v} onux-recovery={act()}/&gt;
+   {[&#x27;bad&#x27;,&#x27;good&#x27;].map(side=&gt;
+    &lt;recovery-panel key={side} data-side={side} view={v} onux-recovery={act(side)}&gt;
+     {!v.closed&amp;&amp;&lt;Control model={v[side]}/&gt;}
+    &lt;/recovery-panel&gt;)}
+ &lt;/&gt;;
+}
+createRoot(document.getElementById(&#x27;runtime&#x27;)).render(&lt;OrderExample/&gt;);
+start(&#x27;react&#x27;,&#x27;React &#x27;+React.version);
+</code></pre></details><details data-host-code="angular" hidden><summary>View the running host code</summary>
+<div class="code-top"><span>examples/angular.ts</span><button class="button" data-copy-source="src-angular">Select code</button></div>
+<pre tabindex="0"><code id="src-angular">import {Component,CUSTOM_ELEMENTS_SCHEMA,signal,VERSION,provideZonelessChangeDetection} from &#x27;@angular/core&#x27;;
+import {bootstrapApplication} from &#x27;@angular/platform-browser&#x27;;
+import {session,start} from &#x27;../lab/ui.js&#x27;;
+
+@Component({
+ standalone:true,selector:&#x27;#runtime&#x27;,schemas:[CUSTOM_ELEMENTS_SCHEMA],
+ template:`
+   &lt;recovery-controls [view]=&quot;view()&quot; (ux-recovery)=&quot;act($event)&quot;&gt;&lt;/recovery-controls&gt;
+   @for(side of sides;track side){
+     &lt;recovery-panel [attr.data-side]=&quot;side&quot; [view]=&quot;view()&quot; (ux-recovery)=&quot;act($event,side)&quot;&gt;
+       @if(!view().closed){
+          @switch(view().id){
+            @case (&quot;UX257&quot;) { &lt;ux-safe-retry [model]=&quot;view()[side]&quot;&gt;&lt;/ux-safe-retry&gt; }
+            @case (&quot;UX253&quot;) { &lt;ux-input-validation [model]=&quot;view()[side]&quot;&gt;&lt;/ux-input-validation&gt; }
+            @case (&quot;UX254&quot;) { &lt;ux-failure-disclosure [model]=&quot;view()[side]&quot;&gt;&lt;/ux-failure-disclosure&gt; }
+            @case (&quot;UX255&quot;) { &lt;ux-partial-success [model]=&quot;view()[side]&quot;&gt;&lt;/ux-partial-success&gt; }
+            @case (&quot;UX256&quot;) { &lt;ux-guided-repair [model]=&quot;view()[side]&quot;&gt;&lt;/ux-guided-repair&gt; }
+            @case (&quot;UX258&quot;) { &lt;ux-automatic-recovery [model]=&quot;view()[side]&quot;&gt;&lt;/ux-automatic-recovery&gt; }
+            @case (&quot;UX259&quot;) { &lt;ux-agent-error [model]=&quot;view()[side]&quot;&gt;&lt;/ux-agent-error&gt; }
+            @case (&quot;UX319&quot;) { &lt;ux-voice-interruption [model]=&quot;view()[side]&quot;&gt;&lt;/ux-voice-interruption&gt; }
+            @case (&quot;UX341&quot;) { &lt;ux-haptic-confirmation [model]=&quot;view()[side]&quot;&gt;&lt;/ux-haptic-confirmation&gt; }
+          }
+       }
+     &lt;/recovery-panel&gt;
+   }`
+})
+class OrderExample{
+ private host=session();
+ readonly sides=[&#x27;bad&#x27;,&#x27;good&#x27;] as const;
+ readonly view=signal(this.host.view());
+ act(event:Event,side?:string){
+   const detail=(event as CustomEvent).detail;
+   this.view.set(this.host.dispatch({...detail,side:side||detail.side}));
+ }
+}
+bootstrapApplication(OrderExample,{providers:[provideZonelessChangeDetection()]})
+ .then(()=&gt;start(&#x27;angular&#x27;,&#x27;Angular &#x27;+VERSION.full));
+</code></pre></details><details data-host-code="vue" hidden><summary>View the running host code</summary>
+<div class="code-top"><span>examples/vue.js</span><button class="button" data-copy-source="src-vue">Select code</button></div>
+<pre tabindex="0"><code id="src-vue">import {createApp,h,shallowRef,version} from &#x27;vue&#x27;;
+import {session,start} from &#x27;../lab/ui.js&#x27;;
+createApp({
+ setup(){
+  const host=session(),view=shallowRef(host.view());
+  const act=side=&gt;event=&gt;{
+    const detail=event.detail;
+    view.value=host.dispatch({...detail,side:side||detail.side});
+  };
+  return ()=&gt;{
+   const v=view.value;
+   return [h(&#x27;recovery-controls&#x27;,{view:v,onUxRecovery:act()}),
+    ...[&#x27;bad&#x27;,&#x27;good&#x27;].map(side=&gt;h(&#x27;recovery-panel&#x27;,
+      {key:side,&#x27;data-side&#x27;:side,view:v,onUxRecovery:act(side)},
+      v.closed?[]:[h(v.tag,{model:v[side]})]))];
+  };
+ }
+}).mount(&#x27;#runtime&#x27;);
+start(&#x27;vue&#x27;,&#x27;Vue &#x27;+version);
+</code></pre></details>
+    <p class="fine">This browser simulation uses an in-memory order ledger. It cannot verify a real service, voice input or tactile output. Test those on the target platform.</p>
+    <a href="../../assets/recovery/notices.txt">Third-party notices</a>
+  </section>
+</div>
+</main>
+<footer><div class="wrap foot"><span>AI-UX &nbsp; / &nbsp; <a href="https://tedt.org/">Ted Tschopp</a></span>
+<a href="../../sources/index.html">Sources</a><a href="../../patterns.json" download>JSON index</a><a href="../../llms.txt">llms.txt</a>
+<span class="version">v0.6.0+e0b971098376</span></div></footer>
+<div class="toast" role="status" aria-live="polite"></div></body></html>

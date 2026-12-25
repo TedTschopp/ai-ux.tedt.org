@@ -4,7 +4,7 @@ Voice and multimodal interaction
 
 Read back critical details and ask for explicit confirmation before taking an action that is difficult to undo.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX323/) · [JSON](https://ai-ux.tedt.org/patterns/UX323/index.json) · Release 0.5.0+ac19a0995714
+[Canonical page](https://ai-ux.tedt.org/patterns/UX323/) · [JSON](https://ai-ux.tedt.org/patterns/UX323/index.json) · Release 0.6.0+e0b971098376
 
 Reference.
 

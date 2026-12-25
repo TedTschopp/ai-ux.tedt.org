@@ -4,7 +4,7 @@ Visual feedback
 
 Outline the active control as someone moves through the interface with a keyboard. Keep the ring visible within tight layouts.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX555/) · [JSON](https://ai-ux.tedt.org/patterns/UX555/index.json) · Release 0.5.0+ac19a0995714
+[Canonical page](https://ai-ux.tedt.org/patterns/UX555/) · [JSON](https://ai-ux.tedt.org/patterns/UX555/index.json) · Release 0.6.0+e0b971098376
 
 Reference with illustration.
 

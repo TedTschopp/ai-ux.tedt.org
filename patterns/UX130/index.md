@@ -4,7 +4,7 @@ Results and editing
 
 Develop a short passage, outline or selected fragment into a fuller version that fits its surroundings.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX130/) · [JSON](https://ai-ux.tedt.org/patterns/UX130/index.json) · Release 0.5.0+ac19a0995714
+[Canonical page](https://ai-ux.tedt.org/patterns/UX130/) · [JSON](https://ai-ux.tedt.org/patterns/UX130/index.json) · Release 0.6.0+e0b971098376
 
 Reference.
 

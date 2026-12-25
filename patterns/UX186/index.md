@@ -4,7 +4,7 @@ Delegation and permissions
 
 Send a short, contextual review request to a second device and reflect the decision in the original session.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX186/) · [JSON](https://ai-ux.tedt.org/patterns/UX186/index.json) · Release 0.5.0+ac19a0995714
+[Canonical page](https://ai-ux.tedt.org/patterns/UX186/) · [JSON](https://ai-ux.tedt.org/patterns/UX186/index.json) · Release 0.6.0+e0b971098376
 
 Reference.
 

@@ -4,7 +4,7 @@ Prompts and inputs
 
 Attach a person, file or project by name and show it as a removable token beside the prompt.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX067/) · [JSON](https://ai-ux.tedt.org/patterns/UX067/index.json) · Release 0.5.0+ac19a0995714
+[Canonical page](https://ai-ux.tedt.org/patterns/UX067/) · [JSON](https://ai-ux.tedt.org/patterns/UX067/index.json) · Release 0.6.0+e0b971098376
 
 Reference.
 

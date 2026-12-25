@@ -4,7 +4,7 @@ Voice and multimodal interaction
 
 Let people preview clearer speech or reduced background noise before replacing the original recording.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX335/) · [JSON](https://ai-ux.tedt.org/patterns/UX335/index.json) · Release 0.5.0+ac19a0995714
+[Canonical page](https://ai-ux.tedt.org/patterns/UX335/) · [JSON](https://ai-ux.tedt.org/patterns/UX335/index.json) · Release 0.6.0+e0b971098376
 
 Reference.
 

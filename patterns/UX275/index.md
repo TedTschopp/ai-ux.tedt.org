@@ -4,7 +4,7 @@ Data and consent
 
 Collect decisions from affected members and show whose approval is still needed for a shared choice.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX275/) · [JSON](https://ai-ux.tedt.org/patterns/UX275/index.json) · Release 0.5.0+ac19a0995714
+[Canonical page](https://ai-ux.tedt.org/patterns/UX275/) · [JSON](https://ai-ux.tedt.org/patterns/UX275/index.json) · Release 0.6.0+e0b971098376
 
 Reference.
 

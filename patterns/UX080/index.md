@@ -4,7 +4,7 @@ Context and personalization
 
 Select the websites, files or collections the assistant may consult and show which sources are ready.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX080/) · [JSON](https://ai-ux.tedt.org/patterns/UX080/index.json) · Release 0.5.0+ac19a0995714
+[Canonical page](https://ai-ux.tedt.org/patterns/UX080/) · [JSON](https://ai-ux.tedt.org/patterns/UX080/index.json) · Release 0.6.0+e0b971098376
 
 Reference.
 
