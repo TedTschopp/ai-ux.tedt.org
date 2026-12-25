@@ -1,0 +1,47 @@
+{
+  "id": "UX453",
+  "cat": "Interface components",
+  "name": "Immediate switch",
+  "desc": "Show a binary setting and apply its new state as soon as the user toggles it.",
+  "refs": [
+    {
+      "key": "A175",
+      "src": 1,
+      "title": "Switch",
+      "url": "https://www.affectui.com/components/switch",
+      "kind": "Component",
+      "access": "Free code",
+      "note": "Public visual reference. Free component code."
+    },
+    {
+      "key": "C11",
+      "src": 2,
+      "title": "iOS 26 Switch",
+      "url": "https://aiuxplayground.com/kits/ios-26/switch",
+      "kind": "UI kit",
+      "access": "Public",
+      "note": "Prototype component from AI UX Playground’s independent UI kit."
+    },
+    {
+      "key": "C53",
+      "src": 2,
+      "title": "iOS 27 Switch",
+      "url": "https://aiuxplayground.com/kits/ios-27/switch",
+      "kind": "UI kit",
+      "access": "Public",
+      "note": "Prototype component from AI UX Playground’s independent UI kit."
+    },
+    {
+      "key": "C114",
+      "src": 2,
+      "title": "Wireframe Switch",
+      "url": "https://aiuxplayground.com/kits/wireframe/switch",
+      "kind": "UI kit",
+      "access": "Public",
+      "note": "Prototype component from AI UX Playground’s independent UI kit."
+    }
+  ],
+  "cases": [],
+  "sites": 2,
+  "sources": 2
+}

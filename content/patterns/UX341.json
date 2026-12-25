@@ -1,0 +1,29 @@
+{
+  "id": "UX341",
+  "cat": "Voice and multimodal interaction",
+  "name": "Haptic confirmation",
+  "desc": "Confirm a physical input or event with a distinct tactile response, particularly when attention is elsewhere.",
+  "refs": [
+    {
+      "key": "X26 X30",
+      "src": 4,
+      "title": "Haptic Device · Game Controller",
+      "url": "https://ai-interaction.com/atlas/touchpoints",
+      "kind": "Touchpoint",
+      "access": "Public",
+      "note": "Find the named items in the touchpoint list."
+    },
+    {
+      "key": "R20",
+      "src": 17,
+      "title": "Interaction Design",
+      "url": "https://ai-design-patterns.com/#table-of-contents",
+      "kind": "Course outline",
+      "access": "Outline only",
+      "note": "Lesson 20 in the public outline."
+    }
+  ],
+  "cases": [],
+  "sites": 2,
+  "sources": 2
+}

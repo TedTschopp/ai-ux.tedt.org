@@ -1,0 +1,38 @@
+{
+  "id": "UX244",
+  "cat": "Evidence and trust",
+  "name": "Bias review",
+  "desc": "Compare how a system treats different groups and make it possible to investigate gaps in the examples or evaluation data.",
+  "refs": [
+    {
+      "key": "P109",
+      "src": 2,
+      "title": "Bias Detection",
+      "url": "https://aiuxplayground.com/pattern/bias-detection#evidence",
+      "kind": "Pattern page",
+      "access": "Public",
+      "note": "The Evidence section compares product implementations."
+    },
+    {
+      "key": "E58",
+      "src": 6,
+      "title": "Representative data",
+      "url": "https://www.agentexperiences.com/axd/design-principles",
+      "kind": "Guide",
+      "access": "Public",
+      "note": ""
+    },
+    {
+      "key": "W25",
+      "src": 11,
+      "title": "Hallucination & Bias",
+      "url": "https://www.voiceofai.io/chapters/hallucination-bias",
+      "kind": "Handbook",
+      "access": "Public",
+      "note": "Handbook chapter. Examples appear in the browser after the page loads."
+    }
+  ],
+  "cases": [],
+  "sites": 3,
+  "sources": 3
+}

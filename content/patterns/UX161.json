@@ -1,0 +1,47 @@
+{
+  "id": "UX161",
+  "cat": "Delegation and permissions",
+  "name": "Agent directory",
+  "desc": "List agents by role, capabilities and current availability so a person can choose a suitable delegate.",
+  "refs": [
+    {
+      "key": "K32",
+      "src": 9,
+      "title": "Agent Registry & Profiles",
+      "url": "https://agenticuxpatterns.com/patterns/agent-registry-profiles",
+      "kind": "Demo",
+      "access": "Public",
+      "note": "Dustin Kirk’s interactive example."
+    },
+    {
+      "key": "A205",
+      "src": 1,
+      "title": "Agent / Agents",
+      "url": "https://www.affectui.com/screens/agents",
+      "kind": "Screen",
+      "access": "Pro code",
+      "note": "Public visual reference. Code requires Pro."
+    },
+    {
+      "key": "A269",
+      "src": 1,
+      "title": "Agent Gallery",
+      "url": "https://www.affectui.com/blocks/agent-gallery",
+      "kind": "UI block",
+      "access": "Pro code",
+      "note": "Public visual reference. Code requires Pro."
+    },
+    {
+      "key": "A8",
+      "src": 1,
+      "title": "Agent Finder",
+      "url": "https://www.affectui.com/components/agent-finder",
+      "kind": "Component",
+      "access": "Pro code",
+      "note": "Public visual reference. Code requires Pro."
+    }
+  ],
+  "cases": [],
+  "sites": 2,
+  "sources": 2
+}

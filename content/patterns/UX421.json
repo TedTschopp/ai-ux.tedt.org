@@ -1,0 +1,20 @@
+{
+  "id": "UX421",
+  "cat": "Collaboration and knowledge",
+  "name": "Programmable notes",
+  "desc": "Allow a note to trigger a prompt, repeat a routine or invoke a small automated workflow.",
+  "refs": [
+    {
+      "key": "M8",
+      "src": 15,
+      "title": "Programmable Notes",
+      "url": "https://maggieappleton.com/programmatic-notes",
+      "kind": "Essay",
+      "access": "Public",
+      "note": ""
+    }
+  ],
+  "cases": [],
+  "sites": 1,
+  "sources": 1
+}

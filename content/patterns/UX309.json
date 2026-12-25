@@ -1,0 +1,28 @@
+{
+  "id": "UX309",
+  "cat": "Voice and multimodal interaction",
+  "name": "Audio summary",
+  "desc": "Condense an audio recording into key points that can be scanned without replaying the whole session.",
+  "refs": [
+    {
+      "key": "P72",
+      "src": 2,
+      "title": "Audio Summarization",
+      "url": "https://aiuxplayground.com/pattern/audio-summarization#evidence",
+      "kind": "Pattern page",
+      "access": "Public",
+      "note": "The Evidence section compares product implementations."
+    }
+  ],
+  "cases": [
+    {
+      "src": 2,
+      "title": "Granola Teardown: AI Meeting Notes Without a Bot",
+      "url": "https://aiuxplayground.com/teardowns/granola/meeting-notes",
+      "tag": "Audio Summarization",
+      "kind": "Linked review"
+    }
+  ],
+  "sites": 1,
+  "sources": 1
+}

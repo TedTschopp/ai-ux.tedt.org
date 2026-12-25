@@ -1,0 +1,29 @@
+{
+  "id": "UX534",
+  "cat": "Interface components",
+  "name": "Home screen widget",
+  "desc": "Expose a compact, frequently needed value or action on the device home screen without launching the full app.",
+  "refs": [
+    {
+      "key": "C33",
+      "src": 2,
+      "title": "iOS 26 Widgets",
+      "url": "https://aiuxplayground.com/kits/ios-26/widget",
+      "kind": "UI kit",
+      "access": "Public",
+      "note": "Prototype component from AI UX Playground’s independent UI kit."
+    },
+    {
+      "key": "C76",
+      "src": 2,
+      "title": "iOS 27 Widgets",
+      "url": "https://aiuxplayground.com/kits/ios-27/widget",
+      "kind": "UI kit",
+      "access": "Public",
+      "note": "Prototype component from AI UX Playground’s independent UI kit."
+    }
+  ],
+  "cases": [],
+  "sites": 1,
+  "sources": 1
+}

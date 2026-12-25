@@ -1,0 +1,29 @@
+{
+  "id": "UX535",
+  "cat": "Conversation and navigation",
+  "name": "Reply to a message",
+  "desc": "Tie a response to a selected earlier message and keep a preview of the original available in the conversation.",
+  "refs": [
+    {
+      "key": "C36",
+      "src": 2,
+      "title": "iOS 26 Replies, photos, and links",
+      "url": "https://aiuxplayground.com/kits/ios-26/message-replies",
+      "kind": "UI kit",
+      "access": "Public",
+      "note": "Prototype component from AI UX Playground’s independent UI kit."
+    },
+    {
+      "key": "C81",
+      "src": 2,
+      "title": "iOS 27 Replies, photos, and links",
+      "url": "https://aiuxplayground.com/kits/ios-27/message-replies",
+      "kind": "UI kit",
+      "access": "Public",
+      "note": "Prototype component from AI UX Playground’s independent UI kit."
+    }
+  ],
+  "cases": [],
+  "sites": 1,
+  "sources": 1
+}

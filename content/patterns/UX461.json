@@ -1,0 +1,20 @@
+{
+  "id": "UX461",
+  "cat": "Interface components",
+  "name": "Color selection",
+  "desc": "Link a visual color selector to a preview and an exact editable color value.",
+  "refs": [
+    {
+      "key": "A65",
+      "src": 1,
+      "title": "Color Picker",
+      "url": "https://www.affectui.com/components/color-picker",
+      "kind": "Component",
+      "access": "Free code",
+      "note": "Public visual reference. Free component code."
+    }
+  ],
+  "cases": [],
+  "sites": 1,
+  "sources": 1
+}

@@ -1,0 +1,29 @@
+{
+  "id": "UX308",
+  "cat": "Voice and multimodal interaction",
+  "name": "Meeting copilot",
+  "desc": "Collect meeting notes and decisions alongside a transcript and let participants check the summary before sharing.",
+  "refs": [
+    {
+      "key": "P72",
+      "src": 2,
+      "title": "Audio Summarization",
+      "url": "https://aiuxplayground.com/pattern/audio-summarization#evidence",
+      "kind": "Pattern page",
+      "access": "Public",
+      "note": "The Evidence section compares product implementations."
+    },
+    {
+      "key": "V7",
+      "src": 8,
+      "title": "Co-pilot transcript",
+      "url": "https://uxdesign.cc/8-voice-aiux-patterns-81324c8feaa0",
+      "kind": "Article section",
+      "access": "Medium",
+      "note": "Section 7 of the voice study."
+    }
+  ],
+  "cases": [],
+  "sites": 2,
+  "sources": 2
+}

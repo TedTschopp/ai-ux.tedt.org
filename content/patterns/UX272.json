@@ -1,0 +1,20 @@
+{
+  "id": "UX272",
+  "cat": "Data and consent",
+  "name": "Consent reminder",
+  "desc": "Remind users of existing choices at meaningful intervals and give them a route to update them.",
+  "refs": [
+    {
+      "key": "I39",
+      "src": 10,
+      "title": "Remind people of their choices",
+      "url": "https://catalogue.projectsbyif.com/patterns/remind-people-of-their-choices/",
+      "kind": "Pattern page",
+      "access": "Public",
+      "note": ""
+    }
+  ],
+  "cases": [],
+  "sites": 1,
+  "sources": 1
+}

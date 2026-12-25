@@ -1,0 +1,38 @@
+{
+  "id": "UX384",
+  "cat": "Agent coordination",
+  "name": "Model routing and fallback",
+  "desc": "Show which model was selected, when a request fell back to another model and how that affected the outcome.",
+  "refs": [
+    {
+      "key": "A130",
+      "src": 1,
+      "title": "Model Router",
+      "url": "https://www.affectui.com/components/model-router",
+      "kind": "Component",
+      "access": "Pro code",
+      "note": "Public visual reference. Code requires Pro."
+    },
+    {
+      "key": "A101",
+      "src": 1,
+      "title": "Fallback Chain",
+      "url": "https://www.affectui.com/components/fallback-chain",
+      "kind": "Component",
+      "access": "Pro code",
+      "note": "Public visual reference. Code requires Pro."
+    },
+    {
+      "key": "A126",
+      "src": 1,
+      "title": "Model Cascade",
+      "url": "https://www.affectui.com/components/model-cascade",
+      "kind": "Component",
+      "access": "Pro code",
+      "note": "Public visual reference. Code requires Pro."
+    }
+  ],
+  "cases": [],
+  "sites": 1,
+  "sources": 1
+}

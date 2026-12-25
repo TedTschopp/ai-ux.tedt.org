@@ -1,0 +1,20 @@
+{
+  "id": "UX073",
+  "cat": "Prompts and inputs",
+  "name": "Model download progress",
+  "desc": "Track the parts of a model installation with progress, transfer speed and remaining work.",
+  "refs": [
+    {
+      "key": "A129",
+      "src": 1,
+      "title": "Model Pull",
+      "url": "https://www.affectui.com/components/model-pull",
+      "kind": "Component",
+      "access": "Pro code",
+      "note": "Public visual reference. Code requires Pro."
+    }
+  ],
+  "cases": [],
+  "sites": 1,
+  "sources": 1
+}

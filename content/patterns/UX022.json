@@ -1,0 +1,38 @@
+{
+  "id": "UX022",
+  "cat": "Conversation and navigation",
+  "name": "Collapsible assistant",
+  "desc": "Keep help nearby in a compact widget that expands when needed and returns space to the primary task afterward.",
+  "refs": [
+    {
+      "key": "A16",
+      "src": 1,
+      "title": "Agent Island",
+      "url": "https://www.affectui.com/components/agent-island",
+      "kind": "Component",
+      "access": "Pro code",
+      "note": "Public visual reference. Code requires Pro."
+    },
+    {
+      "key": "X3",
+      "src": 4,
+      "title": "Embedded Widget",
+      "url": "https://ai-interaction.com/atlas/touchpoints",
+      "kind": "Touchpoint",
+      "access": "Public",
+      "note": "Find “Embedded Widget” in the touchpoint list."
+    },
+    {
+      "key": "R18",
+      "src": 17,
+      "title": "Scaffolding (Part 1)",
+      "url": "https://ai-design-patterns.com/#table-of-contents",
+      "kind": "Course outline",
+      "access": "Outline only",
+      "note": "Lesson 18 in the public outline."
+    }
+  ],
+  "cases": [],
+  "sites": 3,
+  "sources": 3
+}

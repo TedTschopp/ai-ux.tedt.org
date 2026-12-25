@@ -1,0 +1,20 @@
+{
+  "id": "UX286",
+  "cat": "Sign-in and security",
+  "name": "Email sign-in link",
+  "desc": "Send a short-lived link that returns the recipient to the intended session after identity verification.",
+  "refs": [
+    {
+      "key": "I3",
+      "src": 10,
+      "title": "Authentication with a magic link",
+      "url": "https://catalogue.projectsbyif.com/patterns/authentication-with-a-magic-link/",
+      "kind": "Pattern page",
+      "access": "Public",
+      "note": ""
+    }
+  ],
+  "cases": [],
+  "sites": 1,
+  "sources": 1
+}

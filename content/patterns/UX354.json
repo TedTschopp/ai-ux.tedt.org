@@ -1,0 +1,20 @@
+{
+  "id": "UX354",
+  "cat": "Shopping and payments",
+  "name": "Variable price explanation",
+  "desc": "Indicate when a price changes and give enough context to understand the offer before committing.",
+  "refs": [
+    {
+      "key": "P80",
+      "src": 2,
+      "title": "Dynamic Pricing",
+      "url": "https://aiuxplayground.com/pattern/dynamic-pricing#evidence",
+      "kind": "Pattern page",
+      "access": "Public",
+      "note": "The Evidence section compares product implementations."
+    }
+  ],
+  "cases": [],
+  "sites": 1,
+  "sources": 1
+}

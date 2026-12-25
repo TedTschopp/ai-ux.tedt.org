@@ -1,0 +1,38 @@
+{
+  "id": "UX330",
+  "cat": "Voice and multimodal interaction",
+  "name": "Voice customization",
+  "desc": "Offer control of voice characteristics or an authorized personal voice sample, with a preview before adoption.",
+  "refs": [
+    {
+      "key": "P68",
+      "src": 2,
+      "title": "Voice Cloning",
+      "url": "https://aiuxplayground.com/pattern/voice-cloning#evidence",
+      "kind": "Pattern page",
+      "access": "Public",
+      "note": "The Evidence section compares product implementations."
+    },
+    {
+      "key": "W12",
+      "src": 11,
+      "title": "The Persona Matrix",
+      "url": "https://www.voiceofai.io/chapters/persona-matrix",
+      "kind": "Handbook",
+      "access": "Public",
+      "note": "Handbook chapter. Examples appear in the browser after the page loads."
+    },
+    {
+      "key": "Y6",
+      "src": 12,
+      "title": "Voice customization",
+      "url": "https://medium.com/design-bootcamp/designing-audio-ai-people-actually-trust-25ccf6144292",
+      "kind": "Article section",
+      "access": "Medium",
+      "note": "Guideline 6 of 7."
+    }
+  ],
+  "cases": [],
+  "sites": 3,
+  "sources": 3
+}

@@ -1,0 +1,20 @@
+{
+  "id": "UX441",
+  "cat": "Interface components",
+  "name": "Link navigation",
+  "desc": "Mark a reference as a selectable destination so the user can open a related page or supporting document.",
+  "refs": [
+    {
+      "key": "X37",
+      "src": 4,
+      "title": "Link/Hyperlink",
+      "url": "https://ai-interaction.com/atlas/touchpoints",
+      "kind": "Touchpoint",
+      "access": "Public",
+      "note": "Find “Link/Hyperlink” in the touchpoint list."
+    }
+  ],
+  "cases": [],
+  "sites": 1,
+  "sources": 1
+}

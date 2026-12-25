@@ -1,0 +1,20 @@
+{
+  "id": "UX552",
+  "cat": "Interface components",
+  "name": "Icon labels",
+  "desc": "Use familiar symbols to identify actions or destinations. Supply text labels where the meaning could be ambiguous.",
+  "refs": [
+    {
+      "key": "C107",
+      "src": 2,
+      "title": "Wireframe Icons",
+      "url": "https://aiuxplayground.com/kits/wireframe/icons",
+      "kind": "UI kit",
+      "access": "Public",
+      "note": "Prototype component from AI UX Playground’s independent UI kit."
+    }
+  ],
+  "cases": [],
+  "sites": 1,
+  "sources": 1
+}

@@ -1,0 +1,38 @@
+{
+  "id": "UX101",
+  "cat": "Results and editing",
+  "name": "Stable streaming layout",
+  "desc": "Reserve space for changing content and preserve the reader’s scroll position while paragraphs, lists or code take shape.",
+  "refs": [
+    {
+      "key": "A306",
+      "src": 1,
+      "title": "Streaming AI responses in React without layout shift",
+      "url": "https://www.affectui.com/guides/streaming-ai-responses-react",
+      "kind": "Guide",
+      "access": "Public",
+      "note": ""
+    },
+    {
+      "key": "W10",
+      "src": 11,
+      "title": "Optimistic UI Patterns",
+      "url": "https://www.voiceofai.io/chapters/optimistic-ui",
+      "kind": "Handbook",
+      "access": "Public",
+      "note": "Handbook chapter. Examples appear in the browser after the page loads."
+    },
+    {
+      "key": "R27",
+      "src": 17,
+      "title": "Accessibility",
+      "url": "https://ai-design-patterns.com/#table-of-contents",
+      "kind": "Course outline",
+      "access": "Outline only",
+      "note": "Lesson 27 in the public outline."
+    }
+  ],
+  "cases": [],
+  "sites": 3,
+  "sources": 3
+}

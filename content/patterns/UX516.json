@@ -1,0 +1,29 @@
+{
+  "id": "UX516",
+  "cat": "Visual feedback",
+  "name": "Translucent controls",
+  "desc": "Use a translucent surface to distinguish floating controls from scrolling content. Maintain enough contrast for labels and icons.",
+  "refs": [
+    {
+      "key": "C1",
+      "src": 2,
+      "title": "iOS 26 Liquid Glass",
+      "url": "https://aiuxplayground.com/kits/ios-26/glass",
+      "kind": "UI kit",
+      "access": "Public",
+      "note": "Prototype component from AI UX Playground’s independent UI kit."
+    },
+    {
+      "key": "C41",
+      "src": 2,
+      "title": "iOS 27 Liquid Glass",
+      "url": "https://aiuxplayground.com/kits/ios-27/glass",
+      "kind": "UI kit",
+      "access": "Public",
+      "note": "Prototype component from AI UX Playground’s independent UI kit."
+    }
+  ],
+  "cases": [],
+  "sites": 1,
+  "sources": 1
+}

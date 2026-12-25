@@ -1,0 +1,20 @@
+{
+  "id": "UX008",
+  "cat": "Discovery and onboarding",
+  "name": "Random starting point",
+  "desc": "Generate a sample prompt or variation on demand when someone wants to experiment without a specific goal.",
+  "refs": [
+    {
+      "key": "S50",
+      "src": 7,
+      "title": "Randomize",
+      "url": "https://www.shapeof.ai/patterns/randomize",
+      "kind": "Pattern page",
+      "access": "Public",
+      "note": "The Examples section follows the pattern guidance."
+    }
+  ],
+  "cases": [],
+  "sites": 1,
+  "sources": 1
+}

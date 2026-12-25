@@ -1,0 +1,73 @@
+{
+  "id": "UX254",
+  "cat": "Feedback and recovery",
+  "name": "Failure disclosure",
+  "desc": "Name what failed and what the system already did, especially when a task involved external changes.",
+  "refs": [
+    {
+      "key": "K42",
+      "src": 9,
+      "title": "Safe Failure States",
+      "url": "https://agenticuxpatterns.com/patterns/safe-failure-states",
+      "kind": "Demo",
+      "access": "Public",
+      "note": "Dustin Kirk’s interactive example."
+    },
+    {
+      "key": "P140",
+      "src": 2,
+      "title": "Failure Disclosure",
+      "url": "https://aiuxplayground.com/pattern/failure-disclosure#evidence",
+      "kind": "Pattern page",
+      "access": "Public",
+      "note": "The Evidence section compares product implementations."
+    },
+    {
+      "key": "G19",
+      "src": 5,
+      "title": "Design for AI error states",
+      "url": "https://www.agenticpathdesign.com/ai-patterns/design-for-ai-error-states",
+      "kind": "Pattern page",
+      "access": "Public",
+      "note": "Sharang Sharma’s GenAI design guidance."
+    },
+    {
+      "key": "D1",
+      "src": 2,
+      "title": "The Eight States Every AI Feature Needs Before Launch",
+      "url": "https://aiuxplayground.com/guides/ai-feature-launch-states#error",
+      "kind": "Illustrated guide",
+      "access": "Public",
+      "note": "Opens the relevant section in the illustrated guide."
+    },
+    {
+      "key": "E57",
+      "src": 6,
+      "title": "Plan for mistakes",
+      "url": "https://www.agentexperiences.com/axd/design-principles",
+      "kind": "Guide",
+      "access": "Public",
+      "note": ""
+    },
+    {
+      "key": "U36",
+      "src": 13,
+      "title": "Error states & recovery",
+      "url": "https://aiverse.design/patterns",
+      "kind": "Index entry",
+      "access": "Coming soon",
+      "note": "Listed as upcoming on the index."
+    }
+  ],
+  "cases": [
+    {
+      "src": 2,
+      "title": "How to Design an AI Feature: Step-by-Step",
+      "url": "https://aiuxplayground.com/guides/how-to-design-an-ai-feature",
+      "tag": "Failure Disclosure",
+      "kind": "Linked review"
+    }
+  ],
+  "sites": 5,
+  "sources": 5
+}

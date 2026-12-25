@@ -1,0 +1,38 @@
+{
+  "id": "UX084",
+  "cat": "Context and personalization",
+  "name": "Context overview",
+  "desc": "Show the documents, instructions and prior turns contributing to the current request.",
+  "refs": [
+    {
+      "key": "H3",
+      "src": 20,
+      "title": "Docked side-panel copilot with a context chip",
+      "url": "https://www.aidesign.guide/agentic-ux-patterns/docked-side-panel-copilot-with-a-context-chip",
+      "kind": "Product comparison",
+      "access": "Public",
+      "note": "Products include Semrush, Fabric, Microsoft 365 Copilot."
+    },
+    {
+      "key": "A76",
+      "src": 1,
+      "title": "Context Map",
+      "url": "https://www.affectui.com/components/context-map",
+      "kind": "Component",
+      "access": "Pro code",
+      "note": "Public visual reference. Code requires Pro."
+    },
+    {
+      "key": "R15",
+      "src": 17,
+      "title": "Context Awareness",
+      "url": "https://ai-design-patterns.com/#table-of-contents",
+      "kind": "Course outline",
+      "access": "Outline only",
+      "note": "Lesson 15 in the public outline."
+    }
+  ],
+  "cases": [],
+  "sites": 3,
+  "sources": 3
+}

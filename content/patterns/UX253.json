@@ -1,0 +1,29 @@
+{
+  "id": "UX253",
+  "cat": "Feedback and recovery",
+  "name": "Input validation",
+  "desc": "Point to a missing, invalid or ambiguous input and show how to fix it while preserving other entries.",
+  "refs": [
+    {
+      "key": "G17",
+      "src": 5,
+      "title": "Design for user input error states",
+      "url": "https://www.agenticpathdesign.com/ai-patterns/design-for-input-errors",
+      "kind": "Pattern page",
+      "access": "Public",
+      "note": "Sharang Sharma’s GenAI design guidance."
+    },
+    {
+      "key": "A106",
+      "src": 1,
+      "title": "Form Field",
+      "url": "https://www.affectui.com/components/form-field",
+      "kind": "Component",
+      "access": "Free code",
+      "note": "Public visual reference. Free component code."
+    }
+  ],
+  "cases": [],
+  "sites": 2,
+  "sources": 2
+}

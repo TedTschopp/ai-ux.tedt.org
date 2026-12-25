@@ -1,0 +1,38 @@
+{
+  "id": "UX057",
+  "cat": "Prompts and inputs",
+  "name": "Confirm assumptions",
+  "desc": "List inferred choices for a user to verify or correct before the system proceeds.",
+  "refs": [
+    {
+      "key": "K18",
+      "src": 9,
+      "title": "Confirmed Assumptions Panel",
+      "url": "https://agenticuxpatterns.com/patterns/confirmed-assumptions",
+      "kind": "Pattern page",
+      "access": "Public",
+      "note": "Design guidance for agent interfaces."
+    },
+    {
+      "key": "E9",
+      "src": 6,
+      "title": "Intent preview",
+      "url": "https://www.agentexperiences.com/axd/patterns#intent-preview",
+      "kind": "Pattern section",
+      "access": "Public",
+      "note": ""
+    },
+    {
+      "key": "L29",
+      "src": 14,
+      "title": "Agent Action Review & Confirm",
+      "url": "https://www.aiuxpatterns.com/patterns.html",
+      "kind": "Index entry",
+      "access": "Index only",
+      "note": "The card has no separate page. Find its title in the index."
+    }
+  ],
+  "cases": [],
+  "sites": 3,
+  "sources": 3
+}

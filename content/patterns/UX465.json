@@ -1,0 +1,20 @@
+{
+  "id": "UX465",
+  "cat": "Interface components",
+  "name": "Hover preview",
+  "desc": "Reveal a richer preview near the object being inspected before the user opens the full record.",
+  "refs": [
+    {
+      "key": "A111",
+      "src": 1,
+      "title": "Hover Card",
+      "url": "https://www.affectui.com/components/hover-card",
+      "kind": "Component",
+      "access": "Free code",
+      "note": "Public visual reference. Free component code."
+    }
+  ],
+  "cases": [],
+  "sites": 1,
+  "sources": 1
+}

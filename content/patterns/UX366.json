@@ -1,0 +1,29 @@
+{
+  "id": "UX366",
+  "cat": "Agent coordination",
+  "name": "Subagent selection",
+  "desc": "Choose which worker or execution environment handles part of a task and expose its assigned role.",
+  "refs": [
+    {
+      "key": "H35",
+      "src": 20,
+      "title": "Subagents and harness picker",
+      "url": "https://www.aidesign.guide/agentic-ux-patterns/subagents-and-harness-picker",
+      "kind": "Product comparison",
+      "access": "Public",
+      "note": "Products include Replit, Warp, Claude Code."
+    },
+    {
+      "key": "A13",
+      "src": 1,
+      "title": "Agent Group",
+      "url": "https://www.affectui.com/components/agent-group",
+      "kind": "Component",
+      "access": "Pro code",
+      "note": "Public visual reference. Code requires Pro."
+    }
+  ],
+  "cases": [],
+  "sites": 2,
+  "sources": 2
+}

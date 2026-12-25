@@ -1,0 +1,38 @@
+{
+  "id": "UX088",
+  "cat": "Context and personalization",
+  "name": "Thread context options",
+  "desc": "Let users decide whether a new request continues an existing thread or begins with a clean context.",
+  "refs": [
+    {
+      "key": "P159",
+      "src": 2,
+      "title": "Memory Scope Toggle",
+      "url": "https://aiuxplayground.com/pattern/memory-scope-toggle#evidence",
+      "kind": "Pattern page",
+      "access": "Public",
+      "note": "The Evidence section compares product implementations."
+    },
+    {
+      "key": "L16",
+      "src": 14,
+      "title": "Thread Options",
+      "url": "https://www.aiuxpatterns.com/pattern-thread-options.html",
+      "kind": "Pattern page",
+      "access": "Public",
+      "note": ""
+    },
+    {
+      "key": "W17",
+      "src": 11,
+      "title": "Context and Memory Design",
+      "url": "https://www.voiceofai.io/chapters/context-and-memory",
+      "kind": "Handbook",
+      "access": "Public",
+      "note": "Handbook chapter. Examples appear in the browser after the page loads."
+    }
+  ],
+  "cases": [],
+  "sites": 3,
+  "sources": 3
+}

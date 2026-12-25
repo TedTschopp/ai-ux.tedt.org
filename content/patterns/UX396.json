@@ -1,0 +1,20 @@
+{
+  "id": "UX396",
+  "cat": "Operations and diagnostics",
+  "name": "Issue stack",
+  "desc": "Present one unresolved issue at a time with its urgency, impact and a route to take action or move on.",
+  "refs": [
+    {
+      "key": "A17",
+      "src": 1,
+      "title": "Agent Issue Stack",
+      "url": "https://www.affectui.com/components/agent-issue-stack",
+      "kind": "Component",
+      "access": "Pro code",
+      "note": "Public visual reference. Code requires Pro."
+    }
+  ],
+  "cases": [],
+  "sites": 1,
+  "sources": 1
+}

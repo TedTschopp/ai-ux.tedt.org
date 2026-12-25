@@ -1,0 +1,47 @@
+{
+  "id": "UX201",
+  "cat": "Progress and monitoring",
+  "name": "Indeterminate spinner",
+  "desc": "Indicate that work is still happening when a meaningful completion percentage is unavailable.",
+  "refs": [
+    {
+      "key": "A172",
+      "src": 1,
+      "title": "Spinner",
+      "url": "https://www.affectui.com/components/spinner",
+      "kind": "Component",
+      "access": "Free code",
+      "note": "Public visual reference. Free component code."
+    },
+    {
+      "key": "C20",
+      "src": 2,
+      "title": "iOS 26 Activity indicator",
+      "url": "https://aiuxplayground.com/kits/ios-26/spinner",
+      "kind": "UI kit",
+      "access": "Public",
+      "note": "Prototype component from AI UX Playground’s independent UI kit."
+    },
+    {
+      "key": "C62",
+      "src": 2,
+      "title": "iOS 27 Activity indicator",
+      "url": "https://aiuxplayground.com/kits/ios-27/spinner",
+      "kind": "UI kit",
+      "access": "Public",
+      "note": "Prototype component from AI UX Playground’s independent UI kit."
+    },
+    {
+      "key": "C123",
+      "src": 2,
+      "title": "Wireframe Spinner",
+      "url": "https://aiuxplayground.com/kits/wireframe/spinner",
+      "kind": "UI kit",
+      "access": "Public",
+      "note": "Prototype component from AI UX Playground’s independent UI kit."
+    }
+  ],
+  "cases": [],
+  "sites": 2,
+  "sources": 2
+}

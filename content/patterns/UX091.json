@@ -1,0 +1,210 @@
+{
+  "id": "UX091",
+  "cat": "Context and personalization",
+  "name": "Memory manager",
+  "desc": "List what the assistant remembers and let people correct, remove or add entries.",
+  "refs": [
+    {
+      "key": "K37",
+      "src": 9,
+      "title": "Memory Inspector & Editor",
+      "url": "https://agenticuxpatterns.com/patterns/memory-inspector-editor",
+      "kind": "Demo",
+      "access": "Public",
+      "note": "Dustin Kirk’s interactive example."
+    },
+    {
+      "key": "H46",
+      "src": 20,
+      "title": "User-visible memory manager",
+      "url": "https://www.aidesign.guide/agentic-ux-patterns/user-visible-memory-manager",
+      "kind": "Product comparison",
+      "access": "Public",
+      "note": "Products include Claude, ChatGPT, Perplexity."
+    },
+    {
+      "key": "P36",
+      "src": 2,
+      "title": "Memory Management",
+      "url": "https://aiuxplayground.com/pattern/memory-manage#evidence",
+      "kind": "Pattern page",
+      "access": "Public",
+      "note": "The Evidence section compares product implementations."
+    },
+    {
+      "key": "G10",
+      "src": 5,
+      "title": "Design for memory and recall",
+      "url": "https://www.agenticpathdesign.com/ai-patterns/design-for-memory-and-recall",
+      "kind": "Pattern page",
+      "access": "Public",
+      "note": "Sharang Sharma’s GenAI design guidance."
+    },
+    {
+      "key": "S37",
+      "src": 7,
+      "title": "Memory",
+      "url": "https://www.shapeof.ai/patterns/memory",
+      "kind": "Pattern page",
+      "access": "Public",
+      "note": "The Examples section follows the pattern guidance."
+    },
+    {
+      "key": "I26",
+      "src": 10,
+      "title": "Forget learning",
+      "url": "https://catalogue.projectsbyif.com/patterns/forget-learning/",
+      "kind": "Pattern page",
+      "access": "Public",
+      "note": ""
+    },
+    {
+      "key": "E18",
+      "src": 6,
+      "title": "Editable memory",
+      "url": "https://www.agentexperiences.com/axd/patterns#editable-memory",
+      "kind": "Pattern section",
+      "access": "Public",
+      "note": ""
+    },
+    {
+      "key": "A123",
+      "src": 1,
+      "title": "Memory Panel",
+      "url": "https://www.affectui.com/components/memory-panel",
+      "kind": "Component",
+      "access": "Pro code",
+      "note": "Public visual reference. Code requires Pro."
+    },
+    {
+      "key": "A212",
+      "src": 1,
+      "title": "Agent / Memory",
+      "url": "https://www.affectui.com/screens/agent-memory",
+      "kind": "Screen",
+      "access": "Pro code",
+      "note": "Public visual reference. Code requires Pro."
+    },
+    {
+      "key": "D5",
+      "src": 2,
+      "title": "How to Design AI Memory & Personalization UX",
+      "url": "https://aiuxplayground.com/guides/how-to-design-ai-memory-personalization#the-core-pattern-a-manageable-memory-list",
+      "kind": "Illustrated guide",
+      "access": "Public",
+      "note": "Opens the relevant section in the illustrated guide."
+    },
+    {
+      "key": "D8",
+      "src": 2,
+      "title": "Designing better AI chat (part 2 of 2)",
+      "url": "https://aiuxplayground.com/guides/designing-better-ai-chat-part-2#2-memory-is-the-difference-between-a-session-and-a-relationship",
+      "kind": "Illustrated guide",
+      "access": "Public",
+      "note": "Opens the relevant section in the illustrated guide."
+    },
+    {
+      "key": "D11",
+      "src": 2,
+      "title": "The trust stack: 7 patterns that make AI feel safe to use",
+      "url": "https://aiuxplayground.com/guides/trust-stack#7-memory-management-contextual-honesty",
+      "kind": "Illustrated guide",
+      "access": "Public",
+      "note": "Opens the relevant section in the illustrated guide."
+    },
+    {
+      "key": "U38",
+      "src": 13,
+      "title": "Memory",
+      "url": "https://aiverse.design/patterns/adapting-memory",
+      "kind": "Gallery",
+      "access": "Pro gallery",
+      "note": "Public description. Full gallery requires sign-in."
+    },
+    {
+      "key": "R6",
+      "src": 17,
+      "title": "Memory Management",
+      "url": "https://ai-design-patterns.com/#table-of-contents",
+      "kind": "Course outline",
+      "access": "Outline only",
+      "note": "Lesson 6 in the public outline."
+    },
+    {
+      "key": "N5",
+      "src": 18,
+      "title": "Foundations and prompting",
+      "url": "https://maven.com/web-adventures/design-patterns-ai-interfaces#syllabus",
+      "kind": "Course outline",
+      "access": "Outline only",
+      "note": ""
+    }
+  ],
+  "cases": [
+    {
+      "src": 2,
+      "title": "ChatGPT UX Teardown: Personalization & memory",
+      "url": "https://aiuxplayground.com/teardowns/chatgpt/personalization",
+      "tag": "Memory Management",
+      "kind": "Linked review"
+    },
+    {
+      "src": 2,
+      "title": "ChatGPT vs Claude vs Perplexity: Personalization & Memory UX",
+      "url": "https://aiuxplayground.com/teardowns/compare/personalization-memory",
+      "tag": "Memory Management",
+      "kind": "Linked review"
+    },
+    {
+      "src": 2,
+      "title": "Claude UX Teardown: Personalization & memory",
+      "url": "https://aiuxplayground.com/teardowns/claude/personalization",
+      "tag": "Memory Management",
+      "kind": "Linked review"
+    },
+    {
+      "src": 2,
+      "title": "Granola Teardown: AI Meeting Notes Without a Bot",
+      "url": "https://aiuxplayground.com/teardowns/granola/meeting-notes",
+      "tag": "Memory Management",
+      "kind": "Linked review"
+    },
+    {
+      "src": 2,
+      "title": "Perplexity UX Teardown: Personalization & memory",
+      "url": "https://aiuxplayground.com/teardowns/perplexity/personalization",
+      "tag": "Memory Management",
+      "kind": "Linked review"
+    },
+    {
+      "src": 13,
+      "title": "ChatGPT's memory management",
+      "url": "https://aiverse.design/browse/chatgpt-memory-manage",
+      "tag": "Memory",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Origami's user memory",
+      "url": "https://aiverse.design/browse/origami-user-memory",
+      "tag": "Memory",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Pickle's memory and integrations",
+      "url": "https://aiverse.design/browse/pickle-memory",
+      "tag": "Memory",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Rewind's AI Chat",
+      "url": "https://aiverse.design/browse/rewind-ai-chat",
+      "tag": "Memory",
+      "kind": "Tagged example"
+    }
+  ],
+  "sites": 11,
+  "sources": 11
+}

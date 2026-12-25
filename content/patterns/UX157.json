@@ -1,0 +1,29 @@
+{
+  "id": "UX157",
+  "cat": "Search and understanding",
+  "name": "Interactive scenario testing",
+  "desc": "Change inputs in a safe preview and inspect how a proposed decision or prediction would change.",
+  "refs": [
+    {
+      "key": "I23",
+      "src": 10,
+      "title": "Decision testing",
+      "url": "https://catalogue.projectsbyif.com/patterns/decision-testing/",
+      "kind": "Pattern page",
+      "access": "Public",
+      "note": ""
+    },
+    {
+      "key": "T52",
+      "src": 4,
+      "title": "Simulate",
+      "url": "https://ai-interaction.com/atlas/ai",
+      "kind": "Atlas collection",
+      "access": "Public",
+      "note": "Find “Simulate” in the list."
+    }
+  ],
+  "cases": [],
+  "sites": 2,
+  "sources": 2
+}

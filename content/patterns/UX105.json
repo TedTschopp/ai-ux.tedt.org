@@ -1,0 +1,71 @@
+{
+  "id": "UX105",
+  "cat": "Results and editing",
+  "name": "Generated interface",
+  "desc": "Turn a response or tool result into an interactive control such as a chart, form or calculator within the conversation.",
+  "refs": [
+    {
+      "key": "H40",
+      "src": 20,
+      "title": "Generative UI and in-chat app widgets",
+      "url": "https://www.aidesign.guide/agentic-ux-patterns/generative-ui-and-in-chat-app-widgets",
+      "kind": "Product comparison",
+      "access": "Public",
+      "note": "Products include ChatGPT, Langdock, Rox."
+    },
+    {
+      "key": "P23",
+      "src": 2,
+      "title": "Generative UI",
+      "url": "https://aiuxplayground.com/pattern/gen-ui#evidence",
+      "kind": "Pattern page",
+      "access": "Public",
+      "note": "The Evidence section compares product implementations."
+    },
+    {
+      "key": "A314",
+      "src": 1,
+      "title": "Generative UI in React: turn tool results into useful views",
+      "url": "https://www.affectui.com/guides/generative-ui-react",
+      "kind": "Guide",
+      "access": "Public",
+      "note": ""
+    },
+    {
+      "key": "E44",
+      "src": 6,
+      "title": "Model selects components",
+      "url": "https://www.agentexperiences.com/axd/generative-ui",
+      "kind": "Guide",
+      "access": "Public",
+      "note": ""
+    },
+    {
+      "key": "O5",
+      "src": 19,
+      "title": "Next generation of UX",
+      "url": "https://aianddesign.systems/#content",
+      "kind": "Course outline",
+      "access": "Outline only",
+      "note": "Chapter 5 in the public outline."
+    }
+  ],
+  "cases": [
+    {
+      "src": 2,
+      "title": "ChatGPT Intelligent UI: GPT-6 Generative UI Teardown",
+      "url": "https://aiuxplayground.com/teardowns/chatgpt/intelligent-ui",
+      "tag": "Generative UI",
+      "kind": "Linked review"
+    },
+    {
+      "src": 2,
+      "title": "Claude Artifacts UX: Split Pane & Preview Design",
+      "url": "https://aiuxplayground.com/teardowns/claude/artifacts",
+      "tag": "Generative UI",
+      "kind": "Linked review"
+    }
+  ],
+  "sites": 5,
+  "sources": 5
+}

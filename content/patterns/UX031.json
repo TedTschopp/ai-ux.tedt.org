@@ -1,0 +1,20 @@
+{
+  "id": "UX031",
+  "cat": "Conversation and navigation",
+  "name": "Conversation labels",
+  "desc": "Group and filter threads with one or more descriptive tags.",
+  "refs": [
+    {
+      "key": "P55",
+      "src": 2,
+      "title": "Conversation Tags & Labels",
+      "url": "https://aiuxplayground.com/pattern/conversation-tags#evidence",
+      "kind": "Pattern page",
+      "access": "Public",
+      "note": "The Evidence section compares product implementations."
+    }
+  ],
+  "cases": [],
+  "sites": 1,
+  "sources": 1
+}

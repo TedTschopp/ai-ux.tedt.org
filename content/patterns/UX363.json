@@ -1,0 +1,83 @@
+{
+  "id": "UX363",
+  "cat": "Agent coordination",
+  "name": "Specialist routing",
+  "desc": "Direct an incoming request to the appropriate specialist while keeping a clear owner for the result.",
+  "refs": [
+    {
+      "key": "K33",
+      "src": 9,
+      "title": "Supervisor Agent",
+      "url": "https://agenticuxpatterns.com/patterns/supervisor-agent",
+      "kind": "Demo",
+      "access": "Public",
+      "note": "Dustin Kirk’s interactive example."
+    },
+    {
+      "key": "P64",
+      "src": 2,
+      "title": "Agent Orchestration",
+      "url": "https://aiuxplayground.com/pattern/agent-orchestration#evidence",
+      "kind": "Pattern page",
+      "access": "Public",
+      "note": "The Evidence section compares product implementations."
+    },
+    {
+      "key": "E27",
+      "src": 6,
+      "title": "Orchestrator-Subagent",
+      "url": "https://www.agentexperiences.com/axd/patterns#orchestrator-subagent",
+      "kind": "Pattern section",
+      "access": "Public",
+      "note": ""
+    },
+    {
+      "key": "A21",
+      "src": 1,
+      "title": "Agent Mailroom",
+      "url": "https://www.affectui.com/components/agent-mailroom",
+      "kind": "Component",
+      "access": "Pro code",
+      "note": "Public visual reference. Code requires Pro."
+    },
+    {
+      "key": "A30",
+      "src": 1,
+      "title": "Agent Router",
+      "url": "https://www.affectui.com/components/agent-router",
+      "kind": "Component",
+      "access": "Pro code",
+      "note": "Public visual reference. Code requires Pro."
+    },
+    {
+      "key": "W15",
+      "src": 11,
+      "title": "Conversation Patterns",
+      "url": "https://www.voiceofai.io/chapters/conversation-patterns",
+      "kind": "Handbook",
+      "access": "Public",
+      "note": "Handbook chapter. Examples appear in the browser after the page loads."
+    },
+    {
+      "key": "W20",
+      "src": 11,
+      "title": "Basics of Agent Orchestration",
+      "url": "https://www.voiceofai.io/chapters/agent-orchestration",
+      "kind": "Handbook",
+      "access": "Public",
+      "note": "Handbook chapter. Examples appear in the browser after the page loads."
+    },
+    {
+      "key": "B2",
+      "src": 6,
+      "title": "Your Agent's Architecture Is a UX Decision",
+      "url": "https://www.agentexperiences.com/blog/agent-architecture-ux-decision",
+      "kind": "Field notes",
+      "access": "Public",
+      "note": ""
+    }
+  ],
+  "cases": [],
+  "sites": 5,
+  "sources": 5
+}

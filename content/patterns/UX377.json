@@ -1,0 +1,47 @@
+{
+  "id": "UX377",
+  "cat": "Agent coordination",
+  "name": "Sequential pipeline",
+  "desc": "Pass output from one stage to the next, showing the order and which intermediate results each stage uses.",
+  "refs": [
+    {
+      "key": "E30",
+      "src": 6,
+      "title": "Sequential Pipeline",
+      "url": "https://www.agentexperiences.com/axd/patterns#sequential-pipeline",
+      "kind": "Pattern section",
+      "access": "Public",
+      "note": ""
+    },
+    {
+      "key": "A88",
+      "src": 1,
+      "title": "Decision Pipeline",
+      "url": "https://www.affectui.com/components/decision-pipeline",
+      "kind": "Component",
+      "access": "Pro code",
+      "note": "Public visual reference. Code requires Pro."
+    },
+    {
+      "key": "W20",
+      "src": 11,
+      "title": "Basics of Agent Orchestration",
+      "url": "https://www.voiceofai.io/chapters/agent-orchestration",
+      "kind": "Handbook",
+      "access": "Public",
+      "note": "Handbook chapter. Examples appear in the browser after the page loads."
+    },
+    {
+      "key": "B2",
+      "src": 6,
+      "title": "Your Agent's Architecture Is a UX Decision",
+      "url": "https://www.agentexperiences.com/blog/agent-architecture-ux-decision",
+      "kind": "Field notes",
+      "access": "Public",
+      "note": ""
+    }
+  ],
+  "cases": [],
+  "sites": 3,
+  "sources": 3
+}

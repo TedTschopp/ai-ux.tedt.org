@@ -1,0 +1,20 @@
+{
+  "id": "UX137",
+  "cat": "Results and editing",
+  "name": "Blend styles",
+  "desc": "Use a continuous control to choose a point between two reference styles.",
+  "refs": [
+    {
+      "key": "P59",
+      "src": 2,
+      "title": "Style Interpolation",
+      "url": "https://aiuxplayground.com/pattern/style-interpolation#evidence",
+      "kind": "Pattern page",
+      "access": "Public",
+      "note": "The Evidence section compares product implementations."
+    }
+  ],
+  "cases": [],
+  "sites": 1,
+  "sources": 1
+}

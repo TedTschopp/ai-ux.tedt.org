@@ -1,0 +1,169 @@
+{
+  "id": "UX229",
+  "cat": "Evidence and trust",
+  "name": "Limitations notice",
+  "desc": "Tell users about known limitations at the moment a mistake could influence their next decision.",
+  "refs": [
+    {
+      "key": "S11",
+      "src": 7,
+      "title": "Caveat",
+      "url": "https://www.shapeof.ai/patterns/caveat",
+      "kind": "Pattern page",
+      "access": "Public",
+      "note": "The Examples section follows the pattern guidance."
+    },
+    {
+      "key": "I9",
+      "src": 10,
+      "title": "Show capabilities and limitations",
+      "url": "https://catalogue.projectsbyif.com/patterns/show-capabilities-and-limitations/",
+      "kind": "Pattern page",
+      "access": "Public",
+      "note": ""
+    },
+    {
+      "key": "E8",
+      "src": 6,
+      "title": "Disclosure and limits",
+      "url": "https://www.agentexperiences.com/axd/patterns#disclosure",
+      "kind": "Pattern section",
+      "access": "Public",
+      "note": ""
+    },
+    {
+      "key": "U9",
+      "src": 13,
+      "title": "Disclaimer",
+      "url": "https://aiverse.design/patterns/discovering-disclaimer",
+      "kind": "Gallery",
+      "access": "Pro gallery",
+      "note": "Public description. Full gallery requires sign-in."
+    },
+    {
+      "key": "R10",
+      "src": 17,
+      "title": "AI Constraints and Limitations",
+      "url": "https://ai-design-patterns.com/#table-of-contents",
+      "kind": "Course outline",
+      "access": "Outline only",
+      "note": "Lesson 10 in the public outline."
+    }
+  ],
+  "cases": [
+    {
+      "src": 13,
+      "title": "ADPList's AI search",
+      "url": "https://aiverse.design/browse/adplist-ai-search",
+      "tag": "Disclaimer",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Claude's spam disclaimer",
+      "url": "https://aiverse.design/browse/claude-spam-disclaimer",
+      "tag": "Disclaimer",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Devrev computer connector chat",
+      "url": "https://aiverse.design/browse/devrev-computer-conector-chat",
+      "tag": "Disclaimer",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Dub's filter using natural language",
+      "url": "https://aiverse.design/browse/dub-s-filter-using-natural-language",
+      "tag": "Disclaimer",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Figma's dual tone to edit text from a 2D matrix",
+      "url": "https://aiverse.design/browse/figma-s-dual-tone-to-edit-text-from-a-2d-matrix",
+      "tag": "Disclaimer",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Instagram's reels language translation using Meta AI",
+      "url": "https://aiverse.design/browse/instagram-reels-language-translation-using-meta-ai",
+      "tag": "Disclaimer",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Linear's filter using natural language",
+      "url": "https://aiverse.design/browse/linear-s-filter-using-natural-language",
+      "tag": "Disclaimer",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "LinkedIn's drafting a message",
+      "url": "https://aiverse.design/browse/linkedin-s-drafting-a-message",
+      "tag": "Disclaimer",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Microsoft Teams's Chatbot",
+      "url": "https://aiverse.design/browse/microsoft-teams-copilot",
+      "tag": "Disclaimer",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Mistral's Le Chat",
+      "url": "https://aiverse.design/browse/mistral-s-le-chat",
+      "tag": "Disclaimer",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "MS Loop's assistant",
+      "url": "https://aiverse.design/browse/ms-loop-assistant",
+      "tag": "Disclaimer",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Samsung's text editing",
+      "url": "https://aiverse.design/browse/samsung-s-text-editing",
+      "tag": "Disclaimer",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Semantic's art pieces search",
+      "url": "https://aiverse.design/browse/semantic-art-search",
+      "tag": "Disclaimer",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Stripe Docs's search with natural language",
+      "url": "https://aiverse.design/browse/stripe-docs",
+      "tag": "Disclaimer",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Supabase's permissions control",
+      "url": "https://aiverse.design/browse/supabase-permissions",
+      "tag": "Disclaimer",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Trivago's AI search",
+      "url": "https://aiverse.design/browse/trivago-s-ai-search",
+      "tag": "Disclaimer",
+      "kind": "Tagged example"
+    }
+  ],
+  "sites": 5,
+  "sources": 5
+}

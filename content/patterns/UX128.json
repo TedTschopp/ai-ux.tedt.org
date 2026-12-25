@@ -1,0 +1,174 @@
+{
+  "id": "UX128",
+  "cat": "Results and editing",
+  "name": "Direct manipulation",
+  "desc": "Expose controls on the generated object itself so people can adjust a value and see the effect as they work.",
+  "refs": [
+    {
+      "key": "H12",
+      "src": 20,
+      "title": "Point to an element or annotate the preview",
+      "url": "https://www.aidesign.guide/agentic-ux-patterns/point-to-an-element-or-annotate-the-preview",
+      "kind": "Product comparison",
+      "access": "Public",
+      "note": "Products include Lovable, v0."
+    },
+    {
+      "key": "I17",
+      "src": 10,
+      "title": "Change the output",
+      "url": "https://catalogue.projectsbyif.com/patterns/change-the-output/",
+      "kind": "Pattern page",
+      "access": "Public",
+      "note": ""
+    },
+    {
+      "key": "U33",
+      "src": 13,
+      "title": "Visual editing",
+      "url": "https://aiverse.design/patterns/refining-visual",
+      "kind": "Gallery",
+      "access": "Pro gallery",
+      "note": "Public description. Full gallery requires sign-in."
+    },
+    {
+      "key": "R28",
+      "src": 17,
+      "title": "Refinement UX",
+      "url": "https://ai-design-patterns.com/#table-of-contents",
+      "kind": "Course outline",
+      "access": "Outline only",
+      "note": "Lesson 28 in the public outline."
+    }
+  ],
+  "cases": [
+    {
+      "src": 13,
+      "title": "Adobe Photoshop's Image Editing",
+      "url": "https://aiverse.design/browse/adobe-photoshop-images",
+      "tag": "Visual editing",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "ChatGPT's image editing",
+      "url": "https://aiverse.design/browse/edit-images-in-chatgpt",
+      "tag": "Visual editing",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Codex's annotate to iterate",
+      "url": "https://aiverse.design/browse/codex-annotation",
+      "tag": "Visual editing",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Dingboard's image editing",
+      "url": "https://aiverse.design/browse/dingboard-image-editing",
+      "tag": "Visual editing",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Firefly's generation fill",
+      "url": "https://aiverse.design/browse/firefly-s-generation-fill",
+      "tag": "Visual editing",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Gemini's visual editing",
+      "url": "https://aiverse.design/browse/gemini-visual-edit",
+      "tag": "Visual editing",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Generating images by overlapping",
+      "url": "https://aiverse.design/browse/generating-images-by-overlapping",
+      "tag": "Visual editing",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Ideogram's canvas combining images with AI",
+      "url": "https://aiverse.design/browse/ideogram-canvas-combining-images-with-ai",
+      "tag": "Visual editing",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Krea AI's image editing",
+      "url": "https://aiverse.design/browse/krea-ai-image-editing",
+      "tag": "Visual editing",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Krea's realtime image generation",
+      "url": "https://aiverse.design/browse/krea-realtime",
+      "tag": "Visual editing",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Mixboard's image generation",
+      "url": "https://aiverse.design/browse/google-mixboard-image-gen",
+      "tag": "Visual editing",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Playground AI's Image Editing",
+      "url": "https://aiverse.design/browse/playground-ai-images",
+      "tag": "Visual editing",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Poe's Chatbot Image gen",
+      "url": "https://aiverse.design/browse/poe-chatbot-image-gen",
+      "tag": "Visual editing",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Polymet's editing UI via prompts",
+      "url": "https://aiverse.design/browse/polymet-s-editing-ui-via-prompts",
+      "tag": "Visual editing",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Reve's editing",
+      "url": "https://aiverse.design/browse/reve-editing",
+      "tag": "Visual editing",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "RunwayML's multi-modal moodboard",
+      "url": "https://aiverse.design/browse/runway-multimodal",
+      "tag": "Visual editing",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Samsung's photo editing",
+      "url": "https://aiverse.design/browse/samsung-s-photo-editing",
+      "tag": "Visual editing",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Tldraw computer's infinite canvas",
+      "url": "https://aiverse.design/browse/tldraw-computer-infinite-canvas",
+      "tag": "Visual editing",
+      "kind": "Tagged example"
+    }
+  ],
+  "sites": 4,
+  "sources": 4
+}

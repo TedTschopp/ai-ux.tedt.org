@@ -1,0 +1,38 @@
+{
+  "id": "UX401",
+  "cat": "Operations and diagnostics",
+  "name": "Trace waterfall",
+  "desc": "Align operation durations on a shared timeline so reviewers can locate slow stages and nested calls.",
+  "refs": [
+    {
+      "key": "A196",
+      "src": 1,
+      "title": "Trace Waterfall",
+      "url": "https://www.affectui.com/components/trace-waterfall",
+      "kind": "Component",
+      "access": "Pro code",
+      "note": "Public visual reference. Code requires Pro."
+    },
+    {
+      "key": "A113",
+      "src": 1,
+      "title": "Inference Trace",
+      "url": "https://www.affectui.com/components/inference-trace",
+      "kind": "Component",
+      "access": "Pro code",
+      "note": "Public visual reference. Code requires Pro."
+    },
+    {
+      "key": "A10",
+      "src": 1,
+      "title": "Agent Flame Graph",
+      "url": "https://www.affectui.com/components/agent-flame-graph",
+      "kind": "Component",
+      "access": "Pro code",
+      "note": "Public visual reference. Code requires Pro."
+    }
+  ],
+  "cases": [],
+  "sites": 1,
+  "sources": 1
+}

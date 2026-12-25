@@ -1,0 +1,46 @@
+{
+  "id": "UX109",
+  "cat": "Results and editing",
+  "name": "Code block with actions",
+  "desc": "Render code separately from prose with formatting and actions for copying, running or editing it.",
+  "refs": [
+    {
+      "key": "P15",
+      "src": 2,
+      "title": "Smart Code Blocks",
+      "url": "https://aiuxplayground.com/pattern/smart-code#evidence",
+      "kind": "Pattern page",
+      "access": "Public",
+      "note": "The Evidence section compares product implementations."
+    },
+    {
+      "key": "A63",
+      "src": 1,
+      "title": "Code Block",
+      "url": "https://www.affectui.com/components/code-block",
+      "kind": "Component",
+      "access": "Free code",
+      "note": "Public visual reference. Free component code."
+    },
+    {
+      "key": "D12",
+      "src": 2,
+      "title": "The AI chat interface playbook: 5 patterns worth shipping",
+      "url": "https://aiuxplayground.com/guides/ai-chat-playbook#4-smart-code-blocks-make-output-actionable",
+      "kind": "Illustrated guide",
+      "access": "Public",
+      "note": "Opens the relevant section in the illustrated guide."
+    }
+  ],
+  "cases": [
+    {
+      "src": 2,
+      "title": "Claude Artifacts UX: Split Pane & Preview Design",
+      "url": "https://aiuxplayground.com/teardowns/claude/artifacts",
+      "tag": "Smart Code Blocks",
+      "kind": "Linked review"
+    }
+  ],
+  "sites": 2,
+  "sources": 2
+}

@@ -1,0 +1,65 @@
+{
+  "id": "UX515",
+  "cat": "Agent coordination",
+  "name": "Agent-accessible actions",
+  "desc": "Offer a documented set of actions another tool can call on someone’s behalf, with identifiable inputs and results.",
+  "refs": [
+    {
+      "key": "J1",
+      "src": 3,
+      "title": "Discover",
+      "url": "https://www.agentexperiences.com/axd/journey-map#discover",
+      "kind": "Journey step",
+      "access": "Public",
+      "note": ""
+    },
+    {
+      "key": "J3",
+      "src": 3,
+      "title": "Understand the offer",
+      "url": "https://www.agentexperiences.com/axd/journey-map#understand",
+      "kind": "Journey step",
+      "access": "Public",
+      "note": ""
+    },
+    {
+      "key": "E48",
+      "src": 6,
+      "title": "Delegation loop",
+      "url": "https://www.agentexperiences.com/applications/delegation",
+      "kind": "Guide",
+      "access": "Public",
+      "note": ""
+    },
+    {
+      "key": "BB3",
+      "src": 6,
+      "title": "Your Customers Are Choosing Their Own Interface Now",
+      "url": "https://www.agentexperiences.com/blog/customers-choosing-their-interface",
+      "kind": "Field notes",
+      "access": "Public",
+      "note": "Worked scenario in the Agent Experiences blog."
+    },
+    {
+      "key": "X19",
+      "src": 4,
+      "title": "Public API",
+      "url": "https://ai-interaction.com/atlas/touchpoints",
+      "kind": "Touchpoint",
+      "access": "Public",
+      "note": "Find “Public API” in the touchpoint list."
+    },
+    {
+      "key": "S2",
+      "src": 7,
+      "title": "API / SDK",
+      "url": "https://www.shapeof.ai/patterns/api-sdk",
+      "kind": "Title only",
+      "access": "Empty detail page",
+      "note": "Published title only. No worked example was visible."
+    }
+  ],
+  "cases": [],
+  "sites": 3,
+  "sources": 4
+}

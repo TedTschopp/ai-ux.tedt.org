@@ -1,0 +1,29 @@
+{
+  "id": "UX135",
+  "cat": "Results and editing",
+  "name": "Saved styles",
+  "desc": "Store a preferred set of style settings and apply it consistently to subsequent work.",
+  "refs": [
+    {
+      "key": "S57",
+      "src": 7,
+      "title": "Saved styles",
+      "url": "https://www.shapeof.ai/patterns/saved-styles",
+      "kind": "Pattern page",
+      "access": "Public",
+      "note": "The Examples section follows the pattern guidance."
+    },
+    {
+      "key": "S68",
+      "src": 7,
+      "title": "Voice and tone",
+      "url": "https://www.shapeof.ai/patterns/voice-and-tone",
+      "kind": "Pattern page",
+      "access": "Public",
+      "note": "The Examples section follows the pattern guidance."
+    }
+  ],
+  "cases": [],
+  "sites": 1,
+  "sources": 1
+}

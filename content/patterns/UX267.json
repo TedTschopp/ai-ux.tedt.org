@@ -1,0 +1,29 @@
+{
+  "id": "UX267",
+  "cat": "Data and consent",
+  "name": "Permission setup",
+  "desc": "Present relevant permissions together during initial setup and let the person choose an appropriate starting scope.",
+  "refs": [
+    {
+      "key": "H26",
+      "src": 20,
+      "title": "Agent consent and behaviour settings",
+      "url": "https://www.aidesign.guide/agentic-ux-patterns/agent-consent-and-behaviour-settings",
+      "kind": "Product comparison",
+      "access": "Public",
+      "note": "Products include Quicken, Clay, ChatGPT."
+    },
+    {
+      "key": "I7",
+      "src": 10,
+      "title": "Setting permissions up-front",
+      "url": "https://catalogue.projectsbyif.com/patterns/setting-permissions-up-front/",
+      "kind": "Pattern page",
+      "access": "Public",
+      "note": ""
+    }
+  ],
+  "cases": [],
+  "sites": 2,
+  "sources": 2
+}

@@ -1,0 +1,89 @@
+{
+  "id": "UX256",
+  "cat": "Feedback and recovery",
+  "name": "Guided repair",
+  "desc": "Offer recovery choices specific to the error, such as revising input, restoring access or retrying a failed step.",
+  "refs": [
+    {
+      "key": "K43",
+      "src": 9,
+      "title": "Guided Repair Flows",
+      "url": "https://agenticuxpatterns.com/patterns/guided-repair-flows",
+      "kind": "Demo",
+      "access": "Public",
+      "note": "Dustin Kirk’s interactive example."
+    },
+    {
+      "key": "H44",
+      "src": 20,
+      "title": "Diagnose a failed run and retry",
+      "url": "https://www.aidesign.guide/agentic-ux-patterns/diagnose-and-retry",
+      "kind": "Product comparison",
+      "access": "Public",
+      "note": "Products include Lovable, VS Code Copilot."
+    },
+    {
+      "key": "P49",
+      "src": 2,
+      "title": "Error Recovery Strategies",
+      "url": "https://aiuxplayground.com/pattern/error-recovery-strategies#evidence",
+      "kind": "Pattern page",
+      "access": "Public",
+      "note": "The Evidence section compares product implementations."
+    },
+    {
+      "key": "G19",
+      "src": 5,
+      "title": "Design for AI error states",
+      "url": "https://www.agenticpathdesign.com/ai-patterns/design-for-ai-error-states",
+      "kind": "Pattern page",
+      "access": "Public",
+      "note": "Sharang Sharma’s GenAI design guidance."
+    },
+    {
+      "key": "D13",
+      "src": 2,
+      "title": "Designing for AI agents: 6 UX patterns",
+      "url": "https://aiuxplayground.com/guides/designing-ai-agents#6-error-recovery-fail-gracefully",
+      "kind": "Illustrated guide",
+      "access": "Public",
+      "note": "Opens the relevant section in the illustrated guide."
+    },
+    {
+      "key": "J6",
+      "src": 3,
+      "title": "Recover",
+      "url": "https://www.agentexperiences.com/axd/journey-map#recover",
+      "kind": "Journey step",
+      "access": "Public",
+      "note": ""
+    },
+    {
+      "key": "U36",
+      "src": 13,
+      "title": "Error states & recovery",
+      "url": "https://aiverse.design/patterns",
+      "kind": "Index entry",
+      "access": "Coming soon",
+      "note": "Listed as upcoming on the index."
+    }
+  ],
+  "cases": [
+    {
+      "src": 13,
+      "title": "Karumi's chatbar with voice mode",
+      "url": "https://aiverse.design/browse/karumi-chatbar-with-voice-mode",
+      "tag": "Error states & recovery",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Origami's recovery state after stopping",
+      "url": "https://aiverse.design/browse/origami-recovery-state",
+      "tag": "Error states & recovery",
+      "kind": "Tagged example"
+    }
+  ],
+  "sites": 6,
+  "sources": 6
+}

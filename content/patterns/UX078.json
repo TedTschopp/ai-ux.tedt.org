@@ -1,0 +1,38 @@
+{
+  "id": "UX078",
+  "cat": "Prompts and inputs",
+  "name": "System instructions",
+  "desc": "Set persistent directions for how an assistant should act, separately from the request for one turn.",
+  "refs": [
+    {
+      "key": "W12",
+      "src": 11,
+      "title": "The Persona Matrix",
+      "url": "https://www.voiceofai.io/chapters/persona-matrix",
+      "kind": "Handbook",
+      "access": "Public",
+      "note": "Handbook chapter. Examples appear in the browser after the page loads."
+    },
+    {
+      "key": "R3",
+      "src": 17,
+      "title": "System & User Prompts",
+      "url": "https://ai-design-patterns.com/#table-of-contents",
+      "kind": "Course outline",
+      "access": "Outline only",
+      "note": "Lesson 3 in the public outline."
+    },
+    {
+      "key": "N5",
+      "src": 18,
+      "title": "Foundations and prompting",
+      "url": "https://maven.com/web-adventures/design-patterns-ai-interfaces#syllabus",
+      "kind": "Course outline",
+      "access": "Outline only",
+      "note": ""
+    }
+  ],
+  "cases": [],
+  "sites": 3,
+  "sources": 3
+}

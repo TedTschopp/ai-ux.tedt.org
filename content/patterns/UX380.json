@@ -1,0 +1,29 @@
+{
+  "id": "UX380",
+  "cat": "Agent coordination",
+  "name": "Conflict detection",
+  "desc": "Highlight where simultaneous edits or agent assignments overlap and identify the people or files affected.",
+  "refs": [
+    {
+      "key": "A25",
+      "src": 1,
+      "title": "Agent Overlap Map",
+      "url": "https://www.affectui.com/components/agent-overlap-map",
+      "kind": "Component",
+      "access": "Pro code",
+      "note": "Public visual reference. Code requires Pro."
+    },
+    {
+      "key": "A74",
+      "src": 1,
+      "title": "Conflict Radar",
+      "url": "https://www.affectui.com/components/conflict-radar",
+      "kind": "Component",
+      "access": "Pro code",
+      "note": "Public visual reference. Code requires Pro."
+    }
+  ],
+  "cases": [],
+  "sites": 1,
+  "sources": 1
+}

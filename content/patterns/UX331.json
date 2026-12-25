@@ -1,0 +1,20 @@
+{
+  "id": "UX331",
+  "cat": "Voice and multimodal interaction",
+  "name": "Respectful forms of address",
+  "desc": "Let people correct how the system refers to them, including names and pronouns, and remember their choices.",
+  "refs": [
+    {
+      "key": "Y3",
+      "src": 12,
+      "title": "Social intelligence",
+      "url": "https://medium.com/design-bootcamp/designing-audio-ai-people-actually-trust-25ccf6144292",
+      "kind": "Article section",
+      "access": "Medium",
+      "note": "Guideline 3 of 7."
+    }
+  ],
+  "cases": [],
+  "sites": 1,
+  "sources": 1
+}

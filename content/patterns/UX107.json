@@ -1,0 +1,47 @@
+{
+  "id": "UX107",
+  "cat": "Results and editing",
+  "name": "Generated chart",
+  "desc": "Translate a question about data into a chart with units, labels and a way to refine what is being shown.",
+  "refs": [
+    {
+      "key": "P93",
+      "src": 2,
+      "title": "Generative Charts",
+      "url": "https://aiuxplayground.com/pattern/gen-chart#evidence",
+      "kind": "Pattern page",
+      "access": "Public",
+      "note": "The Evidence section compares product implementations."
+    },
+    {
+      "key": "A234",
+      "src": 1,
+      "title": "AI Chat / Revenue Analyst",
+      "url": "https://www.affectui.com/screens/ai-chat-revenue",
+      "kind": "Screen",
+      "access": "Pro code",
+      "note": "Public visual reference. Code requires Pro."
+    },
+    {
+      "key": "A285",
+      "src": 1,
+      "title": "Revenue Chat",
+      "url": "https://www.affectui.com/blocks/revenue-chat",
+      "kind": "UI block",
+      "access": "Pro code",
+      "note": "Public visual reference. Code requires Pro."
+    },
+    {
+      "key": "U26",
+      "src": 13,
+      "title": "Structured output",
+      "url": "https://aiverse.design/patterns/observing-structured",
+      "kind": "Gallery",
+      "access": "Pro gallery",
+      "note": "Public description. Full gallery requires sign-in."
+    }
+  ],
+  "cases": [],
+  "sites": 3,
+  "sources": 3
+}

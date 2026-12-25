@@ -1,0 +1,20 @@
+{
+  "id": "UX442",
+  "cat": "Interface components",
+  "name": "Pagination",
+  "desc": "Break a long collection into pages and show the visible range, total and navigation controls.",
+  "refs": [
+    {
+      "key": "A136",
+      "src": 1,
+      "title": "Pagination",
+      "url": "https://www.affectui.com/components/pagination",
+      "kind": "Component",
+      "access": "Free code",
+      "note": "Public visual reference. Free component code."
+    }
+  ],
+  "cases": [],
+  "sites": 1,
+  "sources": 1
+}

@@ -1,0 +1,20 @@
+{
+  "id": "UX041",
+  "cat": "Conversation and navigation",
+  "name": "Prompt and command history",
+  "desc": "Let a person retrieve, modify and rerun an earlier command without retyping it.",
+  "refs": [
+    {
+      "key": "P117",
+      "src": 2,
+      "title": "AI Command History",
+      "url": "https://aiuxplayground.com/pattern/ai-command-history#evidence",
+      "kind": "Pattern page",
+      "access": "Public",
+      "note": "The Evidence section compares product implementations."
+    }
+  ],
+  "cases": [],
+  "sites": 1,
+  "sources": 1
+}

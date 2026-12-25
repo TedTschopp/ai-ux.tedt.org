@@ -1,0 +1,38 @@
+{
+  "id": "UX258",
+  "cat": "Feedback and recovery",
+  "name": "Automatic recovery",
+  "desc": "Show when a system retries or switches strategies, how many attempts remain and when a human must intervene.",
+  "refs": [
+    {
+      "key": "P49",
+      "src": 2,
+      "title": "Error Recovery Strategies",
+      "url": "https://aiuxplayground.com/pattern/error-recovery-strategies#evidence",
+      "kind": "Pattern page",
+      "access": "Public",
+      "note": "The Evidence section compares product implementations."
+    },
+    {
+      "key": "E36",
+      "src": 6,
+      "title": "Self-Healing / Retry Loop",
+      "url": "https://www.agentexperiences.com/axd/patterns#self-healing",
+      "kind": "Pattern section",
+      "access": "Public",
+      "note": ""
+    },
+    {
+      "key": "A101",
+      "src": 1,
+      "title": "Fallback Chain",
+      "url": "https://www.affectui.com/components/fallback-chain",
+      "kind": "Component",
+      "access": "Pro code",
+      "note": "Public visual reference. Code requires Pro."
+    }
+  ],
+  "cases": [],
+  "sites": 3,
+  "sources": 3
+}

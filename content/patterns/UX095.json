@@ -1,0 +1,101 @@
+{
+  "id": "UX095",
+  "cat": "Context and personalization",
+  "name": "Assistant personality settings",
+  "desc": "Adjust persistent style or character traits independently of the particular task being performed.",
+  "refs": [
+    {
+      "key": "K38",
+      "src": 9,
+      "title": "Agent Persona Profiles & Settings",
+      "url": "https://agenticuxpatterns.com/patterns/preference-persona-settings",
+      "kind": "Demo",
+      "access": "Public",
+      "note": "Dustin Kirk’s interactive example."
+    },
+    {
+      "key": "P121",
+      "src": 2,
+      "title": "AI Personality Customization",
+      "url": "https://aiuxplayground.com/pattern/ai-personality-customization#evidence",
+      "kind": "Pattern page",
+      "access": "Public",
+      "note": "The Evidence section compares product implementations."
+    },
+    {
+      "key": "S45",
+      "src": 7,
+      "title": "Personality",
+      "url": "https://www.shapeof.ai/patterns/personality",
+      "kind": "Pattern page",
+      "access": "Public",
+      "note": "The Examples section follows the pattern guidance."
+    },
+    {
+      "key": "A256",
+      "src": 1,
+      "title": "Onboarding / Tone",
+      "url": "https://www.affectui.com/screens/onboarding-tone",
+      "kind": "Screen",
+      "access": "Pro code",
+      "note": "Public visual reference. Code requires Pro."
+    },
+    {
+      "key": "D5",
+      "src": 2,
+      "title": "How to Design AI Memory & Personalization UX",
+      "url": "https://aiuxplayground.com/guides/how-to-design-ai-memory-personalization#pattern-spine-persona-scope-and-off-ramps",
+      "kind": "Illustrated guide",
+      "access": "Public",
+      "note": "Opens the relevant section in the illustrated guide."
+    },
+    {
+      "key": "W12",
+      "src": 11,
+      "title": "The Persona Matrix",
+      "url": "https://www.voiceofai.io/chapters/persona-matrix",
+      "kind": "Handbook",
+      "access": "Public",
+      "note": "Handbook chapter. Examples appear in the browser after the page loads."
+    }
+  ],
+  "cases": [
+    {
+      "src": 2,
+      "title": "ChatGPT Intelligent UI: GPT-6 Generative UI Teardown",
+      "url": "https://aiuxplayground.com/teardowns/chatgpt/intelligent-ui",
+      "tag": "AI Personality Customization",
+      "kind": "Linked review"
+    },
+    {
+      "src": 2,
+      "title": "ChatGPT UX Teardown: Personalization & memory",
+      "url": "https://aiuxplayground.com/teardowns/chatgpt/personalization",
+      "tag": "AI Personality Customization",
+      "kind": "Linked review"
+    },
+    {
+      "src": 2,
+      "title": "ChatGPT vs Claude vs Perplexity: Personalization & Memory UX",
+      "url": "https://aiuxplayground.com/teardowns/compare/personalization-memory",
+      "tag": "AI Personality Customization",
+      "kind": "Linked review"
+    },
+    {
+      "src": 2,
+      "title": "Claude UX Teardown: Personalization & memory",
+      "url": "https://aiuxplayground.com/teardowns/claude/personalization",
+      "tag": "AI Personality Customization",
+      "kind": "Linked review"
+    },
+    {
+      "src": 2,
+      "title": "Perplexity UX Teardown: Personalization & memory",
+      "url": "https://aiuxplayground.com/teardowns/perplexity/personalization",
+      "tag": "AI Personality Customization",
+      "kind": "Linked review"
+    }
+  ],
+  "sites": 5,
+  "sources": 5
+}

@@ -1,0 +1,29 @@
+{
+  "id": "UX522",
+  "cat": "Interface components",
+  "name": "Action toolbar",
+  "desc": "Group controls that act on the current screen or selection in a predictable strip.",
+  "refs": [
+    {
+      "key": "C8",
+      "src": 2,
+      "title": "iOS 26 Toolbar",
+      "url": "https://aiuxplayground.com/kits/ios-26/toolbar",
+      "kind": "UI kit",
+      "access": "Public",
+      "note": "Prototype component from AI UX Playground’s independent UI kit."
+    },
+    {
+      "key": "C48",
+      "src": 2,
+      "title": "iOS 27 Toolbar",
+      "url": "https://aiuxplayground.com/kits/ios-27/toolbar",
+      "kind": "UI kit",
+      "access": "Public",
+      "note": "Prototype component from AI UX Playground’s independent UI kit."
+    }
+  ],
+  "cases": [],
+  "sites": 1,
+  "sources": 1
+}

@@ -1,0 +1,29 @@
+{
+  "id": "UX425",
+  "cat": "Collaboration and knowledge",
+  "name": "Record list with details",
+  "desc": "Keep accounts or contacts in a searchable list and open the selected record with its recent activity.",
+  "refs": [
+    {
+      "key": "A203",
+      "src": 1,
+      "title": "Accounts / Database",
+      "url": "https://www.affectui.com/screens/accounts-database",
+      "kind": "Screen",
+      "access": "Pro code",
+      "note": "Public visual reference. Code requires Pro."
+    },
+    {
+      "key": "A246",
+      "src": 1,
+      "title": "CRM",
+      "url": "https://www.affectui.com/screens/crm",
+      "kind": "Screen",
+      "access": "Pro code",
+      "note": "Public visual reference. Code requires Pro."
+    }
+  ],
+  "cases": [],
+  "sites": 1,
+  "sources": 1
+}

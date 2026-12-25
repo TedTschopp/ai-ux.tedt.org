@@ -1,0 +1,20 @@
+{
+  "id": "UX351",
+  "cat": "Shopping and payments",
+  "name": "Review synthesis",
+  "desc": "Summarize recurring strengths and complaints across customer reviews and retain access to the source reviews.",
+  "refs": [
+    {
+      "key": "P77",
+      "src": 2,
+      "title": "Review Summary",
+      "url": "https://aiuxplayground.com/pattern/review-summary#evidence",
+      "kind": "Pattern page",
+      "access": "Public",
+      "note": "The Evidence section compares product implementations."
+    }
+  ],
+  "cases": [],
+  "sites": 1,
+  "sources": 1
+}

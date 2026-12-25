@@ -1,0 +1,718 @@
+{
+  "id": "UX006",
+  "cat": "Discovery and onboarding",
+  "name": "Task starters",
+  "desc": "Offer a short list of relevant first requests that users can choose or adapt instead of starting with an empty box.",
+  "refs": [
+    {
+      "key": "H5",
+      "src": 20,
+      "title": "Prompt starters and suggested follow-ups",
+      "url": "https://www.aidesign.guide/agentic-ux-patterns/prompt-starters-and-suggested-follow-ups",
+      "kind": "Product comparison",
+      "access": "Public",
+      "note": "Products include Hootsuite, Unify, Customer.io."
+    },
+    {
+      "key": "P38",
+      "src": 2,
+      "title": "Prompt Starters",
+      "url": "https://aiuxplayground.com/pattern/prompt-starters#evidence",
+      "kind": "Pattern page",
+      "access": "Public",
+      "note": "The Evidence section compares product implementations."
+    },
+    {
+      "key": "S61",
+      "src": 7,
+      "title": "Suggestions",
+      "url": "https://www.shapeof.ai/patterns/suggestions",
+      "kind": "Pattern page",
+      "access": "Public",
+      "note": "The Examples section follows the pattern guidance."
+    },
+    {
+      "key": "I5",
+      "src": 10,
+      "title": "Offer task-level suggestions",
+      "url": "https://catalogue.projectsbyif.com/patterns/offer-task-level-suggestions/",
+      "kind": "Pattern page",
+      "access": "Public",
+      "note": ""
+    },
+    {
+      "key": "A237",
+      "src": 1,
+      "title": "AI Chat / Start",
+      "url": "https://www.affectui.com/screens/assistant-home",
+      "kind": "Screen",
+      "access": "Pro code",
+      "note": "Public visual reference. Code requires Pro."
+    },
+    {
+      "key": "D6",
+      "src": 2,
+      "title": "How to Design AI Onboarding & First-Value UX",
+      "url": "https://aiuxplayground.com/guides/how-to-design-ai-onboarding#the-core-pattern-reach-a-first-success-fast",
+      "kind": "Illustrated guide",
+      "access": "Public",
+      "note": "Opens the relevant section in the illustrated guide."
+    },
+    {
+      "key": "D15",
+      "src": 2,
+      "title": "Onboarding users to AI: 4 patterns that shorten the blank prompt",
+      "url": "https://aiuxplayground.com/guides/ai-onboarding#1-example-prompts-show-don-t-tell",
+      "kind": "Illustrated guide",
+      "access": "Public",
+      "note": "Opens the relevant section in the illustrated guide."
+    },
+    {
+      "key": "U1",
+      "src": 13,
+      "title": "Suggested prompts",
+      "url": "https://aiverse.design/patterns/discovering-suggested",
+      "kind": "Gallery",
+      "access": "Free account",
+      "note": "Public description. Full gallery requires sign-in."
+    },
+    {
+      "key": "R13 R14",
+      "src": 17,
+      "title": "Feature Discoverability · Capability Awareness",
+      "url": "https://ai-design-patterns.com/#table-of-contents",
+      "kind": "Course outline",
+      "access": "Outline only",
+      "note": "Lessons 13 and 14 in the public outline."
+    },
+    {
+      "key": "N1",
+      "src": 18,
+      "title": "Design patterns for AI products",
+      "url": "https://maven.com/web-adventures/design-patterns-ai-interfaces#outcomes",
+      "kind": "Course outline",
+      "access": "Outline only",
+      "note": ""
+    }
+  ],
+  "cases": [
+    {
+      "src": 2,
+      "title": "Alexa for Shopping: Conversation, Price Alert, and Auto Buy",
+      "url": "https://aiuxplayground.com/teardowns/alexa-for-shopping/shopping",
+      "tag": "Prompt Starters",
+      "kind": "Linked review"
+    },
+    {
+      "src": 2,
+      "title": "Ask Maps by Google Maps: Chat Beside the Map",
+      "url": "https://aiuxplayground.com/teardowns/google-maps/ask-maps",
+      "tag": "Prompt Starters",
+      "kind": "Linked review"
+    },
+    {
+      "src": 2,
+      "title": "Ask YouTube: Guides Built From Video",
+      "url": "https://aiuxplayground.com/teardowns/youtube/ask-youtube",
+      "tag": "Prompt Starters",
+      "kind": "Linked review"
+    },
+    {
+      "src": 2,
+      "title": "ChatGPT Interface Design: Composer & Input Bar UX",
+      "url": "https://aiuxplayground.com/teardowns/chatgpt/composer",
+      "tag": "Prompt Starters",
+      "kind": "Linked review"
+    },
+    {
+      "src": 2,
+      "title": "ChatGPT vs Claude vs Perplexity vs Gemini: Composer UX Compared",
+      "url": "https://aiuxplayground.com/teardowns/compare/design-the-composer",
+      "tag": "Prompt Starters",
+      "kind": "Linked review"
+    },
+    {
+      "src": 2,
+      "title": "Claude Interface Design: Composer & Skills UX",
+      "url": "https://aiuxplayground.com/teardowns/claude/composer",
+      "tag": "Prompt Starters",
+      "kind": "Linked review"
+    },
+    {
+      "src": 2,
+      "title": "GLM (Z.ai) Interface Design: Composer UX Analysis",
+      "url": "https://aiuxplayground.com/teardowns/z-ai/composer",
+      "tag": "Prompt Starters",
+      "kind": "Linked review"
+    },
+    {
+      "src": 2,
+      "title": "Google AI Mode Interface Design: Composer UX",
+      "url": "https://aiuxplayground.com/teardowns/google-ai-mode/composer",
+      "tag": "Prompt Starters",
+      "kind": "Linked review"
+    },
+    {
+      "src": 2,
+      "title": "Google Gemini Interface Design: Composer UX",
+      "url": "https://aiuxplayground.com/teardowns/gemini/composer",
+      "tag": "Prompt Starters",
+      "kind": "Linked review"
+    },
+    {
+      "src": 2,
+      "title": "Grok Interface Design: Composer UX Analysis",
+      "url": "https://aiuxplayground.com/teardowns/grok/composer",
+      "tag": "Prompt Starters",
+      "kind": "Linked review"
+    },
+    {
+      "src": 2,
+      "title": "How to Design an AI Feature: Step-by-Step",
+      "url": "https://aiuxplayground.com/guides/how-to-design-an-ai-feature",
+      "tag": "Prompt Starters",
+      "kind": "Linked review"
+    },
+    {
+      "src": 2,
+      "title": "Kimi Interface Design: Composer UX Analysis",
+      "url": "https://aiuxplayground.com/teardowns/kimi/composer",
+      "tag": "Prompt Starters",
+      "kind": "Linked review"
+    },
+    {
+      "src": 2,
+      "title": "Lovable Interface Design: Build Composer UX",
+      "url": "https://aiuxplayground.com/teardowns/lovable/composer",
+      "tag": "Prompt Starters",
+      "kind": "Linked review"
+    },
+    {
+      "src": 2,
+      "title": "Manus UX Teardown: Composer",
+      "url": "https://aiuxplayground.com/teardowns/manus/composer",
+      "tag": "Prompt Starters",
+      "kind": "Linked review"
+    },
+    {
+      "src": 2,
+      "title": "Manus UX Teardown: Onboarding",
+      "url": "https://aiuxplayground.com/teardowns/manus/onboarding",
+      "tag": "Prompt Starters",
+      "kind": "Linked review"
+    },
+    {
+      "src": 2,
+      "title": "Manus UX Teardown: Output & artifacts",
+      "url": "https://aiuxplayground.com/teardowns/manus/output",
+      "tag": "Prompt Starters",
+      "kind": "Linked review"
+    },
+    {
+      "src": 2,
+      "title": "Notion AI Onboarding UX: Prompt Starters",
+      "url": "https://aiuxplayground.com/teardowns/notion/onboarding",
+      "tag": "Prompt Starters",
+      "kind": "Linked review"
+    },
+    {
+      "src": 2,
+      "title": "Notion AI vs Lovable vs Manus: Onboarding & First-Value UX",
+      "url": "https://aiuxplayground.com/teardowns/compare/ai-onboarding-first-value",
+      "tag": "Prompt Starters",
+      "kind": "Linked review"
+    },
+    {
+      "src": 2,
+      "title": "Perplexity Interface Design: Search Composer UX",
+      "url": "https://aiuxplayground.com/teardowns/perplexity/composer",
+      "tag": "Prompt Starters",
+      "kind": "Linked review"
+    },
+    {
+      "src": 2,
+      "title": "Perplexity UX Teardown: Personalization & memory",
+      "url": "https://aiuxplayground.com/teardowns/perplexity/personalization",
+      "tag": "Prompt Starters",
+      "kind": "Linked review"
+    },
+    {
+      "src": 2,
+      "title": "Qwen UX Teardown: Composer",
+      "url": "https://aiuxplayground.com/teardowns/qwen/composer",
+      "tag": "Prompt Starters",
+      "kind": "Linked review"
+    },
+    {
+      "src": 13,
+      "title": "Adaline's example workflow",
+      "url": "https://aiverse.design/browse/adaline-example-prompt",
+      "tag": "Suggested prompts",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Amplitude AI's text to charts",
+      "url": "https://aiverse.design/browse/amplitude-ai-text-to-charts",
+      "tag": "Suggested prompts",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Apple's Siri AI",
+      "url": "https://aiverse.design/browse/apple-siri-ai",
+      "tag": "Suggested prompts",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Apple's writing assistance",
+      "url": "https://aiverse.design/browse/apple-s-writing-assistance",
+      "tag": "Suggested prompts",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Bevel's suggested prompts",
+      "url": "https://aiverse.design/browse/bevel-suggested-prompts",
+      "tag": "Suggested prompts",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Character AI's chatbot",
+      "url": "https://aiverse.design/browse/character-ai-s-chatbot",
+      "tag": "Suggested prompts",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Chatsonic's image generation",
+      "url": "https://aiverse.design/browse/chatsonic-s-image-generation",
+      "tag": "Suggested prompts",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Chatsonic's webpage summarize",
+      "url": "https://aiverse.design/browse/chatsonic-s-webpage-summarize",
+      "tag": "Suggested prompts",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Claude code's autosuggesting prompts",
+      "url": "https://aiverse.design/browse/claude-code-autosuggest",
+      "tag": "Suggested prompts",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Cloudflare's Ask AI chat",
+      "url": "https://aiverse.design/browse/cloudflare-askai",
+      "tag": "Suggested prompts",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Cobot's dynamic suggestions",
+      "url": "https://aiverse.design/browse/cobot-dynamic-suggestions",
+      "tag": "Suggested prompts",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Craft do's editing text",
+      "url": "https://aiverse.design/browse/craft-do-editing-text",
+      "tag": "Suggested prompts",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Craft do's mobile editing text",
+      "url": "https://aiverse.design/browse/craft-do-mobile-editing-text",
+      "tag": "Suggested prompts",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Cresta's chat",
+      "url": "https://aiverse.design/browse/cresta-chat",
+      "tag": "Suggested prompts",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Delphi's chat with digital mind",
+      "url": "https://aiverse.design/browse/delphi-chat-with-digital-mind",
+      "tag": "Suggested prompts",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Delphi's suggested digital minds",
+      "url": "https://aiverse.design/browse/delphi-suggested-digital-minds",
+      "tag": "Suggested prompts",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Delphi's suggested prompts shuffle",
+      "url": "https://aiverse.design/browse/delphi-suggested-prompts",
+      "tag": "Suggested prompts",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Figma's text to image prompt input",
+      "url": "https://aiverse.design/browse/figma-s-text-to-image-prompt-input",
+      "tag": "Suggested prompts",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Fin AI's chatbot on landing page",
+      "url": "https://aiverse.design/browse/fin-ai-landing-page",
+      "tag": "Suggested prompts",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Folk's enriching rows",
+      "url": "https://aiverse.design/browse/folk-enriching-rows",
+      "tag": "Suggested prompts",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Gemini's AI Chat",
+      "url": "https://aiverse.design/browse/gemini-ai-basic-prompt",
+      "tag": "Suggested prompts",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Gemini's chat image input",
+      "url": "https://aiverse.design/browse/gemini-chat-image-input",
+      "tag": "Suggested prompts",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Gemini's chat text input",
+      "url": "https://aiverse.design/browse/gemini-chat-text-input",
+      "tag": "Suggested prompts",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Google AI Studio's I'm feeling lucky prompts",
+      "url": "https://aiverse.design/browse/google-studio-feeling-lucky",
+      "tag": "Suggested prompts",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Google Chrome's AI assistant on inspect element",
+      "url": "https://aiverse.design/browse/google-chrome-ai-assistant",
+      "tag": "Suggested prompts",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Google Chrome's ask me personalized suggestions",
+      "url": "https://aiverse.design/browse/google-chrome-suggestions",
+      "tag": "Suggested prompts",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Google Docs's (Duet AI)",
+      "url": "https://aiverse.design/browse/google-docs",
+      "tag": "Suggested prompts",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Grammarly's writing assistant",
+      "url": "https://aiverse.design/browse/grammarly-writing-sssistant",
+      "tag": "Suggested prompts",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Heuritica's non-linear research on an infinite canvas",
+      "url": "https://aiverse.design/browse/heuritica-non-linear-research-on-an-infinite-canvas",
+      "tag": "Suggested prompts",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Hugging Face's Chatbot (LLama)",
+      "url": "https://aiverse.design/browse/hugging-face-chatbot",
+      "tag": "Suggested prompts",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Instagram's AI chatbot",
+      "url": "https://aiverse.design/browse/instagram-s-ai-chatbot",
+      "tag": "Suggested prompts",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Jenni AI's Chatbot",
+      "url": "https://aiverse.design/browse/jenni-ai-chatbot",
+      "tag": "Suggested prompts",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Jitter's brainstorming animation ideas",
+      "url": "https://aiverse.design/browse/jitter-brainstorm",
+      "tag": "Suggested prompts",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Jupyter's Chatbot",
+      "url": "https://aiverse.design/browse/jupyter-chatbot",
+      "tag": "Suggested prompts",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "LinkedIn's ask anything chatbot",
+      "url": "https://aiverse.design/browse/linkedin-s-ask-anything-chatbot",
+      "tag": "Suggested prompts",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "LinkedIn's drafting a message",
+      "url": "https://aiverse.design/browse/linkedin-s-drafting-a-message",
+      "tag": "Suggested prompts",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "LinkedIn's drafting a post",
+      "url": "https://aiverse.design/browse/linkedin-s-drafting-a-post",
+      "tag": "Suggested prompts",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Meta AI's Chatbot",
+      "url": "https://aiverse.design/browse/meta-ai-s-chatbot",
+      "tag": "Suggested prompts",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Microsoft Excel's Chatbot (copilot)",
+      "url": "https://aiverse.design/browse/microsoft-excel-copilot",
+      "tag": "Suggested prompts",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Microsoft Powerpoint's Chatbot",
+      "url": "https://aiverse.design/browse/microsoft-powerpoint-copilot",
+      "tag": "Suggested prompts",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Microsoft Teams's Chatbot",
+      "url": "https://aiverse.design/browse/microsoft-teams-copilot",
+      "tag": "Suggested prompts",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Microsoft Word's Chatbot",
+      "url": "https://aiverse.design/browse/microsoft-word-copilot",
+      "tag": "Suggested prompts",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Microsoft Word's Copilot",
+      "url": "https://aiverse.design/browse/ms-copilot",
+      "tag": "Suggested prompts",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Miro's AI shortcuts",
+      "url": "https://aiverse.design/browse/miro-ai-shortcuts",
+      "tag": "Suggested prompts",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Miro's editing text",
+      "url": "https://aiverse.design/browse/miro-s-editing-text",
+      "tag": "Suggested prompts",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Mistral's Le Chat",
+      "url": "https://aiverse.design/browse/mistral-s-le-chat",
+      "tag": "Suggested prompts",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Mixpanel's dashboard building using AI",
+      "url": "https://aiverse.design/browse/mixpanel-dashboard-building",
+      "tag": "Suggested prompts",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Origami's composer with suggestions",
+      "url": "https://aiverse.design/browse/origami-composer-suggestions",
+      "tag": "Suggested prompts",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Origami's next steps suggestions",
+      "url": "https://aiverse.design/browse/origami-next-steps-suggestions",
+      "tag": "Suggested prompts",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "PamPam's map curation",
+      "url": "https://aiverse.design/browse/pampam-s-map-curation",
+      "tag": "Suggested prompts",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Poe's Chatbot",
+      "url": "https://aiverse.design/browse/poe-chatbot",
+      "tag": "Suggested prompts",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Polymet's prompt to UI creation",
+      "url": "https://aiverse.design/browse/polymet-s-prompt-to-ui-creation",
+      "tag": "Suggested prompts",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Reve's suggested prompts on landing page",
+      "url": "https://aiverse.design/browse/reve-suggested-prompts",
+      "tag": "Suggested prompts",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Rewind's AI Chat",
+      "url": "https://aiverse.design/browse/rewind-ai-chat",
+      "tag": "Suggested prompts",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Salesforce's lightning canvas text to widget",
+      "url": "https://aiverse.design/browse/salesforce-lightning-canvas-text-to-widget",
+      "tag": "Suggested prompts",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Samsung's text editing",
+      "url": "https://aiverse.design/browse/samsung-s-text-editing",
+      "tag": "Suggested prompts",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Samsung's text translation in keyboard",
+      "url": "https://aiverse.design/browse/samsung-s-text-translation-in-keyboard",
+      "tag": "Suggested prompts",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Sana AI's conversational chat",
+      "url": "https://aiverse.design/browse/sana-ai-s-conversational-chat",
+      "tag": "Suggested prompts",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Scribe's content generation",
+      "url": "https://aiverse.design/browse/scribe-content-generation",
+      "tag": "Suggested prompts",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Scribe's editing content",
+      "url": "https://aiverse.design/browse/scribe-editing-content",
+      "tag": "Suggested prompts",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Telepatia's chat",
+      "url": "https://aiverse.design/browse/telepatia-chat",
+      "tag": "Suggested prompts",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Telepatia's chatbar",
+      "url": "https://aiverse.design/browse/telepatia-chatbar",
+      "tag": "Suggested prompts",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Telepatia's side chat",
+      "url": "https://aiverse.design/browse/telepatia-side-chat",
+      "tag": "Suggested prompts",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "v0's Vercel Screenshot to Code",
+      "url": "https://aiverse.design/browse/v0-vercel-screenshot-to-code",
+      "tag": "Suggested prompts",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Variant's chat to generate designs",
+      "url": "https://aiverse.design/browse/variant-chat-ui",
+      "tag": "Suggested prompts",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Whatsapp's AI chatbot",
+      "url": "https://aiverse.design/browse/whatsapp-s-meta-ai",
+      "tag": "Suggested prompts",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Zoom's catch me up AI chat",
+      "url": "https://aiverse.design/browse/zoom-ai-chat",
+      "tag": "Suggested prompts",
+      "kind": "Tagged example"
+    }
+  ],
+  "sites": 8,
+  "sources": 8
+}

@@ -1,0 +1,65 @@
+{
+  "id": "UX125",
+  "cat": "Results and editing",
+  "name": "Change comparison",
+  "desc": "Compare original and proposed content side by side or inline, with controls to keep or reject each change.",
+  "refs": [
+    {
+      "key": "H42",
+      "src": 20,
+      "title": "Per-hunk diff review: Keep / Undo / Apply",
+      "url": "https://www.aidesign.guide/agentic-ux-patterns/per-hunk-diff-review-keep-undo-apply",
+      "kind": "Product comparison",
+      "access": "Public",
+      "note": "Products include VS Code Copilot, Devin, Cursor."
+    },
+    {
+      "key": "P24",
+      "src": 2,
+      "title": "Smart Diff",
+      "url": "https://aiuxplayground.com/pattern/smart-diff#evidence",
+      "kind": "Pattern page",
+      "access": "Public",
+      "note": "The Evidence section compares product implementations."
+    },
+    {
+      "key": "A114",
+      "src": 1,
+      "title": "Inline Diff",
+      "url": "https://www.affectui.com/components/inline-diff",
+      "kind": "Component",
+      "access": "Pro code",
+      "note": "Public visual reference. Code requires Pro."
+    },
+    {
+      "key": "D11",
+      "src": 2,
+      "title": "The trust stack: 7 patterns that make AI feel safe to use",
+      "url": "https://aiuxplayground.com/guides/trust-stack#6-smart-diff-make-changes-visible",
+      "kind": "Illustrated guide",
+      "access": "Public",
+      "note": "Opens the relevant section in the illustrated guide."
+    },
+    {
+      "key": "T22",
+      "src": 4,
+      "title": "Transform",
+      "url": "https://ai-interaction.com/atlas/task/task_transform",
+      "kind": "Atlas reference",
+      "access": "Public",
+      "note": "See the example and design guidance for this action."
+    },
+    {
+      "key": "U32",
+      "src": 13,
+      "title": "Review actions",
+      "url": "https://aiverse.design/patterns/refining-review",
+      "kind": "Gallery",
+      "access": "Free account",
+      "note": "Public description. Full gallery requires sign-in."
+    }
+  ],
+  "cases": [],
+  "sites": 5,
+  "sources": 5
+}

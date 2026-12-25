@@ -1,0 +1,29 @@
+{
+  "id": "UX133",
+  "cat": "Results and editing",
+  "name": "Transform between media",
+  "desc": "Convert existing material into another medium, such as text to narration, while preserving intentional details.",
+  "refs": [
+    {
+      "key": "S13",
+      "src": 7,
+      "title": "Transform",
+      "url": "https://www.shapeof.ai/patterns/change-form",
+      "kind": "Pattern page",
+      "access": "Public",
+      "note": "The Examples section follows the pattern guidance."
+    },
+    {
+      "key": "T22",
+      "src": 4,
+      "title": "Transform",
+      "url": "https://ai-interaction.com/atlas/task/task_transform",
+      "kind": "Atlas reference",
+      "access": "Public",
+      "note": "See the example and design guidance for this action."
+    }
+  ],
+  "cases": [],
+  "sites": 2,
+  "sources": 2
+}

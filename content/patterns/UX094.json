@@ -1,0 +1,47 @@
+{
+  "id": "UX094",
+  "cat": "Context and personalization",
+  "name": "Preference profile",
+  "desc": "Keep personal preferences in a visible profile so users can update the defaults applied to later work.",
+  "refs": [
+    {
+      "key": "K41",
+      "src": 9,
+      "title": "User Preference & Personal Context Profiles",
+      "url": "https://agenticuxpatterns.com/patterns/user-preference-context-profiles",
+      "kind": "Demo",
+      "access": "Public",
+      "note": "Dustin Kirk’s interactive example."
+    },
+    {
+      "key": "A263",
+      "src": 1,
+      "title": "Settings / Preferences",
+      "url": "https://www.affectui.com/screens/settings-preferences",
+      "kind": "Screen",
+      "access": "Pro code",
+      "note": "Public visual reference. Code requires Pro."
+    },
+    {
+      "key": "T40",
+      "src": 4,
+      "title": "Configure System",
+      "url": "https://ai-interaction.com/atlas/task/human_configure",
+      "kind": "Atlas reference",
+      "access": "Public",
+      "note": "See the example and design guidance for this action."
+    },
+    {
+      "key": "U40",
+      "src": 13,
+      "title": "Personalization",
+      "url": "https://aiverse.design/patterns",
+      "kind": "Index entry",
+      "access": "Coming soon",
+      "note": "Listed as upcoming on the index."
+    }
+  ],
+  "cases": [],
+  "sites": 4,
+  "sources": 4
+}

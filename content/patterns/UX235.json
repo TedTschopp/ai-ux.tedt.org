@@ -1,0 +1,29 @@
+{
+  "id": "UX235",
+  "cat": "Evidence and trust",
+  "name": "Uncertainty highlighting",
+  "desc": "Mark specific words, claims or fields that need checking so a reviewer can focus on the uncertain parts.",
+  "refs": [
+    {
+      "key": "K27",
+      "src": 9,
+      "title": "Semantic Highlighting of Uncertainty",
+      "url": "https://agenticuxpatterns.com/patterns/semantic-highlighting-uncertainty",
+      "kind": "Demo",
+      "access": "Public",
+      "note": "Dustin Kirk’s interactive example."
+    },
+    {
+      "key": "T5",
+      "src": 4,
+      "title": "Detect",
+      "url": "https://ai-interaction.com/atlas/task/task_detect",
+      "kind": "Atlas reference",
+      "access": "Public",
+      "note": "See the example and design guidance for this action."
+    }
+  ],
+  "cases": [],
+  "sites": 2,
+  "sources": 2
+}

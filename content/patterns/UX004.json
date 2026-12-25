@@ -1,0 +1,65 @@
+{
+  "id": "UX004",
+  "cat": "Discovery and onboarding",
+  "name": "Assistant introduction",
+  "desc": "Identify the agent, its role and its limits before someone gives it a job.",
+  "refs": [
+    {
+      "key": "P156",
+      "src": 2,
+      "title": "Agent Identity",
+      "url": "https://aiuxplayground.com/pattern/agent-identity#evidence",
+      "kind": "Pattern page",
+      "access": "Public",
+      "note": "The Evidence section compares product implementations."
+    },
+    {
+      "key": "G11",
+      "src": 5,
+      "title": "Convey product limits",
+      "url": "https://www.agenticpathdesign.com/ai-patterns/convey-product-capabilities",
+      "kind": "Pattern page",
+      "access": "Public",
+      "note": "Sharang Sharma’s GenAI design guidance."
+    },
+    {
+      "key": "K1",
+      "src": 9,
+      "title": "Agent Identity & Role Contract",
+      "url": "https://agenticuxpatterns.com/patterns/agent-identity-role-contract",
+      "kind": "Pattern page",
+      "access": "Public",
+      "note": "Design guidance for agent interfaces."
+    },
+    {
+      "key": "I9",
+      "src": 10,
+      "title": "Show capabilities and limitations",
+      "url": "https://catalogue.projectsbyif.com/patterns/show-capabilities-and-limitations/",
+      "kind": "Pattern page",
+      "access": "Public",
+      "note": ""
+    },
+    {
+      "key": "E8",
+      "src": 6,
+      "title": "Disclosure and limits",
+      "url": "https://www.agentexperiences.com/axd/patterns#disclosure",
+      "kind": "Pattern section",
+      "access": "Public",
+      "note": ""
+    },
+    {
+      "key": "R21",
+      "src": 17,
+      "title": "AI Chat Interfaces",
+      "url": "https://ai-design-patterns.com/#table-of-contents",
+      "kind": "Course outline",
+      "access": "Outline only",
+      "note": "Lesson 21 in the public outline."
+    }
+  ],
+  "cases": [],
+  "sites": 6,
+  "sources": 6
+}

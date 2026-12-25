@@ -1,0 +1,20 @@
+{
+  "id": "UX430",
+  "cat": "Collaboration and knowledge",
+  "name": "Notification preferences",
+  "desc": "Let users choose which events generate alerts and where they are delivered.",
+  "refs": [
+    {
+      "key": "A262",
+      "src": 1,
+      "title": "Settings / Notifications",
+      "url": "https://www.affectui.com/screens/settings-notifications",
+      "kind": "Screen",
+      "access": "Pro code",
+      "note": "Public visual reference. Code requires Pro."
+    }
+  ],
+  "cases": [],
+  "sites": 1,
+  "sources": 1
+}

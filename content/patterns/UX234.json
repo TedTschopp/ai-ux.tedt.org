@@ -1,0 +1,96 @@
+{
+  "id": "UX234",
+  "cat": "Evidence and trust",
+  "name": "Confidence display",
+  "desc": "Show uncertainty about a result using a meaningful label, range or calibrated indicator with an explanation of its scope.",
+  "refs": [
+    {
+      "key": "K26",
+      "src": 9,
+      "title": "Confidence Thermometer",
+      "url": "https://agenticuxpatterns.com/patterns/confidence-thermometer",
+      "kind": "Demo",
+      "access": "Public",
+      "note": "Dustin Kirk’s interactive example."
+    },
+    {
+      "key": "P107",
+      "src": 2,
+      "title": "Confidence Indicators",
+      "url": "https://aiuxplayground.com/pattern/confidence-indicators#evidence",
+      "kind": "Pattern page",
+      "access": "Public",
+      "note": "The Evidence section compares product implementations."
+    },
+    {
+      "key": "G7",
+      "src": 5,
+      "title": "Convey model confidence",
+      "url": "https://www.agenticpathdesign.com/ai-patterns/convey-model-confidence",
+      "kind": "Pattern page",
+      "access": "Public",
+      "note": "Sharang Sharma’s GenAI design guidance."
+    },
+    {
+      "key": "I34",
+      "src": 10,
+      "title": "Show confidence",
+      "url": "https://catalogue.projectsbyif.com/patterns/show-confidence/",
+      "kind": "Pattern page",
+      "access": "Public",
+      "note": ""
+    },
+    {
+      "key": "D8",
+      "src": 2,
+      "title": "Designing better AI chat (part 2 of 2)",
+      "url": "https://aiuxplayground.com/guides/designing-better-ai-chat-part-2#1-trust-is-not-a-vibe-it-is-evidence",
+      "kind": "Illustrated guide",
+      "access": "Public",
+      "note": "Opens the relevant section in the illustrated guide."
+    },
+    {
+      "key": "D11",
+      "src": 2,
+      "title": "The trust stack: 7 patterns that make AI feel safe to use",
+      "url": "https://aiuxplayground.com/guides/trust-stack#4-confidence-indicators-honest-uncertainty",
+      "kind": "Illustrated guide",
+      "access": "Public",
+      "note": "Opens the relevant section in the illustrated guide."
+    },
+    {
+      "key": "U30",
+      "src": 13,
+      "title": "Confidence",
+      "url": "https://aiverse.design/patterns/observing-confidence",
+      "kind": "Gallery",
+      "access": "Pro gallery",
+      "note": "Public description. Full gallery requires sign-in."
+    }
+  ],
+  "cases": [
+    {
+      "src": 13,
+      "title": "Gemini's double check response",
+      "url": "https://aiverse.design/browse/gemini-doublecheck",
+      "tag": "Confidence",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Langchain chat's tracing costs",
+      "url": "https://aiverse.design/browse/langchain-chat",
+      "tag": "Confidence",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Vic AI's confidence score in each cell",
+      "url": "https://aiverse.design/browse/vicai-confidence-score",
+      "tag": "Confidence",
+      "kind": "Tagged example"
+    }
+  ],
+  "sites": 5,
+  "sources": 5
+}

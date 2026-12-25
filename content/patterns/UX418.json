@@ -1,0 +1,20 @@
+{
+  "id": "UX418",
+  "cat": "Collaboration and knowledge",
+  "name": "Embedded programming",
+  "desc": "Give advanced users a small editable rule or expression area within a graphical application.",
+  "refs": [
+    {
+      "key": "M5",
+      "src": 15,
+      "title": "Programming Portals",
+      "url": "https://maggieappleton.com/programming-portals",
+      "kind": "Essay",
+      "access": "Public",
+      "note": ""
+    }
+  ],
+  "cases": [],
+  "sites": 1,
+  "sources": 1
+}

@@ -1,0 +1,76 @@
+{
+  "id": "UX010",
+  "cat": "Discovery and onboarding",
+  "name": "Use-case setup wizard",
+  "desc": "Ask what the user hopes to accomplish, then preselect relevant tools, defaults and starter content.",
+  "refs": [
+    {
+      "key": "P122",
+      "src": 2,
+      "title": "Use Case Wizard",
+      "url": "https://aiuxplayground.com/pattern/use-case-wizard#evidence",
+      "kind": "Pattern page",
+      "access": "Public",
+      "note": "The Evidence section compares product implementations."
+    },
+    {
+      "key": "D6",
+      "src": 2,
+      "title": "How to Design AI Onboarding & First-Value UX",
+      "url": "https://aiuxplayground.com/guides/how-to-design-ai-onboarding#wizard-in-context-activate-or-paywall",
+      "kind": "Illustrated guide",
+      "access": "Public",
+      "note": "Opens the relevant section in the illustrated guide."
+    },
+    {
+      "key": "U10",
+      "src": 13,
+      "title": "Smart onboarding",
+      "url": "https://aiverse.design/patterns/discovering-smart-onboarding",
+      "kind": "Gallery",
+      "access": "Pro gallery",
+      "note": "Public description. Full gallery requires sign-in."
+    },
+    {
+      "key": "R16",
+      "src": 17,
+      "title": "Onboarding AI Features",
+      "url": "https://ai-design-patterns.com/#table-of-contents",
+      "kind": "Course outline",
+      "access": "Outline only",
+      "note": "Lesson 16 in the public outline. Listed as upcoming."
+    }
+  ],
+  "cases": [
+    {
+      "src": 2,
+      "title": "Lovable Onboarding UX: Role & Setup Wizard",
+      "url": "https://aiuxplayground.com/teardowns/lovable/onboarding",
+      "tag": "Use Case Wizard",
+      "kind": "Linked review"
+    },
+    {
+      "src": 2,
+      "title": "Manus UX Teardown: Onboarding",
+      "url": "https://aiuxplayground.com/teardowns/manus/onboarding",
+      "tag": "Use Case Wizard",
+      "kind": "Linked review"
+    },
+    {
+      "src": 2,
+      "title": "Notion AI vs Lovable vs Manus: Onboarding & First-Value UX",
+      "url": "https://aiuxplayground.com/teardowns/compare/ai-onboarding-first-value",
+      "tag": "Use Case Wizard",
+      "kind": "Linked review"
+    },
+    {
+      "src": 2,
+      "title": "Perplexity UX Teardown: Personalization & memory",
+      "url": "https://aiuxplayground.com/teardowns/perplexity/personalization",
+      "tag": "Use Case Wizard",
+      "kind": "Linked review"
+    }
+  ],
+  "sites": 3,
+  "sources": 3
+}

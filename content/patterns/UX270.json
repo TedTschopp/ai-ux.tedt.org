@@ -1,0 +1,48 @@
+{
+  "id": "UX270",
+  "cat": "Data and consent",
+  "name": "Explicit opt-in",
+  "desc": "Start with an optional use disabled and ask for an affirmative choice before enabling it.",
+  "refs": [
+    {
+      "key": "I49",
+      "src": 10,
+      "title": "Opt-in to give consent",
+      "url": "https://catalogue.projectsbyif.com/patterns/opt-in-to-give-consent/",
+      "kind": "Pattern page",
+      "access": "Public",
+      "note": ""
+    },
+    {
+      "key": "T48",
+      "src": 4,
+      "title": "Grant / Revoke Consent",
+      "url": "https://ai-interaction.com/atlas/human",
+      "kind": "Atlas collection",
+      "access": "Public",
+      "note": "Find “Grant / Revoke Consent” in the list."
+    }
+  ],
+  "cases": [],
+  "sites": 2,
+  "sources": 2,
+  "guidance": "Ask separately for optional sharing. Preserve an earlier explicit choice when someone returns.",
+  "aliases": [
+    "optional sharing",
+    "permission to share",
+    "opt in"
+  ],
+  "related": [
+    "UX283",
+    "UX277"
+  ],
+  "failures": [
+    {
+      "name": "Bundled consent",
+      "impact": "Continuing setup can turn on a use the person did not choose.",
+      "detect": "Use a fresh account, continue without touching sharing and inspect the saved state.",
+      "repair": "Keep optional sharing off until an explicit choice. Allow setup to finish either way.",
+      "test": "Test a fresh account, an active opt-in and a returning user who opted in."
+    }
+  ]
+}

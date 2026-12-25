@@ -1,0 +1,29 @@
+{
+  "id": "UX323",
+  "cat": "Voice and multimodal interaction",
+  "name": "Spoken confirmation",
+  "desc": "Read back critical details and ask for explicit confirmation before taking an action that is difficult to undo.",
+  "refs": [
+    {
+      "key": "P154",
+      "src": 2,
+      "title": "Voice Confirmation",
+      "url": "https://aiuxplayground.com/pattern/voice-confirmation#evidence",
+      "kind": "Pattern page",
+      "access": "Public",
+      "note": "The Evidence section compares product implementations."
+    },
+    {
+      "key": "W13",
+      "src": 11,
+      "title": "A Designer's Guide to APIs",
+      "url": "https://www.voiceofai.io/chapters/guide-to-apis",
+      "kind": "Handbook",
+      "access": "Public",
+      "note": "Handbook chapter. Examples appear in the browser after the page loads."
+    }
+  ],
+  "cases": [],
+  "sites": 2,
+  "sources": 2
+}

@@ -1,0 +1,20 @@
+{
+  "id": "UX245",
+  "cat": "Evidence and trust",
+  "name": "Transparency report",
+  "desc": "Publish accessible information about model behavior, data use, limits and incidents for people who want a broader review.",
+  "refs": [
+    {
+      "key": "P111",
+      "src": 2,
+      "title": "Transparency Report",
+      "url": "https://aiuxplayground.com/pattern/transparency-report#evidence",
+      "kind": "Pattern page",
+      "access": "Public",
+      "note": "The Evidence section compares product implementations."
+    }
+  ],
+  "cases": [],
+  "sites": 1,
+  "sources": 1
+}

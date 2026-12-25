@@ -1,0 +1,38 @@
+{
+  "id": "UX387",
+  "cat": "Operations and diagnostics",
+  "name": "Agent performance summary",
+  "desc": "Combine an individual agent’s outcomes, activity, speed and cost so a supervisor can investigate changes.",
+  "refs": [
+    {
+      "key": "P65",
+      "src": 2,
+      "title": "Agent Performance Metrics",
+      "url": "https://aiuxplayground.com/pattern/agent-performance-metrics#evidence",
+      "kind": "Pattern page",
+      "access": "Public",
+      "note": "The Evidence section compares product implementations."
+    },
+    {
+      "key": "A271",
+      "src": 1,
+      "title": "Agent Overview",
+      "url": "https://www.affectui.com/blocks/agent-overview",
+      "kind": "UI block",
+      "access": "Pro code",
+      "note": "Public visual reference. Code requires Pro."
+    },
+    {
+      "key": "A23",
+      "src": 1,
+      "title": "Agent Monitor",
+      "url": "https://www.affectui.com/components/agent-monitor",
+      "kind": "Component",
+      "access": "Pro code",
+      "note": "Public visual reference. Code requires Pro."
+    }
+  ],
+  "cases": [],
+  "sites": 2,
+  "sources": 2
+}

@@ -1,0 +1,20 @@
+{
+  "id": "UX297",
+  "cat": "Sign-in and security",
+  "name": "Presence check",
+  "desc": "Ask whether someone is still using an unattended device before keeping sensitive information visible.",
+  "refs": [
+    {
+      "key": "I42",
+      "src": 10,
+      "title": "Checking if someone is still using the device",
+      "url": "https://catalogue.projectsbyif.com/patterns/checking-if-someone-is-still-using-the-device/",
+      "kind": "Pattern page",
+      "access": "Public",
+      "note": ""
+    }
+  ],
+  "cases": [],
+  "sites": 1,
+  "sources": 1
+}

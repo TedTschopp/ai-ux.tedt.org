@@ -1,0 +1,55 @@
+{
+  "id": "UX346",
+  "cat": "Shopping and payments",
+  "name": "Agent payment approval",
+  "desc": "Present the payee, amount and purpose of one proposed purchase, then allow the shopper to approve or decline it.",
+  "refs": [
+    {
+      "key": "P3",
+      "src": 2,
+      "title": "Agent Payment Approval",
+      "url": "https://aiuxplayground.com/pattern/agent-payment-approval#evidence",
+      "kind": "Pattern page",
+      "access": "Public",
+      "note": "The Evidence section compares product implementations."
+    },
+    {
+      "key": "B6",
+      "src": 6,
+      "title": "Your Shopper Said Yes to the Agent. Did the Store?",
+      "url": "https://www.agentexperiences.com/blog/shopper-permission-store-permission",
+      "kind": "Field notes",
+      "access": "Public",
+      "note": ""
+    },
+    {
+      "key": "Q4",
+      "src": 2,
+      "title": "Agentic shopping Framework",
+      "url": "https://aiuxplayground.com/frameworks/agentic-shopping",
+      "kind": "Framework",
+      "access": "Public",
+      "note": "Related framework that puts the interaction in context."
+    },
+    {
+      "key": "R30",
+      "src": 17,
+      "title": "Designing Guardrails and Permissions",
+      "url": "https://ai-design-patterns.com/#table-of-contents",
+      "kind": "Course outline",
+      "access": "Outline only",
+      "note": "Lesson 30 in the public outline. Listed as upcoming."
+    }
+  ],
+  "cases": [
+    {
+      "src": 2,
+      "title": "ChatGPT Wallet Teardown: Agent Payment Approval UX",
+      "url": "https://aiuxplayground.com/teardowns/chatgpt/wallet",
+      "tag": "Agent Payment Approval",
+      "kind": "Linked review"
+    }
+  ],
+  "sites": 3,
+  "sources": 3
+}

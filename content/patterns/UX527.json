@@ -1,0 +1,38 @@
+{
+  "id": "UX527",
+  "cat": "Interface components",
+  "name": "On-screen keyboard",
+  "desc": "Display keys appropriate to the focused field and keep the input visible as the keyboard opens.",
+  "refs": [
+    {
+      "key": "C22",
+      "src": 2,
+      "title": "iOS 26 Keyboard",
+      "url": "https://aiuxplayground.com/kits/ios-26/keyboard",
+      "kind": "UI kit",
+      "access": "Public",
+      "note": "Prototype component from AI UX Playground’s independent UI kit."
+    },
+    {
+      "key": "C64",
+      "src": 2,
+      "title": "iOS 27 Keyboard",
+      "url": "https://aiuxplayground.com/kits/ios-27/keyboard",
+      "kind": "UI kit",
+      "access": "Public",
+      "note": "Prototype component from AI UX Playground’s independent UI kit."
+    },
+    {
+      "key": "C109",
+      "src": 2,
+      "title": "Wireframe Keyboard",
+      "url": "https://aiuxplayground.com/kits/wireframe/keyboard",
+      "kind": "UI kit",
+      "access": "Public",
+      "note": "Prototype component from AI UX Playground’s independent UI kit."
+    }
+  ],
+  "cases": [],
+  "sites": 1,
+  "sources": 1
+}

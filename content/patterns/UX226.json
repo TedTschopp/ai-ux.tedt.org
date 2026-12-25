@@ -1,0 +1,47 @@
+{
+  "id": "UX226",
+  "cat": "Evidence and trust",
+  "name": "AI contribution history",
+  "desc": "Identify the parts a model generated, edited or checked and preserve authorship as the artifact changes.",
+  "refs": [
+    {
+      "key": "P150",
+      "src": 2,
+      "title": "Responsibility Attribution",
+      "url": "https://aiuxplayground.com/pattern/responsibility-attribution#evidence",
+      "kind": "Pattern page",
+      "access": "Public",
+      "note": "The Evidence section compares product implementations."
+    },
+    {
+      "key": "S29",
+      "src": 7,
+      "title": "Footprints",
+      "url": "https://www.shapeof.ai/patterns/footprints",
+      "kind": "Pattern page",
+      "access": "Public",
+      "note": "The Examples section follows the pattern guidance."
+    },
+    {
+      "key": "V7",
+      "src": 8,
+      "title": "Co-pilot transcript",
+      "url": "https://uxdesign.cc/8-voice-aiux-patterns-81324c8feaa0",
+      "kind": "Article section",
+      "access": "Medium",
+      "note": "Section 7 of the voice study."
+    },
+    {
+      "key": "N3",
+      "src": 18,
+      "title": "Trust and confidence",
+      "url": "https://maven.com/web-adventures/design-patterns-ai-interfaces#outcomes",
+      "kind": "Course outline",
+      "access": "Outline only",
+      "note": ""
+    }
+  ],
+  "cases": [],
+  "sites": 4,
+  "sources": 4
+}

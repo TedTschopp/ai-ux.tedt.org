@@ -1,0 +1,83 @@
+{
+  "id": "UX241",
+  "cat": "Evidence and trust",
+  "name": "Process summary",
+  "desc": "Provide a concise account of approach, evidence and actions, with detail available on request.",
+  "refs": [
+    {
+      "key": "K19",
+      "src": 9,
+      "title": "Reasoning Glimpse (Chain-of-Thought Visualization)",
+      "url": "https://agenticuxpatterns.com/patterns/reasoning-glimpse",
+      "kind": "Demo",
+      "access": "Public",
+      "note": "Dustin Kirk’s interactive example."
+    },
+    {
+      "key": "H15",
+      "src": 20,
+      "title": "“Thought for N s” thinking disclosure",
+      "url": "https://www.aidesign.guide/agentic-ux-patterns/thought-for-n-s-thinking-disclosure",
+      "kind": "Product comparison",
+      "access": "Public",
+      "note": "Products include ChatGPT, Claude, Gemini."
+    },
+    {
+      "key": "P106",
+      "src": 2,
+      "title": "Chain of Thought",
+      "url": "https://aiuxplayground.com/pattern/cot#evidence",
+      "kind": "Pattern page",
+      "access": "Public",
+      "note": "The Evidence section compares product implementations."
+    },
+    {
+      "key": "G6",
+      "src": 5,
+      "title": "Display chain of thought (CoT)",
+      "url": "https://www.agenticpathdesign.com/ai-patterns/display-chain-of-thought",
+      "kind": "Pattern page",
+      "access": "Public",
+      "note": "Sharang Sharma’s GenAI design guidance."
+    },
+    {
+      "key": "S60",
+      "src": 7,
+      "title": "Stream of Thought",
+      "url": "https://www.shapeof.ai/patterns/stream-of-thought",
+      "kind": "Pattern page",
+      "access": "Public",
+      "note": "The Examples section follows the pattern guidance."
+    },
+    {
+      "key": "A150",
+      "src": 1,
+      "title": "Reasoning Summary",
+      "url": "https://www.affectui.com/components/reasoning-summary",
+      "kind": "Component",
+      "access": "Pro code",
+      "note": "Public visual reference. Code requires Pro."
+    },
+    {
+      "key": "UU10",
+      "src": 13,
+      "title": "Designing reasoning chains",
+      "url": "https://aiverse.design/insights/designing-reasoning-chains",
+      "kind": "Preview",
+      "access": "Free account",
+      "note": "Public introduction. The rest of the essay requires sign-in."
+    },
+    {
+      "key": "R26",
+      "src": 17,
+      "title": "Designing Output UX",
+      "url": "https://ai-design-patterns.com/#table-of-contents",
+      "kind": "Course outline",
+      "access": "Outline only",
+      "note": "Lesson 26 in the public outline."
+    }
+  ],
+  "cases": [],
+  "sites": 8,
+  "sources": 8
+}

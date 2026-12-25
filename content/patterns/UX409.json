@@ -1,0 +1,20 @@
+{
+  "id": "UX409",
+  "cat": "Operations and diagnostics",
+  "name": "Guardrail funnel",
+  "desc": "Show how many requests pass, stop or change at each stage of policy enforcement.",
+  "refs": [
+    {
+      "key": "A107",
+      "src": 1,
+      "title": "Guardrail Funnel",
+      "url": "https://www.affectui.com/components/guardrail-funnel",
+      "kind": "Component",
+      "access": "Pro code",
+      "note": "Public visual reference. Code requires Pro."
+    }
+  ],
+  "cases": [],
+  "sites": 1,
+  "sources": 1
+}

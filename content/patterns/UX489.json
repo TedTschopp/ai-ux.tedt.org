@@ -1,0 +1,56 @@
+{
+  "id": "UX489",
+  "cat": "Delegation and permissions",
+  "name": "Emergency stop",
+  "desc": "Immediately halt an agent’s actions and identify what has already changed, what was canceled and what can still be recovered.",
+  "refs": [
+    {
+      "key": "K9",
+      "src": 9,
+      "title": "Kill Switch, Pause & Resume",
+      "url": "https://agenticuxpatterns.com/patterns/kill-switch-pause-resume",
+      "kind": "Demo",
+      "access": "Public",
+      "note": "Dustin Kirk’s interactive example."
+    },
+    {
+      "key": "A158",
+      "src": 1,
+      "title": "Run Controls",
+      "url": "https://www.affectui.com/components/run-controls",
+      "kind": "Component",
+      "access": "Pro code",
+      "note": "Public visual reference. Code requires Pro."
+    },
+    {
+      "key": "T25",
+      "src": 4,
+      "title": "Act",
+      "url": "https://ai-interaction.com/atlas/task/task_act",
+      "kind": "Atlas reference",
+      "access": "Public",
+      "note": "See the example and design guidance for this action."
+    },
+    {
+      "key": "T36",
+      "src": 4,
+      "title": "Stop Process",
+      "url": "https://ai-interaction.com/atlas/task/human_stop_process",
+      "kind": "Atlas reference",
+      "access": "Public",
+      "note": "See the example and design guidance for this action."
+    },
+    {
+      "key": "B1",
+      "src": 6,
+      "title": "Steering an AI Agent While It Works",
+      "url": "https://www.agentexperiences.com/blog/steering-a-running-agent",
+      "kind": "Field notes",
+      "access": "Public",
+      "note": ""
+    }
+  ],
+  "cases": [],
+  "sites": 4,
+  "sources": 4
+}

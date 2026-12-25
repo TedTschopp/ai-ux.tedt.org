@@ -1,0 +1,47 @@
+{
+  "id": "UX127",
+  "cat": "Results and editing",
+  "name": "Version history",
+  "desc": "Show earlier states in sequence and let a reviewer inspect what changed between revisions.",
+  "refs": [
+    {
+      "key": "K14",
+      "src": 9,
+      "title": "Rollback & Version History",
+      "url": "https://agenticuxpatterns.com/patterns/rollback-version-history",
+      "kind": "Demo",
+      "access": "Public",
+      "note": "Dustin Kirk’s interactive example."
+    },
+    {
+      "key": "H39",
+      "src": 20,
+      "title": "Canvas / artifact pane with versions",
+      "url": "https://www.aidesign.guide/agentic-ux-patterns/canvas-artifact-pane-with-versions",
+      "kind": "Product comparison",
+      "access": "Public",
+      "note": "Products include Claude, ChatGPT, Le Chat."
+    },
+    {
+      "key": "P98",
+      "src": 2,
+      "title": "Output History",
+      "url": "https://aiuxplayground.com/pattern/output-history#evidence",
+      "kind": "Pattern page",
+      "access": "Public",
+      "note": "The Evidence section compares product implementations."
+    },
+    {
+      "key": "A94",
+      "src": 1,
+      "title": "Diff Timeline",
+      "url": "https://www.affectui.com/components/diff-timeline",
+      "kind": "Component",
+      "access": "Pro code",
+      "note": "Public visual reference. Code requires Pro."
+    }
+  ],
+  "cases": [],
+  "sites": 4,
+  "sources": 4
+}

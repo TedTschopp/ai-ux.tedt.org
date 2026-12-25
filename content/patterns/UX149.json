@@ -1,0 +1,202 @@
+{
+  "id": "UX149",
+  "cat": "Search and understanding",
+  "name": "Faceted filtering",
+  "desc": "Combine multiple criteria, show active filters and let the user remove one constraint or clear the set.",
+  "refs": [
+    {
+      "key": "S27",
+      "src": 7,
+      "title": "Filters",
+      "url": "https://www.shapeof.ai/patterns/filters",
+      "kind": "Pattern page",
+      "access": "Public",
+      "note": "The Examples section follows the pattern guidance."
+    },
+    {
+      "key": "A104",
+      "src": 1,
+      "title": "Filter Menu",
+      "url": "https://www.affectui.com/components/filter-menu",
+      "kind": "Component",
+      "access": "Free code",
+      "note": "Public visual reference. Free component code."
+    },
+    {
+      "key": "U6",
+      "src": 13,
+      "title": "Search & filter",
+      "url": "https://aiverse.design/patterns/discovering-search",
+      "kind": "Gallery",
+      "access": "Pro gallery",
+      "note": "Public description. Full gallery requires sign-in."
+    },
+    {
+      "key": "R14",
+      "src": 17,
+      "title": "Capability Awareness",
+      "url": "https://ai-design-patterns.com/#table-of-contents",
+      "kind": "Course outline",
+      "access": "Outline only",
+      "note": "Lesson 14 in the public outline."
+    }
+  ],
+  "cases": [
+    {
+      "src": 13,
+      "title": "ADPList's AI search",
+      "url": "https://aiverse.design/browse/adplist-ai-search",
+      "tag": "Search & filter",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Arc's ask on any page",
+      "url": "https://aiverse.design/browse/arc-s-ask-on-any-page",
+      "tag": "Search & filter",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "ChatGPT Atlas's chat bar double menu",
+      "url": "https://aiverse.design/browse/atlas-chatbar",
+      "tag": "Search & filter",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Claude's chatbot on docs",
+      "url": "https://aiverse.design/browse/claude-docs-landing-page",
+      "tag": "Search & filter",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Crunchbase's double menu chat bar",
+      "url": "https://aiverse.design/browse/crunchbase-chatbar",
+      "tag": "Search & filter",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Delphi's chat bar search",
+      "url": "https://aiverse.design/browse/delphi-chat-bar-search",
+      "tag": "Search & filter",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Dub's filter using natural language",
+      "url": "https://aiverse.design/browse/dub-s-filter-using-natural-language",
+      "tag": "Search & filter",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Fin AI's chatbot on landing page",
+      "url": "https://aiverse.design/browse/fin-ai-landing-page",
+      "tag": "Search & filter",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Github's Copilot Docs",
+      "url": "https://aiverse.design/browse/github-copilot-docs",
+      "tag": "Search & filter",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Google Chrome's visual search",
+      "url": "https://aiverse.design/browse/google-lens-visual-search",
+      "tag": "Search & filter",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "H2O's Document Analyzer",
+      "url": "https://aiverse.design/browse/h2o-document-analyzer",
+      "tag": "Search & filter",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Hugging Face's Chatbot (LLama)",
+      "url": "https://aiverse.design/browse/hugging-face-chatbot",
+      "tag": "Search & filter",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Karumi's chatbar with voice mode",
+      "url": "https://aiverse.design/browse/karumi-chatbar-with-voice-mode",
+      "tag": "Search & filter",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Linear's filter using natural language",
+      "url": "https://aiverse.design/browse/linear-s-filter-using-natural-language",
+      "tag": "Search & filter",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Midday's search to apply filters",
+      "url": "https://aiverse.design/browse/midday-search",
+      "tag": "Search & filter",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Notion's Search",
+      "url": "https://aiverse.design/browse/notion-search",
+      "tag": "Search & filter",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Notion's Search from anywhere",
+      "url": "https://aiverse.design/browse/notion-search-from-anywhere",
+      "tag": "Search & filter",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Pin's AI search through filters",
+      "url": "https://aiverse.design/browse/pin-filter-search",
+      "tag": "Search & filter",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Rewind's AI Search",
+      "url": "https://aiverse.design/browse/rewind-ai-search",
+      "tag": "Search & filter",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Stripe Docs's search with natural language",
+      "url": "https://aiverse.design/browse/stripe-docs",
+      "tag": "Search & filter",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Trivago's AI search",
+      "url": "https://aiverse.design/browse/trivago-s-ai-search",
+      "tag": "Search & filter",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Vercel's universal AI search",
+      "url": "https://aiverse.design/browse/vercel-s-universal-ai-search",
+      "tag": "Search & filter",
+      "kind": "Tagged example"
+    }
+  ],
+  "sites": 4,
+  "sources": 4
+}

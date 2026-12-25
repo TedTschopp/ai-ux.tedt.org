@@ -1,0 +1,29 @@
+{
+  "id": "UX141",
+  "cat": "Results and editing",
+  "name": "Describe an existing result",
+  "desc": "Recover a description or editable settings from an example so the user can recreate or adapt its key traits.",
+  "refs": [
+    {
+      "key": "S23",
+      "src": 7,
+      "title": "Describe",
+      "url": "https://www.shapeof.ai/patterns/describe",
+      "kind": "Pattern page",
+      "access": "Public",
+      "note": "The Examples section follows the pattern guidance."
+    },
+    {
+      "key": "S48",
+      "src": 7,
+      "title": "Prompt details",
+      "url": "https://www.shapeof.ai/patterns/prompt-details",
+      "kind": "Pattern page",
+      "access": "Public",
+      "note": "The Examples section follows the pattern guidance."
+    }
+  ],
+  "cases": [],
+  "sites": 1,
+  "sources": 1
+}

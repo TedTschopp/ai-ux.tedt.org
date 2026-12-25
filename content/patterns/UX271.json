@@ -1,0 +1,29 @@
+{
+  "id": "UX271",
+  "cat": "Data and consent",
+  "name": "Consent withdrawal",
+  "desc": "Provide a visible route for turning off previously permitted uses and explain what stops or remains.",
+  "refs": [
+    {
+      "key": "I50",
+      "src": 10,
+      "title": "Opt-out to remove consent",
+      "url": "https://catalogue.projectsbyif.com/patterns/opt-out-to-remove-consent/",
+      "kind": "Pattern page",
+      "access": "Public",
+      "note": ""
+    },
+    {
+      "key": "T48",
+      "src": 4,
+      "title": "Grant / Revoke Consent",
+      "url": "https://ai-interaction.com/atlas/human",
+      "kind": "Atlas collection",
+      "access": "Public",
+      "note": "Find “Grant / Revoke Consent” in the list."
+    }
+  ],
+  "cases": [],
+  "sites": 2,
+  "sources": 2
+}

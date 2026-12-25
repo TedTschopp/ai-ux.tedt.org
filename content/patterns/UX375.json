@@ -1,0 +1,56 @@
+{
+  "id": "UX375",
+  "cat": "Agent coordination",
+  "name": "Self-review cycle",
+  "desc": "Check a result against the goal, correct identified flaws and show when the revision loop ends.",
+  "refs": [
+    {
+      "key": "P60",
+      "src": 2,
+      "title": "Self-Correction",
+      "url": "https://aiuxplayground.com/pattern/correction#evidence",
+      "kind": "Pattern page",
+      "access": "Public",
+      "note": "The Evidence section compares product implementations."
+    },
+    {
+      "key": "E25",
+      "src": 6,
+      "title": "Reflection / Self-Critique",
+      "url": "https://www.agentexperiences.com/axd/patterns#reflection",
+      "kind": "Pattern section",
+      "access": "Public",
+      "note": ""
+    },
+    {
+      "key": "A166",
+      "src": 1,
+      "title": "Self-Review Loop",
+      "url": "https://www.affectui.com/components/self-review-loop",
+      "kind": "Component",
+      "access": "Pro code",
+      "note": "Public visual reference. Code requires Pro."
+    },
+    {
+      "key": "A20",
+      "src": 1,
+      "title": "Agent Loop",
+      "url": "https://www.affectui.com/components/agent-loop",
+      "kind": "Component",
+      "access": "Pro code",
+      "note": "Public visual reference. Code requires Pro."
+    },
+    {
+      "key": "B2",
+      "src": 6,
+      "title": "Your Agent's Architecture Is a UX Decision",
+      "url": "https://www.agentexperiences.com/blog/agent-architecture-ux-decision",
+      "kind": "Field notes",
+      "access": "Public",
+      "note": ""
+    }
+  ],
+  "cases": [],
+  "sites": 3,
+  "sources": 3
+}

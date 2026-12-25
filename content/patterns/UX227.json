@@ -1,0 +1,20 @@
+{
+  "id": "UX227",
+  "cat": "Evidence and trust",
+  "name": "Model provenance",
+  "desc": "Document which model produced a result, where it came from and what is known about the data used to develop it.",
+  "refs": [
+    {
+      "key": "I28",
+      "src": 10,
+      "title": "Model provenance",
+      "url": "https://catalogue.projectsbyif.com/patterns/model-provenance/",
+      "kind": "Pattern page",
+      "access": "Public",
+      "note": ""
+    }
+  ],
+  "cases": [],
+  "sites": 1,
+  "sources": 1
+}

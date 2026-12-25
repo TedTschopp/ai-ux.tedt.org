@@ -1,0 +1,20 @@
+{
+  "id": "UX438",
+  "cat": "Interface components",
+  "name": "Resizable panes",
+  "desc": "Allow users to drag a divider to allocate space between related views while preserving a useful minimum size.",
+  "refs": [
+    {
+      "key": "A153",
+      "src": 1,
+      "title": "Resizable",
+      "url": "https://www.affectui.com/components/resizable",
+      "kind": "Component",
+      "access": "Free code",
+      "note": "Public visual reference. Free component code."
+    }
+  ],
+  "cases": [],
+  "sites": 1,
+  "sources": 1
+}

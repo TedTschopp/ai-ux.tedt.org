@@ -1,0 +1,47 @@
+{
+  "id": "UX082",
+  "cat": "Context and personalization",
+  "name": "Connector directory",
+  "desc": "Browse integrations by category and inspect each tool’s purpose, permissions and connection status.",
+  "refs": [
+    {
+      "key": "H47",
+      "src": 20,
+      "title": "Connectors / MCP tool catalog",
+      "url": "https://www.aidesign.guide/agentic-ux-patterns/connectors-mcp-tool-catalog",
+      "kind": "Product comparison",
+      "access": "Public",
+      "note": "Products include Notion, WRITER, Claude."
+    },
+    {
+      "key": "A272",
+      "src": 1,
+      "title": "App Directory",
+      "url": "https://www.affectui.com/blocks/app-directory",
+      "kind": "UI block",
+      "access": "Pro code",
+      "note": "Public visual reference. Code requires Pro."
+    },
+    {
+      "key": "A250",
+      "src": 1,
+      "title": "Integrations",
+      "url": "https://www.affectui.com/screens/integrations",
+      "kind": "Screen",
+      "access": "Pro code",
+      "note": "Public visual reference. Code requires Pro."
+    },
+    {
+      "key": "U15",
+      "src": 13,
+      "title": "MCP connectors",
+      "url": "https://aiverse.design/patterns/instructing-mcp",
+      "kind": "Gallery",
+      "access": "Pro gallery",
+      "note": "Public description. Full gallery requires sign-in."
+    }
+  ],
+  "cases": [],
+  "sites": 3,
+  "sources": 3
+}

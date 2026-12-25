@@ -1,0 +1,38 @@
+{
+  "id": "UX262",
+  "cat": "Feedback and recovery",
+  "name": "Unknown-answer state",
+  "desc": "When reliable information is missing, say what cannot be established and offer a way to find out.",
+  "refs": [
+    {
+      "key": "S11",
+      "src": 7,
+      "title": "Caveat",
+      "url": "https://www.shapeof.ai/patterns/caveat",
+      "kind": "Pattern page",
+      "access": "Public",
+      "note": "The Examples section follows the pattern guidance."
+    },
+    {
+      "key": "W15",
+      "src": 11,
+      "title": "Conversation Patterns",
+      "url": "https://www.voiceofai.io/chapters/conversation-patterns",
+      "kind": "Handbook",
+      "access": "Public",
+      "note": "Handbook chapter. Examples appear in the browser after the page loads."
+    },
+    {
+      "key": "W25",
+      "src": 11,
+      "title": "Hallucination & Bias",
+      "url": "https://www.voiceofai.io/chapters/hallucination-bias",
+      "kind": "Handbook",
+      "access": "Public",
+      "note": "Handbook chapter. Examples appear in the browser after the page loads."
+    }
+  ],
+  "cases": [],
+  "sites": 2,
+  "sources": 2
+}

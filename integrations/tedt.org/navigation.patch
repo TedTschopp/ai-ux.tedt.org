@@ -1,0 +1,47 @@
+--- a/_data/site_navigation.yml
++++ b/_data/site_navigation.yml
+@@ -122,6 +122,8 @@
+   - prompts
+   - projects
+   children:
++  - title: AI-UX Design Patterns
++    url: https://ai-ux.tedt.org/
+   - title: AI Library
+     url: https://ai.tedt.org/
+   - title: BUSY Apps
+@@ -139,6 +141,8 @@
+   image_alt: steps rise through a rectangular frame, crossed by a circular arc and grid lines.
+   image_focus: 50% 50%
+   children:
++  - title: UI/UX Design
++    url: https://ai-ux.tedt.org/learn/
+   - title: Inside AI
+     url: https://tedt.org/learn/#inside-ai
+   - title: Game Theory Playground
+--- a/_data/site_sections.yml
++++ b/_data/site_sections.yml
+@@ -152,6 +152,12 @@
+   - title: All Maps & Generators
+     url: https://tools.tedt.org/
+ learn:
++- id: ai-ux
++  title: UI/UX Design
++  description: Compare AI design patterns and see how to correct common mistakes.
++  links:
++  - title: Explore guided examples
++    url: https://ai-ux.tedt.org/learn/
+ - id: inside-ai
+   title: Inside AI
+   description: An interactive explanation of how a language model works.
+--- a/_data/header_sites.yml
++++ b/_data/header_sites.yml
+@@ -11,6 +11,9 @@
+ - key: member
+   host: member.tedt.org
+   section: about
++- key: ai-ux
++  host: ai-ux.tedt.org
++  section: tools
+ - key: ai
+   host: ai.tedt.org
+   section: tools

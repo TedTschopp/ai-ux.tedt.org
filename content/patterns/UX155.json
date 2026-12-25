@@ -1,0 +1,38 @@
+{
+  "id": "UX155",
+  "cat": "Search and understanding",
+  "name": "Review extracted fields",
+  "desc": "Place extracted values next to the original document so a reviewer can verify and correct them before use.",
+  "refs": [
+    {
+      "key": "A100",
+      "src": 1,
+      "title": "Extraction Review",
+      "url": "https://www.affectui.com/components/extraction-review",
+      "kind": "Component",
+      "access": "Pro code",
+      "note": "Public visual reference. Code requires Pro."
+    },
+    {
+      "key": "T6",
+      "src": 4,
+      "title": "Extract",
+      "url": "https://ai-interaction.com/atlas/task/task_extract",
+      "kind": "Atlas reference",
+      "access": "Public",
+      "note": "See the example and design guidance for this action."
+    },
+    {
+      "key": "T42",
+      "src": 4,
+      "title": "Validate Data",
+      "url": "https://ai-interaction.com/atlas/task/human_validate",
+      "kind": "Atlas reference",
+      "access": "Public",
+      "note": "See the example and design guidance for this action."
+    }
+  ],
+  "cases": [],
+  "sites": 2,
+  "sources": 2
+}

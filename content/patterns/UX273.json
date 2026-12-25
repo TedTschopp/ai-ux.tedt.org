@@ -1,0 +1,20 @@
+{
+  "id": "UX273",
+  "cat": "Data and consent",
+  "name": "Consent history",
+  "desc": "Show when a permission was granted and how the service has used it since then.",
+  "refs": [
+    {
+      "key": "I40",
+      "src": 10,
+      "title": "Show how consent has been used",
+      "url": "https://catalogue.projectsbyif.com/patterns/show-how-consent-has-been-used/",
+      "kind": "Pattern page",
+      "access": "Public",
+      "note": ""
+    }
+  ],
+  "cases": [],
+  "sites": 1,
+  "sources": 1
+}

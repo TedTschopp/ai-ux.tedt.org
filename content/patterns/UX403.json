@@ -1,0 +1,29 @@
+{
+  "id": "UX403",
+  "cat": "Operations and diagnostics",
+  "name": "Latency distribution",
+  "desc": "Show both typical and unusually slow responses over a selected interval. Let users narrow the view to specific calls.",
+  "refs": [
+    {
+      "key": "A120",
+      "src": 1,
+      "title": "Latency Range",
+      "url": "https://www.affectui.com/components/latency-range",
+      "kind": "Component",
+      "access": "Pro code",
+      "note": "Public visual reference. Code requires Pro."
+    },
+    {
+      "key": "A193",
+      "src": 1,
+      "title": "Tool Call Lens",
+      "url": "https://www.affectui.com/components/tool-call-lens",
+      "kind": "Component",
+      "access": "Pro code",
+      "note": "Public visual reference. Code requires Pro."
+    }
+  ],
+  "cases": [],
+  "sites": 1,
+  "sources": 1
+}

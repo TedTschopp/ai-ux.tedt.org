@@ -1,0 +1,38 @@
+{
+  "id": "UX079",
+  "cat": "Prompts and inputs",
+  "name": "Prompt structure templates",
+  "desc": "Organize instructions around roles, goals, constraints and expected format so a reusable request has clear boundaries.",
+  "refs": [
+    {
+      "key": "S64",
+      "src": 7,
+      "title": "Templates",
+      "url": "https://www.shapeof.ai/patterns/templates",
+      "kind": "Pattern page",
+      "access": "Public",
+      "note": "The Examples section follows the pattern guidance."
+    },
+    {
+      "key": "W14",
+      "src": 11,
+      "title": "Structural Frameworks",
+      "url": "https://www.voiceofai.io/chapters/prompt-frameworks",
+      "kind": "Handbook",
+      "access": "Public",
+      "note": "Handbook chapter. Examples appear in the browser after the page loads."
+    },
+    {
+      "key": "R7",
+      "src": 17,
+      "title": "Prompt Engineering",
+      "url": "https://ai-design-patterns.com/#table-of-contents",
+      "kind": "Course outline",
+      "access": "Outline only",
+      "note": "Lesson 7 in the public outline."
+    }
+  ],
+  "cases": [],
+  "sites": 3,
+  "sources": 3
+}

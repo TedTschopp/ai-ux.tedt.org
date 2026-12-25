@@ -1,0 +1,240 @@
+{
+  "id": "UX103",
+  "cat": "Results and editing",
+  "name": "Structured results",
+  "desc": "Present consistent fields, sections or cards instead of making people extract facts from a long paragraph.",
+  "refs": [
+    {
+      "key": "U26",
+      "src": 13,
+      "title": "Structured output",
+      "url": "https://aiverse.design/patterns/observing-structured",
+      "kind": "Gallery",
+      "access": "Pro gallery",
+      "note": "Public description. Full gallery requires sign-in."
+    },
+    {
+      "key": "R26",
+      "src": 17,
+      "title": "Designing Output UX",
+      "url": "https://ai-design-patterns.com/#table-of-contents",
+      "kind": "Course outline",
+      "access": "Outline only",
+      "note": "Lesson 26 in the public outline."
+    }
+  ],
+  "cases": [
+    {
+      "src": 13,
+      "title": "ADPList's AI search",
+      "url": "https://aiverse.design/browse/adplist-ai-search",
+      "tag": "Structured output",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Amplitude AI's text to charts",
+      "url": "https://aiverse.design/browse/amplitude-ai-text-to-charts",
+      "tag": "Structured output",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Canva's Presentation",
+      "url": "https://aiverse.design/browse/canva-presentation",
+      "tag": "Structured output",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Chronicle's output structuring with templates",
+      "url": "https://aiverse.design/browse/chronicle-output-templates",
+      "tag": "Structured output",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Clackety Clack's voice-based note taking onboarding",
+      "url": "https://aiverse.design/browse/voice-based-note-taking",
+      "tag": "Structured output",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Codex's filename tiny UX detail",
+      "url": "https://aiverse.design/browse/codex-filename-tiny-detail",
+      "tag": "Structured output",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Dora AI's prompt to website",
+      "url": "https://aiverse.design/browse/dora-ai-prompt-to-website",
+      "tag": "Structured output",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Galelio's image to UI",
+      "url": "https://aiverse.design/browse/galelio-s-image-to-ui",
+      "tag": "Structured output",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Galelio's text to UI Copy",
+      "url": "https://aiverse.design/browse/galelio-s-tex-to-ui-copy",
+      "tag": "Structured output",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Gemini's canvas artifact",
+      "url": "https://aiverse.design/browse/gemini-canvas",
+      "tag": "Structured output",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Gemini's GenUI visual layout",
+      "url": "https://aiverse.design/browse/gemini-generative-ui",
+      "tag": "Structured output",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Legora's autofill action",
+      "url": "https://aiverse.design/browse/legora-autofill-action",
+      "tag": "Structured output",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Meter's generative UI",
+      "url": "https://aiverse.design/browse/meter-generative-ui",
+      "tag": "Structured output",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Microsoft Excel's Chatbot (copilot)",
+      "url": "https://aiverse.design/browse/microsoft-excel-copilot",
+      "tag": "Structured output",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Miro's AI text to diagram",
+      "url": "https://aiverse.design/browse/miro-ai-text-to-diagram",
+      "tag": "Structured output",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Miro's chatbot for PPT creation",
+      "url": "https://aiverse.design/browse/miro-s-chatbot-for-ppt-creation",
+      "tag": "Structured output",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Mixpanel's dashboard building using AI",
+      "url": "https://aiverse.design/browse/mixpanel-dashboard-building",
+      "tag": "Structured output",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Monday's generating subtasks",
+      "url": "https://aiverse.design/browse/monday-s-generating-subtasks",
+      "tag": "Structured output",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "NotebookLM's flashcard generation",
+      "url": "https://aiverse.design/browse/notebooklm-flashcard-generation",
+      "tag": "Structured output",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "NotebookLM's mindmap",
+      "url": "https://aiverse.design/browse/notebooklm-mindmap-node-explanation",
+      "tag": "Structured output",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "NotebookLM's quiz generation",
+      "url": "https://aiverse.design/browse/notebooklm-quiz-generation",
+      "tag": "Structured output",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Origami's multiple artifacts",
+      "url": "https://aiverse.design/browse/origami-multiple-artifacts",
+      "tag": "Structured output",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Photomath's scan to get step-by-step solution",
+      "url": "https://aiverse.design/browse/photomath-s-scan-to-get-step-by-step-solution",
+      "tag": "Structured output",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Raindrop's chat analysis X-Ray",
+      "url": "https://aiverse.design/browse/raindrop-xray",
+      "tag": "Structured output",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Relume's text to site map creation",
+      "url": "https://aiverse.design/browse/relume-s-text-to-site-map-creation",
+      "tag": "Structured output",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Salesforce's lightning canvas text to widget",
+      "url": "https://aiverse.design/browse/salesforce-lightning-canvas-text-to-widget",
+      "tag": "Structured output",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Trivago's AI search",
+      "url": "https://aiverse.design/browse/trivago-s-ai-search",
+      "tag": "Structured output",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Whimsical's basic prompt",
+      "url": "https://aiverse.design/browse/whimsical-s-basic-prompt",
+      "tag": "Structured output",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Whimsical's Flowchart",
+      "url": "https://aiverse.design/browse/whimsical-s-flowchart",
+      "tag": "Structured output",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Whimsical's Mindmap",
+      "url": "https://aiverse.design/browse/whimsical-s-mindmap",
+      "tag": "Structured output",
+      "kind": "Tagged example"
+    }
+  ],
+  "sites": 2,
+  "sources": 2
+}

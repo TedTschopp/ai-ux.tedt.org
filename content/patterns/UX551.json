@@ -1,0 +1,38 @@
+{
+  "id": "UX551",
+  "cat": "Design system workflows",
+  "name": "Wireframe placeholders",
+  "desc": "Use a device frame and stand-ins for text and imagery to test layout and hierarchy before final content is available.",
+  "refs": [
+    {
+      "key": "C92",
+      "src": 2,
+      "title": "Wireframe Phone",
+      "url": "https://aiuxplayground.com/kits/wireframe/phone",
+      "kind": "UI kit",
+      "access": "Public",
+      "note": "Prototype component from AI UX Playground’s independent UI kit."
+    },
+    {
+      "key": "C102",
+      "src": 2,
+      "title": "Wireframe Text and placeholder copy",
+      "url": "https://aiuxplayground.com/kits/wireframe/text",
+      "kind": "UI kit",
+      "access": "Public",
+      "note": "Prototype component from AI UX Playground’s independent UI kit."
+    },
+    {
+      "key": "C103",
+      "src": 2,
+      "title": "Wireframe Image placeholders",
+      "url": "https://aiuxplayground.com/kits/wireframe/placeholder",
+      "kind": "UI kit",
+      "access": "Public",
+      "note": "Prototype component from AI UX Playground’s independent UI kit."
+    }
+  ],
+  "cases": [],
+  "sites": 1,
+  "sources": 1
+}

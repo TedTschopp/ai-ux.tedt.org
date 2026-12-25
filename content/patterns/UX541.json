@@ -1,0 +1,20 @@
+{
+  "id": "UX541",
+  "cat": "Interface components",
+  "name": "Navigation rail",
+  "desc": "Move destinations or common actions into a narrow vertical column to preserve working space on a wide display.",
+  "refs": [
+    {
+      "key": "C88",
+      "src": 2,
+      "title": "iOS 27 Side rail",
+      "url": "https://aiuxplayground.com/kits/ios-27/rail",
+      "kind": "UI kit",
+      "access": "Public",
+      "note": "Prototype component from AI UX Playground’s independent UI kit."
+    }
+  ],
+  "cases": [],
+  "sites": 1,
+  "sources": 1
+}

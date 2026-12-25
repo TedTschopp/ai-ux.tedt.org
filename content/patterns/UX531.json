@@ -1,0 +1,29 @@
+{
+  "id": "UX531",
+  "cat": "Interface components",
+  "name": "System notification",
+  "desc": "Present an app event in a banner or on the lock screen so a person can notice it outside the app.",
+  "refs": [
+    {
+      "key": "C27",
+      "src": 2,
+      "title": "iOS 26 Notification",
+      "url": "https://aiuxplayground.com/kits/ios-26/notification",
+      "kind": "UI kit",
+      "access": "Public",
+      "note": "Prototype component from AI UX Playground’s independent UI kit."
+    },
+    {
+      "key": "C70",
+      "src": 2,
+      "title": "iOS 27 Notification",
+      "url": "https://aiuxplayground.com/kits/ios-27/notification",
+      "kind": "UI kit",
+      "access": "Public",
+      "note": "Prototype component from AI UX Playground’s independent UI kit."
+    }
+  ],
+  "cases": [],
+  "sites": 1,
+  "sources": 1
+}

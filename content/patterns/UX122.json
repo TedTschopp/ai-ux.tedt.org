@@ -1,0 +1,213 @@
+{
+  "id": "UX122",
+  "cat": "Results and editing",
+  "name": "Inline rewriting",
+  "desc": "Let someone ask for a rewrite on selected text and decide whether to replace, insert or discard the suggestion.",
+  "refs": [
+    {
+      "key": "H1",
+      "src": 20,
+      "title": "Sparkle AI affordance with inline generate to Replace / Refine",
+      "url": "https://www.aidesign.guide/agentic-ux-patterns/sparkle-ai-affordance-with-inline-generate-replace-refine",
+      "kind": "Product comparison",
+      "access": "Public",
+      "note": "Products include Coda, Strut, Confluence."
+    },
+    {
+      "key": "P37",
+      "src": 2,
+      "title": "Magic Edit",
+      "url": "https://aiuxplayground.com/pattern/magic-edit#evidence",
+      "kind": "Pattern page",
+      "access": "Public",
+      "note": "The Evidence section compares product implementations."
+    },
+    {
+      "key": "S34",
+      "src": 7,
+      "title": "Inline Action",
+      "url": "https://www.shapeof.ai/patterns/inline-action",
+      "kind": "Pattern page",
+      "access": "Public",
+      "note": "The Examples section follows the pattern guidance."
+    },
+    {
+      "key": "L9",
+      "src": 14,
+      "title": "Editing Assistance",
+      "url": "https://www.aiuxpatterns.com/pattern-assisted-authoring.html",
+      "kind": "Pattern page",
+      "access": "Public",
+      "note": ""
+    },
+    {
+      "key": "A202",
+      "src": 1,
+      "title": "Writing Assistant",
+      "url": "https://www.affectui.com/components/writing-assistant",
+      "kind": "Component",
+      "access": "Pro code",
+      "note": "Public visual reference. Code requires Pro."
+    },
+    {
+      "key": "U34",
+      "src": 13,
+      "title": "Inline editing",
+      "url": "https://aiverse.design/patterns/refining-inline",
+      "kind": "Gallery",
+      "access": "Pro gallery",
+      "note": "Public description. Full gallery requires sign-in."
+    }
+  ],
+  "cases": [
+    {
+      "src": 13,
+      "title": "Craft do's editing text",
+      "url": "https://aiverse.design/browse/craft-do-editing-text",
+      "tag": "Inline editing",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Craft do's mobile editing text",
+      "url": "https://aiverse.design/browse/craft-do-mobile-editing-text",
+      "tag": "Inline editing",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Figma's drag to create content",
+      "url": "https://aiverse.design/browse/figma-s-drag-to-create-content",
+      "tag": "Inline editing",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Gamma's inline edits",
+      "url": "https://aiverse.design/browse/gamma-inline-edits",
+      "tag": "Inline editing",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Gemini's add AI to artifacts",
+      "url": "https://aiverse.design/browse/gemini-ai-feature-add",
+      "tag": "Inline editing",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Google AI Studio's chat sections",
+      "url": "https://aiverse.design/browse/google-chat-sections",
+      "tag": "Inline editing",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Hex's Magic Debug code",
+      "url": "https://aiverse.design/browse/hex-magic-debug-code",
+      "tag": "Inline editing",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Hex's Magic Edit code",
+      "url": "https://aiverse.design/browse/hex-magic-edit-code",
+      "tag": "Inline editing",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Hex's Magic Explain code",
+      "url": "https://aiverse.design/browse/hex-magic-explain-code",
+      "tag": "Inline editing",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Lex's page comments",
+      "url": "https://aiverse.design/browse/lex-page-comments",
+      "tag": "Inline editing",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Microsoft Powerpoint's Text",
+      "url": "https://aiverse.design/browse/microsoft-powerpoint-text",
+      "tag": "Inline editing",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Paper's inline action to remove background",
+      "url": "https://aiverse.design/browse/paper-remove-bg",
+      "tag": "Inline editing",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Roomsmith's refining object from an image",
+      "url": "https://aiverse.design/browse/roomsmith-image-refinement",
+      "tag": "Inline editing",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Scribbr's grammer correction",
+      "url": "https://aiverse.design/browse/scribbr-grammer-correction",
+      "tag": "Inline editing",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Scribe's content generation",
+      "url": "https://aiverse.design/browse/scribe-content-generation",
+      "tag": "Inline editing",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Scribe's editing content",
+      "url": "https://aiverse.design/browse/scribe-editing-content",
+      "tag": "Inline editing",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Sublime's second brain canvas",
+      "url": "https://aiverse.design/browse/sublime-canvas",
+      "tag": "Inline editing",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Superhuman's editing content",
+      "url": "https://aiverse.design/browse/superhuman-editing-content",
+      "tag": "Inline editing",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Variant's inline actions to explore",
+      "url": "https://aiverse.design/browse/variant-explore-actions",
+      "tag": "Inline editing",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Wordtune's writing assistant",
+      "url": "https://aiverse.design/browse/wordtune-s-writing-assistant",
+      "tag": "Inline editing",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Zed.dev's granular code editing",
+      "url": "https://aiverse.design/browse/zed-dev-granular-code-editing",
+      "tag": "Inline editing",
+      "kind": "Tagged example"
+    }
+  ],
+  "sites": 6,
+  "sources": 6
+}

@@ -1,0 +1,38 @@
+{
+  "id": "UX483",
+  "cat": "Search and understanding",
+  "name": "Source-to-field highlighting",
+  "desc": "Connect each extracted field to the precise passage it came from and explicitly mark values that were inferred or absent.",
+  "refs": [
+    {
+      "key": "A171",
+      "src": 1,
+      "title": "Source Map",
+      "url": "https://www.affectui.com/components/source-map",
+      "kind": "Component",
+      "access": "Pro code",
+      "note": "Public visual reference. Code requires Pro."
+    },
+    {
+      "key": "T6",
+      "src": 4,
+      "title": "Extract",
+      "url": "https://ai-interaction.com/atlas/task/task_extract",
+      "kind": "Atlas reference",
+      "access": "Public",
+      "note": "See the example and design guidance for this action."
+    },
+    {
+      "key": "R15",
+      "src": 17,
+      "title": "Context Awareness",
+      "url": "https://ai-design-patterns.com/#table-of-contents",
+      "kind": "Course outline",
+      "access": "Outline only",
+      "note": "Lesson 15 in the public outline."
+    }
+  ],
+  "cases": [],
+  "sites": 3,
+  "sources": 3
+}

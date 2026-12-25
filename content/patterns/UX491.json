@@ -1,0 +1,56 @@
+{
+  "id": "UX491",
+  "cat": "Design system workflows",
+  "name": "Single component specification",
+  "desc": "Maintain behavior, variants and constraints together so teams and agents can implement one design across platforms.",
+  "refs": [
+    {
+      "key": "Z28",
+      "src": 21,
+      "title": "Spotify Design System: How Spotify Is Making Encore AI-Ready",
+      "url": "https://www.intodesignsystems.com/blog/how-spotify-design-system-ai-ready",
+      "kind": "Article",
+      "access": "Public",
+      "note": ""
+    },
+    {
+      "key": "N4",
+      "src": 18,
+      "title": "AI-ready design systems",
+      "url": "https://maven.com/web-adventures/design-patterns-ai-interfaces#outcomes",
+      "kind": "Course outline",
+      "access": "Outline only",
+      "note": ""
+    },
+    {
+      "key": "Z1",
+      "src": 21,
+      "title": "Platform-Agnostic Design Intent at Uber",
+      "url": "https://www.intodesignsystems.com/agenda/platform-agnostic-design-intent-uber",
+      "kind": "Session abstract",
+      "access": "Abstract only",
+      "note": "Public session description. Recording access may vary."
+    },
+    {
+      "key": "Z9",
+      "src": 21,
+      "title": "Machine-Readable Design Systems for MCP and LLMs",
+      "url": "https://www.intodesignsystems.com/agenda/design-systems-for-mcp-and-llms",
+      "kind": "Session abstract",
+      "access": "Abstract only",
+      "note": "Public session description. Recording access may vary."
+    },
+    {
+      "key": "Z17",
+      "src": 21,
+      "title": "Design Systems as AI Infrastructure",
+      "url": "https://www.intodesignsystems.com/agenda/design-systems-ai-infrastructure",
+      "kind": "Session abstract",
+      "access": "Abstract only",
+      "note": "Public session description. Recording access may vary."
+    }
+  ],
+  "cases": [],
+  "sites": 2,
+  "sources": 2
+}

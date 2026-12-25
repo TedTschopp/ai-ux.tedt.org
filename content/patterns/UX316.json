@@ -1,0 +1,62 @@
+{
+  "id": "UX316",
+  "cat": "Voice and multimodal interaction",
+  "name": "Microphone state display",
+  "desc": "Use a changing waveform, orb or cursor to distinguish listening, processing, speaking and idle states.",
+  "refs": [
+    {
+      "key": "H11",
+      "src": 20,
+      "title": "Voice mode orb and live transcript",
+      "url": "https://www.aidesign.guide/agentic-ux-patterns/voice-mode-orb-and-live-transcript",
+      "kind": "Product comparison",
+      "access": "Public",
+      "note": "Products include ChatGPT, Meta AI, Gemini."
+    },
+    {
+      "key": "P29",
+      "src": 2,
+      "title": "Voice Visualizer",
+      "url": "https://aiuxplayground.com/pattern/voice-visualizer#evidence",
+      "kind": "Pattern page",
+      "access": "Public",
+      "note": "The Evidence section compares product implementations."
+    },
+    {
+      "key": "A200",
+      "src": 1,
+      "title": "Voice Session",
+      "url": "https://www.affectui.com/components/voice-session",
+      "kind": "Component",
+      "access": "Pro code",
+      "note": "Public visual reference. Code requires Pro."
+    },
+    {
+      "key": "W6",
+      "src": 11,
+      "title": "Visualizing Sound",
+      "url": "https://www.voiceofai.io/chapters/visualizing-sound",
+      "kind": "Handbook",
+      "access": "Public",
+      "note": "Handbook chapter. Examples appear in the browser after the page loads."
+    }
+  ],
+  "cases": [
+    {
+      "src": 2,
+      "title": "ChatGPT Interface Design: Composer & Input Bar UX",
+      "url": "https://aiuxplayground.com/teardowns/chatgpt/composer",
+      "tag": "Voice Visualizer",
+      "kind": "Linked review"
+    },
+    {
+      "src": 2,
+      "title": "Google AI Mode Interface Design: Composer UX",
+      "url": "https://aiuxplayground.com/teardowns/google-ai-mode/composer",
+      "tag": "Voice Visualizer",
+      "kind": "Linked review"
+    }
+  ],
+  "sites": 4,
+  "sources": 4
+}

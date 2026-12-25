@@ -1,0 +1,190 @@
+{
+  "id": "UX247",
+  "cat": "Evidence and trust",
+  "name": "Reviewable outcome",
+  "desc": "Return a summary, original evidence and proposed changes together so a reviewer can focus on the decisions that matter.",
+  "refs": [
+    {
+      "key": "E17",
+      "src": 6,
+      "title": "Reviewable result",
+      "url": "https://www.agentexperiences.com/axd/patterns#reviewable-result",
+      "kind": "Pattern section",
+      "access": "Public",
+      "note": ""
+    },
+    {
+      "key": "J7",
+      "src": 3,
+      "title": "Hand back",
+      "url": "https://www.agentexperiences.com/axd/journey-map#hand-back",
+      "kind": "Journey step",
+      "access": "Public",
+      "note": ""
+    },
+    {
+      "key": "B9",
+      "src": 6,
+      "title": "Designing AI Review for People Who Have Two Minutes",
+      "url": "https://www.agentexperiences.com/blog/review-in-two-minutes",
+      "kind": "Field notes",
+      "access": "Public",
+      "note": ""
+    },
+    {
+      "key": "B10",
+      "src": 6,
+      "title": "When Reviewing the AI's Work Becomes the Job",
+      "url": "https://www.agentexperiences.com/blog/when-review-is-the-job",
+      "kind": "Field notes",
+      "access": "Public",
+      "note": ""
+    },
+    {
+      "key": "U32",
+      "src": 13,
+      "title": "Review actions",
+      "url": "https://aiverse.design/patterns/refining-review",
+      "kind": "Gallery",
+      "access": "Free account",
+      "note": "Public description. Full gallery requires sign-in."
+    }
+  ],
+  "cases": [
+    {
+      "src": 13,
+      "title": "Antigravity's agent action history",
+      "url": "https://aiverse.design/browse/antigravity-agent-action-history",
+      "tag": "Review actions",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Apple's writing assistance",
+      "url": "https://aiverse.design/browse/apple-s-writing-assistance",
+      "tag": "Review actions",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Codex's side chat branching",
+      "url": "https://aiverse.design/browse/codex-sidechat",
+      "tag": "Review actions",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Cursor's TO DO list creation",
+      "url": "https://aiverse.design/browse/cursor-todolist",
+      "tag": "Review actions",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Drag to stop and regenerate",
+      "url": "https://aiverse.design/browse/drag-to-stop-regenerate",
+      "tag": "Review actions",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Figma's drag to create content",
+      "url": "https://aiverse.design/browse/figma-s-drag-to-create-content",
+      "tag": "Review actions",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Gmail's 'Help me write' draft email",
+      "url": "https://aiverse.design/browse/gmail-draft-email",
+      "tag": "Review actions",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Grok's think harder",
+      "url": "https://aiverse.design/browse/grok-think-harder",
+      "tag": "Review actions",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Jenni AI's Auto writing & editing",
+      "url": "https://aiverse.design/browse/jenni-auto-writing-editing",
+      "tag": "Review actions",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Lex's page comments",
+      "url": "https://aiverse.design/browse/lex-page-comments",
+      "tag": "Review actions",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Lumalabs's prompting assistance",
+      "url": "https://aiverse.design/browse/lumalabs-prompting-assistance",
+      "tag": "Review actions",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Microsoft Powerpoint's Text",
+      "url": "https://aiverse.design/browse/microsoft-powerpoint-text",
+      "tag": "Review actions",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Notion's verifying AI updates (diff)",
+      "url": "https://aiverse.design/browse/notion-diff",
+      "tag": "Review actions",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Origami's action plan review",
+      "url": "https://aiverse.design/browse/origami-plan-review",
+      "tag": "Review actions",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Ramp's policy suggestions on expenses",
+      "url": "https://aiverse.design/browse/ramp-policy-suggestions",
+      "tag": "Review actions",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Salesforce's lightning canvas editing widgets using AI",
+      "url": "https://aiverse.design/browse/salesforce-lightning-canvas-editing-widgets",
+      "tag": "Review actions",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Scribbr's content summary",
+      "url": "https://aiverse.design/browse/scribbr-content-summary",
+      "tag": "Review actions",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Variant's inline actions to explore",
+      "url": "https://aiverse.design/browse/variant-explore-actions",
+      "tag": "Review actions",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Visual Electric's text to image creation",
+      "url": "https://aiverse.design/browse/visual-electric-s-text-to-image-creation",
+      "tag": "Review actions",
+      "kind": "Tagged example"
+    }
+  ],
+  "sites": 2,
+  "sources": 3
+}

@@ -1,0 +1,105 @@
+"""Catalog compiler and validation. Python 3 standard library only."""
+import hashlib
+import json
+import re
+from pathlib import Path
+from urllib.parse import urlsplit
+from collections import Counter
+from zipfile import ZipFile, ZipInfo, ZIP_DEFLATED
+
+ROOT=Path(__file__).resolve().parents[1]
+BASE="https://ai-ux.tedt.org/"
+ORIGINAL=json.loads((ROOT/'content/original.json').read_text(encoding='utf8'))
+FEATURED="UX044 UX176 UX230 UX100 UX270 UX277 UX257 UX555 UX508 UX166 UX178 UX232 UX334 UX341 UX283 UX319 UX448 UX521 UX029 UX198 UX061 UX053 UX183 UX285".split()
+SOURCES={r['id']:r for r in ORIGINAL['sources']}
+def dump(x):
+    return json.dumps(x,ensure_ascii=False,sort_keys=True,separators=(',',':'))
+
+def check(ok,why):
+    if not ok:
+        raise ValueError(why)
+
+def url_ok(url):
+    u=urlsplit(url)
+    return u.scheme in ('https','http') and u.hostname and not u.username and not re.search(r'[\s<>"]',url)
+
+def records(folder=ROOT/'content/patterns'):
+    base={r['id']:r for r in ORIGINAL['patterns']}
+    check(set(base)=={'UX%03d'%i for i in range(1,558)},'original ID set')
+    ids=set()
+    rows=[]
+    for f in sorted(folder.glob('*.json')):
+        x=json.loads(f.read_text(encoding='utf8'))
+        k=x['id']
+        check(k not in ids and re.fullmatch('UX[0-9]{3,6}',k) and k==f.stem,'Duplicate or mismatched ID in '+f.name)
+        ids.add(k)
+        for key in ['cat','name','desc']:
+            check(isinstance(x[key],str) and x[key].strip(),k+' '+key)
+        if k in base:
+            for key in ['refs','cases']:
+                check(x[key]==base[k][key],k+' original '+key+' changed, reconcile original evidence first')
+        refs=x.get('refs',[]);cases=x.get('cases',[])
+        check(isinstance(refs,list) and isinstance(cases,list),k+' links')
+        for item in refs+cases:
+            check(item['src'] in SOURCES and url_ok(item['url']) and item['title'],k+' invalid source')
+        for r in refs:
+            check(r['access'] and r['kind'],k+' reference labels')
+        for fail in x.get('failures',[]):
+            check(all(str(fail[a]).strip() for a in ('name','detect','impact','repair','test')),k+' incomplete failure')
+        aliases=list(dict.fromkeys(x.get('aliases',[])+[r['title'] for r in refs if r['title'].casefold()!=x['name'].casefold()]))
+        check(all(isinstance(a,str) and a.strip() for a in aliases),k+' alternate terms')
+        path='patterns/'+k+'/'
+        status={'reference':True,'illustration':k in FEATURED,'reviewNotes':bool(x.get('failures')),'interactive':False,'verifiedComponents':[],'verifiedTests':[]}
+        rows.append(dict(id=k,category=x['cat'],name=x['name'],description=x['desc'],aliases=aliases,original=k in base,
+            url=BASE+path,markdown=BASE+path+'index.md',json=BASE+path+'index.json',path='/'+path,
+            references=[dict(r,source=SOURCES[r['src']]['short']) for r in refs],
+            examples=[dict(r,source=SOURCES[r['src']]['short']) for r in cases],
+            related=x.get('related',[]),guidance=x.get('guidance',''),discouraged=x.get('discouraged',False),
+            failures=x.get('failures',[]),status=status))
+    check(set(base)<=ids,'Missing original records')
+    check(set(FEATURED)<=ids,'Missing featured record')
+    for r in rows:
+        check(set(r['related'])<=ids and r['id'] not in r['related'],r['id']+' broken relationship')
+    for s in SOURCES.values():
+        check(url_ok(s['url']),s['short'])
+    return rows
+
+def compile_data(rows):
+    data=dict(schemaVersion=1,base=BASE,sources=list(SOURCES.values()),patterns=rows)
+    key=hashlib.sha256(dump(data).encode()).hexdigest()[:12]
+    data['version']='0.1.0+'+key
+    return data
+
+def pack(path,files):
+    with ZipFile(path,'w') as archive:
+        for name,content in sorted(files.items()):
+            info=ZipInfo(name,(2026,1,1,0,0,0))
+            info.external_attr=0o100644<<16
+            archive.writestr(info,content,compress_type=ZIP_DEFLATED,compresslevel=9)
+
+def skill_files(data):
+    s=ROOT/'skill/ai-ux'
+    payload={f.relative_to(s).as_posix():f.read_bytes() for f in s.rglob('*') if f.is_file() and f.suffix in {'.md','.py','.yaml'} and '__pycache__' not in f.parts}
+    payload['references/patterns.json']=dump(data).encode()
+    return payload
+
+def markdown(r,data):
+    def clean(t):
+        return re.sub(r'([\\\[\]\*_\x60<>])',r'\\\1',t.replace('\n',' '))
+    listing=[f"# {r['id']} · {clean(r['name'])}",clean(r['category']),clean(r['description']),
+      f"[Canonical page]({r['url']}) · [JSON]({r['json']}) · Release {data['version']}",
+      'Reference with illustration.' if r['status']['illustration'] else 'Reference.',
+      'No interactive demo, verified tests or verified component package in this release.']
+    if r['discouraged']:listing.append('**Discouraged. Do not implement as a recommended pattern.**')
+    if r['guidance']: listing+=['## Guidance',clean(r['guidance'])]
+    for fail in r['failures']:
+        listing += ['## '+clean(fail['name'])]+['**'+label+'.** '+clean(fail[key]) for key,label in [('impact','Impact'),('detect','How to check'),('repair','Correction'),('test','Proposed regression test')]]
+    if r['related']: listing+=['## Related patterns',' · '.join(f'[{k}](../{k}/index.md)' for k in r['related'])]
+    if r['aliases']: listing+=['## Alternate terms',' · '.join(map(clean,r['aliases']))]
+    for field,title in [('references','Sources'),('examples','Product examples')]:
+        if r[field]:
+            listing+=['## '+title]
+            for ref in r[field]:
+                name=clean(ref['source']+' · '+ref['title'])
+                listing.append(f"[{name}](<{ref['url']}>)"+' · '+clean(ref.get('access',ref['kind']))+(' — '+clean(ref['note']) if ref.get('note') else ''))
+    return '\n\n'.join(listing)+'\n'

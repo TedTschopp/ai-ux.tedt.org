@@ -1,0 +1,20 @@
+{
+  "id": "UX420",
+  "cat": "Collaboration and knowledge",
+  "name": "Daily note",
+  "desc": "Create a dated writing surface automatically so new material has an immediate home without advance filing.",
+  "refs": [
+    {
+      "key": "M7",
+      "src": 15,
+      "title": "Daily Notes Pages",
+      "url": "https://maggieappleton.com/daily-notes",
+      "kind": "Essay",
+      "access": "Public",
+      "note": ""
+    }
+  ],
+  "cases": [],
+  "sites": 1,
+  "sources": 1
+}

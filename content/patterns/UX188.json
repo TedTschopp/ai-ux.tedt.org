@@ -1,0 +1,38 @@
+{
+  "id": "UX188",
+  "cat": "Delegation and permissions",
+  "name": "Undo an agent action",
+  "desc": "Offer reversal at the level of the individual change, with a preview of the state the user will restore.",
+  "refs": [
+    {
+      "key": "H45",
+      "src": 20,
+      "title": "Action receipts and the limits of undo",
+      "url": "https://www.aidesign.guide/agentic-ux-patterns/action-receipts-and-the-limits-of-undo",
+      "kind": "Product comparison",
+      "access": "Public",
+      "note": "Products include Gemini, Shopify Sidekick."
+    },
+    {
+      "key": "E13",
+      "src": 6,
+      "title": "Action audit and undo",
+      "url": "https://www.agentexperiences.com/axd/patterns#action-audit-undo",
+      "kind": "Pattern section",
+      "access": "Public",
+      "note": ""
+    },
+    {
+      "key": "A19",
+      "src": 1,
+      "title": "Agent Ledger",
+      "url": "https://www.affectui.com/components/agent-ledger",
+      "kind": "Component",
+      "access": "Pro code",
+      "note": "Public visual reference. Code requires Pro."
+    }
+  ],
+  "cases": [],
+  "sites": 3,
+  "sources": 3
+}

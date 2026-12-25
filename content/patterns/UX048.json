@@ -1,0 +1,47 @@
+{
+  "id": "UX048",
+  "cat": "Prompts and inputs",
+  "name": "Fill-in-the-blank prompt",
+  "desc": "Embed editable slots in a readable sentence so a person supplies only the missing values.",
+  "refs": [
+    {
+      "key": "S36",
+      "src": 7,
+      "title": "Madlibs",
+      "url": "https://www.shapeof.ai/patterns/madlibs",
+      "kind": "Pattern page",
+      "access": "Public",
+      "note": "The Examples section follows the pattern guidance."
+    },
+    {
+      "key": "L11",
+      "src": 14,
+      "title": "Cloze Passage",
+      "url": "https://www.aiuxpatterns.com/pattern-inline-variables.html",
+      "kind": "Pattern page",
+      "access": "Public",
+      "note": ""
+    },
+    {
+      "key": "L14",
+      "src": 14,
+      "title": "Prompt Placeholder Values",
+      "url": "https://www.aiuxpatterns.com/pattern-prompt-placeholders.html",
+      "kind": "Pattern page",
+      "access": "Public",
+      "note": ""
+    },
+    {
+      "key": "R25",
+      "src": 17,
+      "title": "Designing Input UX (Part 2)",
+      "url": "https://ai-design-patterns.com/#table-of-contents",
+      "kind": "Course outline",
+      "access": "Outline only",
+      "note": "Lesson 25 in the public outline."
+    }
+  ],
+  "cases": [],
+  "sites": 3,
+  "sources": 3
+}

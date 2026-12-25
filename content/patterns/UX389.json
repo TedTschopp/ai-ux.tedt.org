@@ -1,0 +1,47 @@
+{
+  "id": "UX389",
+  "cat": "Operations and diagnostics",
+  "name": "Parallel activity timeline",
+  "desc": "Place concurrent workers on separate lanes against one clock so overlaps, idle periods and handoffs are visible.",
+  "refs": [
+    {
+      "key": "A18",
+      "src": 1,
+      "title": "Agent Lanes",
+      "url": "https://www.affectui.com/components/agent-lanes",
+      "kind": "Component",
+      "access": "Pro code",
+      "note": "Public visual reference. Code requires Pro."
+    },
+    {
+      "key": "A34",
+      "src": 1,
+      "title": "Agent Swimlane Card",
+      "url": "https://www.affectui.com/components/agent-swimlane-card",
+      "kind": "Component",
+      "access": "Pro code",
+      "note": "Public visual reference. Code requires Pro."
+    },
+    {
+      "key": "A38",
+      "src": 1,
+      "title": "Agent Timing",
+      "url": "https://www.affectui.com/components/agent-timing",
+      "kind": "Component",
+      "access": "Pro code",
+      "note": "Public visual reference. Code requires Pro."
+    },
+    {
+      "key": "A281",
+      "src": 1,
+      "title": "Mission Timeline",
+      "url": "https://www.affectui.com/blocks/mission-timeline",
+      "kind": "UI block",
+      "access": "Pro code",
+      "note": "Public visual reference. Code requires Pro."
+    }
+  ],
+  "cases": [],
+  "sites": 1,
+  "sources": 1
+}

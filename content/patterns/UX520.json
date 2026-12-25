@@ -1,0 +1,38 @@
+{
+  "id": "UX520",
+  "cat": "Interface components",
+  "name": "Bottom tab bar",
+  "desc": "Keep the main sections within reach at the bottom of the screen and visibly mark the selected destination.",
+  "refs": [
+    {
+      "key": "C5",
+      "src": 2,
+      "title": "iOS 26 Tab Bar",
+      "url": "https://aiuxplayground.com/kits/ios-26/tab-bar",
+      "kind": "UI kit",
+      "access": "Public",
+      "note": "Prototype component from AI UX Playground’s independent UI kit."
+    },
+    {
+      "key": "C45",
+      "src": 2,
+      "title": "iOS 27 Tab Bar",
+      "url": "https://aiuxplayground.com/kits/ios-27/tab-bar",
+      "kind": "UI kit",
+      "access": "Public",
+      "note": "Prototype component from AI UX Playground’s independent UI kit."
+    },
+    {
+      "key": "C94",
+      "src": 2,
+      "title": "Wireframe Tab bar",
+      "url": "https://aiuxplayground.com/kits/wireframe/tabbar",
+      "kind": "UI kit",
+      "access": "Public",
+      "note": "Prototype component from AI UX Playground’s independent UI kit."
+    }
+  ],
+  "cases": [],
+  "sites": 1,
+  "sources": 1
+}

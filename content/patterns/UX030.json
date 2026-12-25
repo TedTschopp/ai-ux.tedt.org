@@ -1,0 +1,28 @@
+{
+  "id": "UX030",
+  "cat": "Conversation and navigation",
+  "name": "Search within conversations",
+  "desc": "Find earlier messages by their content and jump to the matching turn.",
+  "refs": [
+    {
+      "key": "P53",
+      "src": 2,
+      "title": "Conversation History Search",
+      "url": "https://aiuxplayground.com/pattern/conversation-search#evidence",
+      "kind": "Pattern page",
+      "access": "Public",
+      "note": "The Evidence section compares product implementations."
+    }
+  ],
+  "cases": [
+    {
+      "src": 2,
+      "title": "Granola Teardown: AI Meeting Notes Without a Bot",
+      "url": "https://aiuxplayground.com/teardowns/granola/meeting-notes",
+      "tag": "Conversation History Search",
+      "kind": "Linked review"
+    }
+  ],
+  "sites": 1,
+  "sources": 1
+}

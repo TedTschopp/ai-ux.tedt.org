@@ -1,0 +1,171 @@
+{
+  "id": "UX068",
+  "cat": "Prompts and inputs",
+  "name": "Tool picker",
+  "desc": "Choose which tool or connector should handle the next request and show the active choice in the composer.",
+  "refs": [
+    {
+      "key": "H8",
+      "src": 20,
+      "title": "“+” tools/connectors menu and mode chips",
+      "url": "https://www.aidesign.guide/agentic-ux-patterns/tools-connectors-menu-and-mode-chips",
+      "kind": "Product comparison",
+      "access": "Public",
+      "note": "Products include WRITER, ChatGPT, Claude."
+    },
+    {
+      "key": "P8",
+      "src": 2,
+      "title": "Tool Switching in Composer",
+      "url": "https://aiuxplayground.com/pattern/tool-switching#evidence",
+      "kind": "Pattern page",
+      "access": "Public",
+      "note": "The Evidence section compares product implementations."
+    },
+    {
+      "key": "K15",
+      "src": 9,
+      "title": "User-Directed Tool Use & Output Mode Selection",
+      "url": "https://agenticuxpatterns.com/patterns/user-directed-tool-use",
+      "kind": "Pattern page",
+      "access": "Public",
+      "note": "Design guidance for agent interfaces."
+    },
+    {
+      "key": "A115",
+      "src": 1,
+      "title": "Integration Picker",
+      "url": "https://www.affectui.com/components/integration-picker",
+      "kind": "Component",
+      "access": "Pro code",
+      "note": "Public visual reference. Code requires Pro."
+    },
+    {
+      "key": "D3",
+      "src": 2,
+      "title": "How to Design AI Chat Composer UX",
+      "url": "https://aiuxplayground.com/guides/how-to-design-ai-chat-composer#pattern-spine-tools-context-and-multimodal-intake",
+      "kind": "Illustrated guide",
+      "access": "Public",
+      "note": "Opens the relevant section in the illustrated guide."
+    },
+    {
+      "key": "D9",
+      "src": 2,
+      "title": "Designing better AI chat (part 1 of 2)",
+      "url": "https://aiuxplayground.com/guides/designing-better-ai-chat-part-1#2-replace-mystery-mode-with-explicit-control",
+      "kind": "Illustrated guide",
+      "access": "Public",
+      "note": "Opens the relevant section in the illustrated guide."
+    }
+  ],
+  "cases": [
+    {
+      "src": 2,
+      "title": "ChatGPT Interface Design: Composer & Input Bar UX",
+      "url": "https://aiuxplayground.com/teardowns/chatgpt/composer",
+      "tag": "Tool Switching in Composer",
+      "kind": "Linked review"
+    },
+    {
+      "src": 2,
+      "title": "ChatGPT vs Claude vs Perplexity vs Gemini: Composer UX Compared",
+      "url": "https://aiuxplayground.com/teardowns/compare/design-the-composer",
+      "tag": "Tool Switching in Composer",
+      "kind": "Linked review"
+    },
+    {
+      "src": 2,
+      "title": "Claude Interface Design: Composer & Skills UX",
+      "url": "https://aiuxplayground.com/teardowns/claude/composer",
+      "tag": "Tool Switching in Composer",
+      "kind": "Linked review"
+    },
+    {
+      "src": 2,
+      "title": "Claude vs Gemini vs Perplexity vs Grok: Model & Mode Picker UX",
+      "url": "https://aiuxplayground.com/teardowns/compare/model-mode-selection",
+      "tag": "Tool Switching in Composer",
+      "kind": "Linked review"
+    },
+    {
+      "src": 2,
+      "title": "DeepSeek Interface Design: Composer UX Analysis",
+      "url": "https://aiuxplayground.com/teardowns/deepseek/composer",
+      "tag": "Tool Switching in Composer",
+      "kind": "Linked review"
+    },
+    {
+      "src": 2,
+      "title": "GLM (Z.ai) Interface Design: Composer UX Analysis",
+      "url": "https://aiuxplayground.com/teardowns/z-ai/composer",
+      "tag": "Tool Switching in Composer",
+      "kind": "Linked review"
+    },
+    {
+      "src": 2,
+      "title": "Google AI Mode Interface Design: Composer UX",
+      "url": "https://aiuxplayground.com/teardowns/google-ai-mode/composer",
+      "tag": "Tool Switching in Composer",
+      "kind": "Linked review"
+    },
+    {
+      "src": 2,
+      "title": "Google Gemini Interface Design: Composer UX",
+      "url": "https://aiuxplayground.com/teardowns/gemini/composer",
+      "tag": "Tool Switching in Composer",
+      "kind": "Linked review"
+    },
+    {
+      "src": 2,
+      "title": "Grok Interface Design: Composer UX Analysis",
+      "url": "https://aiuxplayground.com/teardowns/grok/composer",
+      "tag": "Tool Switching in Composer",
+      "kind": "Linked review"
+    },
+    {
+      "src": 2,
+      "title": "Kimi Interface Design: Composer UX Analysis",
+      "url": "https://aiuxplayground.com/teardowns/kimi/composer",
+      "tag": "Tool Switching in Composer",
+      "kind": "Linked review"
+    },
+    {
+      "src": 2,
+      "title": "Lovable Interface Design: Build Composer UX",
+      "url": "https://aiuxplayground.com/teardowns/lovable/composer",
+      "tag": "Tool Switching in Composer",
+      "kind": "Linked review"
+    },
+    {
+      "src": 2,
+      "title": "Manus UX Teardown: Composer",
+      "url": "https://aiuxplayground.com/teardowns/manus/composer",
+      "tag": "Tool Switching in Composer",
+      "kind": "Linked review"
+    },
+    {
+      "src": 2,
+      "title": "Perplexity Interface Design: Search Composer UX",
+      "url": "https://aiuxplayground.com/teardowns/perplexity/composer",
+      "tag": "Tool Switching in Composer",
+      "kind": "Linked review"
+    },
+    {
+      "src": 2,
+      "title": "Qwen UX Teardown: Composer",
+      "url": "https://aiuxplayground.com/teardowns/qwen/composer",
+      "tag": "Tool Switching in Composer",
+      "kind": "Linked review"
+    },
+    {
+      "src": 2,
+      "title": "Qwen UX Teardown: Output & artifacts",
+      "url": "https://aiuxplayground.com/teardowns/qwen/output",
+      "tag": "Tool Switching in Composer",
+      "kind": "Linked review"
+    }
+  ],
+  "sites": 4,
+  "sources": 4
+}

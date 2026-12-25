@@ -1,0 +1,20 @@
+{
+  "id": "UX458",
+  "cat": "Interface components",
+  "name": "Tag entry",
+  "desc": "Turn entered values into removable tokens so a user can build and edit a set of labels.",
+  "refs": [
+    {
+      "key": "A176",
+      "src": 1,
+      "title": "Tag Input",
+      "url": "https://www.affectui.com/components/tag-input",
+      "kind": "Component",
+      "access": "Free code",
+      "note": "Public visual reference. Free component code."
+    }
+  ],
+  "cases": [],
+  "sites": 1,
+  "sources": 1
+}

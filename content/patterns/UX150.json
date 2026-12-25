@@ -1,0 +1,38 @@
+{
+  "id": "UX150",
+  "cat": "Search and understanding",
+  "name": "Search reranking",
+  "desc": "Display which candidates a ranking pass retained and let reviewers compare the new order with the original matches.",
+  "refs": [
+    {
+      "key": "A152",
+      "src": 1,
+      "title": "Rerank List",
+      "url": "https://www.affectui.com/components/rerank-list",
+      "kind": "Component",
+      "access": "Pro code",
+      "note": "Public visual reference. Code requires Pro."
+    },
+    {
+      "key": "T15",
+      "src": 4,
+      "title": "Rank",
+      "url": "https://ai-interaction.com/atlas/task/task_rank",
+      "kind": "Atlas reference",
+      "access": "Public",
+      "note": "See the example and design guidance for this action."
+    },
+    {
+      "key": "T11",
+      "src": 4,
+      "title": "Retrieve",
+      "url": "https://ai-interaction.com/atlas/task/task_retrieve",
+      "kind": "Atlas reference",
+      "access": "Public",
+      "note": "See the example and design guidance for this action."
+    }
+  ],
+  "cases": [],
+  "sites": 2,
+  "sources": 2
+}

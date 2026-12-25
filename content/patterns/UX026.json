@@ -1,0 +1,37 @@
+{
+  "id": "UX026",
+  "cat": "Conversation and navigation",
+  "name": "Slash commands",
+  "desc": "Expose commands and their arguments as soon as someone types a slash in a composer.",
+  "refs": [
+    {
+      "key": "P33",
+      "src": 2,
+      "title": "Slash Commands",
+      "url": "https://aiuxplayground.com/pattern/slash-command#evidence",
+      "kind": "Pattern page",
+      "access": "Public",
+      "note": "The Evidence section compares product implementations."
+    },
+    {
+      "key": "D12",
+      "src": 2,
+      "title": "The AI chat interface playbook: 5 patterns worth shipping",
+      "url": "https://aiuxplayground.com/guides/ai-chat-playbook#1-slash-commands-power-user-shortcuts",
+      "kind": "Illustrated guide",
+      "access": "Public",
+      "note": "Opens the relevant section in the illustrated guide."
+    }
+  ],
+  "cases": [
+    {
+      "src": 2,
+      "title": "Kimi Interface Design: Composer UX Analysis",
+      "url": "https://aiuxplayground.com/teardowns/kimi/composer",
+      "tag": "Slash Commands",
+      "kind": "Linked review"
+    }
+  ],
+  "sites": 1,
+  "sources": 1
+}

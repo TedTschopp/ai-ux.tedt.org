@@ -1,0 +1,20 @@
+{
+  "id": "UX340",
+  "cat": "Voice and multimodal interaction",
+  "name": "Overlaid guidance",
+  "desc": "Place directions, labels or task feedback over the object or real scene where the user needs them.",
+  "refs": [
+    {
+      "key": "X16 X17 X18 X31",
+      "src": 4,
+      "title": "Mixed Reality · AR Glasses · Mobile AR · Overlay HUD",
+      "url": "https://ai-interaction.com/atlas/touchpoints",
+      "kind": "Touchpoint",
+      "access": "Public",
+      "note": "Find the named items in the touchpoint list."
+    }
+  ],
+  "cases": [],
+  "sites": 1,
+  "sources": 1
+}

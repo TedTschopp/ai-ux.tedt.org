@@ -1,0 +1,123 @@
+{
+  "id": "UX012",
+  "cat": "Discovery and onboarding",
+  "name": "Progressive disclosure",
+  "desc": "Show the common choices first and reveal advanced settings when the user asks for them.",
+  "refs": [
+    {
+      "key": "P96",
+      "src": 2,
+      "title": "Progressive Disclosure",
+      "url": "https://aiuxplayground.com/pattern/progressive-disclosure#evidence",
+      "kind": "Pattern page",
+      "access": "Public",
+      "note": "The Evidence section compares product implementations."
+    },
+    {
+      "key": "K5",
+      "src": 9,
+      "title": "Progressive Disclosure Modes",
+      "url": "https://agenticuxpatterns.com/patterns/progressive-disclosure-modes",
+      "kind": "Pattern page",
+      "access": "Public",
+      "note": "Design guidance for agent interfaces."
+    },
+    {
+      "key": "I31",
+      "src": 10,
+      "title": "Progressive disclosure",
+      "url": "https://catalogue.projectsbyif.com/patterns/progressive-disclosure/",
+      "kind": "Pattern page",
+      "access": "Public",
+      "note": ""
+    }
+  ],
+  "cases": [
+    {
+      "src": 2,
+      "title": "Ask Maps by Google Maps: Chat Beside the Map",
+      "url": "https://aiuxplayground.com/teardowns/google-maps/ask-maps",
+      "tag": "Progressive Disclosure",
+      "kind": "Linked review"
+    },
+    {
+      "src": 2,
+      "title": "ChatGPT Intelligent UI: GPT-6 Generative UI Teardown",
+      "url": "https://aiuxplayground.com/teardowns/chatgpt/intelligent-ui",
+      "tag": "Progressive Disclosure",
+      "kind": "Linked review"
+    },
+    {
+      "src": 2,
+      "title": "ChatGPT UX Teardown: Personalization & memory",
+      "url": "https://aiuxplayground.com/teardowns/chatgpt/personalization",
+      "tag": "Progressive Disclosure",
+      "kind": "Linked review"
+    },
+    {
+      "src": 2,
+      "title": "Claude UX Teardown: Personalization & memory",
+      "url": "https://aiuxplayground.com/teardowns/claude/personalization",
+      "tag": "Progressive Disclosure",
+      "kind": "Linked review"
+    },
+    {
+      "src": 2,
+      "title": "Grok Interface Design: Composer UX Analysis",
+      "url": "https://aiuxplayground.com/teardowns/grok/composer",
+      "tag": "Progressive Disclosure",
+      "kind": "Linked review"
+    },
+    {
+      "src": 2,
+      "title": "Kimi Interface Design: Composer UX Analysis",
+      "url": "https://aiuxplayground.com/teardowns/kimi/composer",
+      "tag": "Progressive Disclosure",
+      "kind": "Linked review"
+    },
+    {
+      "src": 2,
+      "title": "Manus UX Teardown: Composer",
+      "url": "https://aiuxplayground.com/teardowns/manus/composer",
+      "tag": "Progressive Disclosure",
+      "kind": "Linked review"
+    },
+    {
+      "src": 2,
+      "title": "Manus UX Teardown: Onboarding",
+      "url": "https://aiuxplayground.com/teardowns/manus/onboarding",
+      "tag": "Progressive Disclosure",
+      "kind": "Linked review"
+    },
+    {
+      "src": 2,
+      "title": "Manus UX Teardown: Output & artifacts",
+      "url": "https://aiuxplayground.com/teardowns/manus/output",
+      "tag": "Progressive Disclosure",
+      "kind": "Linked review"
+    },
+    {
+      "src": 2,
+      "title": "Perplexity UX Teardown: Personalization & memory",
+      "url": "https://aiuxplayground.com/teardowns/perplexity/personalization",
+      "tag": "Progressive Disclosure",
+      "kind": "Linked review"
+    },
+    {
+      "src": 2,
+      "title": "Qwen UX Teardown: Composer",
+      "url": "https://aiuxplayground.com/teardowns/qwen/composer",
+      "tag": "Progressive Disclosure",
+      "kind": "Linked review"
+    },
+    {
+      "src": 2,
+      "title": "Qwen UX Teardown: Output & artifacts",
+      "url": "https://aiuxplayground.com/teardowns/qwen/output",
+      "tag": "Progressive Disclosure",
+      "kind": "Linked review"
+    }
+  ],
+  "sites": 3,
+  "sources": 3
+}

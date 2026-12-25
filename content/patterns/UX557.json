@@ -1,0 +1,20 @@
+{
+  "id": "UX557",
+  "cat": "Shopping and payments",
+  "name": "Sponsored result disclosure",
+  "desc": "Separate paid placements from the generated answer and mark their commercial origin so readers can identify advertising.",
+  "refs": [
+    {
+      "key": "BB5",
+      "src": 6,
+      "title": "ChatGPT Ads or the Answer Itself: Where to Spend This Holiday Season",
+      "url": "https://www.agentexperiences.com/blog/chatgpt-ads-vs-organic",
+      "kind": "Field notes",
+      "access": "Public",
+      "note": "Worked scenario in the Agent Experiences blog."
+    }
+  ],
+  "cases": [],
+  "sites": 1,
+  "sources": 1
+}

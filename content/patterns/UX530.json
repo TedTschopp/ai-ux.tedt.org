@@ -1,0 +1,38 @@
+{
+  "id": "UX530",
+  "cat": "Interface components",
+  "name": "Bottom sheet",
+  "desc": "Slide a secondary task up from the lower edge. Let the user expand the panel or return to the underlying screen.",
+  "refs": [
+    {
+      "key": "C26",
+      "src": 2,
+      "title": "iOS 26 Sheet",
+      "url": "https://aiuxplayground.com/kits/ios-26/sheet",
+      "kind": "UI kit",
+      "access": "Public",
+      "note": "Prototype component from AI UX Playground’s independent UI kit."
+    },
+    {
+      "key": "C69",
+      "src": 2,
+      "title": "iOS 27 Sheet",
+      "url": "https://aiuxplayground.com/kits/ios-27/sheet",
+      "kind": "UI kit",
+      "access": "Public",
+      "note": "Prototype component from AI UX Playground’s independent UI kit."
+    },
+    {
+      "key": "C125",
+      "src": 2,
+      "title": "Wireframe Bottom sheet",
+      "url": "https://aiuxplayground.com/kits/wireframe/sheet",
+      "kind": "UI kit",
+      "access": "Public",
+      "note": "Prototype component from AI UX Playground’s independent UI kit."
+    }
+  ],
+  "cases": [],
+  "sites": 1,
+  "sources": 1
+}

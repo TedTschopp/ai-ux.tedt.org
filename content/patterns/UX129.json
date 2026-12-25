@@ -1,0 +1,20 @@
+{
+  "id": "UX129",
+  "cat": "Results and editing",
+  "name": "Restructure content",
+  "desc": "Turn existing material into a different organization, such as a list, outline or table, retaining the original meaning.",
+  "refs": [
+    {
+      "key": "S54",
+      "src": 7,
+      "title": "Restructure",
+      "url": "https://www.shapeof.ai/patterns/restructure",
+      "kind": "Pattern page",
+      "access": "Public",
+      "note": "The Examples section follows the pattern guidance."
+    }
+  ],
+  "cases": [],
+  "sites": 1,
+  "sources": 1
+}

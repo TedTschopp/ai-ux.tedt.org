@@ -1,0 +1,20 @@
+{
+  "id": "UX399",
+  "cat": "Operations and diagnostics",
+  "name": "Synchronization view",
+  "desc": "Show which inputs must arrive before a parallel workflow can continue and which steps are waiting.",
+  "refs": [
+    {
+      "key": "A139",
+      "src": 1,
+      "title": "Petri Net",
+      "url": "https://www.affectui.com/components/petri-net",
+      "kind": "Component",
+      "access": "Pro code",
+      "note": "Public visual reference. Code requires Pro."
+    }
+  ],
+  "cases": [],
+  "sites": 1,
+  "sources": 1
+}

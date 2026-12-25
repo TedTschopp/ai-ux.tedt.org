@@ -1,0 +1,20 @@
+{
+  "id": "UX440",
+  "cat": "Interface components",
+  "name": "Tree navigation",
+  "desc": "Expand nested branches on demand so people can explore a hierarchy without opening every level.",
+  "refs": [
+    {
+      "key": "A197",
+      "src": 1,
+      "title": "Tree View",
+      "url": "https://www.affectui.com/components/tree-view",
+      "kind": "Component",
+      "access": "Free code",
+      "note": "Public visual reference. Free component code."
+    }
+  ],
+  "cases": [],
+  "sites": 1,
+  "sources": 1
+}

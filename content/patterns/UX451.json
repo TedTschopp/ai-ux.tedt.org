@@ -1,0 +1,56 @@
+{
+  "id": "UX451",
+  "cat": "Interface components",
+  "name": "Slider or dial",
+  "desc": "Expose an adjustable quantity on a visible scale with its current value and meaningful endpoints.",
+  "refs": [
+    {
+      "key": "C17",
+      "src": 2,
+      "title": "iOS 26 Slider",
+      "url": "https://aiuxplayground.com/kits/ios-26/slider",
+      "kind": "UI kit",
+      "access": "Public",
+      "note": "Prototype component from AI UX Playground’s independent UI kit."
+    },
+    {
+      "key": "C59",
+      "src": 2,
+      "title": "iOS 27 Slider",
+      "url": "https://aiuxplayground.com/kits/ios-27/slider",
+      "kind": "UI kit",
+      "access": "Public",
+      "note": "Prototype component from AI UX Playground’s independent UI kit."
+    },
+    {
+      "key": "C117",
+      "src": 2,
+      "title": "Wireframe Slider",
+      "url": "https://aiuxplayground.com/kits/wireframe/slider",
+      "kind": "UI kit",
+      "access": "Public",
+      "note": "Prototype component from AI UX Playground’s independent UI kit."
+    },
+    {
+      "key": "T46",
+      "src": 4,
+      "title": "Adjust Control",
+      "url": "https://ai-interaction.com/atlas/task/human_adjust_control",
+      "kind": "Atlas reference",
+      "access": "Public",
+      "note": "See the example and design guidance for this action."
+    },
+    {
+      "key": "X35",
+      "src": 4,
+      "title": "Slider/Dial",
+      "url": "https://ai-interaction.com/atlas/touchpoints",
+      "kind": "Touchpoint",
+      "access": "Public",
+      "note": "Find “Slider/Dial” in the touchpoint list."
+    }
+  ],
+  "cases": [],
+  "sites": 2,
+  "sources": 2
+}

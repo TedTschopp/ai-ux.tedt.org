@@ -1,0 +1,20 @@
+{
+  "id": "UX443",
+  "cat": "Interface components",
+  "name": "Scrollable region",
+  "desc": "Allow a long panel to scroll independently while surrounding controls stay available.",
+  "refs": [
+    {
+      "key": "A163",
+      "src": 1,
+      "title": "Scroll Area",
+      "url": "https://www.affectui.com/components/scroll-area",
+      "kind": "Component",
+      "access": "Free code",
+      "note": "Public visual reference. Free component code."
+    }
+  ],
+  "cases": [],
+  "sites": 1,
+  "sources": 1
+}

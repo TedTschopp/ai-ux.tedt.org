@@ -1,0 +1,38 @@
+{
+  "id": "UX487",
+  "cat": "Results and editing",
+  "name": "Draft generation",
+  "desc": "Turn a short brief into editable content. Keep the result separate from a final action such as publishing or sending.",
+  "refs": [
+    {
+      "key": "A97",
+      "src": 1,
+      "title": "Email Draft",
+      "url": "https://www.affectui.com/components/email-draft",
+      "kind": "Component",
+      "access": "Free code",
+      "note": "Public visual reference. Free component code."
+    },
+    {
+      "key": "A202",
+      "src": 1,
+      "title": "Writing Assistant",
+      "url": "https://www.affectui.com/components/writing-assistant",
+      "kind": "Component",
+      "access": "Pro code",
+      "note": "Public visual reference. Code requires Pro."
+    },
+    {
+      "key": "T21",
+      "src": 4,
+      "title": "Generate",
+      "url": "https://ai-interaction.com/atlas/task/task_generate",
+      "kind": "Atlas reference",
+      "access": "Public",
+      "note": "See the example and design guidance for this action."
+    }
+  ],
+  "cases": [],
+  "sites": 2,
+  "sources": 2
+}

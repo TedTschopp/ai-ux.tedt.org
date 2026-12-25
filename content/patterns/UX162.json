@@ -1,0 +1,20 @@
+{
+  "id": "UX162",
+  "cat": "Delegation and permissions",
+  "name": "Agent marketplace",
+  "desc": "Browse and compare agents available for installation, with enough information to assess their publisher and access needs.",
+  "refs": [
+    {
+      "key": "P67",
+      "src": 2,
+      "title": "Agent Marketplace",
+      "url": "https://aiuxplayground.com/pattern/agent-marketplace#evidence",
+      "kind": "Pattern page",
+      "access": "Public",
+      "note": "The Evidence section compares product implementations."
+    }
+  ],
+  "cases": [],
+  "sites": 1,
+  "sources": 1
+}

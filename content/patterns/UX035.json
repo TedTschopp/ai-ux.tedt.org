@@ -1,0 +1,78 @@
+{
+  "id": "UX035",
+  "cat": "Conversation and navigation",
+  "name": "Conversation branches",
+  "desc": "Fork an earlier turn to explore a different request while keeping the original discussion intact.",
+  "refs": [
+    {
+      "key": "H38",
+      "src": 20,
+      "title": "Branch a conversation from an earlier turn",
+      "url": "https://www.aidesign.guide/agentic-ux-patterns/branch-a-conversation-from-an-earlier-turn",
+      "kind": "Product comparison",
+      "access": "Public",
+      "note": "Products include VS Code Copilot, Codex."
+    },
+    {
+      "key": "P13",
+      "src": 2,
+      "title": "Thread Branching",
+      "url": "https://aiuxplayground.com/pattern/thread-branch#evidence",
+      "kind": "Pattern page",
+      "access": "Public",
+      "note": "The Evidence section compares product implementations."
+    },
+    {
+      "key": "S9",
+      "src": 7,
+      "title": "Branches",
+      "url": "https://www.shapeof.ai/patterns/branches",
+      "kind": "Pattern page",
+      "access": "Public",
+      "note": "The Examples section follows the pattern guidance."
+    },
+    {
+      "key": "A145",
+      "src": 1,
+      "title": "Prompt History",
+      "url": "https://www.affectui.com/components/prompt-history",
+      "kind": "Component",
+      "access": "Pro code",
+      "note": "Public visual reference. Code requires Pro."
+    },
+    {
+      "key": "D9",
+      "src": 2,
+      "title": "Designing better AI chat (part 1 of 2)",
+      "url": "https://aiuxplayground.com/guides/designing-better-ai-chat-part-1#4-design-for-how-people-actually-think-in-branches",
+      "kind": "Illustrated guide",
+      "access": "Public",
+      "note": "Opens the relevant section in the illustrated guide."
+    }
+  ],
+  "cases": [
+    {
+      "src": 2,
+      "title": "ChatGPT Output UX: Response Refinement & Editing",
+      "url": "https://aiuxplayground.com/teardowns/chatgpt/output",
+      "tag": "Thread Branching",
+      "kind": "Linked review"
+    },
+    {
+      "src": 2,
+      "title": "Claude Output UX: In-Thread Replies & Feedback",
+      "url": "https://aiuxplayground.com/teardowns/claude/output",
+      "tag": "Thread Branching",
+      "kind": "Linked review"
+    },
+    {
+      "src": 2,
+      "title": "Google Gemini Output UX: Tables, Sources & Export",
+      "url": "https://aiuxplayground.com/teardowns/gemini/output",
+      "tag": "Thread Branching",
+      "kind": "Linked review"
+    }
+  ],
+  "sites": 4,
+  "sources": 4
+}

@@ -1,0 +1,38 @@
+{
+  "id": "UX156",
+  "cat": "Search and understanding",
+  "name": "Ranked recommendations",
+  "desc": "Order candidates against explicit criteria and make the leading choice easy to identify.",
+  "refs": [
+    {
+      "key": "T15",
+      "src": 4,
+      "title": "Rank",
+      "url": "https://ai-interaction.com/atlas/task/task_rank",
+      "kind": "Atlas reference",
+      "access": "Public",
+      "note": "See the example and design guidance for this action."
+    },
+    {
+      "key": "R26",
+      "src": 17,
+      "title": "Designing Output UX",
+      "url": "https://ai-design-patterns.com/#table-of-contents",
+      "kind": "Course outline",
+      "access": "Outline only",
+      "note": "Lesson 26 in the public outline."
+    },
+    {
+      "key": "N1",
+      "src": 18,
+      "title": "Design patterns for AI products",
+      "url": "https://maven.com/web-adventures/design-patterns-ai-interfaces#outcomes",
+      "kind": "Course outline",
+      "access": "Outline only",
+      "note": ""
+    }
+  ],
+  "cases": [],
+  "sites": 3,
+  "sources": 3
+}

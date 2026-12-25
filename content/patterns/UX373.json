@@ -1,0 +1,29 @@
+{
+  "id": "UX373",
+  "cat": "Agent coordination",
+  "name": "Pairwise judging",
+  "desc": "Compare two candidates at a time and expose which candidate advances and why.",
+  "refs": [
+    {
+      "key": "A117",
+      "src": 1,
+      "title": "Judge Bracket",
+      "url": "https://www.affectui.com/components/judge-bracket",
+      "kind": "Component",
+      "access": "Pro code",
+      "note": "Public visual reference. Code requires Pro."
+    },
+    {
+      "key": "T38",
+      "src": 4,
+      "title": "Choose Winner",
+      "url": "https://ai-interaction.com/atlas/task/human_choose",
+      "kind": "Atlas reference",
+      "access": "Public",
+      "note": "See the example and design guidance for this action."
+    }
+  ],
+  "cases": [],
+  "sites": 2,
+  "sources": 2
+}

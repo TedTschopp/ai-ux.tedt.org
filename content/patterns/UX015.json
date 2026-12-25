@@ -1,0 +1,154 @@
+{
+  "id": "UX015",
+  "cat": "Discovery and onboarding",
+  "name": "Prompt and workflow recipes",
+  "desc": "Provide reusable starting instructions for a particular job. Let users adjust them before starting.",
+  "refs": [
+    {
+      "key": "P57",
+      "src": 2,
+      "title": "Conversation Templates",
+      "url": "https://aiuxplayground.com/pattern/conversation-templates#evidence",
+      "kind": "Pattern page",
+      "access": "Public",
+      "note": "The Evidence section compares product implementations."
+    },
+    {
+      "key": "S64",
+      "src": 7,
+      "title": "Templates",
+      "url": "https://www.shapeof.ai/patterns/templates",
+      "kind": "Pattern page",
+      "access": "Public",
+      "note": "The Examples section follows the pattern guidance."
+    },
+    {
+      "key": "K7",
+      "src": 9,
+      "title": "Scenario Templates & Recipes",
+      "url": "https://agenticuxpatterns.com/patterns/scenario-templates-and-recipes",
+      "kind": "Pattern page",
+      "access": "Public",
+      "note": "Design guidance for agent interfaces."
+    },
+    {
+      "key": "L13",
+      "src": 14,
+      "title": "Prompt Templates",
+      "url": "https://www.aiuxpatterns.com/pattern-prompt-templates.html",
+      "kind": "Pattern page",
+      "access": "Public",
+      "note": ""
+    },
+    {
+      "key": "A146",
+      "src": 1,
+      "title": "Prompt Library",
+      "url": "https://www.affectui.com/components/prompt-library",
+      "kind": "Component",
+      "access": "Pro code",
+      "note": "Public visual reference. Code requires Pro."
+    },
+    {
+      "key": "U3",
+      "src": 13,
+      "title": "Start with templates",
+      "url": "https://aiverse.design/patterns/discovering-templates",
+      "kind": "Preview",
+      "access": "Coming soon",
+      "note": "Listed as upcoming on the index."
+    },
+    {
+      "key": "R16 R25",
+      "src": 17,
+      "title": "Onboarding AI Features · Designing Input UX (Part 2)",
+      "url": "https://ai-design-patterns.com/#table-of-contents",
+      "kind": "Course outline",
+      "access": "Outline only",
+      "note": "Lessons 16 and 25 in the public outline. Lesson 16 is upcoming."
+    },
+    {
+      "key": "N1",
+      "src": 18,
+      "title": "Design patterns for AI products",
+      "url": "https://maven.com/web-adventures/design-patterns-ai-interfaces#outcomes",
+      "kind": "Course outline",
+      "access": "Outline only",
+      "note": ""
+    }
+  ],
+  "cases": [
+    {
+      "src": 2,
+      "title": "Granola Teardown: AI Meeting Notes Without a Bot",
+      "url": "https://aiuxplayground.com/teardowns/granola/meeting-notes",
+      "tag": "Conversation Templates",
+      "kind": "Linked review"
+    },
+    {
+      "src": 13,
+      "title": "Canva's Images",
+      "url": "https://aiverse.design/browse/canva-images",
+      "tag": "Start with templates",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Canva's Presentation",
+      "url": "https://aiverse.design/browse/canva-presentation",
+      "tag": "Start with templates",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Clay AI's linking variables in pre-built prompts",
+      "url": "https://aiverse.design/browse/clay-ai-variable-linking-in-pre-built-ai-action",
+      "tag": "Start with templates",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Clay's reusable AI actions library",
+      "url": "https://aiverse.design/browse/clay-s-reusable-ai-actions-library",
+      "tag": "Start with templates",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Copilot's prompt library",
+      "url": "https://aiverse.design/browse/copilot-prompt-library",
+      "tag": "Start with templates",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Microsoft Powerpoint's Chatbot",
+      "url": "https://aiverse.design/browse/microsoft-powerpoint-copilot",
+      "tag": "Start with templates",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Origami's composer with suggestions",
+      "url": "https://aiverse.design/browse/origami-composer-suggestions",
+      "tag": "Start with templates",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Reducto's sample demo",
+      "url": "https://aiverse.design/browse/reducto-sample-demo",
+      "tag": "Start with templates",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "v0's Vercel Screenshot to Code",
+      "url": "https://aiverse.design/browse/v0-vercel-screenshot-to-code",
+      "tag": "Start with templates",
+      "kind": "Tagged example"
+    }
+  ],
+  "sites": 8,
+  "sources": 8
+}

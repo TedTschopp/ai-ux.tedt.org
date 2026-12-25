@@ -1,0 +1,47 @@
+{
+  "id": "UX506",
+  "cat": "Evidence and trust",
+  "name": "Citation preview",
+  "desc": "Preview the source and supporting excerpt on hover or focus before navigating away from an answer.",
+  "refs": [
+    {
+      "key": "H16",
+      "src": 20,
+      "title": "Inline citations and sources panel",
+      "url": "https://www.aidesign.guide/agentic-ux-patterns/inline-citations-and-sources-panel",
+      "kind": "Product comparison",
+      "access": "Public",
+      "note": "Products include NotebookLM, Perplexity, ChatGPT."
+    },
+    {
+      "key": "P103",
+      "src": 2,
+      "title": "Citations",
+      "url": "https://aiuxplayground.com/pattern/citations#evidence",
+      "kind": "Pattern page",
+      "access": "Public",
+      "note": "The Evidence section compares product implementations."
+    },
+    {
+      "key": "A42",
+      "src": 1,
+      "title": "AI Answer",
+      "url": "https://www.affectui.com/components/ai-answer",
+      "kind": "Component",
+      "access": "Pro code",
+      "note": "Public visual reference. Code requires Pro."
+    },
+    {
+      "key": "D2",
+      "src": 2,
+      "title": "How to Design AI Citations & Sources UX",
+      "url": "https://aiuxplayground.com/guides/how-to-design-ai-citations#pattern-spine-preview-audit-and-correction",
+      "kind": "Illustrated guide",
+      "access": "Public",
+      "note": "Opens the relevant section in the illustrated guide."
+    }
+  ],
+  "cases": [],
+  "sites": 3,
+  "sources": 3
+}

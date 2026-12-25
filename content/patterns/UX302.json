@@ -1,0 +1,20 @@
+{
+  "id": "UX302",
+  "cat": "Sign-in and security",
+  "name": "Unsafe destination warning",
+  "desc": "Interrupt navigation to a questionable destination with an explanation and a prominent way back.",
+  "refs": [
+    {
+      "key": "I67",
+      "src": 10,
+      "title": "Making it harder to use sites that might be insecure",
+      "url": "https://catalogue.projectsbyif.com/patterns/making-it-harder-to-use-sites-that-might-be-insecure/",
+      "kind": "Pattern page",
+      "access": "Public",
+      "note": ""
+    }
+  ],
+  "cases": [],
+  "sites": 1,
+  "sources": 1
+}

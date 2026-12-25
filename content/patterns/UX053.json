@@ -1,0 +1,38 @@
+{
+  "id": "UX053",
+  "cat": "Prompts and inputs",
+  "name": "Prompt examples and placeholders",
+  "desc": "Use an example or a prefilled instruction to show a useful level of specificity before the first request.",
+  "refs": [
+    {
+      "key": "D15",
+      "src": 2,
+      "title": "Onboarding users to AI: 4 patterns that shorten the blank prompt",
+      "url": "https://aiuxplayground.com/guides/ai-onboarding#1-example-prompts-show-don-t-tell",
+      "kind": "Illustrated guide",
+      "access": "Public",
+      "note": "Opens the relevant section in the illustrated guide."
+    },
+    {
+      "key": "R16",
+      "src": 17,
+      "title": "Onboarding AI Features",
+      "url": "https://ai-design-patterns.com/#table-of-contents",
+      "kind": "Course outline",
+      "access": "Outline only",
+      "note": "Lesson 16 in the public outline. Listed as upcoming."
+    },
+    {
+      "key": "N1",
+      "src": 18,
+      "title": "Design patterns for AI products",
+      "url": "https://maven.com/web-adventures/design-patterns-ai-interfaces#outcomes",
+      "kind": "Course outline",
+      "access": "Outline only",
+      "note": ""
+    }
+  ],
+  "cases": [],
+  "sites": 3,
+  "sources": 3
+}

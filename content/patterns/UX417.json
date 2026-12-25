@@ -1,0 +1,20 @@
+{
+  "id": "UX417",
+  "cat": "Collaboration and knowledge",
+  "name": "Executable notebook",
+  "desc": "Interleave narrative, editable code and the results of running it in one shareable document.",
+  "refs": [
+    {
+      "key": "M3",
+      "src": 15,
+      "title": "Computational Notebooks",
+      "url": "https://maggieappleton.com/computational-notebooks",
+      "kind": "Essay",
+      "access": "Public",
+      "note": ""
+    }
+  ],
+  "cases": [],
+  "sites": 1,
+  "sources": 1
+}

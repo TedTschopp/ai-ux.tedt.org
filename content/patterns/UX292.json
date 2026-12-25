@@ -1,0 +1,20 @@
+{
+  "id": "UX292",
+  "cat": "Sign-in and security",
+  "name": "Gesture sign-in",
+  "desc": "Use a previously chosen gesture or pattern to unlock a device or request access.",
+  "refs": [
+    {
+      "key": "I45",
+      "src": 10,
+      "title": "Gesture authentication",
+      "url": "https://catalogue.projectsbyif.com/patterns/gesture-authentication/",
+      "kind": "Pattern page",
+      "access": "Public",
+      "note": ""
+    }
+  ],
+  "cases": [],
+  "sites": 1,
+  "sources": 1
+}

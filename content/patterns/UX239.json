@@ -1,0 +1,56 @@
+{
+  "id": "UX239",
+  "cat": "Evidence and trust",
+  "name": "Explanation on demand",
+  "desc": "Let people ask why an outcome occurred and inspect the important inputs or rules behind it.",
+  "refs": [
+    {
+      "key": "K29",
+      "src": 9,
+      "title": "Explanation-on-Demand",
+      "url": "https://agenticuxpatterns.com/patterns/explanation-on-demand",
+      "kind": "Demo",
+      "access": "Public",
+      "note": "Dustin Kirk’s interactive example."
+    },
+    {
+      "key": "I32",
+      "src": 10,
+      "title": "Query an event",
+      "url": "https://catalogue.projectsbyif.com/patterns/query-an-event/",
+      "kind": "Pattern page",
+      "access": "Public",
+      "note": ""
+    },
+    {
+      "key": "E11",
+      "src": 6,
+      "title": "Explainable rationale",
+      "url": "https://www.agentexperiences.com/axd/patterns#explainable-rationale",
+      "kind": "Pattern section",
+      "access": "Public",
+      "note": ""
+    },
+    {
+      "key": "T8",
+      "src": 4,
+      "title": "Explain / Interpret",
+      "url": "https://ai-interaction.com/atlas/task/task_explain",
+      "kind": "Atlas reference",
+      "access": "Public",
+      "note": "See the example and design guidance for this action."
+    },
+    {
+      "key": "M12",
+      "src": 15,
+      "title": "Algorithmic Transparency",
+      "url": "https://maggieappleton.com/algorithmic-transparency",
+      "kind": "Essay",
+      "access": "Public",
+      "note": ""
+    }
+  ],
+  "cases": [],
+  "sites": 5,
+  "sources": 5
+}

@@ -1,0 +1,20 @@
+{
+  "id": "UX349",
+  "cat": "Shopping and payments",
+  "name": "Purchase activity log",
+  "desc": "List what an agent has ordered, what needs approval and the current status of each purchase.",
+  "refs": [
+    {
+      "key": "P6",
+      "src": 2,
+      "title": "Activity Log",
+      "url": "https://aiuxplayground.com/pattern/activity-log#evidence",
+      "kind": "Pattern page",
+      "access": "Public",
+      "note": "The Evidence section compares product implementations."
+    }
+  ],
+  "cases": [],
+  "sites": 1,
+  "sources": 1
+}

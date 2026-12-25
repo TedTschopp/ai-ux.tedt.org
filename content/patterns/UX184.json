@@ -1,0 +1,29 @@
+{
+  "id": "UX184",
+  "cat": "Delegation and permissions",
+  "name": "Hard usage limit",
+  "desc": "Stop a run when its allowance is exhausted. Explain the limit and ask whether to extend it or finish.",
+  "refs": [
+    {
+      "key": "H29",
+      "src": 20,
+      "title": "Pause at a run limit",
+      "url": "https://www.aidesign.guide/agentic-ux-patterns/pause-at-a-run-limit",
+      "kind": "Product comparison",
+      "access": "Public",
+      "note": "Products include Zapier, VS Code Copilot."
+    },
+    {
+      "key": "P146",
+      "src": 2,
+      "title": "Hard Budget Ceilings",
+      "url": "https://aiuxplayground.com/pattern/hard-budget-ceilings#evidence",
+      "kind": "Pattern page",
+      "access": "Public",
+      "note": "The Evidence section compares product implementations."
+    }
+  ],
+  "cases": [],
+  "sites": 2,
+  "sources": 2
+}

@@ -1,0 +1,167 @@
+{
+  "id": "UX370",
+  "cat": "Agent coordination",
+  "name": "Parallel tasks and merge",
+  "desc": "Split independent work across agents and collect the results in a common view that exposes stragglers.",
+  "refs": [
+    {
+      "key": "E31",
+      "src": 6,
+      "title": "Parallel Fan-Out / Fan-In",
+      "url": "https://www.agentexperiences.com/axd/patterns#parallel-fan-out",
+      "kind": "Pattern section",
+      "access": "Public",
+      "note": ""
+    },
+    {
+      "key": "A3",
+      "src": 1,
+      "title": "Agent Branches",
+      "url": "https://www.affectui.com/components/agent-branches",
+      "kind": "Component",
+      "access": "Pro code",
+      "note": "Public visual reference. Code requires Pro."
+    },
+    {
+      "key": "A102",
+      "src": 1,
+      "title": "Fan-out Grid",
+      "url": "https://www.affectui.com/components/fan-out-grid",
+      "kind": "Component",
+      "access": "Pro code",
+      "note": "Public visual reference. Code requires Pro."
+    },
+    {
+      "key": "U23",
+      "src": 13,
+      "title": "Parallel processing",
+      "url": "https://aiverse.design/patterns/observing-parallel",
+      "kind": "Gallery",
+      "access": "Pro gallery",
+      "note": "Public description. Full gallery requires sign-in."
+    }
+  ],
+  "cases": [
+    {
+      "src": 13,
+      "title": "/playground's drag to iterate",
+      "url": "https://aiverse.design/browse/playground-drag-to-iterate",
+      "tag": "Parallel processing",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "AnswerGrid's bulk extraction",
+      "url": "https://aiverse.design/browse/answergrid-s-bulk-research",
+      "tag": "Parallel processing",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Antigravity's inbox of agents",
+      "url": "https://aiverse.design/browse/antigravity-multiple-agents",
+      "tag": "Parallel processing",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Beanstalk's managing multiple agents",
+      "url": "https://aiverse.design/browse/beanstalk-orchestration",
+      "tag": "Parallel processing",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Clay AI's waterfall workflow of multiple agents",
+      "url": "https://aiverse.design/browse/clay-ai-waterfall-workflow-of-multiple-agent",
+      "tag": "Parallel processing",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Codex's thinking loading state",
+      "url": "https://aiverse.design/browse/codex-loading-state",
+      "tag": "Parallel processing",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Conductor's overseeing multiple agents",
+      "url": "https://aiverse.design/browse/conductor-s-overseeing-multiple-agents",
+      "tag": "Parallel processing",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Elicit's bulk extraction from research papers",
+      "url": "https://aiverse.design/browse/elicit-s-bulk-extraction-from-research-papers",
+      "tag": "Parallel processing",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Figma's drag to create content",
+      "url": "https://aiverse.design/browse/figma-s-drag-to-create-content",
+      "tag": "Parallel processing",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Google sheets's ai generation",
+      "url": "https://aiverse.design/browse/google-sheets-ai-generation",
+      "tag": "Parallel processing",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Hyperagent's command center",
+      "url": "https://aiverse.design/browse/hyperagent-command-center",
+      "tag": "Parallel processing",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Intent's orchestration of coding agents",
+      "url": "https://aiverse.design/browse/intent-orchestration",
+      "tag": "Parallel processing",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Kimi's agent swarm",
+      "url": "https://aiverse.design/browse/kimi-swarm",
+      "tag": "Parallel processing",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Manus parallel chats states",
+      "url": "https://aiverse.design/browse/manus-chat-status",
+      "tag": "Parallel processing",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Paradigm's parallel processing",
+      "url": "https://aiverse.design/browse/paradigm-bulk-processing",
+      "tag": "Parallel processing",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Roro's multiple agents orchestration",
+      "url": "https://aiverse.design/browse/roro-multipleagents",
+      "tag": "Parallel processing",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "V7 Go's bulk extraction",
+      "url": "https://aiverse.design/browse/v7-go-s-bulk-extraction",
+      "tag": "Parallel processing",
+      "kind": "Tagged example"
+    }
+  ],
+  "sites": 3,
+  "sources": 3
+}

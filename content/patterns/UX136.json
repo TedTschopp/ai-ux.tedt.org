@@ -1,0 +1,56 @@
+{
+  "id": "UX136",
+  "cat": "Results and editing",
+  "name": "Restyle a result",
+  "desc": "Apply the visual or writing style of a reference to an existing output while retaining its subject or meaning.",
+  "refs": [
+    {
+      "key": "P42",
+      "src": 2,
+      "title": "Style Transfer",
+      "url": "https://aiuxplayground.com/pattern/style-transfer#evidence",
+      "kind": "Pattern page",
+      "access": "Public",
+      "note": "The Evidence section compares product implementations."
+    },
+    {
+      "key": "S55",
+      "src": 7,
+      "title": "Restyle",
+      "url": "https://www.shapeof.ai/patterns/restyle",
+      "kind": "Pattern page",
+      "access": "Public",
+      "note": "The Examples section follows the pattern guidance."
+    },
+    {
+      "key": "D14",
+      "src": 2,
+      "title": "Visual AI patterns from Midjourney, Figma, and Runway",
+      "url": "https://aiuxplayground.com/guides/visual-ai-patterns#4-style-transfer-apply-aesthetic-recipes",
+      "kind": "Illustrated guide",
+      "access": "Public",
+      "note": "Opens the relevant section in the illustrated guide."
+    },
+    {
+      "key": "R26",
+      "src": 17,
+      "title": "Designing Output UX",
+      "url": "https://ai-design-patterns.com/#table-of-contents",
+      "kind": "Course outline",
+      "access": "Outline only",
+      "note": "Lesson 26 in the public outline."
+    },
+    {
+      "key": "N1",
+      "src": 18,
+      "title": "Design patterns for AI products",
+      "url": "https://maven.com/web-adventures/design-patterns-ai-interfaces#outcomes",
+      "kind": "Course outline",
+      "access": "Outline only",
+      "note": ""
+    }
+  ],
+  "cases": [],
+  "sites": 4,
+  "sources": 4
+}

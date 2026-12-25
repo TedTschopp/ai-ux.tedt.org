@@ -1,0 +1,47 @@
+{
+  "id": "UX024",
+  "cat": "Conversation and navigation",
+  "name": "Conversation feed states",
+  "desc": "Distinguish pending, streaming, complete and failed messages so the user knows when to respond.",
+  "refs": [
+    {
+      "key": "E6",
+      "src": 6,
+      "title": "Feed states",
+      "url": "https://www.agentexperiences.com/axd/patterns#chat-feed",
+      "kind": "Pattern section",
+      "access": "Public",
+      "note": ""
+    },
+    {
+      "key": "A233",
+      "src": 1,
+      "title": "AI Chat / Progress",
+      "url": "https://www.affectui.com/screens/agent-chat-progress",
+      "kind": "Screen",
+      "access": "Pro code",
+      "note": "Public visual reference. Code requires Pro."
+    },
+    {
+      "key": "D1",
+      "src": 2,
+      "title": "The Eight States Every AI Feature Needs Before Launch",
+      "url": "https://aiuxplayground.com/guides/ai-feature-launch-states",
+      "kind": "Illustrated guide",
+      "access": "Public",
+      "note": "Find the named state in the eight-state guide."
+    },
+    {
+      "key": "W10",
+      "src": 11,
+      "title": "Optimistic UI Patterns",
+      "url": "https://www.voiceofai.io/chapters/optimistic-ui",
+      "kind": "Handbook",
+      "access": "Public",
+      "note": "Handbook chapter. Examples appear in the browser after the page loads."
+    }
+  ],
+  "cases": [],
+  "sites": 4,
+  "sources": 4
+}

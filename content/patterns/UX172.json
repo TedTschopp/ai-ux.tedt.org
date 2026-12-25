@@ -1,0 +1,38 @@
+{
+  "id": "UX172",
+  "cat": "Delegation and permissions",
+  "name": "Impact preview",
+  "desc": "Identify which records, people or projects a proposed change could affect before accepting it.",
+  "refs": [
+    {
+      "key": "P135",
+      "src": 2,
+      "title": "Blast Radius Visualization",
+      "url": "https://aiuxplayground.com/pattern/blast-radius-visualization#evidence",
+      "kind": "Pattern page",
+      "access": "Public",
+      "note": "The Evidence section compares product implementations."
+    },
+    {
+      "key": "A310",
+      "src": 1,
+      "title": "Approval UI for AI agents: what to show before an agent acts",
+      "url": "https://www.affectui.com/guides/approval-ui-ai-agents",
+      "kind": "Guide",
+      "access": "Public",
+      "note": ""
+    },
+    {
+      "key": "B7",
+      "src": 6,
+      "title": "When an AI Agent Can't Take It Back, Who Agreed?",
+      "url": "https://www.agentexperiences.com/blog/irreversible-agent-actions",
+      "kind": "Field notes",
+      "access": "Public",
+      "note": ""
+    }
+  ],
+  "cases": [],
+  "sites": 3,
+  "sources": 3
+}

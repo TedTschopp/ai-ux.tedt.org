@@ -1,0 +1,38 @@
+{
+  "id": "UX112",
+  "cat": "Results and editing",
+  "name": "Draft preview",
+  "desc": "Offer a quick, lower-cost sample before committing to a detailed or expensive generation.",
+  "refs": [
+    {
+      "key": "S25",
+      "src": 7,
+      "title": "Draft mode",
+      "url": "https://www.shapeof.ai/patterns/draft-mode",
+      "kind": "Pattern page",
+      "access": "Public",
+      "note": "The Examples section follows the pattern guidance."
+    },
+    {
+      "key": "S56",
+      "src": 7,
+      "title": "Sample response",
+      "url": "https://www.shapeof.ai/patterns/sample-response",
+      "kind": "Pattern page",
+      "access": "Public",
+      "note": "The Examples section follows the pattern guidance."
+    },
+    {
+      "key": "U24",
+      "src": 13,
+      "title": "Preview",
+      "url": "https://aiverse.design/patterns/observing-preview",
+      "kind": "Gallery",
+      "access": "Free account",
+      "note": "Public description. Full gallery requires sign-in."
+    }
+  ],
+  "cases": [],
+  "sites": 2,
+  "sources": 2
+}

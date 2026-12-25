@@ -1,0 +1,20 @@
+{
+  "id": "UX378",
+  "cat": "Agent coordination",
+  "name": "Single writer",
+  "desc": "Let multiple specialists advise, but designate one actor to apply changes to a shared record.",
+  "refs": [
+    {
+      "key": "E43",
+      "src": 6,
+      "title": "Many agents, one writer",
+      "url": "https://www.agentexperiences.com/axd/entry-points",
+      "kind": "Guide",
+      "access": "Public",
+      "note": ""
+    }
+  ],
+  "cases": [],
+  "sites": 1,
+  "sources": 1
+}

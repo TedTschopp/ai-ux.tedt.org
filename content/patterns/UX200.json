@@ -1,0 +1,55 @@
+{
+  "id": "UX200",
+  "cat": "Progress and monitoring",
+  "name": "Loading skeleton",
+  "desc": "Reserve the expected content layout with placeholders that give way to real data as it arrives.",
+  "refs": [
+    {
+      "key": "P30",
+      "src": 2,
+      "title": "Skeleton Screens",
+      "url": "https://aiuxplayground.com/pattern/skeleton-loader#evidence",
+      "kind": "Pattern page",
+      "access": "Public",
+      "note": "The Evidence section compares product implementations."
+    },
+    {
+      "key": "A169",
+      "src": 1,
+      "title": "Skeleton",
+      "url": "https://www.affectui.com/components/skeleton",
+      "kind": "Component",
+      "access": "Free code",
+      "note": "Public visual reference. Free component code."
+    },
+    {
+      "key": "A299",
+      "src": 1,
+      "title": "Shimmer Loader",
+      "url": "https://www.affectui.com/motion/shimmer-loader",
+      "kind": "Motion",
+      "access": "Free code",
+      "note": "Public visual reference. Free component code."
+    },
+    {
+      "key": "W10",
+      "src": 11,
+      "title": "Optimistic UI Patterns",
+      "url": "https://www.voiceofai.io/chapters/optimistic-ui",
+      "kind": "Handbook",
+      "access": "Public",
+      "note": "Handbook chapter. Examples appear in the browser after the page loads."
+    }
+  ],
+  "cases": [
+    {
+      "src": 2,
+      "title": "ChatGPT Intelligent UI: GPT-6 Generative UI Teardown",
+      "url": "https://aiuxplayground.com/teardowns/chatgpt/intelligent-ui",
+      "tag": "Skeleton Screens",
+      "kind": "Linked review"
+    }
+  ],
+  "sites": 3,
+  "sources": 3
+}

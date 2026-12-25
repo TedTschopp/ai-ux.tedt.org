@@ -1,0 +1,29 @@
+{
+  "id": "UX064",
+  "cat": "Prompts and inputs",
+  "name": "Bulk input",
+  "desc": "Accept multiple records together, validate each one and surface exceptions without discarding valid entries.",
+  "refs": [
+    {
+      "key": "P92",
+      "src": 2,
+      "title": "Batch Input Processing",
+      "url": "https://aiuxplayground.com/pattern/batch-input-processing#evidence",
+      "kind": "Pattern page",
+      "access": "Public",
+      "note": "The Evidence section compares product implementations."
+    },
+    {
+      "key": "S5",
+      "src": 7,
+      "title": "Auto-fill",
+      "url": "https://www.shapeof.ai/patterns/auto-fill",
+      "kind": "Pattern page",
+      "access": "Public",
+      "note": "The Examples section follows the pattern guidance."
+    }
+  ],
+  "cases": [],
+  "sites": 2,
+  "sources": 2
+}

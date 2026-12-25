@@ -1,0 +1,65 @@
+{
+  "id": "UX075",
+  "cat": "Prompts and inputs",
+  "name": "Variation controls",
+  "desc": "Expose settings such as randomness, image dimensions or the number of outputs at generation time.",
+  "refs": [
+    {
+      "key": "P58",
+      "src": 2,
+      "title": "Text-to-Image with Advanced Controls",
+      "url": "https://aiuxplayground.com/pattern/text-to-image-controls#evidence",
+      "kind": "Pattern page",
+      "access": "Public",
+      "note": "The Evidence section compares product implementations."
+    },
+    {
+      "key": "S44",
+      "src": 7,
+      "title": "Parameters",
+      "url": "https://www.shapeof.ai/patterns/parameters",
+      "kind": "Pattern page",
+      "access": "Public",
+      "note": "The Examples section follows the pattern guidance."
+    },
+    {
+      "key": "L10",
+      "src": 14,
+      "title": "Configurable Controls",
+      "url": "https://www.aiuxpatterns.com/pattern-configure-controls.html",
+      "kind": "Pattern page",
+      "access": "Public",
+      "note": ""
+    },
+    {
+      "key": "D14",
+      "src": 2,
+      "title": "Visual AI patterns from Midjourney, Figma, and Runway",
+      "url": "https://aiuxplayground.com/guides/visual-ai-patterns#5-text-to-image-controls-beyond-the-prompt",
+      "kind": "Illustrated guide",
+      "access": "Public",
+      "note": "Opens the relevant section in the illustrated guide."
+    },
+    {
+      "key": "F3",
+      "src": 16,
+      "title": "Content creation controls",
+      "url": "https://uxdesign.cc/how-can-ai-ui-capture-intent-d7a6d0393ded",
+      "kind": "Article section",
+      "access": "Medium",
+      "note": "Section 3 of 3."
+    },
+    {
+      "key": "R5",
+      "src": 17,
+      "title": "Temperature",
+      "url": "https://ai-design-patterns.com/#table-of-contents",
+      "kind": "Course outline",
+      "access": "Outline only",
+      "note": "Lesson 5 in the public outline."
+    }
+  ],
+  "cases": [],
+  "sites": 5,
+  "sources": 5
+}

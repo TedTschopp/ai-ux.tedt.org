@@ -1,0 +1,38 @@
+{
+  "id": "UX498",
+  "cat": "Design system workflows",
+  "name": "Design rules in the editor",
+  "desc": "Expose a design system’s checks inside the authoring environment so problems appear while a component is still being built.",
+  "refs": [
+    {
+      "key": "Z25",
+      "src": 21,
+      "title": "Claude Code Figma Design System: How to Test It (Tutorial)",
+      "url": "https://www.intodesignsystems.com/blog/how-to-test-figma-design-system-claude-code",
+      "kind": "Article",
+      "access": "Public",
+      "note": ""
+    },
+    {
+      "key": "Z20",
+      "src": 21,
+      "title": "From Markdown to Scripts: Automating Design Systems",
+      "url": "https://www.intodesignsystems.com/agenda/from-markdown-to-scripts",
+      "kind": "Session abstract",
+      "access": "Abstract only",
+      "note": "Public session description. Recording access may vary."
+    },
+    {
+      "key": "Z22",
+      "src": 21,
+      "title": "Encoding Governance on Agentic Design Systems",
+      "url": "https://www.intodesignsystems.com/agenda/towards-an-agentic-design-system",
+      "kind": "Session abstract",
+      "access": "Abstract only",
+      "note": "Public session description. Recording access may vary."
+    }
+  ],
+  "cases": [],
+  "sites": 1,
+  "sources": 1
+}

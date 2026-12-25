@@ -1,0 +1,20 @@
+{
+  "id": "UX509",
+  "cat": "Progress and monitoring",
+  "name": "Edit pending instructions",
+  "desc": "Show the messages waiting for an agent and let a person revise, reorder or remove them before delivery.",
+  "refs": [
+    {
+      "key": "B1",
+      "src": 6,
+      "title": "Steering an AI Agent While It Works",
+      "url": "https://www.agentexperiences.com/blog/steering-a-running-agent",
+      "kind": "Field notes",
+      "access": "Public",
+      "note": ""
+    }
+  ],
+  "cases": [],
+  "sites": 1,
+  "sources": 1
+}

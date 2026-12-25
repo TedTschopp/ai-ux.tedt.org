@@ -1,0 +1,56 @@
+{
+  "id": "UX250",
+  "cat": "Feedback and recovery",
+  "name": "Rate an answer",
+  "desc": "Collect an explicit judgment on one result with a rating control and an optional reason.",
+  "refs": [
+    {
+      "key": "P95",
+      "src": 2,
+      "title": "Feedback",
+      "url": "https://aiuxplayground.com/pattern/feedback-loops#evidence",
+      "kind": "Pattern page",
+      "access": "Public",
+      "note": "The Evidence section compares product implementations."
+    },
+    {
+      "key": "G21",
+      "src": 5,
+      "title": "Design to capture user feedback",
+      "url": "https://www.agenticpathdesign.com/ai-patterns/capture-user-feedback",
+      "kind": "Pattern page",
+      "access": "Public",
+      "note": "Sharang Sharma’s GenAI design guidance."
+    },
+    {
+      "key": "S51",
+      "src": 7,
+      "title": "Rating",
+      "url": "https://www.shapeof.ai/patterns/rating",
+      "kind": "Pattern page",
+      "access": "Public",
+      "note": "The Examples section follows the pattern guidance."
+    },
+    {
+      "key": "K8",
+      "src": 9,
+      "title": "Feedback on Results & Rating Controls",
+      "url": "https://agenticuxpatterns.com/patterns/feedback-on-results",
+      "kind": "Pattern page",
+      "access": "Public",
+      "note": "Design guidance for agent interfaces."
+    },
+    {
+      "key": "A148",
+      "src": 1,
+      "title": "Rating",
+      "url": "https://www.affectui.com/components/rating",
+      "kind": "Component",
+      "access": "Free code",
+      "note": "Public visual reference. Free component code."
+    }
+  ],
+  "cases": [],
+  "sites": 5,
+  "sources": 5
+}

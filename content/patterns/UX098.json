@@ -1,0 +1,141 @@
+{
+  "id": "UX098",
+  "cat": "Context and personalization",
+  "name": "Personalized interface",
+  "desc": "Adapt defaults, content or layout to the task and user while preserving familiar controls and a way to change the choice.",
+  "refs": [
+    {
+      "key": "I2",
+      "src": 10,
+      "title": "Adapt to content and context",
+      "url": "https://catalogue.projectsbyif.com/patterns/adapt-to-content-and-context/",
+      "kind": "Pattern page",
+      "access": "Public",
+      "note": ""
+    },
+    {
+      "key": "E12",
+      "src": 6,
+      "title": "Adaptive interface",
+      "url": "https://www.agentexperiences.com/axd/patterns#adaptive-interface",
+      "kind": "Pattern section",
+      "access": "Public",
+      "note": ""
+    },
+    {
+      "key": "T24",
+      "src": 4,
+      "title": "Adapt",
+      "url": "https://ai-interaction.com/atlas/task/task_adapt",
+      "kind": "Atlas reference",
+      "access": "Public",
+      "note": "See the example and design guidance for this action."
+    },
+    {
+      "key": "O5",
+      "src": 19,
+      "title": "Next generation of UX",
+      "url": "https://aianddesign.systems/#content",
+      "kind": "Course outline",
+      "access": "Outline only",
+      "note": "Chapter 5 in the public outline."
+    },
+    {
+      "key": "U40",
+      "src": 13,
+      "title": "Personalization",
+      "url": "https://aiverse.design/patterns",
+      "kind": "Index entry",
+      "access": "Coming soon",
+      "note": "Listed as upcoming on the index."
+    }
+  ],
+  "cases": [
+    {
+      "src": 13,
+      "title": "Arc's smart renaming",
+      "url": "https://aiverse.design/browse/arc-s-smart-renaming",
+      "tag": "Personalization",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Bevel's personality selection",
+      "url": "https://aiverse.design/browse/bevel-personality-selection",
+      "tag": "Personalization",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Clay's reusable AI actions library",
+      "url": "https://aiverse.design/browse/clay-s-reusable-ai-actions-library",
+      "tag": "Personalization",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Copilot's personalizing voice assistant",
+      "url": "https://aiverse.design/browse/copilot-personalize",
+      "tag": "Personalization",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Github's Copilot Docs",
+      "url": "https://aiverse.design/browse/github-copilot-docs",
+      "tag": "Personalization",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "mymind's auto categorization",
+      "url": "https://aiverse.design/browse/mymind-auto-categorization",
+      "tag": "Personalization",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "mymind's auto categorization",
+      "url": "https://aiverse.design/browse/mymind-auto-categorization-2",
+      "tag": "Personalization",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Netflix's Personalized movie covers",
+      "url": "https://aiverse.design/browse/netflix-personalized-movie-covers",
+      "tag": "Personalization",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "New Computer's Dot assistant",
+      "url": "https://aiverse.design/browse/new-computer-s-dot-assistant",
+      "tag": "Personalization",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Youtube's like button glows when Youtuber says \"Like\"",
+      "url": "https://aiverse.design/browse/youtube-like-button-glows",
+      "tag": "Personalization",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Zed.dev's resuable prompt library in code editor",
+      "url": "https://aiverse.design/browse/zed-dev-resuable-prompt-library",
+      "tag": "Personalization",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Zed.dev's smart context commands",
+      "url": "https://aiverse.design/browse/zed-dev-smart-context-commands",
+      "tag": "Personalization",
+      "kind": "Tagged example"
+    }
+  ],
+  "sites": 5,
+  "sources": 5
+}

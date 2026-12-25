@@ -1,0 +1,20 @@
+{
+  "id": "UX333",
+  "cat": "Voice and multimodal interaction",
+  "name": "Audio review and correction",
+  "desc": "Let listeners identify and correct, skip or remove an inaccurate or sensitive section of generated audio.",
+  "refs": [
+    {
+      "key": "Y5",
+      "src": 12,
+      "title": "Content control",
+      "url": "https://medium.com/design-bootcamp/designing-audio-ai-people-actually-trust-25ccf6144292",
+      "kind": "Article section",
+      "access": "Medium",
+      "note": "Guideline 5 of 7."
+    }
+  ],
+  "cases": [],
+  "sites": 1,
+  "sources": 1
+}

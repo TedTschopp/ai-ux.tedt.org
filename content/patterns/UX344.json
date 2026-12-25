@@ -1,0 +1,20 @@
+{
+  "id": "UX344",
+  "cat": "Shopping and payments",
+  "name": "Cross-store cart",
+  "desc": "Collect products from multiple sellers in a shared basket while retaining each seller’s delivery and return terms.",
+  "refs": [
+    {
+      "key": "P2",
+      "src": 2,
+      "title": "Universal Cart",
+      "url": "https://aiuxplayground.com/pattern/universal-cart#evidence",
+      "kind": "Pattern page",
+      "access": "Public",
+      "note": "The Evidence section compares product implementations."
+    }
+  ],
+  "cases": [],
+  "sites": 1,
+  "sources": 1
+}

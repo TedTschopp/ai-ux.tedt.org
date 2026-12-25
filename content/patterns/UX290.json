@@ -1,0 +1,20 @@
+{
+  "id": "UX290",
+  "cat": "Sign-in and security",
+  "name": "Physical verification device",
+  "desc": "Prompt the user to present a registered device as an additional sign-in step.",
+  "refs": [
+    {
+      "key": "I14",
+      "src": 10,
+      "title": "Multi-factor authentication with a physical object",
+      "url": "https://catalogue.projectsbyif.com/patterns/multi-factor-authentication-with-a-physical-object/",
+      "kind": "Pattern page",
+      "access": "Public",
+      "note": ""
+    }
+  ],
+  "cases": [],
+  "sites": 1,
+  "sources": 1
+}

@@ -1,0 +1,29 @@
+{
+  "id": "UX318",
+  "cat": "Voice and multimodal interaction",
+  "name": "End-of-turn detection",
+  "desc": "Use pauses and other speech cues to determine when the speaker is done, allowing time for hesitation.",
+  "refs": [
+    {
+      "key": "W16",
+      "src": 11,
+      "title": "Voice Activity Detection",
+      "url": "https://www.voiceofai.io/chapters/voice-activity-detection",
+      "kind": "Handbook",
+      "access": "Public",
+      "note": "Handbook chapter. Examples appear in the browser after the page loads."
+    },
+    {
+      "key": "W3",
+      "src": 11,
+      "title": "Turn-Taking & Barge-In",
+      "url": "https://www.voiceofai.io/chapters/turn-taking",
+      "kind": "Handbook",
+      "access": "Public",
+      "note": "Handbook chapter. Examples appear in the browser after the page loads."
+    }
+  ],
+  "cases": [],
+  "sites": 1,
+  "sources": 1
+}

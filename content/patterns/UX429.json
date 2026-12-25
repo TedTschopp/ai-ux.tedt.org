@@ -1,0 +1,20 @@
+{
+  "id": "UX429",
+  "cat": "Collaboration and knowledge",
+  "name": "Team administration",
+  "desc": "List workspace members, invite people and edit each person’s role and access.",
+  "refs": [
+    {
+      "key": "A267",
+      "src": 1,
+      "title": "Settings / Teams",
+      "url": "https://www.affectui.com/screens/settings-members",
+      "kind": "Screen",
+      "access": "Pro code",
+      "note": "Public visual reference. Code requires Pro."
+    }
+  ],
+  "cases": [],
+  "sites": 1,
+  "sources": 1
+}

@@ -1,0 +1,29 @@
+{
+  "id": "UX152",
+  "cat": "Search and understanding",
+  "name": "Knowledge graph",
+  "desc": "Represent concepts as connected nodes so users can explore relationships and move from one item to another.",
+  "refs": [
+    {
+      "key": "P101",
+      "src": 2,
+      "title": "Knowledge Graph",
+      "url": "https://aiuxplayground.com/pattern/knowledge-graph#evidence",
+      "kind": "Pattern page",
+      "access": "Public",
+      "note": "The Evidence section compares product implementations."
+    },
+    {
+      "key": "A122",
+      "src": 1,
+      "title": "Memory Graph",
+      "url": "https://www.affectui.com/components/memory-graph",
+      "kind": "Component",
+      "access": "Pro code",
+      "note": "Public visual reference. Code requires Pro."
+    }
+  ],
+  "cases": [],
+  "sites": 2,
+  "sources": 2
+}

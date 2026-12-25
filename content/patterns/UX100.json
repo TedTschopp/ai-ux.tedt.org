@@ -1,0 +1,594 @@
+{
+  "id": "UX100",
+  "cat": "Results and editing",
+  "name": "Streaming answer",
+  "desc": "Reveal usable parts of an answer as they arrive. Let the reader stop generation or keep reading a previous section.",
+  "refs": [
+    {
+      "key": "P11",
+      "src": 2,
+      "title": "Streaming",
+      "url": "https://aiuxplayground.com/pattern/streaming#evidence",
+      "kind": "Pattern page",
+      "access": "Public",
+      "note": "The Evidence section compares product implementations."
+    },
+    {
+      "key": "K20",
+      "src": 9,
+      "title": "Streaming Results (Visualizations)",
+      "url": "https://agenticuxpatterns.com/patterns/streaming-results-visualizations",
+      "kind": "Pattern page",
+      "access": "Public",
+      "note": "Design guidance for agent interfaces."
+    },
+    {
+      "key": "A154",
+      "src": 1,
+      "title": "Response Stream",
+      "url": "https://www.affectui.com/components/response-stream",
+      "kind": "Component",
+      "access": "Pro code",
+      "note": "Public visual reference. Code requires Pro."
+    },
+    {
+      "key": "A42",
+      "src": 1,
+      "title": "AI Answer",
+      "url": "https://www.affectui.com/components/ai-answer",
+      "kind": "Component",
+      "access": "Pro code",
+      "note": "Public visual reference. Code requires Pro."
+    },
+    {
+      "key": "D9",
+      "src": 2,
+      "title": "Designing better AI chat (part 1 of 2)",
+      "url": "https://aiuxplayground.com/guides/designing-better-ai-chat-part-1#1-legibility-first-show-that-work-is-happening",
+      "kind": "Illustrated guide",
+      "access": "Public",
+      "note": "Opens the relevant section in the illustrated guide."
+    },
+    {
+      "key": "D11",
+      "src": 2,
+      "title": "The trust stack: 7 patterns that make AI feel safe to use",
+      "url": "https://aiuxplayground.com/guides/trust-stack#3-streaming-responses-the-illusion-of-conversation",
+      "kind": "Illustrated guide",
+      "access": "Public",
+      "note": "Opens the relevant section in the illustrated guide."
+    },
+    {
+      "key": "D1",
+      "src": 2,
+      "title": "The Eight States Every AI Feature Needs Before Launch",
+      "url": "https://aiuxplayground.com/guides/ai-feature-launch-states#streaming",
+      "kind": "Illustrated guide",
+      "access": "Public",
+      "note": "Opens the relevant section in the illustrated guide."
+    },
+    {
+      "key": "A306",
+      "src": 1,
+      "title": "Streaming AI responses in React without layout shift",
+      "url": "https://www.affectui.com/guides/streaming-ai-responses-react",
+      "kind": "Guide",
+      "access": "Public",
+      "note": ""
+    },
+    {
+      "key": "T21",
+      "src": 4,
+      "title": "Generate",
+      "url": "https://ai-interaction.com/atlas/task/task_generate",
+      "kind": "Atlas reference",
+      "access": "Public",
+      "note": "See the example and design guidance for this action."
+    },
+    {
+      "key": "W9",
+      "src": 11,
+      "title": "Streaming Typography",
+      "url": "https://www.voiceofai.io/chapters/streaming-typography",
+      "kind": "Handbook",
+      "access": "Public",
+      "note": "Handbook chapter. Examples appear in the browser after the page loads."
+    },
+    {
+      "key": "U21",
+      "src": 13,
+      "title": "Streaming + Realtime",
+      "url": "https://aiverse.design/patterns/observing-streaming",
+      "kind": "Gallery",
+      "access": "Free account",
+      "note": "Public description. Full gallery requires sign-in."
+    }
+  ],
+  "cases": [
+    {
+      "src": 2,
+      "title": "Ask YouTube: Guides Built From Video",
+      "url": "https://aiuxplayground.com/teardowns/youtube/ask-youtube",
+      "tag": "Streaming",
+      "kind": "Linked review"
+    },
+    {
+      "src": 2,
+      "title": "ChatGPT Intelligent UI: GPT-6 Generative UI Teardown",
+      "url": "https://aiuxplayground.com/teardowns/chatgpt/intelligent-ui",
+      "tag": "Streaming",
+      "kind": "Linked review"
+    },
+    {
+      "src": 2,
+      "title": "ChatGPT vs Claude vs Perplexity vs Gemini: Output & Artifacts UX",
+      "url": "https://aiuxplayground.com/teardowns/compare/output-artifacts-refinement",
+      "tag": "Streaming",
+      "kind": "Linked review"
+    },
+    {
+      "src": 2,
+      "title": "How to Design an AI Feature: Step-by-Step",
+      "url": "https://aiuxplayground.com/guides/how-to-design-an-ai-feature",
+      "tag": "Streaming",
+      "kind": "Linked review"
+    },
+    {
+      "src": 13,
+      "title": "Alexa's voice",
+      "url": "https://aiverse.design/browse/alexa-voice",
+      "tag": "Streaming + Realtime",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Apple's Siri AI",
+      "url": "https://aiverse.design/browse/apple-siri-ai",
+      "tag": "Streaming + Realtime",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Apple's writing assistance",
+      "url": "https://aiverse.design/browse/apple-s-writing-assistance",
+      "tag": "Streaming + Realtime",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Arc Search's browse for me",
+      "url": "https://aiverse.design/browse/arc-search-s-browse-for-me",
+      "tag": "Streaming + Realtime",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Arc's ask on any page",
+      "url": "https://aiverse.design/browse/arc-s-ask-on-any-page",
+      "tag": "Streaming + Realtime",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Arc's Pinch to Summarize",
+      "url": "https://aiverse.design/browse/arc-pinch-to-summarize",
+      "tag": "Streaming + Realtime",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "ChatGPT's halloween delight",
+      "url": "https://aiverse.design/browse/chatgpt-halloween-delight",
+      "tag": "Streaming + Realtime",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "ChatGPT's Text (2022)",
+      "url": "https://aiverse.design/browse/chatgpt-text",
+      "tag": "Streaming + Realtime",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Clackety Clack's voice-based note taking onboarding",
+      "url": "https://aiverse.design/browse/voice-based-note-taking",
+      "tag": "Streaming + Realtime",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Claude code's reasoning chain",
+      "url": "https://aiverse.design/browse/claude-code-reasoning-chain",
+      "tag": "Streaming + Realtime",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Claude Design's game while waiting",
+      "url": "https://aiverse.design/browse/claude-design-game",
+      "tag": "Streaming + Realtime",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Claude's loading states when searching vs writing",
+      "url": "https://aiverse.design/browse/claude-loading-states",
+      "tag": "Streaming + Realtime",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Cloudflare's Ask AI chat",
+      "url": "https://aiverse.design/browse/cloudflare-askai",
+      "tag": "Streaming + Realtime",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Cove's new chat on canvas",
+      "url": "https://aiverse.design/browse/cove-new-chat",
+      "tag": "Streaming + Realtime",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Cresta's chat",
+      "url": "https://aiverse.design/browse/cresta-chat",
+      "tag": "Streaming + Realtime",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Decohere's image reference",
+      "url": "https://aiverse.design/browse/decohere-s-image-reference",
+      "tag": "Streaming + Realtime",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Decohere's realtime image creation",
+      "url": "https://aiverse.design/browse/decohere-s-realtime-image-creation",
+      "tag": "Streaming + Realtime",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Delphi's chat with digital mind",
+      "url": "https://aiverse.design/browse/delphi-chat-with-digital-mind",
+      "tag": "Streaming + Realtime",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Elicit's bulk extraction from research papers",
+      "url": "https://aiverse.design/browse/elicit-s-bulk-extraction-from-research-papers",
+      "tag": "Streaming + Realtime",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Figma's drag to create content",
+      "url": "https://aiverse.design/browse/figma-s-drag-to-create-content",
+      "tag": "Streaming + Realtime",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Figma's text to image prompt input",
+      "url": "https://aiverse.design/browse/figma-s-text-to-image-prompt-input",
+      "tag": "Streaming + Realtime",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Firefly's structure reference & editing",
+      "url": "https://aiverse.design/browse/firefly-s-structure-reference-editing",
+      "tag": "Streaming + Realtime",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Grammarly's writing assistant",
+      "url": "https://aiverse.design/browse/grammarly-writing-sssistant",
+      "tag": "Streaming + Realtime",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Granola's note taking (2024)",
+      "url": "https://aiverse.design/browse/granola-s-human-in-the-loop-note-taking",
+      "tag": "Streaming + Realtime",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Hey Pi's Chat Assistant",
+      "url": "https://aiverse.design/browse/hey-pi-assistant",
+      "tag": "Streaming + Realtime",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Image generation by remixing",
+      "url": "https://aiverse.design/browse/image-generation-by-remixing",
+      "tag": "Streaming + Realtime",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Instagram's AI chatbot",
+      "url": "https://aiverse.design/browse/instagram-s-ai-chatbot",
+      "tag": "Streaming + Realtime",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Instagram's story image creation",
+      "url": "https://aiverse.design/browse/instagram-story-image-creation",
+      "tag": "Streaming + Realtime",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "iPadOS's image generation using a rough sketch",
+      "url": "https://aiverse.design/browse/ipados-image-generation-using-a-rough-sketch",
+      "tag": "Streaming + Realtime",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Krea AI's Realtime image generation",
+      "url": "https://aiverse.design/browse/krea-ai-s-realtime-image-generation",
+      "tag": "Streaming + Realtime",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Krea's realtime image generation",
+      "url": "https://aiverse.design/browse/krea-realtime",
+      "tag": "Streaming + Realtime",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Legora's autofill action",
+      "url": "https://aiverse.design/browse/legora-autofill-action",
+      "tag": "Streaming + Realtime",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "LinkedIn's drafting a message",
+      "url": "https://aiverse.design/browse/linkedin-s-drafting-a-message",
+      "tag": "Streaming + Realtime",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "LinkedIn's drafting a post",
+      "url": "https://aiverse.design/browse/linkedin-s-drafting-a-post",
+      "tag": "Streaming + Realtime",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Meta AI's Image editing",
+      "url": "https://aiverse.design/browse/meta-ai-image-editing",
+      "tag": "Streaming + Realtime",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Meta AI's realtime image creation",
+      "url": "https://aiverse.design/browse/meta-ai-s-realtime-image-creation",
+      "tag": "Streaming + Realtime",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Miro's AI canvas to doc summarization",
+      "url": "https://aiverse.design/browse/miro-ai-canvas-to-doc-summarization",
+      "tag": "Streaming + Realtime",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Miro's AI shortcuts",
+      "url": "https://aiverse.design/browse/miro-ai-shortcuts",
+      "tag": "Streaming + Realtime",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Miro's AI sidekicks creating as agents",
+      "url": "https://aiverse.design/browse/miro-ai-sidekicks-creating-as-agents",
+      "tag": "Streaming + Realtime",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Miro's AI sidekicks critiquing as agents",
+      "url": "https://aiverse.design/browse/miro-ai-sidekicks-critiquing-as-agents",
+      "tag": "Streaming + Realtime",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Mixpanel's dashboard building using AI",
+      "url": "https://aiverse.design/browse/mixpanel-dashboard-building",
+      "tag": "Streaming + Realtime",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Monologue's voice typing",
+      "url": "https://aiverse.design/browse/monologue-voice-typing",
+      "tag": "Streaming + Realtime",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Muse's Pro Drawing AI",
+      "url": "https://aiverse.design/browse/muse-pro-drawing-ai",
+      "tag": "Streaming + Realtime",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Notion's transcription meeting notes",
+      "url": "https://aiverse.design/browse/notion-transcription-meeting-notes",
+      "tag": "Streaming + Realtime",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "PamPam's map curation",
+      "url": "https://aiverse.design/browse/pampam-s-map-curation",
+      "tag": "Streaming + Realtime",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Photomath's scan to get step-by-step solution",
+      "url": "https://aiverse.design/browse/photomath-s-scan-to-get-step-by-step-solution",
+      "tag": "Streaming + Realtime",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Playground's image generation",
+      "url": "https://aiverse.design/browse/playground-s-image-generation",
+      "tag": "Streaming + Realtime",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Poe's Chatbot",
+      "url": "https://aiverse.design/browse/poe-chatbot",
+      "tag": "Streaming + Realtime",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Relume's text to site map creation",
+      "url": "https://aiverse.design/browse/relume-s-text-to-site-map-creation",
+      "tag": "Streaming + Realtime",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Roomsmith's adding objects by drawing",
+      "url": "https://aiverse.design/browse/roomsmith-drawing-objects",
+      "tag": "Streaming + Realtime",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Salesforce's lightning canvas editing widgets using AI",
+      "url": "https://aiverse.design/browse/salesforce-lightning-canvas-editing-widgets",
+      "tag": "Streaming + Realtime",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Salesforce's lightning canvas text to widget",
+      "url": "https://aiverse.design/browse/salesforce-lightning-canvas-text-to-widget",
+      "tag": "Streaming + Realtime",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Salesforce's PDF summary",
+      "url": "https://aiverse.design/browse/salesforce-pdf-summary",
+      "tag": "Streaming + Realtime",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Samsung's photo editing",
+      "url": "https://aiverse.design/browse/samsung-s-photo-editing",
+      "tag": "Streaming + Realtime",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Samsung's text editing",
+      "url": "https://aiverse.design/browse/samsung-s-text-editing",
+      "tag": "Streaming + Realtime",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Samsung's transcribing audio",
+      "url": "https://aiverse.design/browse/samsung-s-transcribing-audio",
+      "tag": "Streaming + Realtime",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Strawberry browser's multi-agent skillset",
+      "url": "https://aiverse.design/browse/strawberry-browser",
+      "tag": "Streaming + Realtime",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Subform's non-linear conversation",
+      "url": "https://aiverse.design/browse/subform-s-non-linear-conversation",
+      "tag": "Streaming + Realtime",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Telepatia's chatbar",
+      "url": "https://aiverse.design/browse/telepatia-chatbar",
+      "tag": "Streaming + Realtime",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Telepatia's side chat",
+      "url": "https://aiverse.design/browse/telepatia-side-chat",
+      "tag": "Streaming + Realtime",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "v0.dev's streaming loading state",
+      "url": "https://aiverse.design/browse/v0-streaming",
+      "tag": "Streaming + Realtime",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "V7 Go's bulk extraction",
+      "url": "https://aiverse.design/browse/v7-go-s-bulk-extraction",
+      "tag": "Streaming + Realtime",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Variant's chat to generate designs",
+      "url": "https://aiverse.design/browse/variant-chat-ui",
+      "tag": "Streaming + Realtime",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Whatsapp's AI chatbot",
+      "url": "https://aiverse.design/browse/whatsapp-s-meta-ai",
+      "tag": "Streaming + Realtime",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Youtube Music's AI generated playlist with human input",
+      "url": "https://aiverse.design/browse/youtube-music-ai-generated-playlist",
+      "tag": "Streaming + Realtime",
+      "kind": "Tagged example"
+    }
+  ],
+  "sites": 6,
+  "sources": 6
+}

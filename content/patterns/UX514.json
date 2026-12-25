@@ -1,0 +1,38 @@
+{
+  "id": "UX514",
+  "cat": "Context and personalization",
+  "name": "Pause and reset learning",
+  "desc": "Let users suspend new learning or reset learned preferences while keeping their explicit instructions separate.",
+  "refs": [
+    {
+      "key": "I26",
+      "src": 10,
+      "title": "Forget learning",
+      "url": "https://catalogue.projectsbyif.com/patterns/forget-learning/",
+      "kind": "Pattern page",
+      "access": "Public",
+      "note": ""
+    },
+    {
+      "key": "D5",
+      "src": 2,
+      "title": "How to Design AI Memory & Personalization UX",
+      "url": "https://aiuxplayground.com/guides/how-to-design-ai-memory-personalization#pattern-spine-persona-scope-and-off-ramps",
+      "kind": "Illustrated guide",
+      "access": "Public",
+      "note": "Opens the relevant section in the illustrated guide."
+    },
+    {
+      "key": "T24",
+      "src": 4,
+      "title": "Adapt",
+      "url": "https://ai-interaction.com/atlas/task/task_adapt",
+      "kind": "Atlas reference",
+      "access": "Public",
+      "note": "See the example and design guidance for this action."
+    }
+  ],
+  "cases": [],
+  "sites": 3,
+  "sources": 3
+}

@@ -1,0 +1,20 @@
+{
+  "id": "UX214",
+  "cat": "Progress and monitoring",
+  "name": "Capacity-aware scheduling",
+  "desc": "Plot scheduled demand against a usage limit and move work to another time to avoid overloading a service.",
+  "refs": [
+    {
+      "key": "A147",
+      "src": 1,
+      "title": "Rate Limit Planner",
+      "url": "https://www.affectui.com/components/rate-limit-planner",
+      "kind": "Component",
+      "access": "Pro code",
+      "note": "Public visual reference. Code requires Pro."
+    }
+  ],
+  "cases": [],
+  "sites": 1,
+  "sources": 1
+}

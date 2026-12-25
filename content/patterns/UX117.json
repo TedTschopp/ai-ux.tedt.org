@@ -1,0 +1,38 @@
+{
+  "id": "UX117",
+  "cat": "Results and editing",
+  "name": "Result action bar",
+  "desc": "Place common actions such as copy, save and share beside the output they affect.",
+  "refs": [
+    {
+      "key": "L19",
+      "src": 14,
+      "title": "Result Options",
+      "url": "https://www.aiuxpatterns.com/pattern-result-options.html",
+      "kind": "Pattern page",
+      "access": "Public",
+      "note": ""
+    },
+    {
+      "key": "A124",
+      "src": 1,
+      "title": "Message Actions",
+      "url": "https://www.affectui.com/components/message-actions",
+      "kind": "Component",
+      "access": "Free code",
+      "note": "Public visual reference. Free component code."
+    },
+    {
+      "key": "A42",
+      "src": 1,
+      "title": "AI Answer",
+      "url": "https://www.affectui.com/components/ai-answer",
+      "kind": "Component",
+      "access": "Pro code",
+      "note": "Public visual reference. Code requires Pro."
+    }
+  ],
+  "cases": [],
+  "sites": 2,
+  "sources": 2
+}

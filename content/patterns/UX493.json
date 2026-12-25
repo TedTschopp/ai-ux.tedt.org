@@ -1,0 +1,56 @@
+{
+  "id": "UX493",
+  "cat": "Design system workflows",
+  "name": "Design drift review",
+  "desc": "Compare an implementation against the design system and route deviations to someone who can confirm, fix or dismiss them.",
+  "refs": [
+    {
+      "key": "BB1",
+      "src": 6,
+      "title": "Why Coding Agents Drift From Your Design System, and How to Catch It",
+      "url": "https://www.agentexperiences.com/blog/agents-design-system-drift",
+      "kind": "Field notes",
+      "access": "Public",
+      "note": "Worked scenario in the Agent Experiences blog."
+    },
+    {
+      "key": "Z25",
+      "src": 21,
+      "title": "Claude Code Figma Design System: How to Test It (Tutorial)",
+      "url": "https://www.intodesignsystems.com/blog/how-to-test-figma-design-system-claude-code",
+      "kind": "Article",
+      "access": "Public",
+      "note": ""
+    },
+    {
+      "key": "Z26",
+      "src": 21,
+      "title": "Agentic Design Systems: The Self-Healing Loop Explained",
+      "url": "https://www.intodesignsystems.com/blog/agentic-design-systems-self-healing-loop",
+      "kind": "Article",
+      "access": "Public",
+      "note": ""
+    },
+    {
+      "key": "O3",
+      "src": 19,
+      "title": "Improve a design system",
+      "url": "https://aianddesign.systems/#content",
+      "kind": "Course outline",
+      "access": "Outline only",
+      "note": "Chapter 3 in the public outline."
+    },
+    {
+      "key": "Z3",
+      "src": 21,
+      "title": "Self-Maintaining Design Systems",
+      "url": "https://www.intodesignsystems.com/agenda/self-maintaining-design-systems-netflix",
+      "kind": "Session abstract",
+      "access": "Abstract only",
+      "note": "Public session description. Recording access may vary."
+    }
+  ],
+  "cases": [],
+  "sites": 3,
+  "sources": 3
+}

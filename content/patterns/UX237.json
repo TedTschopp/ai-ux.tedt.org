@@ -1,0 +1,38 @@
+{
+  "id": "UX237",
+  "cat": "Evidence and trust",
+  "name": "Consensus indicator",
+  "desc": "Summarize where sources or independent attempts agree and expose disagreements for review.",
+  "refs": [
+    {
+      "key": "A5",
+      "src": 1,
+      "title": "Agent Consensus",
+      "url": "https://www.affectui.com/components/agent-consensus",
+      "kind": "Component",
+      "access": "Pro code",
+      "note": "Public visual reference. Code requires Pro."
+    },
+    {
+      "key": "R26",
+      "src": 17,
+      "title": "Designing Output UX",
+      "url": "https://ai-design-patterns.com/#table-of-contents",
+      "kind": "Course outline",
+      "access": "Outline only",
+      "note": "Lesson 26 in the public outline."
+    },
+    {
+      "key": "N3",
+      "src": 18,
+      "title": "Trust and confidence",
+      "url": "https://maven.com/web-adventures/design-patterns-ai-interfaces#outcomes",
+      "kind": "Course outline",
+      "access": "Outline only",
+      "note": ""
+    }
+  ],
+  "cases": [],
+  "sites": 3,
+  "sources": 3
+}

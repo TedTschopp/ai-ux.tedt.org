@@ -1,0 +1,60 @@
+{
+  "id": "UX089",
+  "cat": "Context and personalization",
+  "name": "Private session",
+  "desc": "Offer a temporary chat whose contents stay out of future personalization and clearly explain the limits of that choice.",
+  "refs": [
+    {
+      "key": "P159",
+      "src": 2,
+      "title": "Memory Scope Toggle",
+      "url": "https://aiuxplayground.com/pattern/memory-scope-toggle#evidence",
+      "kind": "Pattern page",
+      "access": "Public",
+      "note": "The Evidence section compares product implementations."
+    },
+    {
+      "key": "S33",
+      "src": 7,
+      "title": "Incognito Mode",
+      "url": "https://www.shapeof.ai/patterns/incognito-mode",
+      "kind": "Pattern page",
+      "access": "Public",
+      "note": "The Examples section follows the pattern guidance."
+    },
+    {
+      "key": "U18",
+      "src": 13,
+      "title": "Temporary chat",
+      "url": "https://aiverse.design/patterns",
+      "kind": "Index entry",
+      "access": "Coming soon",
+      "note": "Listed as upcoming on the index."
+    }
+  ],
+  "cases": [
+    {
+      "src": 13,
+      "title": "Codex's side chat branching",
+      "url": "https://aiverse.design/browse/codex-sidechat",
+      "tag": "Temporary chat",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Foglamp's ask in FAQs",
+      "url": "https://aiverse.design/browse/foglamp-infinite-faq",
+      "tag": "Temporary chat",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Raycast's new chat",
+      "url": "https://aiverse.design/browse/raycast-new-chat",
+      "tag": "Temporary chat",
+      "kind": "Tagged example"
+    }
+  ],
+  "sites": 3,
+  "sources": 3
+}

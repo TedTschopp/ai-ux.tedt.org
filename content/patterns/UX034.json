@@ -1,0 +1,29 @@
+{
+  "id": "UX034",
+  "cat": "Conversation and navigation",
+  "name": "Return to latest message",
+  "desc": "Let someone read earlier content without losing their place, then jump to new activity with a single action.",
+  "refs": [
+    {
+      "key": "P50",
+      "src": 2,
+      "title": "Scroll to Bottom",
+      "url": "https://aiuxplayground.com/pattern/scroll-bottom#evidence",
+      "kind": "Pattern page",
+      "access": "Public",
+      "note": "The Evidence section compares product implementations."
+    },
+    {
+      "key": "W10",
+      "src": 11,
+      "title": "Optimistic UI Patterns",
+      "url": "https://www.voiceofai.io/chapters/optimistic-ui",
+      "kind": "Handbook",
+      "access": "Public",
+      "note": "Handbook chapter. Examples appear in the browser after the page loads."
+    }
+  ],
+  "cases": [],
+  "sites": 2,
+  "sources": 2
+}

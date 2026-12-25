@@ -1,0 +1,20 @@
+{
+  "id": "UX296",
+  "cat": "Sign-in and security",
+  "name": "Continuous identity checks",
+  "desc": "Check for changes in behavior after sign-in and request confirmation when a session needs revalidation.",
+  "refs": [
+    {
+      "key": "I6",
+      "src": 10,
+      "title": "Ongoing authentication through behaviour",
+      "url": "https://catalogue.projectsbyif.com/patterns/ongoing-authentication-through-behaviour/",
+      "kind": "Pattern page",
+      "access": "Concept",
+      "note": ""
+    }
+  ],
+  "cases": [],
+  "sites": 1,
+  "sources": 1
+}

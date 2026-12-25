@@ -1,0 +1,47 @@
+{
+  "id": "UX257",
+  "cat": "Feedback and recovery",
+  "name": "Retry without duplicate changes",
+  "desc": "Make repeat attempts safe and indicate when a previous request has already taken effect.",
+  "refs": [
+    {
+      "key": "J4",
+      "src": 3,
+      "title": "Attempt",
+      "url": "https://www.agentexperiences.com/axd/journey-map#attempt",
+      "kind": "Journey step",
+      "access": "Public",
+      "note": ""
+    },
+    {
+      "key": "J6",
+      "src": 3,
+      "title": "Recover",
+      "url": "https://www.agentexperiences.com/axd/journey-map#recover",
+      "kind": "Journey step",
+      "access": "Public",
+      "note": ""
+    },
+    {
+      "key": "E50",
+      "src": 6,
+      "title": "Safe retries",
+      "url": "https://www.agentexperiences.com/applications/delegation",
+      "kind": "Guide",
+      "access": "Public",
+      "note": ""
+    },
+    {
+      "key": "B2",
+      "src": 6,
+      "title": "Your Agent's Architecture Is a UX Decision",
+      "url": "https://www.agentexperiences.com/blog/agent-architecture-ux-decision",
+      "kind": "Field notes",
+      "access": "Public",
+      "note": ""
+    }
+  ],
+  "cases": [],
+  "sites": 1,
+  "sources": 2
+}

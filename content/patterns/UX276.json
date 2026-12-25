@@ -1,0 +1,20 @@
+{
+  "id": "UX276",
+  "cat": "Data and consent",
+  "name": "Minimal disclosure",
+  "desc": "Confirm only the required fact, such as eligibility, without disclosing an entire underlying record.",
+  "refs": [
+    {
+      "key": "I13",
+      "src": 10,
+      "title": "Minimal sharing",
+      "url": "https://catalogue.projectsbyif.com/patterns/minimal-sharing/",
+      "kind": "Pattern page",
+      "access": "Public",
+      "note": ""
+    }
+  ],
+  "cases": [],
+  "sites": 1,
+  "sources": 1
+}

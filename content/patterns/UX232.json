@@ -1,0 +1,57 @@
+{
+  "id": "UX232",
+  "cat": "Evidence and trust",
+  "name": "Evidence quality disclosure",
+  "desc": "Show authorship, dates, data limitations or confidence in the underlying evidence alongside the claim.",
+  "refs": [
+    {
+      "key": "I25",
+      "src": 10,
+      "title": "Epistemic disclosure",
+      "url": "https://catalogue.projectsbyif.com/patterns/epistemic-disclosure/",
+      "kind": "Pattern page",
+      "access": "Public",
+      "note": ""
+    },
+    {
+      "key": "D2",
+      "src": 2,
+      "title": "How to Design AI Citations & Sources UX",
+      "url": "https://aiuxplayground.com/guides/how-to-design-ai-citations#the-core-pattern-attach-evidence-to-claims",
+      "kind": "Illustrated guide",
+      "access": "Public",
+      "note": "Opens the relevant section in the illustrated guide."
+    },
+    {
+      "key": "M11",
+      "src": 15,
+      "title": "Epistemic Disclosure",
+      "url": "https://maggieappleton.com/epistemic-disclosure",
+      "kind": "Essay",
+      "access": "Public",
+      "note": ""
+    }
+  ],
+  "cases": [],
+  "sites": 3,
+  "sources": 3,
+  "guidance": "Make authorship, date and material limitations available where the reader judges a claim.",
+  "aliases": [
+    "evidence quality",
+    "trust sources",
+    "confidence"
+  ],
+  "related": [
+    "UX230",
+    "UX236"
+  ],
+  "failures": [
+    {
+      "name": "False certainty",
+      "impact": "A weak source can appear conclusive.",
+      "detect": "Compare a dated source with a missing or conflicting one. Inspect how the UI states uncertainty.",
+      "repair": "Show known limitations and distinguish missing evidence from corroboration.",
+      "test": "Test both cases. Unknown dates and missing evidence should remain explicit."
+    }
+  ]
+}

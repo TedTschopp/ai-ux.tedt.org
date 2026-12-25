@@ -1,0 +1,56 @@
+{
+  "id": "UX338",
+  "cat": "Voice and multimodal interaction",
+  "name": "Gesture control",
+  "desc": "Use an intentional movement such as a swipe or hand pose to select or manipulate an object.",
+  "refs": [
+    {
+      "key": "P89",
+      "src": 2,
+      "title": "Gesture Input",
+      "url": "https://aiuxplayground.com/pattern/gesture-input#evidence",
+      "kind": "Pattern page",
+      "access": "Public",
+      "note": "The Evidence section compares product implementations."
+    },
+    {
+      "key": "C138",
+      "src": 2,
+      "title": "Wireframe Gestures",
+      "url": "https://aiuxplayground.com/kits/wireframe/gestures",
+      "kind": "UI kit",
+      "access": "Public",
+      "note": "Prototype component from AI UX Playground’s independent UI kit."
+    },
+    {
+      "key": "T44",
+      "src": 4,
+      "title": "Gesture Input",
+      "url": "https://ai-interaction.com/atlas/task/human_gesture",
+      "kind": "Atlas reference",
+      "access": "Public",
+      "note": "See the example and design guidance for this action."
+    },
+    {
+      "key": "X28",
+      "src": 4,
+      "title": "Interactive Touchscreen",
+      "url": "https://ai-interaction.com/atlas/touchpoints",
+      "kind": "Touchpoint",
+      "access": "Public",
+      "note": "Find “Interactive Touchscreen” in the touchpoint list."
+    },
+    {
+      "key": "R20",
+      "src": 17,
+      "title": "Interaction Design",
+      "url": "https://ai-design-patterns.com/#table-of-contents",
+      "kind": "Course outline",
+      "access": "Outline only",
+      "note": "Lesson 20 in the public outline."
+    }
+  ],
+  "cases": [],
+  "sites": 3,
+  "sources": 3
+}

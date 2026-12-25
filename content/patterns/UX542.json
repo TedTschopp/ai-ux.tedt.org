@@ -1,0 +1,20 @@
+{
+  "id": "UX542",
+  "cat": "Interface components",
+  "name": "Side-by-side apps",
+  "desc": "Keep two independent applications visible together so someone can reference one while acting in the other.",
+  "refs": [
+    {
+      "key": "C89",
+      "src": 2,
+      "title": "iOS 27 Split View",
+      "url": "https://aiuxplayground.com/kits/ios-27/split-view",
+      "kind": "UI kit",
+      "access": "Public",
+      "note": "Prototype component from AI UX Playground’s independent UI kit."
+    }
+  ],
+  "cases": [],
+  "sites": 1,
+  "sources": 1
+}

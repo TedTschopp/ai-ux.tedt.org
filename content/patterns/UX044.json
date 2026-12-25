@@ -1,0 +1,65 @@
+{
+  "id": "UX044",
+  "cat": "Prompts and inputs",
+  "name": "Prompt composer",
+  "desc": "Combine text, attachments and relevant tools in a single editing area, with one clear send action.",
+  "refs": [
+    {
+      "key": "P8",
+      "src": 2,
+      "title": "Tool Switching in Composer",
+      "url": "https://aiuxplayground.com/pattern/tool-switching#evidence",
+      "kind": "Pattern page",
+      "access": "Public",
+      "note": "The Evidence section compares product implementations."
+    },
+    {
+      "key": "P40",
+      "src": 2,
+      "title": "Multimodal Input",
+      "url": "https://aiuxplayground.com/pattern/multimodal-input#evidence",
+      "kind": "Pattern page",
+      "access": "Public",
+      "note": "The Evidence section compares product implementations."
+    },
+    {
+      "key": "A60",
+      "src": 1,
+      "title": "Chat Composer",
+      "url": "https://www.affectui.com/components/chat-composer",
+      "kind": "Component",
+      "access": "Pro code",
+      "note": "Public visual reference. Code requires Pro."
+    },
+    {
+      "key": "D3",
+      "src": 2,
+      "title": "How to Design AI Chat Composer UX",
+      "url": "https://aiuxplayground.com/guides/how-to-design-ai-chat-composer#the-core-pattern-a-calm-send-ready-bar",
+      "kind": "Illustrated guide",
+      "access": "Public",
+      "note": "Opens the relevant section in the illustrated guide."
+    },
+    {
+      "key": "D10",
+      "src": 2,
+      "title": "Claude vs ChatGPT: composer design choices",
+      "url": "https://aiuxplayground.com/guides/claude-vs-chatgpt-composer#the-composer-more-than-an-input-box",
+      "kind": "Illustrated guide",
+      "access": "Public",
+      "note": "Opens the relevant section in the illustrated guide."
+    },
+    {
+      "key": "A302",
+      "src": 1,
+      "title": "React components for AI chat interfaces",
+      "url": "https://www.affectui.com/guides/ai-chat-ui-components-react",
+      "kind": "Guide",
+      "access": "Public",
+      "note": ""
+    }
+  ],
+  "cases": [],
+  "sites": 2,
+  "sources": 2
+}

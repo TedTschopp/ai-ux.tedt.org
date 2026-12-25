@@ -1,0 +1,9 @@
+dist/
+.staging/
+.build-*/
+__pycache__/
+.DS_Store
+node_modules/
+*.pyc
+review/
+candidate/

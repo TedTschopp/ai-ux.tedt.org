@@ -1,0 +1,29 @@
+{
+  "id": "UX148",
+  "cat": "Search and understanding",
+  "name": "Natural-language filters",
+  "desc": "Translate a plain request into visible, editable search conditions.",
+  "refs": [
+    {
+      "key": "P73",
+      "src": 2,
+      "title": "Natural Language Filter",
+      "url": "https://aiuxplayground.com/pattern/nl-filter#evidence",
+      "kind": "Pattern page",
+      "access": "Public",
+      "note": "The Evidence section compares product implementations."
+    },
+    {
+      "key": "F1",
+      "src": 16,
+      "title": "Search controls",
+      "url": "https://uxdesign.cc/how-can-ai-ui-capture-intent-d7a6d0393ded",
+      "kind": "Article section",
+      "access": "Medium",
+      "note": "Section 1 of 3."
+    }
+  ],
+  "cases": [],
+  "sites": 2,
+  "sources": 2
+}

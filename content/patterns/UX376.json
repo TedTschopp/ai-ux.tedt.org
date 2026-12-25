@@ -1,0 +1,38 @@
+{
+  "id": "UX376",
+  "cat": "Agent coordination",
+  "name": "Plan and act in steps",
+  "desc": "Alternate actions with observations so an agent can adjust subsequent steps based on what happened.",
+  "refs": [
+    {
+      "key": "E23",
+      "src": 6,
+      "title": "ReAct",
+      "url": "https://www.agentexperiences.com/axd/patterns#react",
+      "kind": "Pattern section",
+      "access": "Public",
+      "note": ""
+    },
+    {
+      "key": "A87",
+      "src": 1,
+      "title": "Decision Loop",
+      "url": "https://www.affectui.com/components/decision-loop",
+      "kind": "Component",
+      "access": "Pro code",
+      "note": "Public visual reference. Code requires Pro."
+    },
+    {
+      "key": "E48",
+      "src": 6,
+      "title": "Delegation loop",
+      "url": "https://www.agentexperiences.com/applications/delegation",
+      "kind": "Guide",
+      "access": "Public",
+      "note": ""
+    }
+  ],
+  "cases": [],
+  "sites": 2,
+  "sources": 2
+}

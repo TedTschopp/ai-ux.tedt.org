@@ -1,0 +1,20 @@
+{
+  "id": "UX411",
+  "cat": "Operations and diagnostics",
+  "name": "Repository activity map",
+  "desc": "Size file regions by volume and overlay active changes to reveal where people or agents are working.",
+  "refs": [
+    {
+      "key": "A151",
+      "src": 1,
+      "title": "Repo Map",
+      "url": "https://www.affectui.com/components/repo-map",
+      "kind": "Component",
+      "access": "Pro code",
+      "note": "Public visual reference. Code requires Pro."
+    }
+  ],
+  "cases": [],
+  "sites": 1,
+  "sources": 1
+}

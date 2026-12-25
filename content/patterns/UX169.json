@@ -1,0 +1,47 @@
+{
+  "id": "UX169",
+  "cat": "Delegation and permissions",
+  "name": "Unattended work",
+  "desc": "Let bounded tasks run without live oversight, with explicit stopping rules and a result to review later.",
+  "refs": [
+    {
+      "key": "H30",
+      "src": 20,
+      "title": "Background/cloud agent sessions with PR status",
+      "url": "https://www.aidesign.guide/agentic-ux-patterns/background-cloud-agent-sessions-with-pr-status",
+      "kind": "Product comparison",
+      "access": "Public",
+      "note": "Products include Cursor, Devin, Codex."
+    },
+    {
+      "key": "E40",
+      "src": 6,
+      "title": "Human-out-of-the-loop",
+      "url": "https://www.agentexperiences.com/axd/interaction-models",
+      "kind": "Guide",
+      "access": "Public",
+      "note": ""
+    },
+    {
+      "key": "B3",
+      "src": 6,
+      "title": "Designing for Agent Work Nobody Is Watching",
+      "url": "https://www.agentexperiences.com/blog/background-agent-work",
+      "kind": "Field notes",
+      "access": "Public",
+      "note": ""
+    },
+    {
+      "key": "S6",
+      "src": 7,
+      "title": "Autonomous agent",
+      "url": "https://www.shapeof.ai/patterns/autonomous-agent",
+      "kind": "Title only",
+      "access": "Empty detail page",
+      "note": "Published title only. No worked example was visible."
+    }
+  ],
+  "cases": [],
+  "sites": 3,
+  "sources": 3
+}

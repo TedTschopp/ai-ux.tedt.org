@@ -1,0 +1,29 @@
+{
+  "id": "UX183",
+  "cat": "Delegation and permissions",
+  "name": "Action budget",
+  "desc": "Set a limit on cost, time or tool calls for autonomous work before the agent has to ask again.",
+  "refs": [
+    {
+      "key": "H29",
+      "src": 20,
+      "title": "Pause at a run limit",
+      "url": "https://www.aidesign.guide/agentic-ux-patterns/pause-at-a-run-limit",
+      "kind": "Product comparison",
+      "access": "Public",
+      "note": "Products include Zapier, VS Code Copilot."
+    },
+    {
+      "key": "P145",
+      "src": 2,
+      "title": "Autonomy Budgets",
+      "url": "https://aiuxplayground.com/pattern/autonomy-budgets#evidence",
+      "kind": "Pattern page",
+      "access": "Public",
+      "note": "The Evidence section compares product implementations."
+    }
+  ],
+  "cases": [],
+  "sites": 2,
+  "sources": 2
+}

@@ -1,0 +1,38 @@
+{
+  "id": "UX452",
+  "cat": "Interface components",
+  "name": "Checkbox selection",
+  "desc": "Allow several independent choices to be selected or cleared without leaving the list.",
+  "refs": [
+    {
+      "key": "A61",
+      "src": 1,
+      "title": "Checkbox",
+      "url": "https://www.affectui.com/components/checkbox",
+      "kind": "Component",
+      "access": "Free code",
+      "note": "Public visual reference. Free component code."
+    },
+    {
+      "key": "C112",
+      "src": 2,
+      "title": "Wireframe Checkbox",
+      "url": "https://aiuxplayground.com/kits/wireframe/checkbox",
+      "kind": "UI kit",
+      "access": "Public",
+      "note": "Prototype component from AI UX Playground’s independent UI kit."
+    },
+    {
+      "key": "X34",
+      "src": 4,
+      "title": "Selection Control",
+      "url": "https://ai-interaction.com/atlas/touchpoints",
+      "kind": "Touchpoint",
+      "access": "Public",
+      "note": "Find “Selection Control” in the touchpoint list."
+    }
+  ],
+  "cases": [],
+  "sites": 3,
+  "sources": 3
+}

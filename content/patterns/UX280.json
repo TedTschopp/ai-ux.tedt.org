@@ -1,0 +1,20 @@
+{
+  "id": "UX280",
+  "cat": "Data and consent",
+  "name": "Expiring share",
+  "desc": "Limit shared access to a defined period and display the expiration to both parties.",
+  "refs": [
+    {
+      "key": "I58",
+      "src": 10,
+      "title": "Time-limited sharing",
+      "url": "https://catalogue.projectsbyif.com/patterns/time-limited-sharing/",
+      "kind": "Pattern page",
+      "access": "Public",
+      "note": ""
+    }
+  ],
+  "cases": [],
+  "sites": 1,
+  "sources": 1
+}

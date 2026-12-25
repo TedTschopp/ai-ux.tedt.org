@@ -1,0 +1,29 @@
+{
+  "id": "UX118",
+  "cat": "Results and editing",
+  "name": "Result-to-task shortcuts",
+  "desc": "Turn a response into the next step, such as creating a ticket or preparing a draft, without manual copying.",
+  "refs": [
+    {
+      "key": "S12",
+      "src": 7,
+      "title": "Chained action",
+      "url": "https://www.shapeof.ai/patterns/chained-action",
+      "kind": "Pattern page",
+      "access": "Public",
+      "note": "The Examples section follows the pattern guidance."
+    },
+    {
+      "key": "L21",
+      "src": 14,
+      "title": "Result Actions",
+      "url": "https://www.aiuxpatterns.com/pattern-result-actions.html",
+      "kind": "Pattern page",
+      "access": "Public",
+      "note": ""
+    }
+  ],
+  "cases": [],
+  "sites": 2,
+  "sources": 2
+}

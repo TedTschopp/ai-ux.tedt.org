@@ -1,0 +1,29 @@
+{
+  "id": "UX249",
+  "cat": "Evidence and trust",
+  "name": "Experiment comparison",
+  "desc": "Show alternatives and outcome measures together so reviewers can tell which variant met the goal.",
+  "refs": [
+    {
+      "key": "I23",
+      "src": 10,
+      "title": "Decision testing",
+      "url": "https://catalogue.projectsbyif.com/patterns/decision-testing/",
+      "kind": "Pattern page",
+      "access": "Public",
+      "note": ""
+    },
+    {
+      "key": "A99",
+      "src": 1,
+      "title": "Experiment Card",
+      "url": "https://www.affectui.com/components/experiment-card",
+      "kind": "Component",
+      "access": "Pro code",
+      "note": "Public visual reference. Code requires Pro."
+    }
+  ],
+  "cases": [],
+  "sites": 2,
+  "sources": 2
+}

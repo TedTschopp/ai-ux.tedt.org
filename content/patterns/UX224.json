@@ -1,0 +1,74 @@
+{
+  "id": "UX224",
+  "cat": "Evidence and trust",
+  "name": "AI disclosure",
+  "desc": "Identify when an interaction or contribution comes from AI. Make the distinction visible where it affects a decision.",
+  "refs": [
+    {
+      "key": "S24",
+      "src": 7,
+      "title": "Disclosure",
+      "url": "https://www.shapeof.ai/patterns/disclosure",
+      "kind": "Pattern page",
+      "access": "Public",
+      "note": "The Examples section follows the pattern guidance."
+    },
+    {
+      "key": "E8",
+      "src": 6,
+      "title": "Disclosure and limits",
+      "url": "https://www.agentexperiences.com/axd/patterns#disclosure",
+      "kind": "Pattern section",
+      "access": "Public",
+      "note": ""
+    },
+    {
+      "key": "Y1",
+      "src": 12,
+      "title": "Transparency",
+      "url": "https://medium.com/design-bootcamp/designing-audio-ai-people-actually-trust-25ccf6144292",
+      "kind": "Article section",
+      "access": "Medium",
+      "note": "Guideline 1 of 7."
+    },
+    {
+      "key": "Q3",
+      "src": 2,
+      "title": "Trust Scaffolding Framework",
+      "url": "https://aiuxplayground.com/frameworks/trust-scaffolding",
+      "kind": "Framework",
+      "access": "Public",
+      "note": "Related framework that puts the interaction in context."
+    },
+    {
+      "key": "R21",
+      "src": 17,
+      "title": "AI Chat Interfaces",
+      "url": "https://ai-design-patterns.com/#table-of-contents",
+      "kind": "Course outline",
+      "access": "Outline only",
+      "note": "Lesson 21 in the public outline."
+    },
+    {
+      "key": "N3",
+      "src": 18,
+      "title": "Trust and confidence",
+      "url": "https://maven.com/web-adventures/design-patterns-ai-interfaces#outcomes",
+      "kind": "Course outline",
+      "access": "Outline only",
+      "note": ""
+    },
+    {
+      "key": "I64",
+      "src": 10,
+      "title": "AI presence",
+      "url": "https://catalogue.projectsbyif.com/patterns/ai-presence/",
+      "kind": "Archive",
+      "access": "Archived",
+      "note": "Retired by IF. Included for historical comparison."
+    }
+  ],
+  "cases": [],
+  "sites": 7,
+  "sources": 7
+}

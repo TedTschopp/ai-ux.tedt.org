@@ -1,0 +1,56 @@
+{
+  "id": "UX459",
+  "cat": "Interface components",
+  "name": "Date and range selection",
+  "desc": "Use a calendar to pick a date or mark the start and end of a period.",
+  "refs": [
+    {
+      "key": "A83",
+      "src": 1,
+      "title": "Date Picker",
+      "url": "https://www.affectui.com/components/date-picker",
+      "kind": "Component",
+      "access": "Free code",
+      "note": "Public visual reference. Free component code."
+    },
+    {
+      "key": "A84",
+      "src": 1,
+      "title": "Date Range Picker",
+      "url": "https://www.affectui.com/components/date-range-picker",
+      "kind": "Component",
+      "access": "Pro code",
+      "note": "Public visual reference. Code requires Pro."
+    },
+    {
+      "key": "C19",
+      "src": 2,
+      "title": "iOS 26 Date picker",
+      "url": "https://aiuxplayground.com/kits/ios-26/date-picker",
+      "kind": "UI kit",
+      "access": "Public",
+      "note": "Prototype component from AI UX Playground’s independent UI kit."
+    },
+    {
+      "key": "C61",
+      "src": 2,
+      "title": "iOS 27 Date picker",
+      "url": "https://aiuxplayground.com/kits/ios-27/date-picker",
+      "kind": "UI kit",
+      "access": "Public",
+      "note": "Prototype component from AI UX Playground’s independent UI kit."
+    },
+    {
+      "key": "C120",
+      "src": 2,
+      "title": "Wireframe Calendar",
+      "url": "https://aiuxplayground.com/kits/wireframe/calendar",
+      "kind": "UI kit",
+      "access": "Public",
+      "note": "Prototype component from AI UX Playground’s independent UI kit."
+    }
+  ],
+  "cases": [],
+  "sites": 2,
+  "sources": 2
+}

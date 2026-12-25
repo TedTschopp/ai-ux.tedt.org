@@ -1,0 +1,38 @@
+{
+  "id": "UX142",
+  "cat": "Results and editing",
+  "name": "Generate a UI from a brief",
+  "desc": "Translate a prompt or sketch into a reviewable screen or prototype that can be edited further.",
+  "refs": [
+    {
+      "key": "P132",
+      "src": 2,
+      "title": "Prompt to UI",
+      "url": "https://aiuxplayground.com/pattern/prompt-ui#evidence",
+      "kind": "Pattern page",
+      "access": "Public",
+      "note": "The Evidence section compares product implementations."
+    },
+    {
+      "key": "Z24",
+      "src": 21,
+      "title": "Zalando Design System: AI Prototyping with Claude Code",
+      "url": "https://www.intodesignsystems.com/blog/zalando-design-system-ai-prototyping-tool",
+      "kind": "Article",
+      "access": "Public",
+      "note": ""
+    },
+    {
+      "key": "R20",
+      "src": 17,
+      "title": "Interaction Design",
+      "url": "https://ai-design-patterns.com/#table-of-contents",
+      "kind": "Course outline",
+      "access": "Outline only",
+      "note": "Lesson 20 in the public outline."
+    }
+  ],
+  "cases": [],
+  "sites": 3,
+  "sources": 3
+}

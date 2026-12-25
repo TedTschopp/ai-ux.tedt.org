@@ -1,0 +1,38 @@
+{
+  "id": "UX065",
+  "cat": "Prompts and inputs",
+  "name": "AI form fill",
+  "desc": "Infer likely field values from supplied material and give people a chance to check and correct each value.",
+  "refs": [
+    {
+      "key": "P75",
+      "src": 2,
+      "title": "Smart Form Fill",
+      "url": "https://aiuxplayground.com/pattern/smart-fill#evidence",
+      "kind": "Pattern page",
+      "access": "Public",
+      "note": "The Evidence section compares product implementations."
+    },
+    {
+      "key": "S5",
+      "src": 7,
+      "title": "Auto-fill",
+      "url": "https://www.shapeof.ai/patterns/auto-fill",
+      "kind": "Pattern page",
+      "access": "Public",
+      "note": "The Examples section follows the pattern guidance."
+    },
+    {
+      "key": "T6",
+      "src": 4,
+      "title": "Extract",
+      "url": "https://ai-interaction.com/atlas/task/task_extract",
+      "kind": "Atlas reference",
+      "access": "Public",
+      "note": "See the example and design guidance for this action."
+    }
+  ],
+  "cases": [],
+  "sites": 3,
+  "sources": 3
+}

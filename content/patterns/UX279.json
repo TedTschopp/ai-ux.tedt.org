@@ -1,0 +1,20 @@
+{
+  "id": "UX279",
+  "cat": "Data and consent",
+  "name": "Access based on context",
+  "desc": "Adapt what information is available to the current activity or environment and show when access changes.",
+  "refs": [
+    {
+      "key": "I41",
+      "src": 10,
+      "title": "Access based on context",
+      "url": "https://catalogue.projectsbyif.com/patterns/access-based-on-context/",
+      "kind": "Pattern page",
+      "access": "Public",
+      "note": ""
+    }
+  ],
+  "cases": [],
+  "sites": 1,
+  "sources": 1
+}

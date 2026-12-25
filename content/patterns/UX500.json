@@ -1,0 +1,103 @@
+{
+  "id": "UX500",
+  "cat": "Operations and diagnostics",
+  "name": "Evaluation dashboard",
+  "desc": "Compare prompt versions, inspect individual test results and rerun a case to check whether a change helped.",
+  "refs": [
+    {
+      "key": "G18",
+      "src": 5,
+      "title": "Design for model evaluation",
+      "url": "https://www.agenticpathdesign.com/ai-patterns/design-for-model-evaluation",
+      "kind": "Pattern page",
+      "access": "Public",
+      "note": "Sharang Sharma’s GenAI design guidance."
+    },
+    {
+      "key": "A247",
+      "src": 1,
+      "title": "Evals",
+      "url": "https://www.affectui.com/screens/evals",
+      "kind": "Screen",
+      "access": "Pro code",
+      "note": "Public visual reference. Code requires Pro."
+    },
+    {
+      "key": "W22",
+      "src": 11,
+      "title": "AI Evals Vol 1",
+      "url": "https://www.voiceofai.io/chapters/ai-evals-vol-1",
+      "kind": "Handbook",
+      "access": "Public",
+      "note": "Handbook chapter. Examples appear in the browser after the page loads."
+    },
+    {
+      "key": "W23",
+      "src": 11,
+      "title": "AI Evals Vol 2",
+      "url": "https://www.voiceofai.io/chapters/ai-evals-vol-2",
+      "kind": "Handbook",
+      "access": "Public",
+      "note": "Handbook chapter. Examples appear in the browser after the page loads."
+    },
+    {
+      "key": "R33",
+      "src": 17,
+      "title": "How To Measure AI UX (with AI Evals)",
+      "url": "https://ai-design-patterns.com/#table-of-contents",
+      "kind": "Course outline",
+      "access": "Outline only",
+      "note": "Lesson 33 in the public outline. Listed as upcoming."
+    },
+    {
+      "key": "N6",
+      "src": 18,
+      "title": "AI feature design and evaluation",
+      "url": "https://maven.com/web-adventures/design-patterns-ai-interfaces#syllabus",
+      "kind": "Course outline",
+      "access": "Outline only",
+      "note": ""
+    },
+    {
+      "key": "U37",
+      "src": 13,
+      "title": "Evaluation / Testing",
+      "url": "https://aiverse.design/patterns",
+      "kind": "Index entry",
+      "access": "Coming soon",
+      "note": "Listed as upcoming on the index."
+    }
+  ],
+  "cases": [
+    {
+      "src": 13,
+      "title": "Hyperagent's command center",
+      "url": "https://aiverse.design/browse/hyperagent-command-center",
+      "tag": "Evaluation / Testing",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Raindrop's chat analysis X-Ray",
+      "url": "https://aiverse.design/browse/raindrop-xray",
+      "tag": "Evaluation / Testing",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Reducto's document parsing",
+      "url": "https://aiverse.design/browse/reducto-document-parsing",
+      "tag": "Evaluation / Testing",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Reducto's sample demo",
+      "url": "https://aiverse.design/browse/reducto-sample-demo",
+      "tag": "Evaluation / Testing",
+      "kind": "Tagged example"
+    }
+  ],
+  "sites": 6,
+  "sources": 6
+}

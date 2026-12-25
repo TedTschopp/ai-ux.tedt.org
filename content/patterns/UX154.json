@@ -1,0 +1,20 @@
+{
+  "id": "UX154",
+  "cat": "Search and understanding",
+  "name": "Group similar items",
+  "desc": "Cluster related items to help people discover themes in a large collection and review exceptions.",
+  "refs": [
+    {
+      "key": "T20",
+      "src": 4,
+      "title": "Cluster",
+      "url": "https://ai-interaction.com/atlas/task/task_cluster",
+      "kind": "Atlas reference",
+      "access": "Public",
+      "note": "See the example and design guidance for this action."
+    }
+  ],
+  "cases": [],
+  "sites": 1,
+  "sources": 1
+}

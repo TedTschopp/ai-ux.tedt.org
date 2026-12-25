@@ -1,0 +1,38 @@
+{
+  "id": "UX517",
+  "cat": "Interface components",
+  "name": "Device status bar",
+  "desc": "Keep time, connectivity and battery status visible in a consistent area, adapting the layout to the available width.",
+  "refs": [
+    {
+      "key": "C2",
+      "src": 2,
+      "title": "iOS 26 Status Bar",
+      "url": "https://aiuxplayground.com/kits/ios-26/status-bar",
+      "kind": "UI kit",
+      "access": "Public",
+      "note": "Prototype component from AI UX Playground’s independent UI kit."
+    },
+    {
+      "key": "C42",
+      "src": 2,
+      "title": "iOS 27 Status Bar",
+      "url": "https://aiuxplayground.com/kits/ios-27/status-bar",
+      "kind": "UI kit",
+      "access": "Public",
+      "note": "Prototype component from AI UX Playground’s independent UI kit."
+    },
+    {
+      "key": "C86",
+      "src": 2,
+      "title": "iOS 27 Corner status",
+      "url": "https://aiuxplayground.com/kits/ios-27/fold-status",
+      "kind": "UI kit",
+      "access": "Public",
+      "note": "Prototype component from AI UX Playground’s independent UI kit."
+    }
+  ],
+  "cases": [],
+  "sites": 1,
+  "sources": 1
+}

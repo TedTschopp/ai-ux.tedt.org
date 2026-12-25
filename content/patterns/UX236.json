@@ -1,0 +1,29 @@
+{
+  "id": "UX236",
+  "cat": "Evidence and trust",
+  "name": "Counterevidence",
+  "desc": "Surface credible conflicting information beside a recommendation so the user can examine more than one interpretation.",
+  "refs": [
+    {
+      "key": "K30",
+      "src": 9,
+      "title": "Counter-Evidence",
+      "url": "https://agenticuxpatterns.com/patterns/counter-evidence",
+      "kind": "Demo",
+      "access": "Public",
+      "note": "Dustin Kirk’s interactive example."
+    },
+    {
+      "key": "A49",
+      "src": 1,
+      "title": "Belief Trail",
+      "url": "https://www.affectui.com/components/belief-trail",
+      "kind": "Component",
+      "access": "Pro code",
+      "note": "Public visual reference. Code requires Pro."
+    }
+  ],
+  "cases": [],
+  "sites": 2,
+  "sources": 2
+}

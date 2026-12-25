@@ -1,0 +1,29 @@
+{
+  "id": "UX327",
+  "cat": "Voice and multimodal interaction",
+  "name": "Audio state cues",
+  "desc": "Use distinct short sounds to signal events such as activation, success or failure. Supply an equivalent visual cue.",
+  "refs": [
+    {
+      "key": "W7",
+      "src": 11,
+      "title": "Earcons & Soundscapes",
+      "url": "https://www.voiceofai.io/chapters/earcons-soundscapes",
+      "kind": "Handbook",
+      "access": "Public",
+      "note": "Handbook chapter. Examples appear in the browser after the page loads."
+    },
+    {
+      "key": "W6",
+      "src": 11,
+      "title": "Visualizing Sound",
+      "url": "https://www.voiceofai.io/chapters/visualizing-sound",
+      "kind": "Handbook",
+      "access": "Public",
+      "note": "Handbook chapter. Examples appear in the browser after the page loads."
+    }
+  ],
+  "cases": [],
+  "sites": 1,
+  "sources": 1
+}

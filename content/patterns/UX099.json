@@ -1,0 +1,47 @@
+{
+  "id": "UX099",
+  "cat": "Context and personalization",
+  "name": "Context portability",
+  "desc": "Let users carry selected preferences or context into another product or account, with control over the information that travels.",
+  "refs": [
+    {
+      "key": "P148",
+      "src": 2,
+      "title": "Context Portability",
+      "url": "https://aiuxplayground.com/pattern/context-portability#evidence",
+      "kind": "Pattern page",
+      "access": "Public",
+      "note": "The Evidence section compares product implementations."
+    },
+    {
+      "key": "W23",
+      "src": 11,
+      "title": "AI Evals Vol 2",
+      "url": "https://www.voiceofai.io/chapters/ai-evals-vol-2",
+      "kind": "Handbook",
+      "access": "Public",
+      "note": "Handbook chapter. Examples appear in the browser after the page loads."
+    },
+    {
+      "key": "UU7",
+      "src": 13,
+      "title": "What if you could \"Sign in with OpenAI\"?",
+      "url": "https://aiverse.design/insights/signin-with-openai",
+      "kind": "Preview",
+      "access": "Free account",
+      "note": "Public introduction. The rest of the essay requires sign-in."
+    },
+    {
+      "key": "UU8",
+      "src": 13,
+      "title": "8 experiments to mock-run ‘Sign in with OpenAI’",
+      "url": "https://aiverse.design/insights/sign-in-with-openai-experiments",
+      "kind": "Preview",
+      "access": "Free account",
+      "note": "Public introduction. The rest of the essay requires sign-in."
+    }
+  ],
+  "cases": [],
+  "sites": 3,
+  "sources": 3
+}

@@ -1,0 +1,155 @@
+{
+  "id": "UX069",
+  "cat": "Prompts and inputs",
+  "name": "Task mode selector",
+  "desc": "Offer modes such as research, drafting or analysis that bundle the settings appropriate to each task.",
+  "refs": [
+    {
+      "key": "H8",
+      "src": 20,
+      "title": "“+” tools/connectors menu and mode chips",
+      "url": "https://www.aidesign.guide/agentic-ux-patterns/tools-connectors-menu-and-mode-chips",
+      "kind": "Product comparison",
+      "access": "Public",
+      "note": "Products include WRITER, ChatGPT, Claude."
+    },
+    {
+      "key": "S40",
+      "src": 7,
+      "title": "Modes",
+      "url": "https://www.shapeof.ai/patterns/modes",
+      "kind": "Pattern page",
+      "access": "Public",
+      "note": "The Examples section follows the pattern guidance."
+    },
+    {
+      "key": "U7",
+      "src": 13,
+      "title": "Mode selection",
+      "url": "https://aiverse.design/patterns/discovering-mode",
+      "kind": "Gallery",
+      "access": "Pro gallery",
+      "note": "Public description. Full gallery requires sign-in."
+    },
+    {
+      "key": "R16",
+      "src": 17,
+      "title": "Onboarding AI Features",
+      "url": "https://ai-design-patterns.com/#table-of-contents",
+      "kind": "Course outline",
+      "access": "Outline only",
+      "note": "Lesson 16 in the public outline. Listed as upcoming."
+    },
+    {
+      "key": "S38",
+      "src": 7,
+      "title": "Mode changer",
+      "url": "https://www.shapeof.ai/patterns/mode-changer",
+      "kind": "Title only",
+      "access": "Empty detail page",
+      "note": "Published title only. No worked example was visible."
+    }
+  ],
+  "cases": [
+    {
+      "src": 13,
+      "title": "Adaline's example workflow",
+      "url": "https://aiverse.design/browse/adaline-example-prompt",
+      "tag": "Mode selection",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Capy's model selection",
+      "url": "https://aiverse.design/browse/capy-model-selection",
+      "tag": "Mode selection",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Claude Code's plan mode",
+      "url": "https://aiverse.design/browse/claude-code-plan-mode",
+      "tag": "Mode selection",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Clay AI's model selection guidance",
+      "url": "https://aiverse.design/browse/clay-ai-model-selection-guidance",
+      "tag": "Mode selection",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Cursor's model selection",
+      "url": "https://aiverse.design/browse/cursor-model-selection",
+      "tag": "Mode selection",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Cursor's modes selection",
+      "url": "https://aiverse.design/browse/cursor-modes",
+      "tag": "Mode selection",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Grok's agent selection",
+      "url": "https://aiverse.design/browse/grok-agent-selection",
+      "tag": "Mode selection",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Hey Pi's Chat Assistant",
+      "url": "https://aiverse.design/browse/hey-pi-assistant",
+      "tag": "Mode selection",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Hugging Face's Chatbot (LLama)",
+      "url": "https://aiverse.design/browse/hugging-face-chatbot",
+      "tag": "Mode selection",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Krea AI's video model selection",
+      "url": "https://aiverse.design/browse/krea-ai-video-model-selection",
+      "tag": "Mode selection",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "NVIDIA's RTX Chatbot",
+      "url": "https://aiverse.design/browse/nvidia-rtx-chatbot",
+      "tag": "Mode selection",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Paper's image creation",
+      "url": "https://aiverse.design/browse/paper-image-create",
+      "tag": "Mode selection",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Replit's agent autonomy level selection",
+      "url": "https://aiverse.design/browse/replit-agent-selection",
+      "tag": "Mode selection",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Strawberry browser's multi-agent skillset",
+      "url": "https://aiverse.design/browse/strawberry-browser",
+      "tag": "Mode selection",
+      "kind": "Tagged example"
+    }
+  ],
+  "sites": 4,
+  "sources": 4
+}

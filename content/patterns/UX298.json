@@ -1,0 +1,29 @@
+{
+  "id": "UX298",
+  "cat": "Sign-in and security",
+  "name": "Human verification challenge",
+  "desc": "Ask the user to complete a short task that distinguishes human input from automated submissions.",
+  "refs": [
+    {
+      "key": "I44",
+      "src": 10,
+      "title": "Detecting automation",
+      "url": "https://catalogue.projectsbyif.com/patterns/detecting-automation/",
+      "kind": "Pattern page",
+      "access": "Public",
+      "note": ""
+    },
+    {
+      "key": "I52",
+      "src": 10,
+      "title": "Prevent automated sign-ins with challenges",
+      "url": "https://catalogue.projectsbyif.com/patterns/prevent-automated-sign-ins-with-challenges/",
+      "kind": "Pattern page",
+      "access": "Public",
+      "note": ""
+    }
+  ],
+  "cases": [],
+  "sites": 1,
+  "sources": 1
+}

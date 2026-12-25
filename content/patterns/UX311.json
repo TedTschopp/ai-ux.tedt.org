@@ -1,0 +1,29 @@
+{
+  "id": "UX311",
+  "cat": "Voice and multimodal interaction",
+  "name": "Turn-by-turn voice exchange",
+  "desc": "Use distinct recorded messages and responses so the speaker decides when each turn begins and ends.",
+  "refs": [
+    {
+      "key": "W3",
+      "src": 11,
+      "title": "Turn-Taking & Barge-In",
+      "url": "https://www.voiceofai.io/chapters/turn-taking",
+      "kind": "Handbook",
+      "access": "Public",
+      "note": "Handbook chapter. Examples appear in the browser after the page loads."
+    },
+    {
+      "key": "V2",
+      "src": 8,
+      "title": "Turn-by-turn",
+      "url": "https://uxdesign.cc/8-voice-aiux-patterns-81324c8feaa0",
+      "kind": "Article section",
+      "access": "Medium",
+      "note": "Section 2 of the voice study."
+    }
+  ],
+  "cases": [],
+  "sites": 2,
+  "sources": 2
+}

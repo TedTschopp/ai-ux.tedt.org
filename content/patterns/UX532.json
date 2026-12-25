@@ -1,0 +1,29 @@
+{
+  "id": "UX532",
+  "cat": "Interface components",
+  "name": "Action sheet",
+  "desc": "Display a short list of actions for the current item in a bottom panel, with a clear cancel option.",
+  "refs": [
+    {
+      "key": "C29",
+      "src": 2,
+      "title": "iOS 26 Action sheet",
+      "url": "https://aiuxplayground.com/kits/ios-26/action-sheet",
+      "kind": "UI kit",
+      "access": "Public",
+      "note": "Prototype component from AI UX Playground’s independent UI kit."
+    },
+    {
+      "key": "C72",
+      "src": 2,
+      "title": "iOS 27 Action sheet",
+      "url": "https://aiuxplayground.com/kits/ios-27/action-sheet",
+      "kind": "UI kit",
+      "access": "Public",
+      "note": "Prototype component from AI UX Playground’s independent UI kit."
+    }
+  ],
+  "cases": [],
+  "sites": 1,
+  "sources": 1
+}

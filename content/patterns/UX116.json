@@ -1,0 +1,47 @@
+{
+  "id": "UX116",
+  "cat": "Results and editing",
+  "name": "Regenerate a selection",
+  "desc": "Replace only the marked region of a response while preserving the rest of the work.",
+  "refs": [
+    {
+      "key": "P21",
+      "src": 2,
+      "title": "In-painting",
+      "url": "https://aiuxplayground.com/pattern/inpainting#evidence",
+      "kind": "Pattern page",
+      "access": "Public",
+      "note": "The Evidence section compares product implementations."
+    },
+    {
+      "key": "S35",
+      "src": 7,
+      "title": "Inpainting",
+      "url": "https://www.shapeof.ai/patterns/inpainting",
+      "kind": "Pattern page",
+      "access": "Public",
+      "note": "The Examples section follows the pattern guidance."
+    },
+    {
+      "key": "L27",
+      "src": 14,
+      "title": "Partial Regeneration",
+      "url": "https://www.aiuxpatterns.com/pattern-partial-regeneration.html",
+      "kind": "Pattern page",
+      "access": "Public",
+      "note": ""
+    },
+    {
+      "key": "D14",
+      "src": 2,
+      "title": "Visual AI patterns from Midjourney, Figma, and Runway",
+      "url": "https://aiuxplayground.com/guides/visual-ai-patterns#2-inpainting-edit-what-exists",
+      "kind": "Illustrated guide",
+      "access": "Public",
+      "note": "Opens the relevant section in the illustrated guide."
+    }
+  ],
+  "cases": [],
+  "sites": 3,
+  "sources": 3
+}

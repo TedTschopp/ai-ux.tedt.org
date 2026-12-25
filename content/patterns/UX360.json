@@ -1,0 +1,29 @@
+{
+  "id": "UX360",
+  "cat": "Agent coordination",
+  "name": "Conditional routing",
+  "desc": "Choose which step follows by testing an explicit condition. Show the path taken and the reason for the choice.",
+  "refs": [
+    {
+      "key": "P61",
+      "src": 2,
+      "title": "Conditional Logic & Branching",
+      "url": "https://aiuxplayground.com/pattern/conditional-logic#evidence",
+      "kind": "Pattern page",
+      "access": "Public",
+      "note": "The Evidence section compares product implementations."
+    },
+    {
+      "key": "A90",
+      "src": 1,
+      "title": "Decision Tree",
+      "url": "https://www.affectui.com/components/decision-tree",
+      "kind": "Component",
+      "access": "Pro code",
+      "note": "Public visual reference. Code requires Pro."
+    }
+  ],
+  "cases": [],
+  "sites": 2,
+  "sources": 2
+}

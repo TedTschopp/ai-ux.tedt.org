@@ -1,0 +1,20 @@
+{
+  "id": "UX416",
+  "cat": "Collaboration and knowledge",
+  "name": "Spatial browsing",
+  "desc": "Keep related web pages visible side by side so a reader can use position as a memory aid.",
+  "refs": [
+    {
+      "key": "M9",
+      "src": 15,
+      "title": "Spatial Web Browsing",
+      "url": "https://maggieappleton.com/spatial-web",
+      "kind": "Essay",
+      "access": "Public",
+      "note": ""
+    }
+  ],
+  "cases": [],
+  "sites": 1,
+  "sources": 1
+}

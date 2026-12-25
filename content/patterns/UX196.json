@@ -1,0 +1,352 @@
+{
+  "id": "UX196",
+  "cat": "Progress and monitoring",
+  "name": "Step progress",
+  "desc": "Show which step is active in a sequence, where the user has been and which steps remain.",
+  "refs": [
+    {
+      "key": "K23",
+      "src": 9,
+      "title": "Execution Progress View",
+      "url": "https://agenticuxpatterns.com/patterns/execution-progress-view",
+      "kind": "Demo",
+      "access": "Public",
+      "note": "Dustin Kirk’s interactive example."
+    },
+    {
+      "key": "P16",
+      "src": 2,
+      "title": "Progress Steps",
+      "url": "https://aiuxplayground.com/pattern/status-steps#evidence",
+      "kind": "Pattern page",
+      "access": "Public",
+      "note": "The Evidence section compares product implementations."
+    },
+    {
+      "key": "A143",
+      "src": 1,
+      "title": "Progress Tracker",
+      "url": "https://www.affectui.com/components/progress-tracker",
+      "kind": "Component",
+      "access": "Free code",
+      "note": "Public visual reference. Free component code."
+    },
+    {
+      "key": "A39",
+      "src": 1,
+      "title": "Agent Trail",
+      "url": "https://www.affectui.com/components/agent-trail",
+      "kind": "Component",
+      "access": "Pro code",
+      "note": "Public visual reference. Code requires Pro."
+    },
+    {
+      "key": "A233",
+      "src": 1,
+      "title": "AI Chat / Progress",
+      "url": "https://www.affectui.com/screens/agent-chat-progress",
+      "kind": "Screen",
+      "access": "Pro code",
+      "note": "Public visual reference. Code requires Pro."
+    },
+    {
+      "key": "C99",
+      "src": 2,
+      "title": "Wireframe Progress steps",
+      "url": "https://aiuxplayground.com/kits/wireframe/steps",
+      "kind": "UI kit",
+      "access": "Public",
+      "note": "Prototype component from AI UX Playground’s independent UI kit."
+    },
+    {
+      "key": "D11",
+      "src": 2,
+      "title": "The trust stack: 7 patterns that make AI feel safe to use",
+      "url": "https://aiuxplayground.com/guides/trust-stack#2-progress-steps-transparent-thinking",
+      "kind": "Illustrated guide",
+      "access": "Public",
+      "note": "Opens the relevant section in the illustrated guide."
+    },
+    {
+      "key": "E52",
+      "src": 6,
+      "title": "Progress updates",
+      "url": "https://www.agentexperiences.com/applications/delegation",
+      "kind": "Guide",
+      "access": "Public",
+      "note": ""
+    },
+    {
+      "key": "U22",
+      "src": 13,
+      "title": "Processing steps",
+      "url": "https://aiverse.design/patterns/observing-processing",
+      "kind": "Gallery",
+      "access": "Pro gallery",
+      "note": "Public description. Full gallery requires sign-in."
+    }
+  ],
+  "cases": [
+    {
+      "src": 2,
+      "title": "Ask YouTube: Guides Built From Video",
+      "url": "https://aiuxplayground.com/teardowns/youtube/ask-youtube",
+      "tag": "Progress Steps",
+      "kind": "Linked review"
+    },
+    {
+      "src": 2,
+      "title": "Perplexity Citations UX: Source Chips & Trust Signals",
+      "url": "https://aiuxplayground.com/teardowns/perplexity/citations",
+      "tag": "Progress Steps",
+      "kind": "Linked review"
+    },
+    {
+      "src": 2,
+      "title": "Perplexity Output UX: Structured Answers & Follow-Ups",
+      "url": "https://aiuxplayground.com/teardowns/perplexity/output",
+      "tag": "Progress Steps",
+      "kind": "Linked review"
+    },
+    {
+      "src": 13,
+      "title": "Antigravity's agent action history",
+      "url": "https://aiverse.design/browse/antigravity-agent-action-history",
+      "tag": "Processing steps",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Arc Search's browse for me",
+      "url": "https://aiverse.design/browse/arc-search-s-browse-for-me",
+      "tag": "Processing steps",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Arc's Pinch to Summarize",
+      "url": "https://aiverse.design/browse/arc-pinch-to-summarize",
+      "tag": "Processing steps",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Attio's workflow loading states",
+      "url": "https://aiverse.design/browse/attio-workflow-loading",
+      "tag": "Processing steps",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Bevel's new chat with reasoning",
+      "url": "https://aiverse.design/browse/bevel-new-chat",
+      "tag": "Processing steps",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "ChatGPT's cutting short the thinking",
+      "url": "https://aiverse.design/browse/chatgpt-answer-now",
+      "tag": "Processing steps",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Chronicle's processing steps while loading",
+      "url": "https://aiverse.design/browse/chronicle-loading-state",
+      "tag": "Processing steps",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Claude code's reasoning chain",
+      "url": "https://aiverse.design/browse/claude-code-reasoning-chain",
+      "tag": "Processing steps",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Claude Duet reasoning state tasks",
+      "url": "https://aiverse.design/browse/claude-duet-reasoning-state-tasks",
+      "tag": "Processing steps",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Claude's creating animation",
+      "url": "https://aiverse.design/browse/claude-creating-animation",
+      "tag": "Processing steps",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Clay AI's waterfall workflow of multiple agents",
+      "url": "https://aiverse.design/browse/clay-ai-waterfall-workflow-of-multiple-agent",
+      "tag": "Processing steps",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Cobot's agents running overview",
+      "url": "https://aiverse.design/browse/cobot-agent-loading",
+      "tag": "Processing steps",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Cofounder's processing steps",
+      "url": "https://aiverse.design/browse/cofounder-processing-steps",
+      "tag": "Processing steps",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Cove's new chat on canvas",
+      "url": "https://aiverse.design/browse/cove-new-chat",
+      "tag": "Processing steps",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Cursor's queueing multiple prompts",
+      "url": "https://aiverse.design/browse/cursor-queue",
+      "tag": "Processing steps",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Delphi's chat bar search",
+      "url": "https://aiverse.design/browse/delphi-chat-bar-search",
+      "tag": "Processing steps",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Devrev computer connector chat",
+      "url": "https://aiverse.design/browse/devrev-computer-conector-chat",
+      "tag": "Processing steps",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Elicit's in-progress states",
+      "url": "https://aiverse.design/browse/elicit-s-in-progress-states",
+      "tag": "Processing steps",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Gamma's prompt to slides generation",
+      "url": "https://aiverse.design/browse/gamma-generation",
+      "tag": "Processing steps",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Google AI studio's loading state",
+      "url": "https://aiverse.design/browse/google-studio-loading-state",
+      "tag": "Processing steps",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Google Chrome's AI assistant on inspect element",
+      "url": "https://aiverse.design/browse/google-chrome-ai-assistant",
+      "tag": "Processing steps",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Granola's note taking (2024)",
+      "url": "https://aiverse.design/browse/granola-s-human-in-the-loop-note-taking",
+      "tag": "Processing steps",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Jitter's brainstorming animation ideas",
+      "url": "https://aiverse.design/browse/jitter-brainstorm",
+      "tag": "Processing steps",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Lovable's waiting loading state",
+      "url": "https://aiverse.design/browse/lovable-loading-state",
+      "tag": "Processing steps",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Meta AI's thinking steps",
+      "url": "https://aiverse.design/browse/metaai-thinking-steps",
+      "tag": "Processing steps",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Notion's Q&A",
+      "url": "https://aiverse.design/browse/notion-q-a",
+      "tag": "Processing steps",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Notion's transcription meeting notes",
+      "url": "https://aiverse.design/browse/notion-transcription-meeting-notes",
+      "tag": "Processing steps",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Pin's loading state",
+      "url": "https://aiverse.design/browse/pin-loading-state",
+      "tag": "Processing steps",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Polymet's prompt to UI creation",
+      "url": "https://aiverse.design/browse/polymet-s-prompt-to-ui-creation",
+      "tag": "Processing steps",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Replit's step-processing tictacs",
+      "url": "https://aiverse.design/browse/replit-step-processing-tictacs",
+      "tag": "Processing steps",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Salesforce's lightning canvas text to widget",
+      "url": "https://aiverse.design/browse/salesforce-lightning-canvas-text-to-widget",
+      "tag": "Processing steps",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Salesforce's PDF summary",
+      "url": "https://aiverse.design/browse/salesforce-pdf-summary",
+      "tag": "Processing steps",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "v0's chain of thought",
+      "url": "https://aiverse.design/browse/v0-chain-of-thought",
+      "tag": "Processing steps",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Vercel's universal AI search",
+      "url": "https://aiverse.design/browse/vercel-s-universal-ai-search",
+      "tag": "Processing steps",
+      "kind": "Tagged example"
+    }
+  ],
+  "sites": 5,
+  "sources": 5
+}

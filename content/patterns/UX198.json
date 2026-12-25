@@ -1,0 +1,74 @@
+{
+  "id": "UX198",
+  "cat": "Progress and monitoring",
+  "name": "Compact activity indicator",
+  "desc": "Show live status in a compact pill or header. Allow people to expand it when they need details or controls.",
+  "refs": [
+    {
+      "key": "H18",
+      "src": 20,
+      "title": "Playful status verbs with an interrupt hint",
+      "url": "https://www.aidesign.guide/agentic-ux-patterns/playful-status-verbs-with-an-interrupt-hint",
+      "kind": "Product comparison",
+      "access": "Public",
+      "note": "Products include Claude Code, Emergent, Lindy."
+    },
+    {
+      "key": "A161",
+      "src": 1,
+      "title": "Running Now",
+      "url": "https://www.affectui.com/components/running-now",
+      "kind": "Component",
+      "access": "Pro code",
+      "note": "Public visual reference. Code requires Pro."
+    },
+    {
+      "key": "A16",
+      "src": 1,
+      "title": "Agent Island",
+      "url": "https://www.affectui.com/components/agent-island",
+      "kind": "Component",
+      "access": "Pro code",
+      "note": "Public visual reference. Code requires Pro."
+    },
+    {
+      "key": "C32",
+      "src": 2,
+      "title": "iOS 26 Dynamic Island",
+      "url": "https://aiuxplayground.com/kits/ios-26/dynamic-island",
+      "kind": "UI kit",
+      "access": "Public",
+      "note": "Prototype component from AI UX Playground’s independent UI kit."
+    },
+    {
+      "key": "C75",
+      "src": 2,
+      "title": "iOS 27 Dynamic Island",
+      "url": "https://aiuxplayground.com/kits/ios-27/dynamic-island",
+      "kind": "UI kit",
+      "access": "Public",
+      "note": "Prototype component from AI UX Playground’s independent UI kit."
+    },
+    {
+      "key": "C87",
+      "src": 2,
+      "title": "iOS 27 Foldable island",
+      "url": "https://aiuxplayground.com/kits/ios-27/fold-island",
+      "kind": "UI kit",
+      "access": "Public",
+      "note": "Prototype component from AI UX Playground’s independent UI kit."
+    },
+    {
+      "key": "A309",
+      "src": 1,
+      "title": "How to show what an AI agent is doing",
+      "url": "https://www.affectui.com/guides/show-what-ai-agent-is-doing",
+      "kind": "Guide",
+      "access": "Public",
+      "note": ""
+    }
+  ],
+  "cases": [],
+  "sites": 3,
+  "sources": 3
+}

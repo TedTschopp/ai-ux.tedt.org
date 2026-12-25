@@ -1,0 +1,20 @@
+{
+  "id": "UX398",
+  "cat": "Operations and diagnostics",
+  "name": "State transition diagram",
+  "desc": "Display possible states and the transitions between them. Indicate where the run is now and which route it took.",
+  "refs": [
+    {
+      "key": "A32",
+      "src": 1,
+      "title": "Agent State Machine",
+      "url": "https://www.affectui.com/components/agent-state-machine",
+      "kind": "Component",
+      "access": "Pro code",
+      "note": "Public visual reference. Code requires Pro."
+    }
+  ],
+  "cases": [],
+  "sites": 1,
+  "sources": 1
+}

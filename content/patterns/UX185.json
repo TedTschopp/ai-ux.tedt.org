@@ -1,0 +1,56 @@
+{
+  "id": "UX185",
+  "cat": "Delegation and permissions",
+  "name": "Review queue",
+  "desc": "Collect pending decisions in a dedicated queue with risk, context and the consequence of each choice.",
+  "refs": [
+    {
+      "key": "A86",
+      "src": 1,
+      "title": "Decision Inbox",
+      "url": "https://www.affectui.com/components/decision-inbox",
+      "kind": "Component",
+      "access": "Free code",
+      "note": "Public visual reference. Free component code."
+    },
+    {
+      "key": "A155",
+      "src": 1,
+      "title": "Review Center",
+      "url": "https://www.affectui.com/components/review-center",
+      "kind": "Component",
+      "access": "Pro code",
+      "note": "Public visual reference. Code requires Pro."
+    },
+    {
+      "key": "B9",
+      "src": 6,
+      "title": "Designing AI Review for People Who Have Two Minutes",
+      "url": "https://www.agentexperiences.com/blog/review-in-two-minutes",
+      "kind": "Field notes",
+      "access": "Public",
+      "note": ""
+    },
+    {
+      "key": "B10",
+      "src": 6,
+      "title": "When Reviewing the AI's Work Becomes the Job",
+      "url": "https://www.agentexperiences.com/blog/when-review-is-the-job",
+      "kind": "Field notes",
+      "access": "Public",
+      "note": ""
+    },
+    {
+      "key": "UU9",
+      "src": 13,
+      "title": "The decision inbox dilemma",
+      "url": "https://aiverse.design/insights/the-decision-inbox-dilemma",
+      "kind": "Preview",
+      "access": "Free account",
+      "note": "Public introduction. The rest of the essay requires sign-in."
+    }
+  ],
+  "cases": [],
+  "sites": 3,
+  "sources": 3
+}

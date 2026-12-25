@@ -1,0 +1,38 @@
+{
+  "id": "UX529",
+  "cat": "Interface components",
+  "name": "Expandable row or accordion",
+  "desc": "Place supporting content beneath a heading and let a user open or close the section within the list.",
+  "refs": [
+    {
+      "key": "C24",
+      "src": 2,
+      "title": "iOS 26 Disclosure",
+      "url": "https://aiuxplayground.com/kits/ios-26/disclosure",
+      "kind": "UI kit",
+      "access": "Public",
+      "note": "Prototype component from AI UX Playground’s independent UI kit."
+    },
+    {
+      "key": "C66",
+      "src": 2,
+      "title": "iOS 27 Disclosure",
+      "url": "https://aiuxplayground.com/kits/ios-27/disclosure",
+      "kind": "UI kit",
+      "access": "Public",
+      "note": "Prototype component from AI UX Playground’s independent UI kit."
+    },
+    {
+      "key": "C101",
+      "src": 2,
+      "title": "Wireframe Accordion",
+      "url": "https://aiuxplayground.com/kits/wireframe/accordion",
+      "kind": "UI kit",
+      "access": "Public",
+      "note": "Prototype component from AI UX Playground’s independent UI kit."
+    }
+  ],
+  "cases": [],
+  "sites": 1,
+  "sources": 1
+}

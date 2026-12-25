@@ -1,0 +1,38 @@
+{
+  "id": "UX513",
+  "cat": "Results and editing",
+  "name": "Object-based result views",
+  "desc": "Choose the display for the object the user is working with, such as a booking, document or task, based on their current goal.",
+  "refs": [
+    {
+      "key": "E44",
+      "src": 6,
+      "title": "Model selects components",
+      "url": "https://www.agentexperiences.com/axd/generative-ui",
+      "kind": "Guide",
+      "access": "Public",
+      "note": ""
+    },
+    {
+      "key": "Z16",
+      "src": 21,
+      "title": "Product Primitives: The New Material of Design Systems",
+      "url": "https://www.intodesignsystems.com/agenda/product-primitives-design-system",
+      "kind": "Session abstract",
+      "access": "Abstract only",
+      "note": "Public session description. Recording access may vary."
+    },
+    {
+      "key": "L25",
+      "src": 14,
+      "title": "Object Oriented",
+      "url": "https://www.aiuxpatterns.com/patterns.html",
+      "kind": "Index entry",
+      "access": "Index only",
+      "note": "The card has no separate page. Find its title in the index."
+    }
+  ],
+  "cases": [],
+  "sites": 3,
+  "sources": 3
+}

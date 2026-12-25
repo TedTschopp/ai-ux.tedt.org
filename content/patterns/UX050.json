@@ -1,0 +1,47 @@
+{
+  "id": "UX050",
+  "cat": "Prompts and inputs",
+  "name": "Guided multi-step prompt",
+  "desc": "Split a complicated request into short steps and preserve earlier answers as people move back and forth.",
+  "refs": [
+    {
+      "key": "P63",
+      "src": 2,
+      "title": "Multi-step Forms with AI",
+      "url": "https://aiuxplayground.com/pattern/multi-step-forms#evidence",
+      "kind": "Pattern page",
+      "access": "Public",
+      "note": "The Evidence section compares product implementations."
+    },
+    {
+      "key": "L8",
+      "src": 14,
+      "title": "Paginated Prompt",
+      "url": "https://www.aiuxpatterns.com/pattern-structured-prompt-paginated.html",
+      "kind": "Pattern page",
+      "access": "Public",
+      "note": ""
+    },
+    {
+      "key": "A174",
+      "src": 1,
+      "title": "Stepper Form",
+      "url": "https://www.affectui.com/components/stepper-form",
+      "kind": "Component",
+      "access": "Pro code",
+      "note": "Public visual reference. Code requires Pro."
+    },
+    {
+      "key": "U13",
+      "src": 13,
+      "title": "Structured input",
+      "url": "https://aiverse.design/patterns/instructing-structured",
+      "kind": "Gallery",
+      "access": "Pro gallery",
+      "note": "Public description. Full gallery requires sign-in."
+    }
+  ],
+  "cases": [],
+  "sites": 4,
+  "sources": 4
+}

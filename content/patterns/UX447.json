@@ -1,0 +1,29 @@
+{
+  "id": "UX447",
+  "cat": "Interface components",
+  "name": "Content card",
+  "desc": "Group information and actions about one object in a consistently structured block.",
+  "refs": [
+    {
+      "key": "A57",
+      "src": 1,
+      "title": "Card",
+      "url": "https://www.affectui.com/components/card",
+      "kind": "Component",
+      "access": "Free code",
+      "note": "Public visual reference. Free component code."
+    },
+    {
+      "key": "C95",
+      "src": 2,
+      "title": "Wireframe Card",
+      "url": "https://aiuxplayground.com/kits/wireframe/card",
+      "kind": "UI kit",
+      "access": "Public",
+      "note": "Prototype component from AI UX Playground’s independent UI kit."
+    }
+  ],
+  "cases": [],
+  "sites": 2,
+  "sources": 2
+}

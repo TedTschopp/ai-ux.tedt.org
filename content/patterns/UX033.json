@@ -1,0 +1,20 @@
+{
+  "id": "UX033",
+  "cat": "Conversation and navigation",
+  "name": "Smart bookmarks",
+  "desc": "Save a useful item with suggested labels or context that make it easier to retrieve later.",
+  "refs": [
+    {
+      "key": "P115",
+      "src": 2,
+      "title": "Smart Bookmarks",
+      "url": "https://aiuxplayground.com/pattern/smart-bookmarks#evidence",
+      "kind": "Pattern page",
+      "access": "Public",
+      "note": "The Evidence section compares product implementations."
+    }
+  ],
+  "cases": [],
+  "sites": 1,
+  "sources": 1
+}

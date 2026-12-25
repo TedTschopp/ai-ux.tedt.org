@@ -1,0 +1,38 @@
+{
+  "id": "UX485",
+  "cat": "Progress and monitoring",
+  "name": "Alert sensitivity controls",
+  "desc": "Group repeated notifications and let users adjust the threshold at which a monitoring event becomes an alert.",
+  "refs": [
+    {
+      "key": "A262",
+      "src": 1,
+      "title": "Settings / Notifications",
+      "url": "https://www.affectui.com/screens/settings-notifications",
+      "kind": "Screen",
+      "access": "Pro code",
+      "note": "Public visual reference. Code requires Pro."
+    },
+    {
+      "key": "A133",
+      "src": 1,
+      "title": "Notification Stack",
+      "url": "https://www.affectui.com/components/notification-stack",
+      "kind": "Component",
+      "access": "Free code",
+      "note": "Public visual reference. Free component code."
+    },
+    {
+      "key": "T10",
+      "src": 4,
+      "title": "Monitor",
+      "url": "https://ai-interaction.com/atlas/task/task_monitor",
+      "kind": "Atlas reference",
+      "access": "Public",
+      "note": "See the example and design guidance for this action."
+    }
+  ],
+  "cases": [],
+  "sites": 2,
+  "sources": 2
+}

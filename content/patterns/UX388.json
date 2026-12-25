@@ -1,0 +1,29 @@
+{
+  "id": "UX388",
+  "cat": "Operations and diagnostics",
+  "name": "Execution history",
+  "desc": "List prior runs with status, start time and outcome, linking each to its step-by-step record.",
+  "refs": [
+    {
+      "key": "A206",
+      "src": 1,
+      "title": "Agent / Executions",
+      "url": "https://www.affectui.com/screens/agent-executions",
+      "kind": "Screen",
+      "access": "Pro code",
+      "note": "Public visual reference. Code requires Pro."
+    },
+    {
+      "key": "A201",
+      "src": 1,
+      "title": "Workflow Run Timeline",
+      "url": "https://www.affectui.com/components/workflow-run-timeline",
+      "kind": "Component",
+      "access": "Pro code",
+      "note": "Public visual reference. Code requires Pro."
+    }
+  ],
+  "cases": [],
+  "sites": 1,
+  "sources": 1
+}

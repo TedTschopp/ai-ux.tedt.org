@@ -1,0 +1,20 @@
+{
+  "id": "UX284",
+  "cat": "Data and consent",
+  "name": "Data marketplace",
+  "desc": "An archived model lets individuals set terms for selling access to personal data. IF raises concerns about informed consent.",
+  "refs": [
+    {
+      "key": "I62",
+      "src": 10,
+      "title": "Marketplace",
+      "url": "https://catalogue.projectsbyif.com/patterns/marketplace/",
+      "kind": "Archive",
+      "access": "Archived",
+      "note": "Retired by IF. Included for historical comparison."
+    }
+  ],
+  "cases": [],
+  "sites": 1,
+  "sources": 1
+}

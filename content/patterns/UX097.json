@@ -1,0 +1,60 @@
+{
+  "id": "UX097",
+  "cat": "Context and personalization",
+  "name": "Shared project context",
+  "desc": "Combine current records and activity from several people or agents into one workspace with shared reference material.",
+  "refs": [
+    {
+      "key": "K40",
+      "src": 9,
+      "title": "Agent Context Repository & Workspace Profiles",
+      "url": "https://agenticuxpatterns.com/patterns/context-repository-profile-store",
+      "kind": "Demo",
+      "access": "Public",
+      "note": "Dustin Kirk’s interactive example."
+    },
+    {
+      "key": "A274",
+      "src": 1,
+      "title": "Client Context",
+      "url": "https://www.affectui.com/blocks/client-context",
+      "kind": "UI block",
+      "access": "Pro code",
+      "note": "Public visual reference. Code requires Pro."
+    },
+    {
+      "key": "U41",
+      "src": 13,
+      "title": "Shared spaces",
+      "url": "https://aiverse.design/patterns/observing-shared-spaces",
+      "kind": "Preview",
+      "access": "Account",
+      "note": "Additional entry in the public sitemap."
+    }
+  ],
+  "cases": [
+    {
+      "src": 13,
+      "title": "Claude Duet's channel chat architecture",
+      "url": "https://aiverse.design/browse/claude-duet-channel-chat-architecture",
+      "tag": "Shared spaces",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Miro's AI sidekicks creating as agents",
+      "url": "https://aiverse.design/browse/miro-ai-sidekicks-creating-as-agents",
+      "tag": "Shared spaces",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Miro's AI sidekicks critiquing as agents",
+      "url": "https://aiverse.design/browse/miro-ai-sidekicks-critiquing-as-agents",
+      "tag": "Shared spaces",
+      "kind": "Tagged example"
+    }
+  ],
+  "sites": 3,
+  "sources": 3
+}

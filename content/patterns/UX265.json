@@ -1,0 +1,38 @@
+{
+  "id": "UX265",
+  "cat": "Data and consent",
+  "name": "Data request with purpose",
+  "desc": "Explain what information a feature needs, why it is needed and how the user benefits from sharing it.",
+  "refs": [
+    {
+      "key": "G3",
+      "src": 5,
+      "title": "Convert User Needs to Data Needs",
+      "url": "https://www.agenticpathdesign.com/ai-patterns/convert-user-needs-to-data-needs",
+      "kind": "Pattern page",
+      "access": "Public",
+      "note": "Sharang Sharma’s GenAI design guidance."
+    },
+    {
+      "key": "S17",
+      "src": 7,
+      "title": "Consent",
+      "url": "https://www.shapeof.ai/patterns/consent",
+      "kind": "Pattern page",
+      "access": "Public",
+      "note": "The Examples section follows the pattern guidance."
+    },
+    {
+      "key": "E59",
+      "src": 6,
+      "title": "Consent and privacy",
+      "url": "https://www.agentexperiences.com/axd/design-principles",
+      "kind": "Guide",
+      "access": "Public",
+      "note": ""
+    }
+  ],
+  "cases": [],
+  "sites": 3,
+  "sources": 3
+}

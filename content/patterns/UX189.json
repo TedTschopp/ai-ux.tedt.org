@@ -1,0 +1,64 @@
+{
+  "id": "UX189",
+  "cat": "Delegation and permissions",
+  "name": "Restore a checkpoint",
+  "desc": "Save safe stopping points and let users revert a run to a known state without rebuilding its inputs.",
+  "refs": [
+    {
+      "key": "K14",
+      "src": 9,
+      "title": "Rollback & Version History",
+      "url": "https://agenticuxpatterns.com/patterns/rollback-version-history",
+      "kind": "Demo",
+      "access": "Public",
+      "note": "Dustin Kirk’s interactive example."
+    },
+    {
+      "key": "H43",
+      "src": 20,
+      "title": "Checkpoints and rollback",
+      "url": "https://www.aidesign.guide/agentic-ux-patterns/checkpoints-and-rollback",
+      "kind": "Product comparison",
+      "access": "Public",
+      "note": "Products include Replit, VS Code Copilot, Cursor."
+    },
+    {
+      "key": "P142",
+      "src": 2,
+      "title": "Checkpoints and Restore",
+      "url": "https://aiuxplayground.com/pattern/checkpoints-and-restore#evidence",
+      "kind": "Pattern page",
+      "access": "Public",
+      "note": "The Evidence section compares product implementations."
+    },
+    {
+      "key": "A4",
+      "src": 1,
+      "title": "Agent Checkpoints",
+      "url": "https://www.affectui.com/components/agent-checkpoints",
+      "kind": "Component",
+      "access": "Pro code",
+      "note": "Public visual reference. Code requires Pro."
+    },
+    {
+      "key": "B1",
+      "src": 6,
+      "title": "Steering an AI Agent While It Works",
+      "url": "https://www.agentexperiences.com/blog/steering-a-running-agent",
+      "kind": "Field notes",
+      "access": "Public",
+      "note": ""
+    }
+  ],
+  "cases": [
+    {
+      "src": 2,
+      "title": "ChatGPT Intelligent UI: GPT-6 Generative UI Teardown",
+      "url": "https://aiuxplayground.com/teardowns/chatgpt/intelligent-ui",
+      "tag": "Checkpoints and Restore",
+      "kind": "Linked review"
+    }
+  ],
+  "sites": 5,
+  "sources": 5
+}

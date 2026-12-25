@@ -1,0 +1,38 @@
+{
+  "id": "UX007",
+  "cat": "Discovery and onboarding",
+  "name": "Example gallery",
+  "desc": "Show finished outputs beside the instructions and settings that produced them so that a user can try a similar task.",
+  "refs": [
+    {
+      "key": "S30",
+      "src": 7,
+      "title": "Example gallery",
+      "url": "https://www.shapeof.ai/patterns/gallery",
+      "kind": "Pattern page",
+      "access": "Public",
+      "note": "The Examples section follows the pattern guidance."
+    },
+    {
+      "key": "S48",
+      "src": 7,
+      "title": "Prompt details",
+      "url": "https://www.shapeof.ai/patterns/prompt-details",
+      "kind": "Pattern page",
+      "access": "Public",
+      "note": "The Examples section follows the pattern guidance."
+    },
+    {
+      "key": "D6",
+      "src": 2,
+      "title": "How to Design AI Onboarding & First-Value UX",
+      "url": "https://aiuxplayground.com/guides/how-to-design-ai-onboarding#pattern-spine-examples-empty-states-and-progressive-unlock",
+      "kind": "Illustrated guide",
+      "access": "Public",
+      "note": "Opens the relevant section in the illustrated guide."
+    }
+  ],
+  "cases": [],
+  "sites": 2,
+  "sources": 2
+}

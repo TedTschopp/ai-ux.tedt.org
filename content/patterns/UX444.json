@@ -1,0 +1,20 @@
+{
+  "id": "UX444",
+  "cat": "Interface components",
+  "name": "Section separator",
+  "desc": "Use a line, label or spacing to mark a boundary between groups of content or controls.",
+  "refs": [
+    {
+      "key": "A167",
+      "src": 1,
+      "title": "Separator",
+      "url": "https://www.affectui.com/components/separator",
+      "kind": "Component",
+      "access": "Free code",
+      "note": "Public visual reference. Free component code."
+    }
+  ],
+  "cases": [],
+  "sites": 1,
+  "sources": 1
+}

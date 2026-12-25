@@ -1,0 +1,29 @@
+{
+  "id": "UX490",
+  "cat": "Design system workflows",
+  "name": "Design system selection",
+  "desc": "Let the designer choose the component library a generator should follow and review updates to that library.",
+  "refs": [
+    {
+      "key": "H49",
+      "src": 20,
+      "title": "Choose a design system and track updates",
+      "url": "https://www.aidesign.guide/agentic-ux-patterns/choose-a-design-system-and-track-updates",
+      "kind": "Product comparison",
+      "access": "Public",
+      "note": "Products include Figma Make, v0."
+    },
+    {
+      "key": "O4",
+      "src": 19,
+      "title": "Build with a design system",
+      "url": "https://aianddesign.systems/#content",
+      "kind": "Course outline",
+      "access": "Outline only",
+      "note": "Chapter 4 in the public outline."
+    }
+  ],
+  "cases": [],
+  "sites": 2,
+  "sources": 2
+}

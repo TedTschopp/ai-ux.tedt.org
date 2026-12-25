@@ -1,0 +1,118 @@
+{
+  "id": "UX121",
+  "cat": "Results and editing",
+  "name": "Guided refinement",
+  "desc": "Offer relevant follow-up edits, such as shortening an answer or adding detail, directly alongside the result.",
+  "refs": [
+    {
+      "key": "P18",
+      "src": 2,
+      "title": "Response Refinement",
+      "url": "https://aiuxplayground.com/pattern/response-refinement#evidence",
+      "kind": "Pattern page",
+      "access": "Public",
+      "note": "The Evidence section compares product implementations."
+    },
+    {
+      "key": "D4",
+      "src": 2,
+      "title": "How to Design AI Output, Artifacts & Refinement UX",
+      "url": "https://aiuxplayground.com/guides/how-to-design-ai-output-artifacts#pattern-spine-refine-version-and-export",
+      "kind": "Illustrated guide",
+      "access": "Public",
+      "note": "Opens the relevant section in the illustrated guide."
+    },
+    {
+      "key": "U32",
+      "src": 13,
+      "title": "Review actions",
+      "url": "https://aiverse.design/patterns/refining-review",
+      "kind": "Gallery",
+      "access": "Free account",
+      "note": "Public description. Full gallery requires sign-in."
+    },
+    {
+      "key": "R28",
+      "src": 17,
+      "title": "Refinement UX",
+      "url": "https://ai-design-patterns.com/#table-of-contents",
+      "kind": "Course outline",
+      "access": "Outline only",
+      "note": "Lesson 28 in the public outline."
+    }
+  ],
+  "cases": [
+    {
+      "src": 2,
+      "title": "Alexa for Shopping: Conversation, Price Alert, and Auto Buy",
+      "url": "https://aiuxplayground.com/teardowns/alexa-for-shopping/shopping",
+      "tag": "Response Refinement",
+      "kind": "Linked review"
+    },
+    {
+      "src": 2,
+      "title": "Ask Maps by Google Maps: Chat Beside the Map",
+      "url": "https://aiuxplayground.com/teardowns/google-maps/ask-maps",
+      "tag": "Response Refinement",
+      "kind": "Linked review"
+    },
+    {
+      "src": 2,
+      "title": "ChatGPT Output UX: Response Refinement & Editing",
+      "url": "https://aiuxplayground.com/teardowns/chatgpt/output",
+      "tag": "Response Refinement",
+      "kind": "Linked review"
+    },
+    {
+      "src": 2,
+      "title": "ChatGPT vs Claude vs Perplexity vs Gemini: Output & Artifacts UX",
+      "url": "https://aiuxplayground.com/teardowns/compare/output-artifacts-refinement",
+      "tag": "Response Refinement",
+      "kind": "Linked review"
+    },
+    {
+      "src": 2,
+      "title": "Claude Output UX: In-Thread Replies & Feedback",
+      "url": "https://aiuxplayground.com/teardowns/claude/output",
+      "tag": "Response Refinement",
+      "kind": "Linked review"
+    },
+    {
+      "src": 2,
+      "title": "Google Gemini Output UX: Tables, Sources & Export",
+      "url": "https://aiuxplayground.com/teardowns/gemini/output",
+      "tag": "Response Refinement",
+      "kind": "Linked review"
+    },
+    {
+      "src": 2,
+      "title": "Manus UX Teardown: Output & artifacts",
+      "url": "https://aiuxplayground.com/teardowns/manus/output",
+      "tag": "Response Refinement",
+      "kind": "Linked review"
+    },
+    {
+      "src": 2,
+      "title": "Perplexity Citations UX: Source Chips & Trust Signals",
+      "url": "https://aiuxplayground.com/teardowns/perplexity/citations",
+      "tag": "Response Refinement",
+      "kind": "Linked review"
+    },
+    {
+      "src": 2,
+      "title": "Perplexity Output UX: Structured Answers & Follow-Ups",
+      "url": "https://aiuxplayground.com/teardowns/perplexity/output",
+      "tag": "Response Refinement",
+      "kind": "Linked review"
+    },
+    {
+      "src": 2,
+      "title": "Perplexity UX Teardown: Personalization & memory",
+      "url": "https://aiuxplayground.com/teardowns/perplexity/personalization",
+      "tag": "Response Refinement",
+      "kind": "Linked review"
+    }
+  ],
+  "sites": 3,
+  "sources": 3
+}

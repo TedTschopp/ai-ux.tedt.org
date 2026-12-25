@@ -1,0 +1,46 @@
+{
+  "id": "UX317",
+  "cat": "Voice and multimodal interaction",
+  "name": "Ambient presence",
+  "desc": "Signal in the surrounding environment when the assistant is available, listening or performing work.",
+  "refs": [
+    {
+      "key": "P152",
+      "src": 2,
+      "title": "Ambient Presence Displays",
+      "url": "https://aiuxplayground.com/pattern/ambient-presence-displays#evidence",
+      "kind": "Pattern page",
+      "access": "Public",
+      "note": "The Evidence section compares product implementations."
+    },
+    {
+      "key": "V8",
+      "src": 8,
+      "title": "Ambient or wake word",
+      "url": "https://uxdesign.cc/8-voice-aiux-patterns-81324c8feaa0",
+      "kind": "Article section",
+      "access": "Medium",
+      "note": "Section 8 of the voice study."
+    },
+    {
+      "key": "X27",
+      "src": 4,
+      "title": "Ambient Display",
+      "url": "https://ai-interaction.com/atlas/touchpoints",
+      "kind": "Touchpoint",
+      "access": "Public",
+      "note": "Find “Ambient Display” in the touchpoint list."
+    }
+  ],
+  "cases": [
+    {
+      "src": 2,
+      "title": "Granola Teardown: AI Meeting Notes Without a Bot",
+      "url": "https://aiuxplayground.com/teardowns/granola/meeting-notes",
+      "tag": "Ambient Presence Displays",
+      "kind": "Linked review"
+    }
+  ],
+  "sites": 3,
+  "sources": 3
+}

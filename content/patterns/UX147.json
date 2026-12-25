@@ -1,0 +1,20 @@
+{
+  "id": "UX147",
+  "cat": "Search and understanding",
+  "name": "Visual search",
+  "desc": "Use an image or a selected region as a query to find related objects.",
+  "refs": [
+    {
+      "key": "P19",
+      "src": 2,
+      "title": "Visual Search",
+      "url": "https://aiuxplayground.com/pattern/visual-search#evidence",
+      "kind": "Pattern page",
+      "access": "Public",
+      "note": "The Evidence section compares product implementations."
+    }
+  ],
+  "cases": [],
+  "sites": 1,
+  "sources": 1
+}

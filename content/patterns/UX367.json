@@ -1,0 +1,56 @@
+{
+  "id": "UX367",
+  "cat": "Agent coordination",
+  "name": "Orchestration diagram",
+  "desc": "Map agents, tools and dependencies as nodes and connections so people can trace the route through a job.",
+  "refs": [
+    {
+      "key": "K31",
+      "src": 9,
+      "title": "Orchestration Graph",
+      "url": "https://agenticuxpatterns.com/patterns/orchestration-graph",
+      "kind": "Demo",
+      "access": "Public",
+      "note": "Dustin Kirk’s interactive example."
+    },
+    {
+      "key": "P64",
+      "src": 2,
+      "title": "Agent Orchestration",
+      "url": "https://aiuxplayground.com/pattern/agent-orchestration#evidence",
+      "kind": "Pattern page",
+      "access": "Public",
+      "note": "The Evidence section compares product implementations."
+    },
+    {
+      "key": "A12",
+      "src": 1,
+      "title": "Agent Graph",
+      "url": "https://www.affectui.com/components/agent-graph",
+      "kind": "Component",
+      "access": "Pro code",
+      "note": "Public visual reference. Code requires Pro."
+    },
+    {
+      "key": "A214",
+      "src": 1,
+      "title": "Agent / Orchestration",
+      "url": "https://www.affectui.com/screens/agent-orchestration",
+      "kind": "Screen",
+      "access": "Pro code",
+      "note": "Public visual reference. Code requires Pro."
+    },
+    {
+      "key": "A311",
+      "src": 1,
+      "title": "Multi-agent UI in React: orchestrators, sub-agents and hand-offs",
+      "url": "https://www.affectui.com/guides/multi-agent-ui-react",
+      "kind": "Guide",
+      "access": "Public",
+      "note": ""
+    }
+  ],
+  "cases": [],
+  "sites": 3,
+  "sources": 3
+}

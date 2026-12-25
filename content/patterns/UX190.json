@@ -1,0 +1,29 @@
+{
+  "id": "UX190",
+  "cat": "Delegation and permissions",
+  "name": "Fork from a checkpoint",
+  "desc": "Resume from an earlier state on a separate branch while preserving later attempts for comparison.",
+  "refs": [
+    {
+      "key": "A156",
+      "src": 1,
+      "title": "Rewind Branches",
+      "url": "https://www.affectui.com/components/rewind-branches",
+      "kind": "Component",
+      "access": "Pro code",
+      "note": "Public visual reference. Code requires Pro."
+    },
+    {
+      "key": "A4",
+      "src": 1,
+      "title": "Agent Checkpoints",
+      "url": "https://www.affectui.com/components/agent-checkpoints",
+      "kind": "Component",
+      "access": "Pro code",
+      "note": "Public visual reference. Code requires Pro."
+    }
+  ],
+  "cases": [],
+  "sites": 1,
+  "sources": 1
+}

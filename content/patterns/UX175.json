@@ -1,0 +1,20 @@
+{
+  "id": "UX175",
+  "cat": "Delegation and permissions",
+  "name": "Delayed execution",
+  "desc": "Hold a submitted action briefly and offer cancellation while the external change is still pending.",
+  "refs": [
+    {
+      "key": "P137",
+      "src": 2,
+      "title": "Time-Delayed Execution",
+      "url": "https://aiuxplayground.com/pattern/time-delayed-execution#evidence",
+      "kind": "Pattern page",
+      "access": "Public",
+      "note": "The Evidence section compares product implementations."
+    }
+  ],
+  "cases": [],
+  "sites": 1,
+  "sources": 1
+}

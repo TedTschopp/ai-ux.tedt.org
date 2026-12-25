@@ -1,0 +1,20 @@
+{
+  "id": "UX106",
+  "cat": "Results and editing",
+  "name": "Adaptive layout composition",
+  "desc": "Assemble a task-specific arrangement of components at runtime, keeping common actions in predictable places.",
+  "refs": [
+    {
+      "key": "E45 E46 E47",
+      "src": 6,
+      "title": "Model arranges layout · Model creates the screen · Predictable layout and accessibility",
+      "url": "https://www.agentexperiences.com/axd/generative-ui",
+      "kind": "Guide",
+      "access": "Public",
+      "note": "See the named sections on this page."
+    }
+  ],
+  "cases": [],
+  "sites": 1,
+  "sources": 1
+}

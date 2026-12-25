@@ -1,0 +1,56 @@
+{
+  "id": "UX040",
+  "cat": "Conversation and navigation",
+  "name": "Message reactions",
+  "desc": "Collect quick reactions on a particular message without requiring a written reply.",
+  "refs": [
+    {
+      "key": "P51",
+      "src": 2,
+      "title": "Message Reactions",
+      "url": "https://aiuxplayground.com/pattern/message-reactions#evidence",
+      "kind": "Pattern page",
+      "access": "Public",
+      "note": "The Evidence section compares product implementations."
+    },
+    {
+      "key": "K8",
+      "src": 9,
+      "title": "Feedback on Results & Rating Controls",
+      "url": "https://agenticuxpatterns.com/patterns/feedback-on-results",
+      "kind": "Pattern page",
+      "access": "Public",
+      "note": "Design guidance for agent interfaces."
+    },
+    {
+      "key": "A149",
+      "src": 1,
+      "title": "Reaction Bar",
+      "url": "https://www.affectui.com/components/reaction-bar",
+      "kind": "Component",
+      "access": "Free code",
+      "note": "Public visual reference. Free component code."
+    },
+    {
+      "key": "C35",
+      "src": 2,
+      "title": "iOS 26 Tapbacks",
+      "url": "https://aiuxplayground.com/kits/ios-26/message-reactions",
+      "kind": "UI kit",
+      "access": "Public",
+      "note": "Prototype component from AI UX Playground’s independent UI kit."
+    },
+    {
+      "key": "C80",
+      "src": 2,
+      "title": "iOS 27 Tapbacks",
+      "url": "https://aiuxplayground.com/kits/ios-27/message-reactions",
+      "kind": "UI kit",
+      "access": "Public",
+      "note": "Prototype component from AI UX Playground’s independent UI kit."
+    }
+  ],
+  "cases": [],
+  "sites": 3,
+  "sources": 3
+}

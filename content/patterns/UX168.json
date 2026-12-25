@@ -1,0 +1,56 @@
+{
+  "id": "UX168",
+  "cat": "Delegation and permissions",
+  "name": "Supervised autonomy",
+  "desc": "Allow an agent to proceed while a person monitors progress and retains a visible way to intervene.",
+  "refs": [
+    {
+      "key": "S58",
+      "src": 7,
+      "title": "Shared vision",
+      "url": "https://www.shapeof.ai/patterns/shared-vision",
+      "kind": "Pattern page",
+      "access": "Public",
+      "note": "The Examples section follows the pattern guidance."
+    },
+    {
+      "key": "E39",
+      "src": 6,
+      "title": "Human-on-the-loop",
+      "url": "https://www.agentexperiences.com/axd/interaction-models",
+      "kind": "Guide",
+      "access": "Public",
+      "note": ""
+    },
+    {
+      "key": "E55",
+      "src": 6,
+      "title": "User autonomy",
+      "url": "https://www.agentexperiences.com/axd/design-principles",
+      "kind": "Guide",
+      "access": "Public",
+      "note": ""
+    },
+    {
+      "key": "B11",
+      "src": 6,
+      "title": "Five Ways Human Oversight of AI Agents Breaks Down",
+      "url": "https://www.agentexperiences.com/blog/oversight-fails-five-ways",
+      "kind": "Field notes",
+      "access": "Public",
+      "note": ""
+    },
+    {
+      "key": "R29",
+      "src": 17,
+      "title": "Orchestration UX",
+      "url": "https://ai-design-patterns.com/#table-of-contents",
+      "kind": "Course outline",
+      "access": "Outline only",
+      "note": "Lesson 29 in the public outline."
+    }
+  ],
+  "cases": [],
+  "sites": 3,
+  "sources": 3
+}

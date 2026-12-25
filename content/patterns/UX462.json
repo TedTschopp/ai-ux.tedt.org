@@ -1,0 +1,29 @@
+{
+  "id": "UX462",
+  "cat": "Interface components",
+  "name": "File drop area",
+  "desc": "Accept dropped files in a clearly marked region and offer file browsing as an alternative.",
+  "refs": [
+    {
+      "key": "A96",
+      "src": 1,
+      "title": "Dropzone",
+      "url": "https://www.affectui.com/components/dropzone",
+      "kind": "Component",
+      "access": "Pro code",
+      "note": "Public visual reference. Code requires Pro."
+    },
+    {
+      "key": "X38",
+      "src": 4,
+      "title": "Drag & Drop Zone",
+      "url": "https://ai-interaction.com/atlas/touchpoints",
+      "kind": "Touchpoint",
+      "access": "Public",
+      "note": "Find “Drag & Drop Zone” in the touchpoint list."
+    }
+  ],
+  "cases": [],
+  "sites": 2,
+  "sources": 2
+}

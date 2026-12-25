@@ -1,0 +1,20 @@
+{
+  "id": "UX496",
+  "cat": "Design system workflows",
+  "name": "Branching prototypes",
+  "desc": "Develop alternative prototypes from a common starting point to compare approaches before committing to a design.",
+  "refs": [
+    {
+      "key": "Z11",
+      "src": 21,
+      "title": "Exploratory AI Prototyping for Design Systems",
+      "url": "https://www.intodesignsystems.com/agenda/prototyping-for-the-unknown",
+      "kind": "Session abstract",
+      "access": "Abstract only",
+      "note": "Public session description. Recording access may vary."
+    }
+  ],
+  "cases": [],
+  "sites": 1,
+  "sources": 1
+}

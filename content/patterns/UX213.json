@@ -1,0 +1,20 @@
+{
+  "id": "UX213",
+  "cat": "Progress and monitoring",
+  "name": "Run window",
+  "desc": "Constrain permitted execution to a time range and make the next eligible period visible.",
+  "refs": [
+    {
+      "key": "A160",
+      "src": 1,
+      "title": "Run Window",
+      "url": "https://www.affectui.com/components/run-window",
+      "kind": "Component",
+      "access": "Pro code",
+      "note": "Public visual reference. Code requires Pro."
+    }
+  ],
+  "cases": [],
+  "sites": 1,
+  "sources": 1
+}

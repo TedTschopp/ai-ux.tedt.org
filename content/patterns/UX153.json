@@ -1,0 +1,38 @@
+{
+  "id": "UX153",
+  "cat": "Search and understanding",
+  "name": "Automatic tagging",
+  "desc": "Suggest categories based on content and make the assigned labels visible and editable.",
+  "refs": [
+    {
+      "key": "P112",
+      "src": 2,
+      "title": "Auto Tagging",
+      "url": "https://aiuxplayground.com/pattern/auto-tag#evidence",
+      "kind": "Pattern page",
+      "access": "Public",
+      "note": "The Evidence section compares product implementations."
+    },
+    {
+      "key": "T13",
+      "src": 4,
+      "title": "Classify",
+      "url": "https://ai-interaction.com/atlas/task/task_classify",
+      "kind": "Atlas reference",
+      "access": "Public",
+      "note": "See the example and design guidance for this action."
+    },
+    {
+      "key": "T30",
+      "src": 4,
+      "title": "Organize & Label",
+      "url": "https://ai-interaction.com/atlas/task/human_organize",
+      "kind": "Atlas reference",
+      "access": "Public",
+      "note": "See the example and design guidance for this action."
+    }
+  ],
+  "cases": [],
+  "sites": 2,
+  "sources": 2
+}

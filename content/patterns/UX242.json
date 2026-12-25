@@ -1,0 +1,29 @@
+{
+  "id": "UX242",
+  "cat": "Evidence and trust",
+  "name": "Post-task self-report",
+  "desc": "Report unfinished checks, shortcuts and unresolved assumptions when the agent hands back the result.",
+  "refs": [
+    {
+      "key": "K24",
+      "src": 9,
+      "title": "Confessions View (Post-Task Self-Report)",
+      "url": "https://agenticuxpatterns.com/patterns/confessions-view",
+      "kind": "Demo",
+      "access": "Public",
+      "note": "Dustin Kirk’s interactive example."
+    },
+    {
+      "key": "J7",
+      "src": 3,
+      "title": "Hand back",
+      "url": "https://www.agentexperiences.com/axd/journey-map#hand-back",
+      "kind": "Journey step",
+      "access": "Public",
+      "note": ""
+    }
+  ],
+  "cases": [],
+  "sites": 2,
+  "sources": 2
+}

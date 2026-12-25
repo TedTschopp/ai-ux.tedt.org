@@ -1,0 +1,29 @@
+{
+  "id": "UX475",
+  "cat": "Visual feedback",
+  "name": "Transition between views",
+  "desc": "Animate the change between two views to help people follow what moved, appeared or disappeared.",
+  "refs": [
+    {
+      "key": "A292",
+      "src": 1,
+      "title": "Blur Crossfade",
+      "url": "https://www.affectui.com/motion/blur-crossfade",
+      "kind": "Motion",
+      "access": "Pro code",
+      "note": "Public visual reference. Code requires Pro."
+    },
+    {
+      "key": "DD1",
+      "src": 1,
+      "title": "Motion – Design system",
+      "url": "https://www.affectui.com/design-system/motion",
+      "kind": "Guide",
+      "access": "Public",
+      "note": "Visual and interaction rules for affectUI components."
+    }
+  ],
+  "cases": [],
+  "sites": 1,
+  "sources": 1
+}

@@ -1,0 +1,38 @@
+{
+  "id": "UX124",
+  "cat": "Results and editing",
+  "name": "Review before sending",
+  "desc": "Show the proposed message and recipients in an editable draft. Keep the final send under the author’s control.",
+  "refs": [
+    {
+      "key": "H27",
+      "src": 20,
+      "title": "Edit a draft before sending or publishing",
+      "url": "https://www.aidesign.guide/agentic-ux-patterns/edit-a-draft-before-sending-or-publishing",
+      "kind": "Product comparison",
+      "access": "Public",
+      "note": "Products include Shopify Sidekick, Copilot in Outlook."
+    },
+    {
+      "key": "A97",
+      "src": 1,
+      "title": "Email Draft",
+      "url": "https://www.affectui.com/components/email-draft",
+      "kind": "Component",
+      "access": "Free code",
+      "note": "Public visual reference. Free component code."
+    },
+    {
+      "key": "A121",
+      "src": 1,
+      "title": "Mail Compose",
+      "url": "https://www.affectui.com/components/mail-compose",
+      "kind": "Component",
+      "access": "Pro code",
+      "note": "Public visual reference. Code requires Pro."
+    }
+  ],
+  "cases": [],
+  "sites": 2,
+  "sources": 2
+}

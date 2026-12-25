@@ -1,0 +1,20 @@
+{
+  "id": "UX144",
+  "cat": "Results and editing",
+  "name": "Component variants",
+  "desc": "Compare alternative sizes, styles or states of one component under shared design constraints.",
+  "refs": [
+    {
+      "key": "P134",
+      "src": 2,
+      "title": "Component Variants",
+      "url": "https://aiuxplayground.com/pattern/component-variants#evidence",
+      "kind": "Pattern page",
+      "access": "Public",
+      "note": "The Evidence section compares product implementations."
+    }
+  ],
+  "cases": [],
+  "sites": 1,
+  "sources": 1
+}

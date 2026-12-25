@@ -1,0 +1,56 @@
+{
+  "id": "UX005",
+  "cat": "Discovery and onboarding",
+  "name": "Capability explorer",
+  "desc": "Let people browse tasks an assistant supports, with sample inputs and a clear account of its limits.",
+  "refs": [
+    {
+      "key": "K4",
+      "src": 9,
+      "title": "Wayfinders (Capability Discovery)",
+      "url": "https://agenticuxpatterns.com/patterns/wayfinders",
+      "kind": "Demo",
+      "access": "Public",
+      "note": "Dustin Kirk’s interactive example."
+    },
+    {
+      "key": "P114",
+      "src": 2,
+      "title": "AI Capability Explorer",
+      "url": "https://aiuxplayground.com/pattern/ai-capability-explorer#evidence",
+      "kind": "Pattern page",
+      "access": "Public",
+      "note": "The Evidence section compares product implementations."
+    },
+    {
+      "key": "G11",
+      "src": 5,
+      "title": "Convey product limits",
+      "url": "https://www.agenticpathdesign.com/ai-patterns/convey-product-capabilities",
+      "kind": "Pattern page",
+      "access": "Public",
+      "note": "Sharang Sharma’s GenAI design guidance."
+    },
+    {
+      "key": "I9",
+      "src": 10,
+      "title": "Show capabilities and limitations",
+      "url": "https://catalogue.projectsbyif.com/patterns/show-capabilities-and-limitations/",
+      "kind": "Pattern page",
+      "access": "Public",
+      "note": ""
+    },
+    {
+      "key": "R14",
+      "src": 17,
+      "title": "Capability Awareness",
+      "url": "https://ai-design-patterns.com/#table-of-contents",
+      "kind": "Course outline",
+      "access": "Outline only",
+      "note": "Lesson 14 in the public outline."
+    }
+  ],
+  "cases": [],
+  "sites": 5,
+  "sources": 5
+}

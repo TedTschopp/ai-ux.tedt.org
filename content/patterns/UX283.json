@@ -1,0 +1,40 @@
+{
+  "id": "UX283",
+  "cat": "Data and consent",
+  "name": "Implied consent",
+  "desc": "An archived example treats behavior as agreement without a separate affirmative choice. IF documents why it retired the approach.",
+  "refs": [
+    {
+      "key": "I61",
+      "src": 10,
+      "title": "Implied consent",
+      "url": "https://catalogue.projectsbyif.com/patterns/implied-consent/",
+      "kind": "Archive",
+      "access": "Archived",
+      "note": "Retired by IF. Included for historical comparison."
+    }
+  ],
+  "cases": [],
+  "sites": 1,
+  "sources": 1,
+  "guidance": "Use this retired approach only to recognize an error. For optional sharing, implement UX270 instead.",
+  "aliases": [
+    "preselected consent",
+    "opt out",
+    "assumed agreement"
+  ],
+  "related": [
+    "UX270",
+    "UX277"
+  ],
+  "failures": [
+    {
+      "name": "Silence counts as agreement",
+      "impact": "Continuing a required task appears to authorize an unrelated use.",
+      "detect": "Check consent history before judging a selected option. Reproduce with a fresh profile.",
+      "repair": "Remove the implicit grant. Offer an independent, initially off option as described in UX270.",
+      "test": "Continue without choosing to share. Confirm that sharing stays off."
+    }
+  ],
+  "discouraged": true
+}

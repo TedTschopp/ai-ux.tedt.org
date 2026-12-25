@@ -1,0 +1,38 @@
+{
+  "id": "UX029",
+  "cat": "Conversation and navigation",
+  "name": "Conversation history",
+  "desc": "List earlier sessions with enough identifying context for a person to resume one.",
+  "refs": [
+    {
+      "key": "L17",
+      "src": 14,
+      "title": "Thread History",
+      "url": "https://www.aiuxpatterns.com/pattern-thread-history.html",
+      "kind": "Pattern page",
+      "access": "Public",
+      "note": ""
+    },
+    {
+      "key": "A223",
+      "src": 1,
+      "title": "Agent / Thread",
+      "url": "https://www.affectui.com/screens/agent-thread",
+      "kind": "Screen",
+      "access": "Pro code",
+      "note": "Public visual reference. Code requires Pro."
+    },
+    {
+      "key": "D8",
+      "src": 2,
+      "title": "Designing better AI chat (part 2 of 2)",
+      "url": "https://aiuxplayground.com/guides/designing-better-ai-chat-part-2#3-long-threads-need-navigation-not-just-scroll",
+      "kind": "Illustrated guide",
+      "access": "Public",
+      "note": "Opens the relevant section in the illustrated guide."
+    }
+  ],
+  "cases": [],
+  "sites": 3,
+  "sources": 3
+}

@@ -1,0 +1,47 @@
+{
+  "id": "UX016",
+  "cat": "Discovery and onboarding",
+  "name": "Familiar controls for AI tasks",
+  "desc": "Use a familiar control, such as a search filter or an editor command, when it expresses the request more clearly than a blank prompt.",
+  "refs": [
+    {
+      "key": "G8",
+      "src": 5,
+      "title": "Leverage mental models",
+      "url": "https://www.agenticpathdesign.com/ai-patterns/leverage-mental-models",
+      "kind": "Pattern page",
+      "access": "Public",
+      "note": "Sharang Sharma’s GenAI design guidance."
+    },
+    {
+      "key": "B8",
+      "src": 6,
+      "title": "Designing AI Tools for Experts Who Don't Write Code",
+      "url": "https://www.agentexperiences.com/blog/designing-for-expert-non-engineers",
+      "kind": "Field notes",
+      "access": "Public",
+      "note": ""
+    },
+    {
+      "key": "UU2",
+      "src": 13,
+      "title": "Don't make me prompt",
+      "url": "https://aiverse.design/insights/dont-make-me-prompt",
+      "kind": "Preview",
+      "access": "Free account",
+      "note": "Public introduction. The rest of the essay requires sign-in."
+    },
+    {
+      "key": "R7 R14",
+      "src": 17,
+      "title": "Prompt Engineering · Capability Awareness",
+      "url": "https://ai-design-patterns.com/#table-of-contents",
+      "kind": "Course outline",
+      "access": "Outline only",
+      "note": "Lessons 7 and 14 in the public outline."
+    }
+  ],
+  "cases": [],
+  "sites": 4,
+  "sources": 4
+}

@@ -1,0 +1,38 @@
+{
+  "id": "UX413",
+  "cat": "Collaboration and knowledge",
+  "name": "Inline discussion",
+  "desc": "Anchor replies to a selected passage or object so people can discuss a change where it appears.",
+  "refs": [
+    {
+      "key": "P27",
+      "src": 2,
+      "title": "Inline Comment Thread",
+      "url": "https://aiuxplayground.com/pattern/inline-comment-thread#evidence",
+      "kind": "Pattern page",
+      "access": "Public",
+      "note": "The Evidence section compares product implementations."
+    },
+    {
+      "key": "A68",
+      "src": 1,
+      "title": "Comment Thread",
+      "url": "https://www.affectui.com/components/comment-thread",
+      "kind": "Component",
+      "access": "Free code",
+      "note": "Public visual reference. Free component code."
+    },
+    {
+      "key": "A69",
+      "src": 1,
+      "title": "Comments Panel",
+      "url": "https://www.affectui.com/components/comments-panel",
+      "kind": "Component",
+      "access": "Pro code",
+      "note": "Public visual reference. Code requires Pro."
+    }
+  ],
+  "cases": [],
+  "sites": 2,
+  "sources": 2
+}

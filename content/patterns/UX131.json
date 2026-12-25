@@ -1,0 +1,170 @@
+{
+  "id": "UX131",
+  "cat": "Results and editing",
+  "name": "Summarize content",
+  "desc": "Distill key points from a document, result or collection so someone can decide what deserves closer attention.",
+  "refs": [
+    {
+      "key": "S62",
+      "src": 7,
+      "title": "Summary",
+      "url": "https://www.shapeof.ai/patterns/summary",
+      "kind": "Pattern page",
+      "access": "Public",
+      "note": "The Examples section follows the pattern guidance."
+    },
+    {
+      "key": "U27",
+      "src": 13,
+      "title": "Summary",
+      "url": "https://aiverse.design/patterns/observing-summary",
+      "kind": "Gallery",
+      "access": "Pro gallery",
+      "note": "Public description. Full gallery requires sign-in."
+    }
+  ],
+  "cases": [
+    {
+      "src": 13,
+      "title": "ADPList's AI generated summary",
+      "url": "https://aiverse.design/browse/adplist-ai-summary",
+      "tag": "Summary",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Arc's 5 second preview",
+      "url": "https://aiverse.design/browse/arc-s-5-second-preview",
+      "tag": "Summary",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Claude's 404",
+      "url": "https://aiverse.design/browse/claude-404",
+      "tag": "Summary",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Clerk's summarize with AI",
+      "url": "https://aiverse.design/browse/clerk-summarize",
+      "tag": "Summary",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Delphi's voice call with digital mind",
+      "url": "https://aiverse.design/browse/delphi-voice-call-with-digital-mind",
+      "tag": "Summary",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Granola's note taking (2024)",
+      "url": "https://aiverse.design/browse/granola-s-human-in-the-loop-note-taking",
+      "tag": "Summary",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Granola's notes generation",
+      "url": "https://aiverse.design/browse/granola-notes-generation",
+      "tag": "Summary",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Granola's summary abstraction",
+      "url": "https://aiverse.design/browse/granola-summary",
+      "tag": "Summary",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Mem0's summarize with AI landing page",
+      "url": "https://aiverse.design/browse/mem0-summarize",
+      "tag": "Summary",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Microsoft Teams's Chatbot",
+      "url": "https://aiverse.design/browse/microsoft-teams-copilot",
+      "tag": "Summary",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Miro's AI canvas to doc summarization",
+      "url": "https://aiverse.design/browse/miro-ai-canvas-to-doc-summarization",
+      "tag": "Summary",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Monday's doc summarizer",
+      "url": "https://aiverse.design/browse/monday-s-doc-summarizer",
+      "tag": "Summary",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Pierre's blended diffs",
+      "url": "https://aiverse.design/browse/pierre-blended-diffs",
+      "tag": "Summary",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Ramp's policy suggestions on expenses",
+      "url": "https://aiverse.design/browse/ramp-policy-suggestions",
+      "tag": "Summary",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Salesforce's PDF summary",
+      "url": "https://aiverse.design/browse/salesforce-pdf-summary",
+      "tag": "Summary",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Superpower's summarize with AI landing page",
+      "url": "https://aiverse.design/browse/superpower-summarize",
+      "tag": "Summary",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Telepatia's patient transcription",
+      "url": "https://aiverse.design/browse/telepatia-patient-transcription",
+      "tag": "Summary",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Telepatia's voice consultation",
+      "url": "https://aiverse.design/browse/telepatia-voice-consultation",
+      "tag": "Summary",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Youtube's summary of a video",
+      "url": "https://aiverse.design/browse/youtube-summary",
+      "tag": "Summary",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Zoom's catch me up AI chat",
+      "url": "https://aiverse.design/browse/zoom-ai-chat",
+      "tag": "Summary",
+      "kind": "Tagged example"
+    }
+  ],
+  "sites": 2,
+  "sources": 2
+}

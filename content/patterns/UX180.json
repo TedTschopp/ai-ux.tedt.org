@@ -1,0 +1,47 @@
+{
+  "id": "UX180",
+  "cat": "Delegation and permissions",
+  "name": "Tool access request",
+  "desc": "Explain which tool wants access to which data, why it needs it and how to decline or narrow the request.",
+  "refs": [
+    {
+      "key": "K13",
+      "src": 9,
+      "title": "Scoped Permissions & Tool Consent",
+      "url": "https://agenticuxpatterns.com/patterns/scoped-permissions-tool-consent",
+      "kind": "Pattern page",
+      "access": "Public",
+      "note": "Design guidance for agent interfaces."
+    },
+    {
+      "key": "E16",
+      "src": 6,
+      "title": "Scoped permission",
+      "url": "https://www.agentexperiences.com/axd/patterns#scoped-permission",
+      "kind": "Pattern section",
+      "access": "Public",
+      "note": ""
+    },
+    {
+      "key": "A138",
+      "src": 1,
+      "title": "Permission Request",
+      "url": "https://www.affectui.com/components/permission-request",
+      "kind": "Component",
+      "access": "Pro code",
+      "note": "Public visual reference. Code requires Pro."
+    },
+    {
+      "key": "A313",
+      "src": 1,
+      "title": "MCP UI in React: tool calls, results and approvals",
+      "url": "https://www.affectui.com/guides/mcp-ui-react",
+      "kind": "Guide",
+      "access": "Public",
+      "note": ""
+    }
+  ],
+  "cases": [],
+  "sites": 3,
+  "sources": 3
+}

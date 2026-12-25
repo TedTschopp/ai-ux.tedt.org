@@ -1,0 +1,20 @@
+{
+  "id": "UX427",
+  "cat": "Collaboration and knowledge",
+  "name": "Message inbox",
+  "desc": "Use a scannable message list and a detail pane to read, organize and respond without losing position.",
+  "refs": [
+    {
+      "key": "A252",
+      "src": 1,
+      "title": "Mail / Inbox",
+      "url": "https://www.affectui.com/screens/mail-inbox",
+      "kind": "Screen",
+      "access": "Pro code",
+      "note": "Public visual reference. Code requires Pro."
+    }
+  ],
+  "cases": [],
+  "sites": 1,
+  "sources": 1
+}

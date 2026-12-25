@@ -1,0 +1,56 @@
+{
+  "id": "UX027",
+  "cat": "Conversation and navigation",
+  "name": "Context menu for AI actions",
+  "desc": "Offer actions that apply to the selection, such as explaining a term or rewriting a passage.",
+  "refs": [
+    {
+      "key": "H1",
+      "src": 20,
+      "title": "Sparkle AI affordance with inline generate to Replace / Refine",
+      "url": "https://www.aidesign.guide/agentic-ux-patterns/sparkle-ai-affordance-with-inline-generate-replace-refine",
+      "kind": "Product comparison",
+      "access": "Public",
+      "note": "Products include Coda, Strut, Confluence."
+    },
+    {
+      "key": "P85",
+      "src": 2,
+      "title": "AI Context Menu",
+      "url": "https://aiuxplayground.com/pattern/context-menu#evidence",
+      "kind": "Pattern page",
+      "access": "Public",
+      "note": "The Evidence section compares product implementations."
+    },
+    {
+      "key": "S34",
+      "src": 7,
+      "title": "Inline Action",
+      "url": "https://www.shapeof.ai/patterns/inline-action",
+      "kind": "Pattern page",
+      "access": "Public",
+      "note": "The Examples section follows the pattern guidance."
+    },
+    {
+      "key": "E5",
+      "src": 6,
+      "title": "Contextual AI actions",
+      "url": "https://www.agentexperiences.com/axd/patterns#contextual-actions",
+      "kind": "Pattern section",
+      "access": "Public",
+      "note": ""
+    },
+    {
+      "key": "A77",
+      "src": 1,
+      "title": "Context Menu",
+      "url": "https://www.affectui.com/components/context-menu",
+      "kind": "Component",
+      "access": "Free code",
+      "note": "Public visual reference. Free component code."
+    }
+  ],
+  "cases": [],
+  "sites": 5,
+  "sources": 5
+}

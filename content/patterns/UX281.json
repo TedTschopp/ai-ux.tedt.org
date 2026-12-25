@@ -1,0 +1,20 @@
+{
+  "id": "UX281",
+  "cat": "Data and consent",
+  "name": "Nearby sharing",
+  "desc": "Allow a user to identify a nearby recipient and confirm the transfer before sending content.",
+  "refs": [
+    {
+      "key": "I8",
+      "src": 10,
+      "title": "Short-distance sharing",
+      "url": "https://catalogue.projectsbyif.com/patterns/short-distance-sharing/",
+      "kind": "Pattern page",
+      "access": "Public",
+      "note": ""
+    }
+  ],
+  "cases": [],
+  "sites": 1,
+  "sources": 1
+}

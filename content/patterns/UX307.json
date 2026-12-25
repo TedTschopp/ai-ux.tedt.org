@@ -1,0 +1,46 @@
+{
+  "id": "UX307",
+  "cat": "Voice and multimodal interaction",
+  "name": "Live transcript",
+  "desc": "Display speech as it is recognized. Distinguish tentative words from the final transcription.",
+  "refs": [
+    {
+      "key": "H11",
+      "src": 20,
+      "title": "Voice mode orb and live transcript",
+      "url": "https://www.aidesign.guide/agentic-ux-patterns/voice-mode-orb-and-live-transcript",
+      "kind": "Product comparison",
+      "access": "Public",
+      "note": "Products include ChatGPT, Meta AI, Gemini."
+    },
+    {
+      "key": "P20",
+      "src": 2,
+      "title": "Live Transcript",
+      "url": "https://aiuxplayground.com/pattern/live-transcript#evidence",
+      "kind": "Pattern page",
+      "access": "Public",
+      "note": "The Evidence section compares product implementations."
+    },
+    {
+      "key": "V7",
+      "src": 8,
+      "title": "Co-pilot transcript",
+      "url": "https://uxdesign.cc/8-voice-aiux-patterns-81324c8feaa0",
+      "kind": "Article section",
+      "access": "Medium",
+      "note": "Section 7 of the voice study."
+    }
+  ],
+  "cases": [
+    {
+      "src": 2,
+      "title": "Granola Teardown: AI Meeting Notes Without a Bot",
+      "url": "https://aiuxplayground.com/teardowns/granola/meeting-notes",
+      "tag": "Live Transcript",
+      "kind": "Linked review"
+    }
+  ],
+  "sites": 3,
+  "sources": 3
+}

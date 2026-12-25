@@ -1,0 +1,29 @@
+{
+  "id": "UX222",
+  "cat": "Progress and monitoring",
+  "name": "Cache indicator",
+  "desc": "Mark results reused from a prior request and explain whether the answer is still current.",
+  "refs": [
+    {
+      "key": "P126",
+      "src": 2,
+      "title": "Caching Indicators",
+      "url": "https://aiuxplayground.com/pattern/caching-indicators#evidence",
+      "kind": "Pattern page",
+      "access": "Public",
+      "note": "The Evidence section compares product implementations."
+    },
+    {
+      "key": "A55",
+      "src": 1,
+      "title": "Cache Flow",
+      "url": "https://www.affectui.com/components/cache-flow",
+      "kind": "Component",
+      "access": "Pro code",
+      "note": "Public visual reference. Code requires Pro."
+    }
+  ],
+  "cases": [],
+  "sites": 2,
+  "sources": 2
+}

@@ -1,0 +1,99 @@
+{
+  "id": "UX192",
+  "cat": "Delegation and permissions",
+  "name": "Pause and resume",
+  "desc": "Suspend current work without losing progress and let the user continue from the stopping point.",
+  "refs": [
+    {
+      "key": "K9",
+      "src": 9,
+      "title": "Kill Switch, Pause & Resume",
+      "url": "https://agenticuxpatterns.com/patterns/kill-switch-pause-resume",
+      "kind": "Demo",
+      "access": "Public",
+      "note": "Dustin Kirk’s interactive example."
+    },
+    {
+      "key": "P158",
+      "src": 2,
+      "title": "Interrupt and Resume",
+      "url": "https://aiuxplayground.com/pattern/interrupt-and-resume#evidence",
+      "kind": "Pattern page",
+      "access": "Public",
+      "note": "The Evidence section compares product implementations."
+    },
+    {
+      "key": "S18",
+      "src": 7,
+      "title": "Controls",
+      "url": "https://www.shapeof.ai/patterns/controls",
+      "kind": "Pattern page",
+      "access": "Public",
+      "note": "The Examples section follows the pattern guidance."
+    },
+    {
+      "key": "A158",
+      "src": 1,
+      "title": "Run Controls",
+      "url": "https://www.affectui.com/components/run-controls",
+      "kind": "Component",
+      "access": "Pro code",
+      "note": "Public visual reference. Code requires Pro."
+    },
+    {
+      "key": "U35",
+      "src": 13,
+      "title": "Pause & Stop agents",
+      "url": "https://aiverse.design/patterns",
+      "kind": "Index entry",
+      "access": "Coming soon",
+      "note": "Listed as upcoming on the index."
+    }
+  ],
+  "cases": [
+    {
+      "src": 13,
+      "title": "Claude code's follow-up question on hover",
+      "url": "https://aiverse.design/browse/claude-code-follow-up-question",
+      "tag": "Pause & Stop agents",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Cresta's agent handoff",
+      "url": "https://aiverse.design/browse/cresta-agent-handoff",
+      "tag": "Pause & Stop agents",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Cursor's computer use",
+      "url": "https://aiverse.design/browse/cursor-computer-use",
+      "tag": "Pause & Stop agents",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Granola's cancel within 5 seconds",
+      "url": "https://aiverse.design/browse/granola-cancel-within-5-seconds",
+      "tag": "Pause & Stop agents",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Manus parallel chats states",
+      "url": "https://aiverse.design/browse/manus-chat-status",
+      "tag": "Pause & Stop agents",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Origami's recovery state after stopping",
+      "url": "https://aiverse.design/browse/origami-recovery-state",
+      "tag": "Pause & Stop agents",
+      "kind": "Tagged example"
+    }
+  ],
+  "sites": 5,
+  "sources": 5
+}

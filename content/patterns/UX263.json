@@ -1,0 +1,101 @@
+{
+  "id": "UX263",
+  "cat": "Feedback and recovery",
+  "name": "Human handoff",
+  "desc": "Transfer a task to a person with relevant history and tell the user who will respond and what happens next.",
+  "refs": [
+    {
+      "key": "H25",
+      "src": 20,
+      "title": "Hand off to a human, with what happens next",
+      "url": "https://www.aidesign.guide/agentic-ux-patterns/hand-off-to-a-human",
+      "kind": "Product comparison",
+      "access": "Public",
+      "note": "Products include Intercom, Zendesk, Klook."
+    },
+    {
+      "key": "P46",
+      "src": 2,
+      "title": "Human Handoff",
+      "url": "https://aiuxplayground.com/pattern/human-handoff#evidence",
+      "kind": "Pattern page",
+      "access": "Public",
+      "note": "The Evidence section compares product implementations."
+    },
+    {
+      "key": "I36",
+      "src": 10,
+      "title": "Talk to a person",
+      "url": "https://catalogue.projectsbyif.com/patterns/talk-to-a-person/",
+      "kind": "Pattern page",
+      "access": "Public",
+      "note": ""
+    },
+    {
+      "key": "E14",
+      "src": 6,
+      "title": "Graceful escalation",
+      "url": "https://www.agentexperiences.com/axd/patterns#graceful-escalation",
+      "kind": "Pattern section",
+      "access": "Public",
+      "note": ""
+    },
+    {
+      "key": "A109",
+      "src": 1,
+      "title": "Handoff Request",
+      "url": "https://www.affectui.com/components/handoff-request",
+      "kind": "Component",
+      "access": "Pro code",
+      "note": "Public visual reference. Code requires Pro."
+    },
+    {
+      "key": "D7",
+      "src": 2,
+      "title": "What is Human-in-the-Loop UX? A 2026 Guide with ChatGPT, Gemini & Perplexity Examples",
+      "url": "https://aiuxplayground.com/guides/how-to-design-human-in-the-loop#pattern-spine",
+      "kind": "Illustrated guide",
+      "access": "Public",
+      "note": "Opens the relevant section in the illustrated guide."
+    },
+    {
+      "key": "D13",
+      "src": 2,
+      "title": "Designing for AI agents: 6 UX patterns",
+      "url": "https://aiuxplayground.com/guides/designing-ai-agents#5-human-handoff-know-when-to-escalate",
+      "kind": "Illustrated guide",
+      "access": "Public",
+      "note": "Opens the relevant section in the illustrated guide."
+    },
+    {
+      "key": "D1",
+      "src": 2,
+      "title": "The Eight States Every AI Feature Needs Before Launch",
+      "url": "https://aiuxplayground.com/guides/ai-feature-launch-states#handoff",
+      "kind": "Illustrated guide",
+      "access": "Public",
+      "note": "Opens the relevant section in the illustrated guide."
+    },
+    {
+      "key": "E60",
+      "src": 6,
+      "title": "Designing the agent handoff",
+      "url": "https://www.agentexperiences.com/blog/designing-the-handoff",
+      "kind": "Guide",
+      "access": "Public",
+      "note": ""
+    },
+    {
+      "key": "W8",
+      "src": 11,
+      "title": "Error Recovery Loops",
+      "url": "https://www.voiceofai.io/chapters/error-recovery",
+      "kind": "Handbook",
+      "access": "Public",
+      "note": "Handbook chapter. Examples appear in the browser after the page loads."
+    }
+  ],
+  "cases": [],
+  "sites": 6,
+  "sources": 6
+}

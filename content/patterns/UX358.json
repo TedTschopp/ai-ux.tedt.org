@@ -1,0 +1,20 @@
+{
+  "id": "UX358",
+  "cat": "Shopping and payments",
+  "name": "Shopping assistant",
+  "desc": "Help customers check an order, resolve a delivery problem or initiate a return in context.",
+  "refs": [
+    {
+      "key": "P84",
+      "src": 2,
+      "title": "AI-Powered Customer Support",
+      "url": "https://aiuxplayground.com/pattern/ai-customer-support#evidence",
+      "kind": "Pattern page",
+      "access": "Public",
+      "note": "The Evidence section compares product implementations."
+    }
+  ],
+  "cases": [],
+  "sites": 1,
+  "sources": 1
+}

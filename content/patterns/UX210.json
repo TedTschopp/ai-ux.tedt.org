@@ -1,0 +1,38 @@
+{
+  "id": "UX210",
+  "cat": "Progress and monitoring",
+  "name": "Notify when complete",
+  "desc": "Allow the user to leave long work running and opt in to a completion alert that returns to the result.",
+  "refs": [
+    {
+      "key": "H32",
+      "src": 20,
+      "title": "“Notify me when done” and multitasking",
+      "url": "https://www.aidesign.guide/agentic-ux-patterns/notify-me-when-done-and-multitasking",
+      "kind": "Product comparison",
+      "access": "Public",
+      "note": "Products include Replit, Cursor, ChatGPT."
+    },
+    {
+      "key": "B3",
+      "src": 6,
+      "title": "Designing for Agent Work Nobody Is Watching",
+      "url": "https://www.agentexperiences.com/blog/background-agent-work",
+      "kind": "Field notes",
+      "access": "Public",
+      "note": ""
+    },
+    {
+      "key": "X8",
+      "src": 4,
+      "title": "Email",
+      "url": "https://ai-interaction.com/atlas/touchpoints",
+      "kind": "Touchpoint",
+      "access": "Public",
+      "note": "Find “Email” in the touchpoint list."
+    }
+  ],
+  "cases": [],
+  "sites": 3,
+  "sources": 3
+}

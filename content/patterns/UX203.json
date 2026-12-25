@@ -1,0 +1,65 @@
+{
+  "id": "UX203",
+  "cat": "Progress and monitoring",
+  "name": "Live tool activity",
+  "desc": "Indicate when an agent invokes a tool, what it is doing and whether it succeeded.",
+  "refs": [
+    {
+      "key": "K21",
+      "src": 9,
+      "title": "Tool Usage Indicators",
+      "url": "https://agenticuxpatterns.com/patterns/tool-usage-indicators",
+      "kind": "Demo",
+      "access": "Public",
+      "note": "Dustin Kirk’s interactive example."
+    },
+    {
+      "key": "P34",
+      "src": 2,
+      "title": "Tool Use",
+      "url": "https://aiuxplayground.com/pattern/tool-use#evidence",
+      "kind": "Pattern page",
+      "access": "Public",
+      "note": "The Evidence section compares product implementations."
+    },
+    {
+      "key": "E26",
+      "src": 6,
+      "title": "Tool Use / Function Calling",
+      "url": "https://www.agentexperiences.com/axd/patterns#tool-use",
+      "kind": "Pattern section",
+      "access": "Public",
+      "note": ""
+    },
+    {
+      "key": "A192",
+      "src": 1,
+      "title": "Tool Call Card",
+      "url": "https://www.affectui.com/components/tool-call-card",
+      "kind": "Component",
+      "access": "Free code",
+      "note": "Public visual reference. Free component code."
+    },
+    {
+      "key": "D13",
+      "src": 2,
+      "title": "Designing for AI agents: 6 UX patterns",
+      "url": "https://aiuxplayground.com/guides/designing-ai-agents#2-tool-use-visible-capabilities",
+      "kind": "Illustrated guide",
+      "access": "Public",
+      "note": "Opens the relevant section in the illustrated guide."
+    },
+    {
+      "key": "A305",
+      "src": 1,
+      "title": "How to show tool calls in an AI agent UI",
+      "url": "https://www.affectui.com/guides/tool-calls-agent-ui",
+      "kind": "Guide",
+      "access": "Public",
+      "note": ""
+    }
+  ],
+  "cases": [],
+  "sites": 4,
+  "sources": 4
+}

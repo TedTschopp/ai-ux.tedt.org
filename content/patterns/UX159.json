@@ -1,0 +1,29 @@
+{
+  "id": "UX159",
+  "cat": "Delegation and permissions",
+  "name": "Action requirements",
+  "desc": "Describe inputs, units and prerequisites at the point where an action is selected, before attempting it.",
+  "refs": [
+    {
+      "key": "J3",
+      "src": 3,
+      "title": "Understand the offer",
+      "url": "https://www.agentexperiences.com/axd/journey-map#understand",
+      "kind": "Journey step",
+      "access": "Public",
+      "note": ""
+    },
+    {
+      "key": "E48",
+      "src": 6,
+      "title": "Delegation loop",
+      "url": "https://www.agentexperiences.com/applications/delegation",
+      "kind": "Guide",
+      "access": "Public",
+      "note": ""
+    }
+  ],
+  "cases": [],
+  "sites": 1,
+  "sources": 2
+}

@@ -1,0 +1,157 @@
+{
+  "id": "UX049",
+  "cat": "Prompts and inputs",
+  "name": "Structured prompt form",
+  "desc": "Translate named fields, menus and constraints into a complete request. Show how each choice affects the instruction.",
+  "refs": [
+    {
+      "key": "G14",
+      "src": 5,
+      "title": "Provide contextual input parameters",
+      "url": "https://www.agenticpathdesign.com/ai-patterns/provide-contextual-input-parameters",
+      "kind": "Pattern page",
+      "access": "Public",
+      "note": "Sharang Sharma’s GenAI design guidance."
+    },
+    {
+      "key": "L7",
+      "src": 14,
+      "title": "Structured Prompt",
+      "url": "https://www.aiuxpatterns.com/pattern-structured-prompt.html",
+      "kind": "Pattern page",
+      "access": "Public",
+      "note": ""
+    },
+    {
+      "key": "L10",
+      "src": 14,
+      "title": "Configurable Controls",
+      "url": "https://www.aiuxpatterns.com/pattern-configure-controls.html",
+      "kind": "Pattern page",
+      "access": "Public",
+      "note": ""
+    },
+    {
+      "key": "F1",
+      "src": 16,
+      "title": "Search controls",
+      "url": "https://uxdesign.cc/how-can-ai-ui-capture-intent-d7a6d0393ded",
+      "kind": "Article section",
+      "access": "Medium",
+      "note": "Section 1 of 3."
+    },
+    {
+      "key": "U13",
+      "src": 13,
+      "title": "Structured input",
+      "url": "https://aiverse.design/patterns/instructing-structured",
+      "kind": "Gallery",
+      "access": "Pro gallery",
+      "note": "Public description. Full gallery requires sign-in."
+    },
+    {
+      "key": "R25",
+      "src": 17,
+      "title": "Designing Input UX (Part 2)",
+      "url": "https://ai-design-patterns.com/#table-of-contents",
+      "kind": "Course outline",
+      "access": "Outline only",
+      "note": "Lesson 25 in the public outline."
+    }
+  ],
+  "cases": [
+    {
+      "src": 13,
+      "title": "Clay AI's linking variables in pre-built prompts",
+      "url": "https://aiverse.design/browse/clay-ai-variable-linking-in-pre-built-ai-action",
+      "tag": "Structured input",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Clay AI's prompt from a structured form",
+      "url": "https://aiverse.design/browse/ai-action-prompt-from-a-structured-form",
+      "tag": "Structured input",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Cursor's tool call density slider",
+      "url": "https://aiverse.design/browse/cursor-tool-call-density-slider",
+      "tag": "Structured input",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Github's Copilot Docs",
+      "url": "https://aiverse.design/browse/github-copilot-docs",
+      "tag": "Structured input",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Icon8's human model generator",
+      "url": "https://aiverse.design/browse/icon8-s-human-model-generator",
+      "tag": "Structured input",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Monday's Formula writing",
+      "url": "https://aiverse.design/browse/monday-s-formula-writing",
+      "tag": "Structured input",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Notion's structured input",
+      "url": "https://aiverse.design/browse/notion-structured-input",
+      "tag": "Structured input",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Perplexity's dropdowns",
+      "url": "https://aiverse.design/browse/perplexity-dropdowns",
+      "tag": "Structured input",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Suno AI's structure prompt input",
+      "url": "https://aiverse.design/browse/suno-ai-structed-prompt-input",
+      "tag": "Structured input",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "V7 Go's bulk extraction",
+      "url": "https://aiverse.design/browse/v7-go-s-bulk-extraction",
+      "tag": "Structured input",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Visual Electric's image refinement",
+      "url": "https://aiverse.design/browse/visual-electric-refine",
+      "tag": "Structured input",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Vizcom's expressive input",
+      "url": "https://aiverse.design/browse/vizcom-expressive-input",
+      "tag": "Structured input",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Writesonic's article writer",
+      "url": "https://aiverse.design/browse/writesonic-s-article-writer",
+      "tag": "Structured input",
+      "kind": "Tagged example"
+    }
+  ],
+  "sites": 5,
+  "sources": 5
+}

@@ -1,0 +1,74 @@
+{
+  "id": "UX011",
+  "cat": "Discovery and onboarding",
+  "name": "Contextual coaching",
+  "desc": "Offer a tip near an unfamiliar control at the moment it becomes useful. Let experienced users dismiss it.",
+  "refs": [
+    {
+      "key": "K6",
+      "src": 9,
+      "title": "Teach Me Interfaces",
+      "url": "https://agenticuxpatterns.com/patterns/teach-me-interfaces",
+      "kind": "Demo",
+      "access": "Public",
+      "note": "Dustin Kirk’s interactive example."
+    },
+    {
+      "key": "P119",
+      "src": 2,
+      "title": "AI Tips & Tricks",
+      "url": "https://aiuxplayground.com/pattern/ai-tips-tricks#evidence",
+      "kind": "Pattern page",
+      "access": "Public",
+      "note": "The Evidence section compares product implementations."
+    },
+    {
+      "key": "S42",
+      "src": 7,
+      "title": "Nudges",
+      "url": "https://www.shapeof.ai/patterns/nudges",
+      "kind": "Pattern page",
+      "access": "Public",
+      "note": "The Examples section follows the pattern guidance."
+    },
+    {
+      "key": "L3",
+      "src": 14,
+      "title": "Inline Help",
+      "url": "https://www.aiuxpatterns.com/pattern-inline-help.html",
+      "kind": "Pattern page",
+      "access": "Public",
+      "note": ""
+    },
+    {
+      "key": "A184",
+      "src": 1,
+      "title": "Tips Panel",
+      "url": "https://www.affectui.com/components/tips-panel",
+      "kind": "Component",
+      "access": "Free code",
+      "note": "Public visual reference. Free component code."
+    },
+    {
+      "key": "C131",
+      "src": 2,
+      "title": "Wireframe Coach mark",
+      "url": "https://aiuxplayground.com/kits/wireframe/coach",
+      "kind": "UI kit",
+      "access": "Public",
+      "note": "Prototype component from AI UX Playground’s independent UI kit."
+    },
+    {
+      "key": "C135",
+      "src": 2,
+      "title": "Wireframe Highlight",
+      "url": "https://aiuxplayground.com/kits/wireframe/highlight",
+      "kind": "UI kit",
+      "access": "Public",
+      "note": "Prototype component from AI UX Playground’s independent UI kit."
+    }
+  ],
+  "cases": [],
+  "sites": 5,
+  "sources": 5
+}

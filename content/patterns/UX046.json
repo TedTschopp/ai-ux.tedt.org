@@ -1,0 +1,307 @@
+{
+  "id": "UX046",
+  "cat": "Prompts and inputs",
+  "name": "Prompt assistance",
+  "desc": "Suggest details that will improve a request, indicate missing constraints and let the user decide whether to revise it.",
+  "refs": [
+    {
+      "key": "S49",
+      "src": 7,
+      "title": "Prompt enhancer",
+      "url": "https://www.shapeof.ai/patterns/prompt-enhancer",
+      "kind": "Pattern page",
+      "access": "Public",
+      "note": "The Examples section follows the pattern guidance."
+    },
+    {
+      "key": "L6",
+      "src": 14,
+      "title": "Prompt Quality Feedback",
+      "url": "https://www.aiuxpatterns.com/pattern-quality-feedback.html",
+      "kind": "Pattern page",
+      "access": "Public",
+      "note": ""
+    },
+    {
+      "key": "U14",
+      "src": 13,
+      "title": "Prompting assistance",
+      "url": "https://aiverse.design/patterns/instructing-prompting",
+      "kind": "Gallery",
+      "access": "Free account",
+      "note": "Public description. Full gallery requires sign-in."
+    },
+    {
+      "key": "N1",
+      "src": 18,
+      "title": "Design patterns for AI products",
+      "url": "https://maven.com/web-adventures/design-patterns-ai-interfaces#outcomes",
+      "kind": "Course outline",
+      "access": "Outline only",
+      "note": ""
+    }
+  ],
+  "cases": [
+    {
+      "src": 13,
+      "title": "Bevel's new chat with reasoning",
+      "url": "https://aiverse.design/browse/bevel-new-chat",
+      "tag": "Prompting assistance",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Bolt's enhance prompt",
+      "url": "https://aiverse.design/browse/bolt-enhance",
+      "tag": "Prompting assistance",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Chat starts questioning before user finishes",
+      "url": "https://aiverse.design/browse/chat-questions-before-user-finishes",
+      "tag": "Prompting assistance",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Chatsonic's webpage summarize",
+      "url": "https://aiverse.design/browse/chatsonic-s-webpage-summarize",
+      "tag": "Prompting assistance",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Claude code's follow up interactive questions",
+      "url": "https://aiverse.design/browse/claude-code-follow-up",
+      "tag": "Prompting assistance",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Claude code's follow-up question on hover",
+      "url": "https://aiverse.design/browse/claude-code-follow-up-question",
+      "tag": "Prompting assistance",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Claude's ask user questions UI",
+      "url": "https://aiverse.design/browse/claude-questions",
+      "tag": "Prompting assistance",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Clay AI's natural language to an action prompt",
+      "url": "https://aiverse.design/browse/clay-ai-natural-language-to-ai-action-prompt",
+      "tag": "Prompting assistance",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Consensus's applying filters in prompt input",
+      "url": "https://aiverse.design/browse/consensus-prompt-filters",
+      "tag": "Prompting assistance",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Copilot's selecting skills, agents, files",
+      "url": "https://aiverse.design/browse/copilot-selecting-skills-agents-files",
+      "tag": "Prompting assistance",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Cursor's ask user questions",
+      "url": "https://aiverse.design/browse/cursor-questions",
+      "tag": "Prompting assistance",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Delphi's chat with digital mind",
+      "url": "https://aiverse.design/browse/delphi-chat-with-digital-mind",
+      "tag": "Prompting assistance",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Delphi's suggested prompts shuffle",
+      "url": "https://aiverse.design/browse/delphi-suggested-prompts",
+      "tag": "Prompting assistance",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "DesignFieldGuide's follow up with AI chat",
+      "url": "https://aiverse.design/browse/designfieldguide-follow-up-ai-chat",
+      "tag": "Prompting assistance",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Devrev computer connector chat",
+      "url": "https://aiverse.design/browse/devrev-computer-conector-chat",
+      "tag": "Prompting assistance",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Dora AI's prompt to website",
+      "url": "https://aiverse.design/browse/dora-ai-prompt-to-website",
+      "tag": "Prompting assistance",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Elicit's assistance for better prompts",
+      "url": "https://aiverse.design/browse/elicit-s-assistance-for-better-prompts",
+      "tag": "Prompting assistance",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Gmail's 'Help me write' draft email",
+      "url": "https://aiverse.design/browse/gmail-draft-email",
+      "tag": "Prompting assistance",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Gmail's compose email",
+      "url": "https://aiverse.design/browse/gmail-compose-email-2",
+      "tag": "Prompting assistance",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Google Docs's (Duet AI)",
+      "url": "https://aiverse.design/browse/google-docs",
+      "tag": "Prompting assistance",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Granola's recipes",
+      "url": "https://aiverse.design/browse/granola-recipe",
+      "tag": "Prompting assistance",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Hero's AI autocomplete (patented)",
+      "url": "https://aiverse.design/browse/hero-ai-autocomplete",
+      "tag": "Prompting assistance",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Jenni AI's Writing",
+      "url": "https://aiverse.design/browse/jenni-ai-writing",
+      "tag": "Prompting assistance",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Lex's page Chat bot",
+      "url": "https://aiverse.design/browse/lex-page-chat-bot",
+      "tag": "Prompting assistance",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Lovable's following up with questions",
+      "url": "https://aiverse.design/browse/lovable-follow-up",
+      "tag": "Prompting assistance",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Manus credit usage",
+      "url": "https://aiverse.design/browse/manus-credit-usage",
+      "tag": "Prompting assistance",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Microsoft Outlook's compose email",
+      "url": "https://aiverse.design/browse/microsoft-outlook-compose-email",
+      "tag": "Prompting assistance",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Microsoft Word's Copilot",
+      "url": "https://aiverse.design/browse/ms-copilot",
+      "tag": "Prompting assistance",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Motion's credit estimation prompt assistance",
+      "url": "https://aiverse.design/browse/motion-credit-estimate",
+      "tag": "Prompting assistance",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Origami's questions as follow ups",
+      "url": "https://aiverse.design/browse/origami-questions",
+      "tag": "Prompting assistance",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Origami's queueing prompts",
+      "url": "https://aiverse.design/browse/origami-queue",
+      "tag": "Prompting assistance",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Perplexity's dropdowns",
+      "url": "https://aiverse.design/browse/perplexity-dropdowns",
+      "tag": "Prompting assistance",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Poe's Chatbot Image gen",
+      "url": "https://aiverse.design/browse/poe-chatbot-image-gen",
+      "tag": "Prompting assistance",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Roro's scratchpad for prompts",
+      "url": "https://aiverse.design/browse/roro-scratchpad",
+      "tag": "Prompting assistance",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "RunwayML's auto prompt enhance",
+      "url": "https://aiverse.design/browse/runway-prompt-enhance",
+      "tag": "Prompting assistance",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Telepatia's chat",
+      "url": "https://aiverse.design/browse/telepatia-chat",
+      "tag": "Prompting assistance",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Visual Electric's image generation",
+      "url": "https://aiverse.design/browse/visual-electric-generate",
+      "tag": "Prompting assistance",
+      "kind": "Tagged example"
+    }
+  ],
+  "sites": 4,
+  "sources": 4
+}

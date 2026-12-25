@@ -1,0 +1,47 @@
+{
+  "id": "UX233",
+  "cat": "Evidence and trust",
+  "name": "Verification guidance",
+  "desc": "Identify claims that warrant review and suggest a concrete way to check them against independent information.",
+  "refs": [
+    {
+      "key": "P47",
+      "src": 2,
+      "title": "Verification Next Steps",
+      "url": "https://aiuxplayground.com/pattern/verification-next-steps#evidence",
+      "kind": "Pattern page",
+      "access": "Public",
+      "note": "The Evidence section compares product implementations."
+    },
+    {
+      "key": "S67",
+      "src": 7,
+      "title": "Verification",
+      "url": "https://www.shapeof.ai/patterns/verification",
+      "kind": "Pattern page",
+      "access": "Public",
+      "note": "The Examples section follows the pattern guidance."
+    },
+    {
+      "key": "T18",
+      "src": 4,
+      "title": "Verify",
+      "url": "https://ai-interaction.com/atlas/task/task_verify",
+      "kind": "Atlas reference",
+      "access": "Public",
+      "note": "See the example and design guidance for this action."
+    },
+    {
+      "key": "N3",
+      "src": 18,
+      "title": "Trust and confidence",
+      "url": "https://maven.com/web-adventures/design-patterns-ai-interfaces#outcomes",
+      "kind": "Course outline",
+      "access": "Outline only",
+      "note": ""
+    }
+  ],
+  "cases": [],
+  "sites": 4,
+  "sources": 4
+}

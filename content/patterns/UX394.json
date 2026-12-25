@@ -1,0 +1,38 @@
+{
+  "id": "UX394",
+  "cat": "Operations and diagnostics",
+  "name": "Run status card",
+  "desc": "Condense a job into its current task, duration and next handoff, with details one step away.",
+  "refs": [
+    {
+      "key": "A23",
+      "src": 1,
+      "title": "Agent Monitor",
+      "url": "https://www.affectui.com/components/agent-monitor",
+      "kind": "Component",
+      "access": "Pro code",
+      "note": "Public visual reference. Code requires Pro."
+    },
+    {
+      "key": "A35",
+      "src": 1,
+      "title": "Agent Task Card",
+      "url": "https://www.affectui.com/components/agent-task-card",
+      "kind": "Component",
+      "access": "Pro code",
+      "note": "Public visual reference. Code requires Pro."
+    },
+    {
+      "key": "A159",
+      "src": 1,
+      "title": "Run Transit",
+      "url": "https://www.affectui.com/components/run-transit",
+      "kind": "Component",
+      "access": "Pro code",
+      "note": "Public visual reference. Code requires Pro."
+    }
+  ],
+  "cases": [],
+  "sites": 1,
+  "sources": 1
+}

@@ -1,0 +1,136 @@
+{
+  "id": "UX165",
+  "cat": "Delegation and permissions",
+  "name": "Delegation modes",
+  "desc": "Let people choose how much of a task to delegate, from asking for advice to authorizing independent action.",
+  "refs": [
+    {
+      "key": "H52",
+      "src": 20,
+      "title": "Trust Levels Playground",
+      "url": "https://www.aidesign.guide/tools/trust-levels-playground",
+      "kind": "Demo",
+      "access": "Public",
+      "note": ""
+    },
+    {
+      "key": "H23",
+      "src": 20,
+      "title": "Autonomy modes: plan mode / accept edits / auto",
+      "url": "https://www.aidesign.guide/agentic-ux-patterns/autonomy-modes-plan-mode-accept-edits-auto",
+      "kind": "Product comparison",
+      "access": "Public",
+      "note": "Products include Claude Code, Cursor, VS Code Copilot."
+    },
+    {
+      "key": "G2",
+      "src": 5,
+      "title": "Define Level of Automation",
+      "url": "https://www.agenticpathdesign.com/ai-patterns/level-of-automation",
+      "kind": "Pattern page",
+      "access": "Public",
+      "note": "Sharang Sharma’s GenAI design guidance."
+    },
+    {
+      "key": "G4",
+      "src": 5,
+      "title": "Augment vs Automate",
+      "url": "https://www.agenticpathdesign.com/ai-patterns/automate-vs-augment",
+      "kind": "Pattern page",
+      "access": "Public",
+      "note": "Sharang Sharma’s GenAI design guidance."
+    },
+    {
+      "key": "K2",
+      "src": 9,
+      "title": "Delegation Modes (Advisor to Co‑Pilot to Autopilot)",
+      "url": "https://agenticuxpatterns.com/patterns/delegation-modes",
+      "kind": "Pattern page",
+      "access": "Public",
+      "note": "Design guidance for agent interfaces."
+    },
+    {
+      "key": "I20",
+      "src": 10,
+      "title": "Control the level of automation",
+      "url": "https://catalogue.projectsbyif.com/patterns/control-the-level-of-automation/",
+      "kind": "Pattern page",
+      "access": "Public",
+      "note": ""
+    },
+    {
+      "key": "E10",
+      "src": 6,
+      "title": "Autonomy dial",
+      "url": "https://www.agentexperiences.com/axd/patterns#autonomy-dial",
+      "kind": "Pattern section",
+      "access": "Public",
+      "note": ""
+    },
+    {
+      "key": "A45",
+      "src": 1,
+      "title": "Autonomy Dial",
+      "url": "https://www.affectui.com/components/autonomy-dial",
+      "kind": "Component",
+      "access": "Pro code",
+      "note": "Public visual reference. Code requires Pro."
+    },
+    {
+      "key": "B2",
+      "src": 6,
+      "title": "Your Agent's Architecture Is a UX Decision",
+      "url": "https://www.agentexperiences.com/blog/agent-architecture-ux-decision",
+      "kind": "Field notes",
+      "access": "Public",
+      "note": ""
+    },
+    {
+      "key": "Q1",
+      "src": 2,
+      "title": "Agentic UX Framework",
+      "url": "https://aiuxplayground.com/frameworks/agentic",
+      "kind": "Framework",
+      "access": "Public",
+      "note": "Related framework that puts the interaction in context."
+    },
+    {
+      "key": "U17",
+      "src": 13,
+      "title": "Autonomy control",
+      "url": "https://aiverse.design/patterns/instructing-autonomy",
+      "kind": "Gallery",
+      "access": "Pro gallery",
+      "note": "Public description. Full gallery requires sign-in."
+    },
+    {
+      "key": "R9",
+      "src": 17,
+      "title": "AI Agents",
+      "url": "https://ai-design-patterns.com/#table-of-contents",
+      "kind": "Course outline",
+      "access": "Outline only",
+      "note": "Lesson 9 in the public outline."
+    },
+    {
+      "key": "S7",
+      "src": 7,
+      "title": "Autonomy level",
+      "url": "https://www.shapeof.ai/patterns/autonomy-lev",
+      "kind": "Title only",
+      "access": "Empty detail page",
+      "note": "Published title only. No worked example was visible."
+    }
+  ],
+  "cases": [
+    {
+      "src": 13,
+      "title": "Claude Code's plan mode",
+      "url": "https://aiverse.design/browse/claude-code-plan-mode",
+      "tag": "Autonomy control",
+      "kind": "Tagged example"
+    }
+  ],
+  "sites": 10,
+  "sources": 10
+}

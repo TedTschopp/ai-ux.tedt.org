@@ -1,0 +1,20 @@
+{
+  "id": "UX350",
+  "cat": "Shopping and payments",
+  "name": "Product bundles",
+  "desc": "Suggest compatible items as a set while allowing individual items to be inspected and removed.",
+  "refs": [
+    {
+      "key": "P76",
+      "src": 2,
+      "title": "Smart Bundles",
+      "url": "https://aiuxplayground.com/pattern/smart-bundles#evidence",
+      "kind": "Pattern page",
+      "access": "Public",
+      "note": "The Evidence section compares product implementations."
+    }
+  ],
+  "cases": [],
+  "sites": 1,
+  "sources": 1
+}

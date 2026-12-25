@@ -1,0 +1,108 @@
+{
+  "id": "UX045",
+  "cat": "Prompts and inputs",
+  "name": "Prompt completion",
+  "desc": "Suggest the next words or edit while someone types. Let the person accept the suggestion or continue with their own text.",
+  "refs": [
+    {
+      "key": "H4",
+      "src": 20,
+      "title": "Ghost text and Next Edit Suggestions",
+      "url": "https://www.aidesign.guide/agentic-ux-patterns/ghost-text-and-next-edit-suggestions",
+      "kind": "Product comparison",
+      "access": "Public",
+      "note": "Products include GitHub, Cursor, Windsurf."
+    },
+    {
+      "key": "P86",
+      "src": 2,
+      "title": "Predictive Type",
+      "url": "https://aiuxplayground.com/pattern/predictive-type#evidence",
+      "kind": "Pattern page",
+      "access": "Public",
+      "note": "The Evidence section compares product implementations."
+    },
+    {
+      "key": "P91",
+      "src": 2,
+      "title": "Smart Autocomplete",
+      "url": "https://aiuxplayground.com/pattern/smart-autocomplete#evidence",
+      "kind": "Pattern page",
+      "access": "Public",
+      "note": "The Evidence section compares product implementations."
+    },
+    {
+      "key": "I19",
+      "src": 10,
+      "title": "Complete a task",
+      "url": "https://catalogue.projectsbyif.com/patterns/complete-a-task/",
+      "kind": "Pattern page",
+      "access": "Public",
+      "note": ""
+    },
+    {
+      "key": "L5",
+      "src": 14,
+      "title": "Inline Suggestions",
+      "url": "https://www.aiuxpatterns.com/pattern-dynamic-suggestions.html",
+      "kind": "Pattern page",
+      "access": "Public",
+      "note": ""
+    },
+    {
+      "key": "U2",
+      "src": 13,
+      "title": "Autocomplete",
+      "url": "https://aiverse.design/patterns/discovering-autocomplete",
+      "kind": "Gallery",
+      "access": "Pro gallery",
+      "note": "Public description. Full gallery requires sign-in."
+    }
+  ],
+  "cases": [
+    {
+      "src": 13,
+      "title": "ChatGPT's auto-suggest",
+      "url": "https://aiverse.design/browse/chatgpt-s-auto-suggest",
+      "tag": "Autocomplete",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Gmail's email predict text",
+      "url": "https://aiverse.design/browse/gmail-compose-email",
+      "tag": "Autocomplete",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Goodnotes's text predict",
+      "url": "https://aiverse.design/browse/goodnotes-text-predict",
+      "tag": "Autocomplete",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Google Sheet's auto-fill complete",
+      "url": "https://aiverse.design/browse/google-sheets-auto-fill-complete",
+      "tag": "Autocomplete",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Hero's AI autocomplete (patented)",
+      "url": "https://aiverse.design/browse/hero-ai-autocomplete",
+      "tag": "Autocomplete",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Wordtune's writing assistant",
+      "url": "https://aiverse.design/browse/wordtune-s-writing-assistant",
+      "tag": "Autocomplete",
+      "kind": "Tagged example"
+    }
+  ],
+  "sites": 5,
+  "sources": 5
+}

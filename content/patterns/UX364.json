@@ -1,0 +1,56 @@
+{
+  "id": "UX364",
+  "cat": "Agent coordination",
+  "name": "Supervisor agent",
+  "desc": "Have a lead agent assign work, inspect results and intervene when a specialist cannot complete its part.",
+  "refs": [
+    {
+      "key": "K33",
+      "src": 9,
+      "title": "Supervisor Agent",
+      "url": "https://agenticuxpatterns.com/patterns/supervisor-agent",
+      "kind": "Demo",
+      "access": "Public",
+      "note": "Dustin Kirk’s interactive example."
+    },
+    {
+      "key": "E28",
+      "src": 6,
+      "title": "Supervisor",
+      "url": "https://www.agentexperiences.com/axd/patterns#supervisor",
+      "kind": "Pattern section",
+      "access": "Public",
+      "note": ""
+    },
+    {
+      "key": "W20",
+      "src": 11,
+      "title": "Basics of Agent Orchestration",
+      "url": "https://www.voiceofai.io/chapters/agent-orchestration",
+      "kind": "Handbook",
+      "access": "Public",
+      "note": "Handbook chapter. Examples appear in the browser after the page loads."
+    },
+    {
+      "key": "B2",
+      "src": 6,
+      "title": "Your Agent's Architecture Is a UX Decision",
+      "url": "https://www.agentexperiences.com/blog/agent-architecture-ux-decision",
+      "kind": "Field notes",
+      "access": "Public",
+      "note": ""
+    },
+    {
+      "key": "Z7",
+      "src": 21,
+      "title": "Build a Design Team of AI Agents",
+      "url": "https://www.intodesignsystems.com/agenda/design-team-of-ai-agents-bumble",
+      "kind": "Session abstract",
+      "access": "Abstract only",
+      "note": "Public session description. Recording access may vary."
+    }
+  ],
+  "cases": [],
+  "sites": 4,
+  "sources": 4
+}

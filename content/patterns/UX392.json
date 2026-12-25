@@ -1,0 +1,29 @@
+{
+  "id": "UX392",
+  "cat": "Operations and diagnostics",
+  "name": "Roadmap by owner",
+  "desc": "Lay planned work out against dates, with a separate lane for each owner and an indication of delays.",
+  "refs": [
+    {
+      "key": "A29",
+      "src": 1,
+      "title": "Agent Roadmap",
+      "url": "https://www.affectui.com/components/agent-roadmap",
+      "kind": "Component",
+      "access": "Pro code",
+      "note": "Public visual reference. Code requires Pro."
+    },
+    {
+      "key": "A217",
+      "src": 1,
+      "title": "Agent / Roadmap",
+      "url": "https://www.affectui.com/screens/agents-roadmap",
+      "kind": "Screen",
+      "access": "Pro code",
+      "note": "Public visual reference. Code requires Pro."
+    }
+  ],
+  "cases": [],
+  "sites": 1,
+  "sources": 1
+}

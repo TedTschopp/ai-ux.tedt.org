@@ -1,0 +1,29 @@
+{
+  "id": "UX540",
+  "cat": "Conversation and navigation",
+  "name": "Floating assistant panel",
+  "desc": "Reveal a compact assistant response below a system control while the current app stays in view.",
+  "refs": [
+    {
+      "key": "C77",
+      "src": 2,
+      "title": "iOS 27 Search or Ask",
+      "url": "https://aiuxplayground.com/kits/ios-27/assistant",
+      "kind": "UI kit",
+      "access": "Public",
+      "note": "Prototype component from AI UX Playground’s independent UI kit."
+    },
+    {
+      "key": "C78",
+      "src": 2,
+      "title": "iOS 27 Assistant answer",
+      "url": "https://aiuxplayground.com/kits/ios-27/assistant-panel",
+      "kind": "UI kit",
+      "access": "Public",
+      "note": "Prototype component from AI UX Playground’s independent UI kit."
+    }
+  ],
+  "cases": [],
+  "sites": 1,
+  "sources": 1
+}

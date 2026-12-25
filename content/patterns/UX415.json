@@ -1,0 +1,20 @@
+{
+  "id": "UX415",
+  "cat": "Collaboration and knowledge",
+  "name": "Exploration history",
+  "desc": "Preserve the path a user followed through related material so they can return to a prior branch of inquiry.",
+  "refs": [
+    {
+      "key": "M2",
+      "src": 15,
+      "title": "Historical Trails",
+      "url": "https://maggieappleton.com/historical-trails",
+      "kind": "Essay",
+      "access": "Public",
+      "note": ""
+    }
+  ],
+  "cases": [],
+  "sites": 1,
+  "sources": 1
+}

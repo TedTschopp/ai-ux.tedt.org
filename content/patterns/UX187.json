@@ -1,0 +1,74 @@
+{
+  "id": "UX187",
+  "cat": "Delegation and permissions",
+  "name": "Action receipt",
+  "desc": "Report what changed, the targets, completion state and any remaining work after an agent acts.",
+  "refs": [
+    {
+      "key": "H45",
+      "src": 20,
+      "title": "Action receipts and the limits of undo",
+      "url": "https://www.aidesign.guide/agentic-ux-patterns/action-receipts-and-the-limits-of-undo",
+      "kind": "Product comparison",
+      "access": "Public",
+      "note": "Products include Gemini, Shopify Sidekick."
+    },
+    {
+      "key": "E13",
+      "src": 6,
+      "title": "Action audit and undo",
+      "url": "https://www.agentexperiences.com/axd/patterns#action-audit-undo",
+      "kind": "Pattern section",
+      "access": "Public",
+      "note": ""
+    },
+    {
+      "key": "A19",
+      "src": 1,
+      "title": "Agent Ledger",
+      "url": "https://www.affectui.com/components/agent-ledger",
+      "kind": "Component",
+      "access": "Pro code",
+      "note": "Public visual reference. Code requires Pro."
+    },
+    {
+      "key": "J5",
+      "src": 3,
+      "title": "Interpret the result",
+      "url": "https://www.agentexperiences.com/axd/journey-map#interpret",
+      "kind": "Journey step",
+      "access": "Public",
+      "note": ""
+    },
+    {
+      "key": "J7",
+      "src": 3,
+      "title": "Hand back",
+      "url": "https://www.agentexperiences.com/axd/journey-map#hand-back",
+      "kind": "Journey step",
+      "access": "Public",
+      "note": ""
+    },
+    {
+      "key": "E51",
+      "src": 6,
+      "title": "Partial success",
+      "url": "https://www.agentexperiences.com/applications/delegation",
+      "kind": "Guide",
+      "access": "Public",
+      "note": ""
+    },
+    {
+      "key": "B7",
+      "src": 6,
+      "title": "When an AI Agent Can't Take It Back, Who Agreed?",
+      "url": "https://www.agentexperiences.com/blog/irreversible-agent-actions",
+      "kind": "Field notes",
+      "access": "Public",
+      "note": ""
+    }
+  ],
+  "cases": [],
+  "sites": 3,
+  "sources": 4
+}

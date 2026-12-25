@@ -1,0 +1,29 @@
+{
+  "id": "UX428",
+  "cat": "Collaboration and knowledge",
+  "name": "Calendar and agenda",
+  "desc": "Switch between a calendar grid and an ordered agenda while keeping the selected date and next event visible.",
+  "refs": [
+    {
+      "key": "A56",
+      "src": 1,
+      "title": "Calendar",
+      "url": "https://www.affectui.com/components/calendar",
+      "kind": "Component",
+      "access": "Pro code",
+      "note": "Public visual reference. Code requires Pro."
+    },
+    {
+      "key": "A258",
+      "src": 1,
+      "title": "Schedule",
+      "url": "https://www.affectui.com/screens/schedule",
+      "kind": "Screen",
+      "access": "Pro code",
+      "note": "Public visual reference. Code requires Pro."
+    }
+  ],
+  "cases": [],
+  "sites": 1,
+  "sources": 1
+}

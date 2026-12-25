@@ -1,0 +1,29 @@
+{
+  "id": "UX126",
+  "cat": "Results and editing",
+  "name": "Change summary",
+  "desc": "Summarize the affected objects and important changes before asking a reviewer to inspect the details.",
+  "refs": [
+    {
+      "key": "A59",
+      "src": 1,
+      "title": "Change Summary",
+      "url": "https://www.affectui.com/components/change-summary",
+      "kind": "Component",
+      "access": "Free code",
+      "note": "Public visual reference. Free component code."
+    },
+    {
+      "key": "B9",
+      "src": 6,
+      "title": "Designing AI Review for People Who Have Two Minutes",
+      "url": "https://www.agentexperiences.com/blog/review-in-two-minutes",
+      "kind": "Field notes",
+      "access": "Public",
+      "note": ""
+    }
+  ],
+  "cases": [],
+  "sites": 2,
+  "sources": 2
+}

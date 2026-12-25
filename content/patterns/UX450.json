@@ -1,0 +1,47 @@
+{
+  "id": "UX450",
+  "cat": "Interface components",
+  "name": "Numeric input",
+  "desc": "Use a field that accepts an exact number and optionally supports stepping within permitted bounds.",
+  "refs": [
+    {
+      "key": "A134",
+      "src": 1,
+      "title": "Number Input",
+      "url": "https://www.affectui.com/components/number-input",
+      "kind": "Component",
+      "access": "Free code",
+      "note": "Public visual reference. Free component code."
+    },
+    {
+      "key": "C14",
+      "src": 2,
+      "title": "iOS 26 Stepper",
+      "url": "https://aiuxplayground.com/kits/ios-26/stepper",
+      "kind": "UI kit",
+      "access": "Public",
+      "note": "Prototype component from AI UX Playground’s independent UI kit."
+    },
+    {
+      "key": "C56",
+      "src": 2,
+      "title": "iOS 27 Stepper",
+      "url": "https://aiuxplayground.com/kits/ios-27/stepper",
+      "kind": "UI kit",
+      "access": "Public",
+      "note": "Prototype component from AI UX Playground’s independent UI kit."
+    },
+    {
+      "key": "C119",
+      "src": 2,
+      "title": "Wireframe Stepper",
+      "url": "https://aiuxplayground.com/kits/wireframe/stepper",
+      "kind": "UI kit",
+      "access": "Public",
+      "note": "Prototype component from AI UX Playground’s independent UI kit."
+    }
+  ],
+  "cases": [],
+  "sites": 2,
+  "sources": 2
+}

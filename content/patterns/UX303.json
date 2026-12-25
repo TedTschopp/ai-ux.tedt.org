@@ -1,0 +1,29 @@
+{
+  "id": "UX303",
+  "cat": "Sign-in and security",
+  "name": "Conversation verification",
+  "desc": "Offer a way for correspondents to compare a short verification value through another channel. IF marks the word-matching variant as archived.",
+  "refs": [
+    {
+      "key": "I10",
+      "src": 10,
+      "title": "Confirm end-to-end encryption",
+      "url": "https://catalogue.projectsbyif.com/patterns/confirm-end-to-end-encryption/",
+      "kind": "Pattern page",
+      "access": "Public",
+      "note": ""
+    },
+    {
+      "key": "I63",
+      "src": 10,
+      "title": "Word matching",
+      "url": "https://catalogue.projectsbyif.com/patterns/word-matching/",
+      "kind": "Archive",
+      "access": "Archived",
+      "note": "Retired by IF. Included for historical comparison."
+    }
+  ],
+  "cases": [],
+  "sites": 1,
+  "sources": 1
+}

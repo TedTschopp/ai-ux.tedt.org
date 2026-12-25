@@ -1,0 +1,65 @@
+{
+  "id": "UX386",
+  "cat": "Operations and diagnostics",
+  "name": "Agent fleet dashboard",
+  "desc": "Show active agents, pending interventions and failures in a common operational view, with drill-down to one run.",
+  "refs": [
+    {
+      "key": "K46",
+      "src": 9,
+      "title": "Fleet Health Dashboard",
+      "url": "https://agenticuxpatterns.com/patterns/fleet-health-dashboard",
+      "kind": "Demo",
+      "access": "Public",
+      "note": "Dustin Kirk’s interactive example."
+    },
+    {
+      "key": "A11",
+      "src": 1,
+      "title": "Agent Fleet",
+      "url": "https://www.affectui.com/components/agent-fleet",
+      "kind": "Component",
+      "access": "Pro code",
+      "note": "Public visual reference. Code requires Pro."
+    },
+    {
+      "key": "A208",
+      "src": 1,
+      "title": "Agent / HQ",
+      "url": "https://www.affectui.com/screens/agent-hq",
+      "kind": "Screen",
+      "access": "Pro code",
+      "note": "Public visual reference. Code requires Pro."
+    },
+    {
+      "key": "A280",
+      "src": 1,
+      "title": "Mission Control",
+      "url": "https://www.affectui.com/blocks/mission-control",
+      "kind": "UI block",
+      "access": "Pro code",
+      "note": "Public visual reference. Code requires Pro."
+    },
+    {
+      "key": "A2",
+      "src": 1,
+      "title": "Agent Board",
+      "url": "https://www.affectui.com/components/agent-board",
+      "kind": "Component",
+      "access": "Pro code",
+      "note": "Public visual reference. Code requires Pro."
+    },
+    {
+      "key": "A303",
+      "src": 1,
+      "title": "How to build an agent dashboard in React",
+      "url": "https://www.affectui.com/guides/agent-dashboard-react",
+      "kind": "Guide",
+      "access": "Public",
+      "note": ""
+    }
+  ],
+  "cases": [],
+  "sites": 2,
+  "sources": 2
+}

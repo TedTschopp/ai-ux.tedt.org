@@ -1,0 +1,20 @@
+{
+  "id": "UX361",
+  "cat": "Agent coordination",
+  "name": "Reusable workflow policies",
+  "desc": "Provide reusable templates for repeatable tasks and the permission and approval rules that go with them.",
+  "refs": [
+    {
+      "key": "K49",
+      "src": 9,
+      "title": "Workflow & Policy Template Library",
+      "url": "https://agenticuxpatterns.com/patterns/workflow-policy-template-library",
+      "kind": "Demo",
+      "access": "Public",
+      "note": "Dustin Kirk’s interactive example."
+    }
+  ],
+  "cases": [],
+  "sites": 1,
+  "sources": 1
+}

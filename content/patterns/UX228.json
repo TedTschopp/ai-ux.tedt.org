@@ -1,0 +1,20 @@
+{
+  "id": "UX228",
+  "cat": "Evidence and trust",
+  "name": "Digital credentials for AI",
+  "desc": "Offer inspectable credentials for an AI system or component so interested parties can check its origin.",
+  "refs": [
+    {
+      "key": "I24",
+      "src": 10,
+      "title": "Digital proof for AI",
+      "url": "https://catalogue.projectsbyif.com/patterns/digital-proof-for-ai/",
+      "kind": "Pattern page",
+      "access": "Public",
+      "note": ""
+    }
+  ],
+  "cases": [],
+  "sites": 1,
+  "sources": 1
+}

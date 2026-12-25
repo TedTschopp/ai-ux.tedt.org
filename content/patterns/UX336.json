@@ -1,0 +1,29 @@
+{
+  "id": "UX336",
+  "cat": "Voice and multimodal interaction",
+  "name": "Live speech translation",
+  "desc": "Translate an ongoing spoken exchange and keep turns associated with their speakers.",
+  "refs": [
+    {
+      "key": "P69",
+      "src": 2,
+      "title": "Real-time Translation",
+      "url": "https://aiuxplayground.com/pattern/real-time-translation#evidence",
+      "kind": "Pattern page",
+      "access": "Public",
+      "note": "The Evidence section compares product implementations."
+    },
+    {
+      "key": "T23",
+      "src": 4,
+      "title": "Translate",
+      "url": "https://ai-interaction.com/atlas/task/task_translate",
+      "kind": "Atlas reference",
+      "access": "Public",
+      "note": "See the example and design guidance for this action."
+    }
+  ],
+  "cases": [],
+  "sites": 2,
+  "sources": 2
+}

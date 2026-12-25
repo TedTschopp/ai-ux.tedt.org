@@ -1,0 +1,29 @@
+{
+  "id": "UX337",
+  "cat": "Voice and multimodal interaction",
+  "name": "On-demand text translation",
+  "desc": "Switch a passage between original and translated text without leaving the task.",
+  "refs": [
+    {
+      "key": "P94",
+      "src": 2,
+      "title": "Instant Translation",
+      "url": "https://aiuxplayground.com/pattern/lang-toggle#evidence",
+      "kind": "Pattern page",
+      "access": "Public",
+      "note": "The Evidence section compares product implementations."
+    },
+    {
+      "key": "T23",
+      "src": 4,
+      "title": "Translate",
+      "url": "https://ai-interaction.com/atlas/task/task_translate",
+      "kind": "Atlas reference",
+      "access": "Public",
+      "note": "See the example and design guidance for this action."
+    }
+  ],
+  "cases": [],
+  "sites": 2,
+  "sources": 2
+}

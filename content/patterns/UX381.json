@@ -1,0 +1,56 @@
+{
+  "id": "UX381",
+  "cat": "Agent coordination",
+  "name": "Handoff brief",
+  "desc": "Pass the goal, relevant decisions, evidence and remaining work to the next agent or human recipient.",
+  "refs": [
+    {
+      "key": "K34",
+      "src": 9,
+      "title": "Agent Handover Briefs",
+      "url": "https://agenticuxpatterns.com/patterns/agent-handover-briefs",
+      "kind": "Demo",
+      "access": "Public",
+      "note": "Dustin Kirk’s interactive example."
+    },
+    {
+      "key": "A14",
+      "src": 1,
+      "title": "Agent Handoff",
+      "url": "https://www.affectui.com/components/agent-handoff",
+      "kind": "Component",
+      "access": "Pro code",
+      "note": "Public visual reference. Code requires Pro."
+    },
+    {
+      "key": "J7",
+      "src": 3,
+      "title": "Hand back",
+      "url": "https://www.agentexperiences.com/axd/journey-map#hand-back",
+      "kind": "Journey step",
+      "access": "Public",
+      "note": ""
+    },
+    {
+      "key": "E60",
+      "src": 6,
+      "title": "Designing the agent handoff",
+      "url": "https://www.agentexperiences.com/blog/designing-the-handoff",
+      "kind": "Guide",
+      "access": "Public",
+      "note": ""
+    },
+    {
+      "key": "W19",
+      "src": 11,
+      "title": "Intro to Multi-Agent Systems Vol 2",
+      "url": "https://www.voiceofai.io/chapters/multi-agent-systems-vol-2",
+      "kind": "Handbook",
+      "access": "Public",
+      "note": "Handbook chapter. Examples appear in the browser after the page loads."
+    }
+  ],
+  "cases": [],
+  "sites": 4,
+  "sources": 5
+}

@@ -1,0 +1,47 @@
+{
+  "id": "UX173",
+  "cat": "Delegation and permissions",
+  "name": "Reversibility label",
+  "desc": "Say what can be undone and what will be permanent before the user commits to an action.",
+  "refs": [
+    {
+      "key": "H45",
+      "src": 20,
+      "title": "Action receipts and the limits of undo",
+      "url": "https://www.aidesign.guide/agentic-ux-patterns/action-receipts-and-the-limits-of-undo",
+      "kind": "Product comparison",
+      "access": "Public",
+      "note": "Products include Gemini, Shopify Sidekick."
+    },
+    {
+      "key": "P136",
+      "src": 2,
+      "title": "Reversibility Marking",
+      "url": "https://aiuxplayground.com/pattern/reversibility-marking#evidence",
+      "kind": "Pattern page",
+      "access": "Public",
+      "note": "The Evidence section compares product implementations."
+    },
+    {
+      "key": "A310",
+      "src": 1,
+      "title": "Approval UI for AI agents: what to show before an agent acts",
+      "url": "https://www.affectui.com/guides/approval-ui-ai-agents",
+      "kind": "Guide",
+      "access": "Public",
+      "note": ""
+    },
+    {
+      "key": "B7",
+      "src": 6,
+      "title": "When an AI Agent Can't Take It Back, Who Agreed?",
+      "url": "https://www.agentexperiences.com/blog/irreversible-agent-actions",
+      "kind": "Field notes",
+      "access": "Public",
+      "note": ""
+    }
+  ],
+  "cases": [],
+  "sites": 4,
+  "sources": 4
+}

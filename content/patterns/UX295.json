@@ -1,0 +1,20 @@
+{
+  "id": "UX295",
+  "cat": "Sign-in and security",
+  "name": "Secret answer",
+  "desc": "Ask for a previously registered answer as an identity check. The catalogue discusses its limitations.",
+  "refs": [
+    {
+      "key": "I54",
+      "src": 10,
+      "title": "Secret answer",
+      "url": "https://catalogue.projectsbyif.com/patterns/secret-answer/",
+      "kind": "Pattern page",
+      "access": "Public",
+      "note": ""
+    }
+  ],
+  "cases": [],
+  "sites": 1,
+  "sources": 1
+}

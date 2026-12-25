@@ -1,0 +1,38 @@
+{
+  "id": "UX123",
+  "cat": "Results and editing",
+  "name": "Human and AI co-editing",
+  "desc": "Let the user and assistant work on the same draft while keeping human edits and machine suggestions distinguishable.",
+  "refs": [
+    {
+      "key": "G15",
+      "src": 5,
+      "title": "Design for co-pilot / co-editing / partial automation",
+      "url": "https://www.agenticpathdesign.com/ai-patterns/support-co-editing",
+      "kind": "Pattern page",
+      "access": "Public",
+      "note": "Sharang Sharma’s GenAI design guidance."
+    },
+    {
+      "key": "I21",
+      "src": 10,
+      "title": "Copilot with an AI",
+      "url": "https://catalogue.projectsbyif.com/patterns/copilot-with-an-ai/",
+      "kind": "Pattern page",
+      "access": "Public",
+      "note": ""
+    },
+    {
+      "key": "T33",
+      "src": 4,
+      "title": "Edit Content",
+      "url": "https://ai-interaction.com/atlas/task/human_edit",
+      "kind": "Atlas reference",
+      "access": "Public",
+      "note": "See the example and design guidance for this action."
+    }
+  ],
+  "cases": [],
+  "sites": 3,
+  "sources": 3
+}

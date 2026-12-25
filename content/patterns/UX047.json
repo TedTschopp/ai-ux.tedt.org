@@ -1,0 +1,20 @@
+{
+  "id": "UX047",
+  "cat": "Prompts and inputs",
+  "name": "Prompt rewriting",
+  "desc": "Generate a more specific version of an instruction for the author to review, edit or discard.",
+  "refs": [
+    {
+      "key": "S49",
+      "src": 7,
+      "title": "Prompt enhancer",
+      "url": "https://www.shapeof.ai/patterns/prompt-enhancer",
+      "kind": "Pattern page",
+      "access": "Public",
+      "note": "The Examples section follows the pattern guidance."
+    }
+  ],
+  "cases": [],
+  "sites": 1,
+  "sources": 1
+}

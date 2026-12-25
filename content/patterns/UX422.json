@@ -1,0 +1,20 @@
+{
+  "id": "UX422",
+  "cat": "Collaboration and knowledge",
+  "name": "Named audience",
+  "desc": "Identify who a piece of writing is for so authors can choose the right assumptions, context and tone.",
+  "refs": [
+    {
+      "key": "M10",
+      "src": 15,
+      "title": "Assumed Audiences",
+      "url": "https://maggieappleton.com/assumed-audience",
+      "kind": "Essay",
+      "access": "Public",
+      "note": ""
+    }
+  ],
+  "cases": [],
+  "sites": 1,
+  "sources": 1
+}

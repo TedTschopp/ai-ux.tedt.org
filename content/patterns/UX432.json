@@ -1,0 +1,20 @@
+{
+  "id": "UX432",
+  "cat": "Shopping and payments",
+  "name": "Plan comparison",
+  "desc": "Present service levels using aligned prices, usage limits and feature descriptions so tradeoffs are visible.",
+  "refs": [
+    {
+      "key": "A283",
+      "src": 1,
+      "title": "Pricing Plans",
+      "url": "https://www.affectui.com/blocks/pricing-plans",
+      "kind": "UI block",
+      "access": "Pro code",
+      "note": "Public visual reference. Code requires Pro."
+    }
+  ],
+  "cases": [],
+  "sites": 1,
+  "sources": 1
+}

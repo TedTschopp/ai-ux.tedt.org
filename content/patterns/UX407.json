@@ -1,0 +1,20 @@
+{
+  "id": "UX407",
+  "cat": "Operations and diagnostics",
+  "name": "Root cause tree",
+  "desc": "Trace a failure back through possible causes, linking evidence to each contributing factor.",
+  "refs": [
+    {
+      "key": "A157",
+      "src": 1,
+      "title": "Root Cause Tree",
+      "url": "https://www.affectui.com/components/root-cause-tree",
+      "kind": "Component",
+      "access": "Pro code",
+      "note": "Public visual reference. Code requires Pro."
+    }
+  ],
+  "cases": [],
+  "sites": 1,
+  "sources": 1
+}

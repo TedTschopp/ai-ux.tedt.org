@@ -1,0 +1,20 @@
+{
+  "id": "UX342",
+  "cat": "Voice and multimodal interaction",
+  "name": "Directional audio",
+  "desc": "Indicate the direction or location of an event through spatial sound in a headset or surrounding space.",
+  "refs": [
+    {
+      "key": "X11 X13",
+      "src": 4,
+      "title": "Spatial Audio · Headphones/Earbuds",
+      "url": "https://ai-interaction.com/atlas/touchpoints",
+      "kind": "Touchpoint",
+      "access": "Public",
+      "note": "Find the named items in the touchpoint list."
+    }
+  ],
+  "cases": [],
+  "sites": 1,
+  "sources": 1
+}

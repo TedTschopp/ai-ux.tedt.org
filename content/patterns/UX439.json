@@ -1,0 +1,20 @@
+{
+  "id": "UX439",
+  "cat": "Interface components",
+  "name": "Breadcrumb trail",
+  "desc": "Show the current page’s position in a hierarchy and link back to each parent.",
+  "refs": [
+    {
+      "key": "A52",
+      "src": 1,
+      "title": "Breadcrumb",
+      "url": "https://www.affectui.com/components/breadcrumb",
+      "kind": "Component",
+      "access": "Free code",
+      "note": "Public visual reference. Free component code."
+    }
+  ],
+  "cases": [],
+  "sites": 1,
+  "sources": 1
+}

@@ -1,0 +1,38 @@
+{
+  "id": "UX519",
+  "cat": "Interface components",
+  "name": "Top navigation bar",
+  "desc": "Identify the current screen and group Back, Done or other screen-level actions around its title.",
+  "refs": [
+    {
+      "key": "C4",
+      "src": 2,
+      "title": "iOS 26 Navigation Bar",
+      "url": "https://aiuxplayground.com/kits/ios-26/nav-bar",
+      "kind": "UI kit",
+      "access": "Public",
+      "note": "Prototype component from AI UX Playground’s independent UI kit."
+    },
+    {
+      "key": "C44",
+      "src": 2,
+      "title": "iOS 27 Navigation Bar",
+      "url": "https://aiuxplayground.com/kits/ios-27/nav-bar",
+      "kind": "UI kit",
+      "access": "Public",
+      "note": "Prototype component from AI UX Playground’s independent UI kit."
+    },
+    {
+      "key": "C93",
+      "src": 2,
+      "title": "Wireframe App bar",
+      "url": "https://aiuxplayground.com/kits/wireframe/appbar",
+      "kind": "UI kit",
+      "access": "Public",
+      "note": "Prototype component from AI UX Playground’s independent UI kit."
+    }
+  ],
+  "cases": [],
+  "sites": 1,
+  "sources": 1
+}

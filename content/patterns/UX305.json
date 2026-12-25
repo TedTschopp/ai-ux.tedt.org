@@ -1,0 +1,225 @@
+{
+  "id": "UX305",
+  "cat": "Voice and multimodal interaction",
+  "name": "Speech input and dictation",
+  "desc": "Accept a spoken request or transcribe it into editable text that the user can review before sending.",
+  "refs": [
+    {
+      "key": "P39",
+      "src": 2,
+      "title": "Voice Input",
+      "url": "https://aiuxplayground.com/pattern/voice-input#evidence",
+      "kind": "Pattern page",
+      "access": "Public",
+      "note": "The Evidence section compares product implementations."
+    },
+    {
+      "key": "L4",
+      "src": 14,
+      "title": "Voice Input",
+      "url": "https://www.aiuxpatterns.com/pattern-voice-input.html",
+      "kind": "Pattern page",
+      "access": "Public",
+      "note": ""
+    },
+    {
+      "key": "V5",
+      "src": 8,
+      "title": "Voice to text",
+      "url": "https://uxdesign.cc/8-voice-aiux-patterns-81324c8feaa0",
+      "kind": "Article section",
+      "access": "Medium",
+      "note": "Section 5 of the voice study."
+    },
+    {
+      "key": "X12",
+      "src": 4,
+      "title": "Microphone",
+      "url": "https://ai-interaction.com/atlas/touchpoints",
+      "kind": "Touchpoint",
+      "access": "Public",
+      "note": "Find “Microphone” in the touchpoint list."
+    },
+    {
+      "key": "U11",
+      "src": 13,
+      "title": "Voice input",
+      "url": "https://aiverse.design/patterns/instructing-voice",
+      "kind": "Gallery",
+      "access": "Free account",
+      "note": "Public description. Full gallery requires sign-in."
+    }
+  ],
+  "cases": [
+    {
+      "src": 2,
+      "title": "Grok Interface Design: Composer UX Analysis",
+      "url": "https://aiuxplayground.com/teardowns/grok/composer",
+      "tag": "Voice Input",
+      "kind": "Linked review"
+    },
+    {
+      "src": 2,
+      "title": "Manus UX Teardown: Composer",
+      "url": "https://aiuxplayground.com/teardowns/manus/composer",
+      "tag": "Voice Input",
+      "kind": "Linked review"
+    },
+    {
+      "src": 2,
+      "title": "Manus UX Teardown: Output & artifacts",
+      "url": "https://aiuxplayground.com/teardowns/manus/output",
+      "tag": "Voice Input",
+      "kind": "Linked review"
+    },
+    {
+      "src": 2,
+      "title": "Qwen UX Teardown: Composer",
+      "url": "https://aiuxplayground.com/teardowns/qwen/composer",
+      "tag": "Voice Input",
+      "kind": "Linked review"
+    },
+    {
+      "src": 13,
+      "title": "Alexa's voice",
+      "url": "https://aiverse.design/browse/alexa-voice",
+      "tag": "Voice input",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "ChatGPT's voice mode inline",
+      "url": "https://aiverse.design/browse/chatgpt-voice",
+      "tag": "Voice input",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Clackety Clack's voice-based note taking onboarding",
+      "url": "https://aiverse.design/browse/voice-based-note-taking",
+      "tag": "Voice input",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Claude Duet's voice input",
+      "url": "https://aiverse.design/browse/claude-duet-voice-input",
+      "tag": "Voice input",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Claude's voice input on desktop",
+      "url": "https://aiverse.design/browse/claude-desktop-voice-input",
+      "tag": "Voice input",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Copilot's voice mode",
+      "url": "https://aiverse.design/browse/copilot-voice-mode",
+      "tag": "Voice input",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Cresta's voice chat",
+      "url": "https://aiverse.design/browse/cresta-voice-chat",
+      "tag": "Voice input",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Delphi's voice call with digital mind",
+      "url": "https://aiverse.design/browse/delphi-voice-call-with-digital-mind",
+      "tag": "Voice input",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Gemini's voice input",
+      "url": "https://aiverse.design/browse/gemini-voice",
+      "tag": "Voice input",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Grok's voice input loading state",
+      "url": "https://aiverse.design/browse/grok-s-voice-input-loading-state",
+      "tag": "Voice input",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Karumi's auto-mute for where user's chatting",
+      "url": "https://aiverse.design/browse/karumi-auto-mute",
+      "tag": "Voice input",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Meta AI's voice chat",
+      "url": "https://aiverse.design/browse/meta-ai-voice-chat",
+      "tag": "Voice input",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Monologue's voice typing",
+      "url": "https://aiverse.design/browse/monologue-voice-typing",
+      "tag": "Voice input",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "NotesGPT's Voice to Text",
+      "url": "https://aiverse.design/browse/notesgpt-voice-to-text",
+      "tag": "Voice input",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Notion's transcription meeting notes",
+      "url": "https://aiverse.design/browse/notion-transcription-meeting-notes",
+      "tag": "Voice input",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Perplexity's voice mode",
+      "url": "https://aiverse.design/browse/perplexity-voice",
+      "tag": "Voice input",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Rabbit R1's Conversational actions",
+      "url": "https://aiverse.design/browse/rabbit-r1-s-conversational-actions",
+      "tag": "Voice input",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Samsung's transcribing audio",
+      "url": "https://aiverse.design/browse/samsung-s-transcribing-audio",
+      "tag": "Voice input",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Telepatia's voice consultation",
+      "url": "https://aiverse.design/browse/telepatia-voice-consultation",
+      "tag": "Voice input",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Tolan's thinking sound voice mode",
+      "url": "https://aiverse.design/browse/tolan-thinking-voice-mode",
+      "tag": "Voice input",
+      "kind": "Tagged example"
+    }
+  ],
+  "sites": 5,
+  "sources": 5
+}

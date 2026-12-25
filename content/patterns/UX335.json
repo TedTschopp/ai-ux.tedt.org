@@ -1,0 +1,20 @@
+{
+  "id": "UX335",
+  "cat": "Voice and multimodal interaction",
+  "name": "Audio enhancement",
+  "desc": "Let people preview clearer speech or reduced background noise before replacing the original recording.",
+  "refs": [
+    {
+      "key": "P70",
+      "src": 2,
+      "title": "Audio Enhancement",
+      "url": "https://aiuxplayground.com/pattern/audio-enhancement#evidence",
+      "kind": "Pattern page",
+      "access": "Public",
+      "note": "The Evidence section compares product implementations."
+    }
+  ],
+  "cases": [],
+  "sites": 1,
+  "sources": 1
+}

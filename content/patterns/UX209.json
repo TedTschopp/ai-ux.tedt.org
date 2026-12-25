@@ -1,0 +1,47 @@
+{
+  "id": "UX209",
+  "cat": "Progress and monitoring",
+  "name": "Agent inbox",
+  "desc": "Bring requests for input, progress reports and finished work from several agents into one inbox.",
+  "refs": [
+    {
+      "key": "H34",
+      "src": 20,
+      "title": "Agent inbox: Needs input / Working / Completed",
+      "url": "https://www.aidesign.guide/agentic-ux-patterns/agent-inbox-needs-input-working-completed",
+      "kind": "Product comparison",
+      "access": "Public",
+      "note": "Products include Claude Code, Warp, VS Code Copilot."
+    },
+    {
+      "key": "A15",
+      "src": 1,
+      "title": "Agent Inbox",
+      "url": "https://www.affectui.com/components/agent-inbox",
+      "kind": "Component",
+      "access": "Pro code",
+      "note": "Public visual reference. Code requires Pro."
+    },
+    {
+      "key": "A209",
+      "src": 1,
+      "title": "Agent / Inbox",
+      "url": "https://www.affectui.com/screens/inbox",
+      "kind": "Screen",
+      "access": "Pro code",
+      "note": "Public visual reference. Code requires Pro."
+    },
+    {
+      "key": "A210",
+      "src": 1,
+      "title": "Agent / Inbox Board",
+      "url": "https://www.affectui.com/screens/agent-inbox-board",
+      "kind": "Screen",
+      "access": "Pro code",
+      "note": "Public visual reference. Code requires Pro."
+    }
+  ],
+  "cases": [],
+  "sites": 2,
+  "sources": 2
+}

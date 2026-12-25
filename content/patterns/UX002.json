@@ -1,0 +1,47 @@
+{
+  "id": "UX002",
+  "cat": "Discovery and onboarding",
+  "name": "AI action icon",
+  "desc": "Pair a distinct symbol with a verb such as Rewrite so people can recognize an AI-powered action before trying it.",
+  "refs": [
+    {
+      "key": "H1",
+      "src": 20,
+      "title": "Sparkle AI affordance with inline generate to Replace / Refine",
+      "url": "https://www.aidesign.guide/agentic-ux-patterns/sparkle-ai-affordance-with-inline-generate-replace-refine",
+      "kind": "Product comparison",
+      "access": "Public",
+      "note": "Products include Coda, Strut, Confluence."
+    },
+    {
+      "key": "S31",
+      "src": 7,
+      "title": "Iconography",
+      "url": "https://www.shapeof.ai/patterns/iconography",
+      "kind": "Pattern page",
+      "access": "Public",
+      "note": "The Examples section follows the pattern guidance."
+    },
+    {
+      "key": "UU11",
+      "src": 13,
+      "title": "Icons for AI-native features",
+      "url": "https://aiverse.design/insights/ai-icons",
+      "kind": "Preview",
+      "access": "Free account",
+      "note": "Public introduction. The rest of the essay requires sign-in."
+    },
+    {
+      "key": "R13",
+      "src": 17,
+      "title": "Feature Discoverability",
+      "url": "https://ai-design-patterns.com/#table-of-contents",
+      "kind": "Course outline",
+      "access": "Outline only",
+      "note": "Lesson 13 in the public outline."
+    }
+  ],
+  "cases": [],
+  "sites": 4,
+  "sources": 4
+}

@@ -1,0 +1,83 @@
+{
+  "id": "UX359",
+  "cat": "Agent coordination",
+  "name": "Workflow builder",
+  "desc": "Arrange triggers, actions and decision points visually so a user can inspect and change the process before it runs.",
+  "refs": [
+    {
+      "key": "P35",
+      "src": 2,
+      "title": "Workflow Builder",
+      "url": "https://aiuxplayground.com/pattern/workflow-builder#evidence",
+      "kind": "Pattern page",
+      "access": "Public",
+      "note": "The Evidence section compares product implementations."
+    },
+    {
+      "key": "S70",
+      "src": 7,
+      "title": "Workflow",
+      "url": "https://www.shapeof.ai/patterns/workflow",
+      "kind": "Pattern page",
+      "access": "Public",
+      "note": "The Examples section follows the pattern guidance."
+    },
+    {
+      "key": "A105",
+      "src": 1,
+      "title": "Flow Builder",
+      "url": "https://www.affectui.com/components/flow-builder",
+      "kind": "Component",
+      "access": "Pro code",
+      "note": "Public visual reference. Code requires Pro."
+    },
+    {
+      "key": "A238",
+      "src": 1,
+      "title": "AI Chat / Workflow Builder",
+      "url": "https://www.affectui.com/screens/ai-chat-workflow",
+      "kind": "Screen",
+      "access": "Pro code",
+      "note": "Public visual reference. Code requires Pro."
+    },
+    {
+      "key": "A268",
+      "src": 1,
+      "title": "Workflow Builder",
+      "url": "https://www.affectui.com/screens/workflow-builder",
+      "kind": "Screen",
+      "access": "Pro code",
+      "note": "Public visual reference. Code requires Pro."
+    },
+    {
+      "key": "D13",
+      "src": 2,
+      "title": "Designing for AI agents: 6 UX patterns",
+      "url": "https://aiuxplayground.com/guides/designing-ai-agents#4-workflow-builder-user-defined-automation",
+      "kind": "Illustrated guide",
+      "access": "Public",
+      "note": "Opens the relevant section in the illustrated guide."
+    },
+    {
+      "key": "E48",
+      "src": 6,
+      "title": "Delegation loop",
+      "url": "https://www.agentexperiences.com/applications/delegation",
+      "kind": "Guide",
+      "access": "Public",
+      "note": ""
+    },
+    {
+      "key": "R18",
+      "src": 17,
+      "title": "Scaffolding (Part 1)",
+      "url": "https://ai-design-patterns.com/#table-of-contents",
+      "kind": "Course outline",
+      "access": "Outline only",
+      "note": "Lesson 18 in the public outline."
+    }
+  ],
+  "cases": [],
+  "sites": 5,
+  "sources": 5
+}

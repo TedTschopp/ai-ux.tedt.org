@@ -1,0 +1,47 @@
+{
+  "id": "UX054",
+  "cat": "Prompts and inputs",
+  "name": "Chained prompts",
+  "desc": "Pass the result of one instruction to the next while retaining intermediate material for inspection.",
+  "refs": [
+    {
+      "key": "P35",
+      "src": 2,
+      "title": "Workflow Builder",
+      "url": "https://aiuxplayground.com/pattern/workflow-builder#evidence",
+      "kind": "Pattern page",
+      "access": "Public",
+      "note": "The Evidence section compares product implementations."
+    },
+    {
+      "key": "S12",
+      "src": 7,
+      "title": "Chained action",
+      "url": "https://www.shapeof.ai/patterns/chained-action",
+      "kind": "Pattern page",
+      "access": "Public",
+      "note": "The Examples section follows the pattern guidance."
+    },
+    {
+      "key": "S70",
+      "src": 7,
+      "title": "Workflow",
+      "url": "https://www.shapeof.ai/patterns/workflow",
+      "kind": "Pattern page",
+      "access": "Public",
+      "note": "The Examples section follows the pattern guidance."
+    },
+    {
+      "key": "UU3",
+      "src": 13,
+      "title": "A new way to design prompts",
+      "url": "https://aiverse.design/insights/new-way-to-design-prompts",
+      "kind": "Preview",
+      "access": "Free account",
+      "note": "Public introduction. The rest of the essay requires sign-in."
+    }
+  ],
+  "cases": [],
+  "sites": 3,
+  "sources": 3
+}

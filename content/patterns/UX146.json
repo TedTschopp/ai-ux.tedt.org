@@ -1,0 +1,46 @@
+{
+  "id": "UX146",
+  "cat": "Search and understanding",
+  "name": "Semantic search",
+  "desc": "Retrieve results based on the meaning of a query, with evidence that helps explain why each match is relevant.",
+  "refs": [
+    {
+      "key": "P74",
+      "src": 2,
+      "title": "Semantic Search",
+      "url": "https://aiuxplayground.com/pattern/semantic-search#evidence",
+      "kind": "Pattern page",
+      "access": "Public",
+      "note": "The Evidence section compares product implementations."
+    },
+    {
+      "key": "T11",
+      "src": 4,
+      "title": "Retrieve",
+      "url": "https://ai-interaction.com/atlas/task/task_retrieve",
+      "kind": "Atlas reference",
+      "access": "Public",
+      "note": "See the example and design guidance for this action."
+    },
+    {
+      "key": "R19",
+      "src": 17,
+      "title": "Scaffolding (Part 2)",
+      "url": "https://ai-design-patterns.com/#table-of-contents",
+      "kind": "Course outline",
+      "access": "Outline only",
+      "note": "Lesson 19 in the public outline."
+    }
+  ],
+  "cases": [
+    {
+      "src": 2,
+      "title": "Granola Teardown: AI Meeting Notes Without a Bot",
+      "url": "https://aiuxplayground.com/teardowns/granola/meeting-notes",
+      "tag": "Semantic Search",
+      "kind": "Linked review"
+    }
+  ],
+  "sites": 3,
+  "sources": 3
+}

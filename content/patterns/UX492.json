@@ -1,0 +1,83 @@
+{
+  "id": "UX492",
+  "cat": "Design system workflows",
+  "name": "Constrained prototyping",
+  "desc": "Give a prototyping tool approved components, tokens and instructions so generated screens follow existing product conventions.",
+  "refs": [
+    {
+      "key": "Z24",
+      "src": 21,
+      "title": "Zalando Design System: AI Prototyping with Claude Code",
+      "url": "https://www.intodesignsystems.com/blog/zalando-design-system-ai-prototyping-tool",
+      "kind": "Article",
+      "access": "Public",
+      "note": ""
+    },
+    {
+      "key": "Z27",
+      "src": 21,
+      "title": "Miro AI Design System: MCP + Claude Code Skills Playbook",
+      "url": "https://www.intodesignsystems.com/blog/miro-ai-design-system-mcp-claude-code-skills",
+      "kind": "Article",
+      "access": "Public",
+      "note": ""
+    },
+    {
+      "key": "N4",
+      "src": 18,
+      "title": "AI-ready design systems",
+      "url": "https://maven.com/web-adventures/design-patterns-ai-interfaces#outcomes",
+      "kind": "Course outline",
+      "access": "Outline only",
+      "note": ""
+    },
+    {
+      "key": "O4",
+      "src": 19,
+      "title": "Build with a design system",
+      "url": "https://aianddesign.systems/#content",
+      "kind": "Course outline",
+      "access": "Outline only",
+      "note": "Chapter 4 in the public outline."
+    },
+    {
+      "key": "Z2",
+      "src": 21,
+      "title": "How to build a CLI for your Design System",
+      "url": "https://www.intodesignsystems.com/agenda/build-a-cli-for-your-design-system",
+      "kind": "Session abstract",
+      "access": "Abstract only",
+      "note": "Public session description. Recording access may vary."
+    },
+    {
+      "key": "Z4",
+      "src": 21,
+      "title": "Agentic Design Systems without Figma",
+      "url": "https://www.intodesignsystems.com/agenda/agentic-design-systems-without-figma-inverse",
+      "kind": "Session abstract",
+      "access": "Abstract only",
+      "note": "Public session description. Recording access may vary."
+    },
+    {
+      "key": "Z13",
+      "src": 21,
+      "title": "Building Real Design Systems with AI Agents",
+      "url": "https://www.intodesignsystems.com/agenda/build-design-systems-with-agents",
+      "kind": "Session abstract",
+      "access": "Abstract only",
+      "note": "Public session description. Recording access may vary."
+    },
+    {
+      "key": "Z19",
+      "src": 21,
+      "title": "AI Without the Chaos: Context-Based Design Systems",
+      "url": "https://www.intodesignsystems.com/agenda/context-based-design-systems-ai",
+      "kind": "Session abstract",
+      "access": "Abstract only",
+      "note": "Public session description. Recording access may vary."
+    }
+  ],
+  "cases": [],
+  "sites": 3,
+  "sources": 3
+}

@@ -1,0 +1,56 @@
+{
+  "id": "UX056",
+  "cat": "Prompts and inputs",
+  "name": "Clarifying questions",
+  "desc": "When a request is ambiguous, ask a focused question with options and room for an alternative answer.",
+  "refs": [
+    {
+      "key": "K16",
+      "src": 9,
+      "title": "Structured Clarification Prompts",
+      "url": "https://agenticuxpatterns.com/patterns/structured-clarification-prompts",
+      "kind": "Demo",
+      "access": "Public",
+      "note": "Dustin Kirk’s interactive example."
+    },
+    {
+      "key": "H21",
+      "src": 20,
+      "title": "Structured clarifying questions",
+      "url": "https://www.aidesign.guide/agentic-ux-patterns/structured-clarifying-questions",
+      "kind": "Product comparison",
+      "access": "Public",
+      "note": "Products include VS Code Copilot, Lovable, Gumloop."
+    },
+    {
+      "key": "G17",
+      "src": 5,
+      "title": "Design for user input error states",
+      "url": "https://www.agenticpathdesign.com/ai-patterns/design-for-input-errors",
+      "kind": "Pattern page",
+      "access": "Public",
+      "note": "Sharang Sharma’s GenAI design guidance."
+    },
+    {
+      "key": "S28",
+      "src": 7,
+      "title": "Follow up",
+      "url": "https://www.shapeof.ai/patterns/follow-up",
+      "kind": "Pattern page",
+      "access": "Public",
+      "note": "The Examples section follows the pattern guidance."
+    },
+    {
+      "key": "A85",
+      "src": 1,
+      "title": "Decision Card",
+      "url": "https://www.affectui.com/components/decision-card",
+      "kind": "Component",
+      "access": "Pro code",
+      "note": "Public visual reference. Code requires Pro."
+    }
+  ],
+  "cases": [],
+  "sites": 5,
+  "sources": 5
+}

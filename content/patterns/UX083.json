@@ -1,0 +1,29 @@
+{
+  "id": "UX083",
+  "cat": "Context and personalization",
+  "name": "Connection repair",
+  "desc": "Identify a disconnected or expired integration and offer a way to restore it without abandoning the task.",
+  "refs": [
+    {
+      "key": "K43",
+      "src": 9,
+      "title": "Guided Repair Flows",
+      "url": "https://agenticuxpatterns.com/patterns/guided-repair-flows",
+      "kind": "Demo",
+      "access": "Public",
+      "note": "Dustin Kirk’s interactive example."
+    },
+    {
+      "key": "A231",
+      "src": 1,
+      "title": "AI Chat / Fix Connection",
+      "url": "https://www.affectui.com/screens/ai-chat-connection",
+      "kind": "Screen",
+      "access": "Pro code",
+      "note": "Public visual reference. Code requires Pro."
+    }
+  ],
+  "cases": [],
+  "sites": 2,
+  "sources": 2
+}

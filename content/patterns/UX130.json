@@ -1,0 +1,20 @@
+{
+  "id": "UX130",
+  "cat": "Results and editing",
+  "name": "Expand content",
+  "desc": "Develop a short passage, outline or selected fragment into a fuller version that fits its surroundings.",
+  "refs": [
+    {
+      "key": "S26",
+      "src": 7,
+      "title": "Expand",
+      "url": "https://www.shapeof.ai/patterns/expand",
+      "kind": "Pattern page",
+      "access": "Public",
+      "note": "The Examples section follows the pattern guidance."
+    }
+  ],
+  "cases": [],
+  "sites": 1,
+  "sources": 1
+}

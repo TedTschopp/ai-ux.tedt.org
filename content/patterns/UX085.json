@@ -1,0 +1,56 @@
+{
+  "id": "UX085",
+  "cat": "Context and personalization",
+  "name": "Context window meter",
+  "desc": "Compare how much information is in use with the model’s capacity. Show what can be removed to recover space.",
+  "refs": [
+    {
+      "key": "H10",
+      "src": 20,
+      "title": "Context-window and cost meter",
+      "url": "https://www.aidesign.guide/agentic-ux-patterns/context-window-and-cost-meter",
+      "kind": "Product comparison",
+      "access": "Public",
+      "note": "Products include Claude Code, VS Code Copilot, Cursor."
+    },
+    {
+      "key": "A79",
+      "src": 1,
+      "title": "Context Window",
+      "url": "https://www.affectui.com/components/context-window",
+      "kind": "Component",
+      "access": "Pro code",
+      "note": "Public visual reference. Code requires Pro."
+    },
+    {
+      "key": "A312",
+      "src": 1,
+      "title": "Context window UI: showing what fills an LLM's context",
+      "url": "https://www.affectui.com/guides/context-window-ui",
+      "kind": "Guide",
+      "access": "Public",
+      "note": ""
+    },
+    {
+      "key": "R4",
+      "src": 17,
+      "title": "Context Windows",
+      "url": "https://ai-design-patterns.com/#table-of-contents",
+      "kind": "Course outline",
+      "access": "Outline only",
+      "note": "Lesson 4 in the public outline."
+    },
+    {
+      "key": "N5",
+      "src": 18,
+      "title": "Foundations and prompting",
+      "url": "https://maven.com/web-adventures/design-patterns-ai-interfaces#syllabus",
+      "kind": "Course outline",
+      "access": "Outline only",
+      "note": ""
+    }
+  ],
+  "cases": [],
+  "sites": 4,
+  "sources": 4
+}

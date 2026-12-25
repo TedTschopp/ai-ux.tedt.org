@@ -1,0 +1,65 @@
+{
+  "id": "UX449",
+  "cat": "Interface components",
+  "name": "Text entry field",
+  "desc": "Choose a single line for short values and a multiline field for longer content, with a label that persists during entry.",
+  "refs": [
+    {
+      "key": "A179",
+      "src": 1,
+      "title": "Text Field",
+      "url": "https://www.affectui.com/components/text-field",
+      "kind": "Component",
+      "access": "Free code",
+      "note": "Public visual reference. Free component code."
+    },
+    {
+      "key": "A178",
+      "src": 1,
+      "title": "Text Area",
+      "url": "https://www.affectui.com/components/text-area",
+      "kind": "Component",
+      "access": "Free code",
+      "note": "Public visual reference. Free component code."
+    },
+    {
+      "key": "C13",
+      "src": 2,
+      "title": "iOS 26 Text Field",
+      "url": "https://aiuxplayground.com/kits/ios-26/text-field",
+      "kind": "UI kit",
+      "access": "Public",
+      "note": "Prototype component from AI UX Playground’s independent UI kit."
+    },
+    {
+      "key": "C55",
+      "src": 2,
+      "title": "iOS 27 Text Field",
+      "url": "https://aiuxplayground.com/kits/ios-27/text-field",
+      "kind": "UI kit",
+      "access": "Public",
+      "note": "Prototype component from AI UX Playground’s independent UI kit."
+    },
+    {
+      "key": "C111",
+      "src": 2,
+      "title": "Wireframe Fields",
+      "url": "https://aiuxplayground.com/kits/wireframe/field",
+      "kind": "UI kit",
+      "access": "Public",
+      "note": "Prototype component from AI UX Playground’s independent UI kit."
+    },
+    {
+      "key": "X32",
+      "src": 4,
+      "title": "Text Input Field",
+      "url": "https://ai-interaction.com/atlas/touchpoints",
+      "kind": "Touchpoint",
+      "access": "Public",
+      "note": "Find “Text Input Field” in the touchpoint list."
+    }
+  ],
+  "cases": [],
+  "sites": 3,
+  "sources": 3
+}

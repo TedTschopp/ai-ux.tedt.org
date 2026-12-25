@@ -1,0 +1,38 @@
+{
+  "id": "UX537",
+  "cat": "Interface components",
+  "name": "Avatar and presence",
+  "desc": "Use an image, initials or a fallback mark to identify a person. Add presence or group indicators where useful.",
+  "refs": [
+    {
+      "key": "C38",
+      "src": 2,
+      "title": "iOS 26 Avatar",
+      "url": "https://aiuxplayground.com/kits/ios-26/avatar",
+      "kind": "UI kit",
+      "access": "Public",
+      "note": "Prototype component from AI UX Playground’s independent UI kit."
+    },
+    {
+      "key": "C83",
+      "src": 2,
+      "title": "iOS 27 Avatar",
+      "url": "https://aiuxplayground.com/kits/ios-27/avatar",
+      "kind": "UI kit",
+      "access": "Public",
+      "note": "Prototype component from AI UX Playground’s independent UI kit."
+    },
+    {
+      "key": "C104",
+      "src": 2,
+      "title": "Wireframe Avatar",
+      "url": "https://aiuxplayground.com/kits/wireframe/avatar",
+      "kind": "UI kit",
+      "access": "Public",
+      "note": "Prototype component from AI UX Playground’s independent UI kit."
+    }
+  ],
+  "cases": [],
+  "sites": 1,
+  "sources": 1
+}

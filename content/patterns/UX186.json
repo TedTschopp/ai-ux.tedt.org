@@ -1,0 +1,38 @@
+{
+  "id": "UX186",
+  "cat": "Delegation and permissions",
+  "name": "Approval from another device",
+  "desc": "Send a short, contextual review request to a second device and reflect the decision in the original session.",
+  "refs": [
+    {
+      "key": "H33",
+      "src": 20,
+      "title": "Check in and approve from your phone",
+      "url": "https://www.aidesign.guide/agentic-ux-patterns/check-in-and-approve-from-your-phone",
+      "kind": "Product comparison",
+      "access": "Public",
+      "note": "Products include Codex, Claude Code, GitHub."
+    },
+    {
+      "key": "B3",
+      "src": 6,
+      "title": "Designing for Agent Work Nobody Is Watching",
+      "url": "https://www.agentexperiences.com/blog/background-agent-work",
+      "kind": "Field notes",
+      "access": "Public",
+      "note": ""
+    },
+    {
+      "key": "X1",
+      "src": 4,
+      "title": "Mobile App",
+      "url": "https://ai-interaction.com/atlas/touchpoints",
+      "kind": "Touchpoint",
+      "access": "Public",
+      "note": "Find “Mobile App” in the touchpoint list."
+    }
+  ],
+  "cases": [],
+  "sites": 3,
+  "sources": 3
+}

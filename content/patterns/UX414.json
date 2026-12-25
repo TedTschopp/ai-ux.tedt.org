@@ -1,0 +1,20 @@
+{
+  "id": "UX414",
+  "cat": "Collaboration and knowledge",
+  "name": "Commit history",
+  "desc": "Show changes chronologically with author, purpose and a way to inspect the affected files.",
+  "refs": [
+    {
+      "key": "A70",
+      "src": 1,
+      "title": "Commit Trail",
+      "url": "https://www.affectui.com/components/commit-trail",
+      "kind": "Component",
+      "access": "Pro code",
+      "note": "Public visual reference. Code requires Pro."
+    }
+  ],
+  "cases": [],
+  "sites": 1,
+  "sources": 1
+}

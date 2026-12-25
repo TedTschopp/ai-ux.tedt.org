@@ -1,0 +1,65 @@
+{
+  "id": "UX066",
+  "cat": "Prompts and inputs",
+  "name": "Source selection",
+  "desc": "Limit an answer to specific documents, collections or services and show which references are available.",
+  "refs": [
+    {
+      "key": "S52",
+      "src": 7,
+      "title": "References",
+      "url": "https://www.shapeof.ai/patterns/references",
+      "kind": "Pattern page",
+      "access": "Public",
+      "note": "The Examples section follows the pattern guidance."
+    },
+    {
+      "key": "S27",
+      "src": 7,
+      "title": "Filters",
+      "url": "https://www.shapeof.ai/patterns/filters",
+      "kind": "Pattern page",
+      "access": "Public",
+      "note": "The Examples section follows the pattern guidance."
+    },
+    {
+      "key": "L12",
+      "src": 14,
+      "title": "Reference Material",
+      "url": "https://www.aiuxpatterns.com/pattern-reference-material.html",
+      "kind": "Pattern page",
+      "access": "Public",
+      "note": ""
+    },
+    {
+      "key": "F1",
+      "src": 16,
+      "title": "Search controls",
+      "url": "https://uxdesign.cc/how-can-ai-ui-capture-intent-d7a6d0393ded",
+      "kind": "Article section",
+      "access": "Medium",
+      "note": "Section 1 of 3."
+    },
+    {
+      "key": "U16",
+      "src": 13,
+      "title": "Knowledge bases",
+      "url": "https://aiverse.design/patterns/instructing-knowledge",
+      "kind": "Gallery",
+      "access": "Pro gallery",
+      "note": "Public description. Full gallery requires sign-in."
+    },
+    {
+      "key": "R24",
+      "src": 17,
+      "title": "Designing Input UX (Part 1)",
+      "url": "https://ai-design-patterns.com/#table-of-contents",
+      "kind": "Course outline",
+      "access": "Outline only",
+      "note": "Lesson 24 in the public outline."
+    }
+  ],
+  "cases": [],
+  "sites": 5,
+  "sources": 5
+}

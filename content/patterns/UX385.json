@@ -1,0 +1,29 @@
+{
+  "id": "UX385",
+  "cat": "Agent coordination",
+  "name": "Agent releases",
+  "desc": "Track versions of an agent so users can see which behavior changed, monitor rollout and restore an earlier version.",
+  "refs": [
+    {
+      "key": "P66",
+      "src": 2,
+      "title": "Agent Versioning",
+      "url": "https://aiuxplayground.com/pattern/agent-versioning#evidence",
+      "kind": "Pattern page",
+      "access": "Public",
+      "note": "The Evidence section compares product implementations."
+    },
+    {
+      "key": "A216",
+      "src": 1,
+      "title": "Agent / Releases",
+      "url": "https://www.affectui.com/screens/agent-releases",
+      "kind": "Screen",
+      "access": "Pro code",
+      "note": "Public visual reference. Code requires Pro."
+    }
+  ],
+  "cases": [],
+  "sites": 2,
+  "sources": 2
+}

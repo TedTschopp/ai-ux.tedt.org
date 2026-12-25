@@ -1,0 +1,38 @@
+{
+  "id": "UX246",
+  "cat": "Evidence and trust",
+  "name": "Responsibility labels",
+  "desc": "Distinguish who requested, authorized and performed an action in the record of a task.",
+  "refs": [
+    {
+      "key": "K22",
+      "src": 9,
+      "title": "Activity Timeline & Audit Log",
+      "url": "https://agenticuxpatterns.com/patterns/activity-timeline-audit-log",
+      "kind": "Demo",
+      "access": "Public",
+      "note": "Dustin Kirk’s interactive example."
+    },
+    {
+      "key": "P150",
+      "src": 2,
+      "title": "Responsibility Attribution",
+      "url": "https://aiuxplayground.com/pattern/responsibility-attribution#evidence",
+      "kind": "Pattern page",
+      "access": "Public",
+      "note": "The Evidence section compares product implementations."
+    },
+    {
+      "key": "P110",
+      "src": 2,
+      "title": "Audit Trail",
+      "url": "https://aiuxplayground.com/pattern/audit-trail#evidence",
+      "kind": "Pattern page",
+      "access": "Public",
+      "note": "The Evidence section compares product implementations."
+    }
+  ],
+  "cases": [],
+  "sites": 2,
+  "sources": 2
+}

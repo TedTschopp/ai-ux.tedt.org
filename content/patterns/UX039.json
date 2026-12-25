@@ -1,0 +1,47 @@
+{
+  "id": "UX039",
+  "cat": "Conversation and navigation",
+  "name": "Export a conversation",
+  "desc": "Save a transcript in a portable format, with an explicit choice of scope and destination.",
+  "refs": [
+    {
+      "key": "P56",
+      "src": 2,
+      "title": "Export Conversation",
+      "url": "https://aiuxplayground.com/pattern/export-conversation#evidence",
+      "kind": "Pattern page",
+      "access": "Public",
+      "note": "The Evidence section compares product implementations."
+    },
+    {
+      "key": "D8",
+      "src": 2,
+      "title": "Designing better AI chat (part 2 of 2)",
+      "url": "https://aiuxplayground.com/guides/designing-better-ai-chat-part-2#4-export-and-handoff-are-part-of-the-product",
+      "kind": "Illustrated guide",
+      "access": "Public",
+      "note": "Opens the relevant section in the illustrated guide."
+    },
+    {
+      "key": "T51",
+      "src": 4,
+      "title": "Export / Download",
+      "url": "https://ai-interaction.com/atlas/human",
+      "kind": "Atlas collection",
+      "access": "Public",
+      "note": "Find “Export / Download” in the list."
+    },
+    {
+      "key": "X21",
+      "src": 4,
+      "title": "Document / Report",
+      "url": "https://ai-interaction.com/atlas/touchpoints",
+      "kind": "Touchpoint",
+      "access": "Public",
+      "note": "Find “Document / Report” in the touchpoint list."
+    }
+  ],
+  "cases": [],
+  "sites": 2,
+  "sources": 2
+}

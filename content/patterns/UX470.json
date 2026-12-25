@@ -1,0 +1,29 @@
+{
+  "id": "UX470",
+  "cat": "Data visualization",
+  "name": "Composition breakdown",
+  "desc": "Divide a total into labeled parts and link the chart to values or a table for closer inspection.",
+  "refs": [
+    {
+      "key": "A53",
+      "src": 1,
+      "title": "Breakdown Chart",
+      "url": "https://www.affectui.com/components/breakdown-chart",
+      "kind": "Component",
+      "access": "Pro code",
+      "note": "Public visual reference. Code requires Pro."
+    },
+    {
+      "key": "A71",
+      "src": 1,
+      "title": "Compact Breakdown",
+      "url": "https://www.affectui.com/components/compact-breakdown",
+      "kind": "Component",
+      "access": "Pro code",
+      "note": "Public visual reference. Code requires Pro."
+    }
+  ],
+  "cases": [],
+  "sites": 1,
+  "sources": 1
+}

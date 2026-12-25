@@ -1,0 +1,130 @@
+{
+  "id": "UX080",
+  "cat": "Context and personalization",
+  "name": "Knowledge source setup",
+  "desc": "Select the websites, files or collections the assistant may consult and show which sources are ready.",
+  "refs": [
+    {
+      "key": "K40",
+      "src": 9,
+      "title": "Agent Context Repository & Workspace Profiles",
+      "url": "https://agenticuxpatterns.com/patterns/context-repository-profile-store",
+      "kind": "Demo",
+      "access": "Public",
+      "note": "Dustin Kirk’s interactive example."
+    },
+    {
+      "key": "A257",
+      "src": 1,
+      "title": "Onboarding / Website",
+      "url": "https://www.affectui.com/screens/onboarding-website",
+      "kind": "Screen",
+      "access": "Pro code",
+      "note": "Public visual reference. Code requires Pro."
+    },
+    {
+      "key": "U16",
+      "src": 13,
+      "title": "Knowledge bases",
+      "url": "https://aiverse.design/patterns/instructing-knowledge",
+      "kind": "Gallery",
+      "access": "Pro gallery",
+      "note": "Public description. Full gallery requires sign-in."
+    }
+  ],
+  "cases": [
+    {
+      "src": 13,
+      "title": "Cursor's inline file referencing",
+      "url": "https://aiverse.design/browse/cursor-inline-referencing",
+      "tag": "Knowledge bases",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "H2O's Document Analyzer",
+      "url": "https://aiverse.design/browse/h2o-document-analyzer",
+      "tag": "Knowledge bases",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Jenni AI's Chatbot",
+      "url": "https://aiverse.design/browse/jenni-ai-chatbot",
+      "tag": "Knowledge bases",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Jupyter's Chatbot",
+      "url": "https://aiverse.design/browse/jupyter-chatbot",
+      "tag": "Knowledge bases",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Meter's generative UI",
+      "url": "https://aiverse.design/browse/meter-generative-ui",
+      "tag": "Knowledge bases",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Microsoft Excel's Chatbot (copilot)",
+      "url": "https://aiverse.design/browse/microsoft-excel-copilot",
+      "tag": "Knowledge bases",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Microsoft Teams's Chatbot",
+      "url": "https://aiverse.design/browse/microsoft-teams-copilot",
+      "tag": "Knowledge bases",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Microsoft Word's Chatbot",
+      "url": "https://aiverse.design/browse/microsoft-word-copilot",
+      "tag": "Knowledge bases",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "NotebookLM's knowledge base creation",
+      "url": "https://aiverse.design/browse/notebooklm-source-generation",
+      "tag": "Knowledge bases",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "NVIDIA's RTX Chatbot",
+      "url": "https://aiverse.design/browse/nvidia-rtx-chatbot",
+      "tag": "Knowledge bases",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "PDF to Chat",
+      "url": "https://aiverse.design/browse/pdf-to-chat",
+      "tag": "Knowledge bases",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Rewind's AI Chat",
+      "url": "https://aiverse.design/browse/rewind-ai-chat",
+      "tag": "Knowledge bases",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Sana AI's conversational chat",
+      "url": "https://aiverse.design/browse/sana-ai-s-conversational-chat",
+      "tag": "Knowledge bases",
+      "kind": "Tagged example"
+    }
+  ],
+  "sites": 3,
+  "sources": 3
+}

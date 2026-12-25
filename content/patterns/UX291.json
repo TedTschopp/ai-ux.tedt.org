@@ -1,0 +1,47 @@
+{
+  "id": "UX291",
+  "cat": "Sign-in and security",
+  "name": "Biometric sign-in",
+  "desc": "Use a face check or fingerprint prompt to authenticate a user on a supported device.",
+  "refs": [
+    {
+      "key": "I15",
+      "src": 10,
+      "title": "Biometric authentication using facial recognition",
+      "url": "https://catalogue.projectsbyif.com/patterns/biometric-authentication-using-facial-recognition/",
+      "kind": "Pattern page",
+      "access": "Public",
+      "note": ""
+    },
+    {
+      "key": "I16",
+      "src": 10,
+      "title": "Biometric authentication using fingerprints",
+      "url": "https://catalogue.projectsbyif.com/patterns/biometric-authentication-using-fingerprints/",
+      "kind": "Pattern page",
+      "access": "Public",
+      "note": ""
+    },
+    {
+      "key": "C28",
+      "src": 2,
+      "title": "iOS 26 Face ID",
+      "url": "https://aiuxplayground.com/kits/ios-26/face-id",
+      "kind": "UI kit",
+      "access": "Public",
+      "note": "Prototype component from AI UX Playground’s independent UI kit."
+    },
+    {
+      "key": "C71",
+      "src": 2,
+      "title": "iOS 27 Face ID",
+      "url": "https://aiuxplayground.com/kits/ios-27/face-id",
+      "kind": "UI kit",
+      "access": "Public",
+      "note": "Prototype component from AI UX Playground’s independent UI kit."
+    }
+  ],
+  "cases": [],
+  "sites": 2,
+  "sources": 2
+}

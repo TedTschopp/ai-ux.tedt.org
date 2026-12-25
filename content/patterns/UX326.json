@@ -1,0 +1,38 @@
+{
+  "id": "UX326",
+  "cat": "Voice and multimodal interaction",
+  "name": "Voice-to-screen handoff",
+  "desc": "Move dense information such as a comparison or itinerary onto a visual surface while speaking only the essentials.",
+  "refs": [
+    {
+      "key": "W11",
+      "src": 11,
+      "title": "The Voice-to-Visual Handoff",
+      "url": "https://www.voiceofai.io/chapters/handoffs",
+      "kind": "Handbook",
+      "access": "Public",
+      "note": "Handbook chapter. Examples appear in the browser after the page loads."
+    },
+    {
+      "key": "W1",
+      "src": 11,
+      "title": "The Modality Matrix",
+      "url": "https://www.voiceofai.io/chapters/modality-matrix",
+      "kind": "Handbook",
+      "access": "Public",
+      "note": "Handbook chapter. Examples appear in the browser after the page loads."
+    },
+    {
+      "key": "Y7",
+      "src": 12,
+      "title": "Accessibility",
+      "url": "https://medium.com/design-bootcamp/designing-audio-ai-people-actually-trust-25ccf6144292",
+      "kind": "Article section",
+      "access": "Medium",
+      "note": "Guideline 7 of 7."
+    }
+  ],
+  "cases": [],
+  "sites": 2,
+  "sources": 2
+}

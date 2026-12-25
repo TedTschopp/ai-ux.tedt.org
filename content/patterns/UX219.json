@@ -1,0 +1,46 @@
+{
+  "id": "UX219",
+  "cat": "Progress and monitoring",
+  "name": "Rate-limit warning",
+  "desc": "Warn as a request limit approaches and explain when the user can continue.",
+  "refs": [
+    {
+      "key": "P125",
+      "src": 2,
+      "title": "Rate Limit Warnings",
+      "url": "https://aiuxplayground.com/pattern/rate-limit-warnings#evidence",
+      "kind": "Pattern page",
+      "access": "Public",
+      "note": "The Evidence section compares product implementations."
+    },
+    {
+      "key": "A147",
+      "src": 1,
+      "title": "Rate Limit Planner",
+      "url": "https://www.affectui.com/components/rate-limit-planner",
+      "kind": "Component",
+      "access": "Pro code",
+      "note": "Public visual reference. Code requires Pro."
+    },
+    {
+      "key": "D1",
+      "src": 2,
+      "title": "The Eight States Every AI Feature Needs Before Launch",
+      "url": "https://aiuxplayground.com/guides/ai-feature-launch-states#limits",
+      "kind": "Illustrated guide",
+      "access": "Public",
+      "note": "Opens the relevant section in the illustrated guide."
+    }
+  ],
+  "cases": [
+    {
+      "src": 2,
+      "title": "Manus vs DeepSeek vs Perplexity vs Lovable: Pricing & Upgrade UX",
+      "url": "https://aiuxplayground.com/teardowns/compare/pricing-upgrade",
+      "tag": "Rate Limit Warnings",
+      "kind": "Linked review"
+    }
+  ],
+  "sites": 2,
+  "sources": 2
+}

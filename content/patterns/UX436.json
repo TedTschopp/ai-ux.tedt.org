@@ -1,0 +1,47 @@
+{
+  "id": "UX436",
+  "cat": "Interface components",
+  "name": "Application shell",
+  "desc": "Keep navigation and page content in stable regions, whether the workspace is flat, inset or divided into panels.",
+  "refs": [
+    {
+      "key": "A242",
+      "src": 1,
+      "title": "App Shell Flat",
+      "url": "https://www.affectui.com/screens/app-shell-flat",
+      "kind": "Screen",
+      "access": "Pro code",
+      "note": "Public visual reference. Code requires Pro."
+    },
+    {
+      "key": "A243",
+      "src": 1,
+      "title": "App Shell Floating",
+      "url": "https://www.affectui.com/screens/app-shell-floating",
+      "kind": "Screen",
+      "access": "Pro code",
+      "note": "Public visual reference. Code requires Pro."
+    },
+    {
+      "key": "A244",
+      "src": 1,
+      "title": "App Shell Inset",
+      "url": "https://www.affectui.com/screens/app-shell",
+      "kind": "Screen",
+      "access": "Pro code",
+      "note": "Public visual reference. Code requires Pro."
+    },
+    {
+      "key": "A245",
+      "src": 1,
+      "title": "App Shell Island",
+      "url": "https://www.affectui.com/screens/app-shell-island",
+      "kind": "Screen",
+      "access": "Pro code",
+      "note": "Public visual reference. Code requires Pro."
+    }
+  ],
+  "cases": [],
+  "sites": 1,
+  "sources": 1
+}

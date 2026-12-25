@@ -1,0 +1,135 @@
+"""Verify all generated pages and exercise independent record edits in a sandbox."""
+import csv,hashlib,io,json,shutil,subprocess,sys,tempfile
+from html.parser import HTMLParser
+from pathlib import Path
+from urllib.parse import urlsplit,unquote,urljoin
+from zipfile import ZipFile
+from collections import Counter
+ROOT=Path(__file__).resolve().parents[1]
+sys.path.insert(0,str(ROOT/'app'))
+import catalog as c
+
+class Links(HTMLParser):
+    def __init__(self):
+        super().__init__()
+        self.links=[];self.ids=[];self.main=0;self.headings=0
+    def handle_starttag(self,tag,attrs):
+        a=dict(attrs)
+        if tag=='main':self.main+=1
+        if tag=='h1':self.headings+=1
+        if 'id' in a:self.ids.append(a['id'])
+        if tag in ['a','script','img','link'] and a.get('rel')!='canonical':
+            url=a.get('href') or a.get('src')
+            if url:self.links.append(url)
+
+def verify(folder):
+    data=json.loads((folder/'patterns.json').read_text(encoding='utf8'))
+    assert data==c.compile_data(c.records())
+    rows=data['patterns']
+    html=list(folder.rglob('*.html'))
+    assert len(html)==len(rows)+4
+    links={};ids={};external={}
+    for f in html:
+        text=f.read_text(encoding='utf8')
+        assert '/Users/' not in text and (('noindex' in text)==(folder.name=='dist')), f
+        parser=Links();parser.feed(text)
+        assert parser.main==1 and parser.headings==1 and len(parser.ids)==len(set(parser.ids)),f
+        ids[f]=set(parser.ids)
+        links[f]=[];external[f]=Counter()
+        for href in parser.links:
+            parsed=urlsplit(href)
+            if parsed.scheme or parsed.netloc:
+                assert parsed.scheme in ('http','https'),(f,href)
+                external[f][href]+=1
+                continue
+            dest=(f.parent/unquote(parsed.path)).resolve() if parsed.path else f
+            if dest.is_dir():dest=dest/'index.html'
+            assert dest.is_relative_to(folder) and dest.is_file(),(f,href)
+            links[f].append((dest,parsed.fragment))
+    for f,refs in links.items():
+        for dest,anchor in refs:
+            if anchor: assert anchor in ids[dest],(f,anchor)
+    assert {x[0].parent.name for x in links[folder/'index.html'] if x[0].parent.parent.name=='patterns'}=={r['id'] for r in rows}
+    for row in rows:
+        leaf=folder/'patterns'/row['id']
+        assert json.loads((leaf/'index.json').read_text())==row
+        md=(leaf/'index.md').read_text(encoding='utf8')
+        assert md==c.markdown(row,data)
+        original_links=Counter(t['url'] for t in row['references']+row['examples'])
+        assert not (original_links-external[leaf/'index.html']),row['id']
+        assert all(url in md for url in original_links)
+        assert row['name'] in __import__('html').unescape((leaf/'index.html').read_text())
+        assert len(row['failures'])==len(set(f['name'] for f in row['failures']))
+        assert row['status']['verifiedComponents']==[] and row['status']['interactive']==False
+    with (folder/'downloads/patterns.csv').open(encoding='utf-8-sig',newline='') as stream:
+        table=list(csv.DictReader(stream))
+    assert [x['Pattern ID'] for x in table]==[x['id'] for x in rows]
+    for row,export in zip(rows,table):
+        assert all(v['url'] in export['References'] for v in row['references'])
+        assert all(v['url'] in export['Product examples'] for v in row['examples'])
+    baseline=[r for r in rows if r['original']]
+    refs=[ref for r in baseline for ref in r['references']]
+    examples=[ex for r in baseline for ex in r['examples']]
+    assert (len(baseline),len(set(r['category'] for r in baseline)),len(refs),len(examples),len(set(ex['url'] for ex in examples)),sum(bool(r['examples']) for r in baseline))==(557,21,1673,910,481,85)
+    with tempfile.TemporaryDirectory() as temp, ZipFile(folder/'downloads/ai-ux.zip') as z:
+        assert set(z.namelist())==set(c.skill_files(data))
+        assert z.read('references/patterns.json')==(folder/'patterns.json').read_bytes()
+        z.extractall(temp)
+        for q,top in [('UX176','UX176'),('ask before sending','UX176'),('review before sending','UX124'),('recipient changed','UX508'),('implied consent','UX283'),('focus ring','UX555'),('UX999999',None)]:
+            res=subprocess.run([sys.executable,str(Path(temp)/'scripts/find.py'),q],capture_output=True,text=True)
+            result=json.loads(res.stdout)
+            assert result['release']==data['version']
+            if top is None:
+                assert res.returncode==1 and result['matches']==[]
+            else:
+                assert res.returncode==0
+                r=result['pattern'] if 'pattern' in result else result['matches'][0]
+                assert r['id']==top,(q,r['id'])
+    return dict(pages=len(html),records=len(rows),localLinks=sum(map(len,links.values())),originalReferences=len(refs),
+        exampleMappings=len(examples),productPages=481,illustrated=sum(bool(r['status']['illustration'])for r in rows),
+        reviewNotes=sum(bool(r['failures']) for r in rows),failureCases=sum(len(r['failures']) for r in rows),version=data['version'])
+
+def edit_fixtures():
+    with tempfile.TemporaryDirectory() as tmp:
+        target=Path(tmp)/'records'
+        shutil.copytree(ROOT/'content/patterns',target)
+        def expect_bad(payload,path):
+            path.write_text(c.dump(payload))
+            try:c.records(target)
+            except (ValueError,KeyError,TypeError):return
+            raise AssertionError('Malformed change accepted')
+        k='UX989898'
+        f=target/(k+'.json')
+        expect_bad(dict(id='UX176',name='Duplicate',cat='Trial',desc='A duplicate.'),f)
+        new=dict(id=k,name='Trial pattern',cat='Trial',desc='An isolated fixture.')
+        expect_bad(dict(new,related=['UX999999']),f)
+        expect_bad(dict(new,refs=[dict(src=1,url='javascript:bad',access='Public',kind='Link',title='Unsafe')]),f)
+        f.write_text(c.dump(new))
+        changed=target/'UX176.json'
+        r=json.loads(changed.read_text())
+        r['desc']='An edited draft.'
+        changed.write_text(c.dump(r))
+        rows=c.records(target)
+        assert len(rows)==len(c.records())+1 and next(x for x in rows if x['id']=='UX176')['description']==r['desc']
+        expect_bad(dict(r,refs=[]),changed)
+
+if __name__=='__main__':
+    if not __debug__:raise RuntimeError("Do not disable Python assertions")
+    edit_fixtures()
+    result=verify(ROOT/'dist')
+    if '--candidate' in sys.argv:
+        live=verify(ROOT/'candidate')
+        assert result['records']==live['records'] and result['version']==live['version']
+        for f in (ROOT/'dist').rglob('*'):
+            if not f.is_file():continue
+            rel=f.relative_to(ROOT/'dist')
+            if str(rel).startswith('assets/header/') or f.name in ('robots.txt','version.json'):continue
+            before=f.read_bytes()
+            if f.suffix=='.html':
+                base='../'*(len(rel.parts)-1)
+                before=before.replace(b'<meta name="robots" content="noindex, nofollow">',b'').replace((base+'assets/header/header.js').encode(),b'https://tedt.org/assets/global-header/v1/header.js')
+            assert (ROOT/'candidate'/rel).read_bytes()==before,rel
+        result['candidateParity']=True
+    print(json.dumps(result,indent=2))
+    (ROOT/'review').mkdir(exist_ok=True)
+    (ROOT/'review/verification.json').write_text(json.dumps(result,indent=2)+'\n')

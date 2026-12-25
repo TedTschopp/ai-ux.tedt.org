@@ -1,0 +1,29 @@
+{
+  "id": "UX320",
+  "cat": "Voice and multimodal interaction",
+  "name": "Latency acknowledgment",
+  "desc": "Bridge a noticeable wait with a brief cue that the request was heard, without starting a long filler monologue.",
+  "refs": [
+    {
+      "key": "W3",
+      "src": 11,
+      "title": "Turn-Taking & Barge-In",
+      "url": "https://www.voiceofai.io/chapters/turn-taking",
+      "kind": "Handbook",
+      "access": "Public",
+      "note": "Handbook chapter. Examples appear in the browser after the page loads."
+    },
+    {
+      "key": "W9",
+      "src": 11,
+      "title": "Streaming Typography",
+      "url": "https://www.voiceofai.io/chapters/streaming-typography",
+      "kind": "Handbook",
+      "access": "Public",
+      "note": "Handbook chapter. Examples appear in the browser after the page loads."
+    }
+  ],
+  "cases": [],
+  "sites": 1,
+  "sources": 1
+}

@@ -1,0 +1,38 @@
+{
+  "id": "UX062",
+  "cat": "Prompts and inputs",
+  "name": "Point and annotate",
+  "desc": "Let someone mark a region or element in a preview and attach a request to that precise selection.",
+  "refs": [
+    {
+      "key": "H12",
+      "src": 20,
+      "title": "Point to an element or annotate the preview",
+      "url": "https://www.aidesign.guide/agentic-ux-patterns/point-to-an-element-or-annotate-the-preview",
+      "kind": "Product comparison",
+      "access": "Public",
+      "note": "Products include Lovable, v0."
+    },
+    {
+      "key": "T41",
+      "src": 4,
+      "title": "Annotate & Mark Up",
+      "url": "https://ai-interaction.com/atlas/task/human_annotate",
+      "kind": "Atlas reference",
+      "access": "Public",
+      "note": "See the example and design guidance for this action."
+    },
+    {
+      "key": "U33",
+      "src": 13,
+      "title": "Visual editing",
+      "url": "https://aiverse.design/patterns/refining-visual",
+      "kind": "Gallery",
+      "access": "Pro gallery",
+      "note": "Public description. Full gallery requires sign-in."
+    }
+  ],
+  "cases": [],
+  "sites": 3,
+  "sources": 3
+}

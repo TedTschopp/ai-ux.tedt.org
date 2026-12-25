@@ -1,0 +1,29 @@
+{
+  "id": "UX261",
+  "cat": "Feedback and recovery",
+  "name": "Apology and remedy",
+  "desc": "Acknowledge the specific mistake and provide a remedy users can take immediately.",
+  "refs": [
+    {
+      "key": "K45",
+      "src": 9,
+      "title": "Apology + Remedy Bundle",
+      "url": "https://agenticuxpatterns.com/patterns/apology-remedy-bundle",
+      "kind": "Demo",
+      "access": "Public",
+      "note": "Dustin Kirk’s interactive example."
+    },
+    {
+      "key": "E56",
+      "src": 6,
+      "title": "Helpful communication",
+      "url": "https://www.agentexperiences.com/axd/design-principles",
+      "kind": "Guide",
+      "access": "Public",
+      "note": ""
+    }
+  ],
+  "cases": [],
+  "sites": 2,
+  "sources": 2
+}

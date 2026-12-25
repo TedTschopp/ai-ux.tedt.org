@@ -1,0 +1,47 @@
+{
+  "id": "UX199",
+  "cat": "Progress and monitoring",
+  "name": "Wait state with elapsed time",
+  "desc": "Show that a response is in progress and how long it has taken, with details available on request.",
+  "refs": [
+    {
+      "key": "H15",
+      "src": 20,
+      "title": "“Thought for N s” thinking disclosure",
+      "url": "https://www.aidesign.guide/agentic-ux-patterns/thought-for-n-s-thinking-disclosure",
+      "kind": "Product comparison",
+      "access": "Public",
+      "note": "Products include ChatGPT, Claude, Gemini."
+    },
+    {
+      "key": "A180",
+      "src": 1,
+      "title": "Thinking Loader",
+      "url": "https://www.affectui.com/components/thinking-loader",
+      "kind": "Component",
+      "access": "Free code",
+      "note": "Public visual reference. Free component code."
+    },
+    {
+      "key": "A181",
+      "src": 1,
+      "title": "Thinking State",
+      "url": "https://www.affectui.com/components/thinking-state",
+      "kind": "Component",
+      "access": "Pro code",
+      "note": "Public visual reference. Code requires Pro."
+    },
+    {
+      "key": "D1",
+      "src": 2,
+      "title": "The Eight States Every AI Feature Needs Before Launch",
+      "url": "https://aiuxplayground.com/guides/ai-feature-launch-states#thinking",
+      "kind": "Illustrated guide",
+      "access": "Public",
+      "note": "Opens the relevant section in the illustrated guide."
+    }
+  ],
+  "cases": [],
+  "sites": 3,
+  "sources": 3
+}

@@ -1,0 +1,20 @@
+{
+  "id": "UX545",
+  "cat": "Interface components",
+  "name": "Content grid",
+  "desc": "Align repeated tiles or metrics in columns so readers can scan and compare similarly structured items.",
+  "refs": [
+    {
+      "key": "C96",
+      "src": 2,
+      "title": "Wireframe Data grid",
+      "url": "https://aiuxplayground.com/kits/wireframe/data-grid",
+      "kind": "UI kit",
+      "access": "Public",
+      "note": "Prototype component from AI UX Playground’s independent UI kit."
+    }
+  ],
+  "cases": [],
+  "sites": 1,
+  "sources": 1
+}

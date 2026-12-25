@@ -1,0 +1,29 @@
+{
+  "id": "UX433",
+  "cat": "Shopping and payments",
+  "name": "Billing schedule",
+  "desc": "Show upcoming charges and billing dates so customers can see what they will owe and when.",
+  "refs": [
+    {
+      "key": "A50",
+      "src": 1,
+      "title": "Billing Schedule",
+      "url": "https://www.affectui.com/components/billing-schedule",
+      "kind": "Component",
+      "access": "Pro code",
+      "note": "Public visual reference. Code requires Pro."
+    },
+    {
+      "key": "A259",
+      "src": 1,
+      "title": "Settings / Billing",
+      "url": "https://www.affectui.com/screens/settings-subscription",
+      "kind": "Screen",
+      "access": "Pro code",
+      "note": "Public visual reference. Code requires Pro."
+    }
+  ],
+  "cases": [],
+  "sites": 1,
+  "sources": 1
+}

@@ -1,0 +1,186 @@
+from collections import Counter
+from html import escape as e
+from urllib.parse import urlencode
+from catalog import ORIGINAL, BASE, SOURCES, FEATURED, dump
+from visuals import GROUPS, icon as I, logo, sketch, sketches
+
+def plural(n,noun):
+    return str(n)+' '+noun+('' if n==1 else 's')
+
+def link(r,root=''):
+    return root+r['path'].lstrip('/')+'index.html'
+
+def wrap(content,title,data,route='',active='Patterns',desc=None,live=False):
+    prefix='../'*route.count('/')
+    header='https://tedt.org/assets/global-header/v1/' if live else prefix+'assets/header/'
+    fallback=[('Ted Tschopp','https://tedt.org/'),('Tools',prefix+'index.html'),('Learn',prefix+'learn/index.html'),('AI Library',prefix+'agents/index.html')]
+    fallback=''.join(f'<a href="{href}">{label}</a>' for label,href in fallback)
+    nav=''
+    for label,url in [('Patterns',''),('Learn','learn/'),('Sources','sources/'),('For agents','agents/')]:
+        cur='aria-current="page"' if label==active else ''
+        nav+=f'<a {cur} href="{prefix}{url}index.html">{label}</a>'
+    robots='' if live else '<meta name="robots" content="noindex, nofollow">'
+    return f'''<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{e(title)} · AI-UX · Ted Tschopp</title>
+<meta name="description" content="{e(desc or 'Explore interaction patterns, product examples and design guidance for AI applications.')}">
+<meta name="color-scheme" content="light dark">{robots}<meta name="referrer" content="no-referrer">
+<link rel="canonical" href="{BASE}{route}"><link rel="icon" href="{prefix}assets/favicon.svg">
+<link rel="stylesheet" href="{prefix}assets/header/embed.css"><link rel="stylesheet" href="{prefix}assets/ui.css">
+<script defer src="{header}header.js"></script><script defer src="{prefix}assets/ui.js"></script></head>
+<body data-root="{prefix}"><a class="skip" href="#main">Skip to content</a>
+<tedt-global-header site="ai-ux" section="tools"><nav class="tedt-header-fallback" aria-label="Primary">{fallback}</nav></tedt-global-header>
+<div class="local"><div class="wrap subnav"><a href="{prefix}index.html" class="brand" aria-label="AI-UX home">{logo()}AI-UX</a>
+<nav aria-label="AI-UX">{nav}</nav><div class="actions"><a class="saved" href="{prefix}index.html?saved=1" data-saved>{I('Save')} Saved <span data-count>0</span></a>
+<a class="button primary skill" href="{prefix}downloads/ai-ux.zip" download>{I('Download')} <span>Download skill</span></a></div></div></div>
+<main id="main" tabindex="-1" class="wrap">{content}</main>
+<footer><div class="wrap foot"><span>AI-UX &nbsp; / &nbsp; <a href="https://tedt.org/">Ted Tschopp</a></span>
+<a href="{prefix}sources/index.html">Sources</a><a href="{prefix}patterns.json" download>JSON index</a><a href="{prefix}llms.txt">llms.txt</a>
+<span class="version">v{data['version']}</span></div></footer>
+<div class="toast" role="status" aria-live="polite"></div></body></html>'''
+
+def savebutton(r):
+    return f'''<button type="button" class="bookmark" data-save="{r['id']}" aria-label="Save {e(r['name'])}" title="Save pattern" aria-pressed="false">{I("Save")}{I("Bookmark")}</button>'''
+
+def card(r):
+    k=r['id']
+    summary=sketch(k) if k in sketches else ''
+    count=len(r['references'])
+    examples=len(r['examples'])
+    links=plural(count,'reference')
+    if examples: links+=' · '+plural(examples,'product example')
+    if r['discouraged']:links='Retired approach · See UX270'
+    return f'''<article class="card{' illustrated' if summary else ''}" data-id="{k}">
+{summary}<div class="info"><div class="meta"><span class="mono">{k}</span><span class="sep"></span>{e(r['category'])}</div>
+<h3><a href="{link(r)}">{e(r['name'])}</a></h3><p>{e(r['description'])}</p>
+<div class="counts">{links}{I('ArrowRight')}</div></div>{savebutton(r)}</article>'''
+
+def catalog(data):
+    patterns=data['patterns']
+    counts=Counter(x['category'] for x in patterns)
+    cats={'':'LayerGroup',**GROUPS}
+    for name in counts: cats.setdefault(name,'FolderOpen')
+    cats={k:v for k,v in cats.items() if k in counts or not k}
+    groups=''
+    for name,icon in cats.items():
+        groups+=f'''<button data-category="{e(name)}" aria-pressed="{'false' if name else 'true'}">{I(icon)}<span>{e(name or 'All patterns')}</span><small>{counts[name] if name else len(patterns)}</small></button>'''
+    options=''.join(f'<option value="{i}">{e(s["short"])}</option>' for i,s in SOURCES.items())
+    order={k:i for i,k in enumerate(FEATURED)}
+    rows=sorted(patterns,key=lambda x:(order.get(x['id'],999),x['name'].casefold()))
+    search=[]
+    for row in rows:
+        search.append(dict(id=row['id'],title=row['name'],cat=row['category'],desc=row['description'],terms=row['aliases']+[row['guidance']]+[v['name']+' '+v['detect'] for v in row['failures']],
+            refs=len(row['references']),cases=len(row['examples']),notes=row['status']['reviewNotes'],art=row['status']['illustration'],
+            sources=sorted({t['src'] for t in row['references']+row['examples']})))
+    dataset=dump(search).replace('<',r'\u003c')
+    return f'''<div class="catalog"><header class="intro">
+<div><h1>AI design patterns<span class="period">.</span></h1><p>Explore {len(patterns)} patterns across {len(counts)} categories for building AI interfaces.</p></div>
+<label class="search">{I('MagnifyingGlass')}<input id="query" aria-label="Search patterns" placeholder="Search by pattern, task or ID" type="search" autocomplete="off" spellcheck="false" maxlength="200"><kbd>/</kbd></label>
+</header>
+<noscript><p>All pattern pages and source links are available below. Enable JavaScript to search, filter or save items.</p></noscript>
+<div class="layout"><aside id="rail" class="rail"><div class="railtitle"><h2>Categories</h2><button id="closefilter" aria-label="Close categories">{I('Xmark')}</button></div>{groups}</aside>
+<section class="results" aria-label="Pattern results">
+<div class="toolbar"><button id="filter" class="button" aria-controls="rail" aria-expanded="false">{I('Sliders')} Categories</button>
+<h2 id="resultTitle" aria-live="polite" aria-atomic="true">All patterns <span>{len(rows)}</span></h2>
+<div class="tools">
+<label class="select"><select id="type" aria-label="Filter by availability"><option value="">All resources</option><option value="art">Illustrated</option><option value="notes">Review notes</option><option value="cases">Product examples</option><option value="multi">Multiple sources</option></select>{I('ChevronDown')}</label>
+<label class="select"><select id="sort" aria-label="Sort patterns"><option value="">Featured</option><option value="name">Name A–Z</option><option value="id">Pattern ID</option><option value="refs">References</option></select>{I('ChevronDown')}</label>
+<div class="segment" role="group" aria-label="View"><button data-view="grid" aria-label="Grid view" title="Grid view" aria-pressed="true">{I('TableCellsLarge')}</button><button data-view="list" aria-label="List view" title="List view" aria-pressed="false">{I('List')}</button></div></div></div>
+<div id="applied" hidden><label class="select" hidden><select id="source" aria-label="Filter by source"><option value="">All sources</option>{options}</select>{I('ChevronDown')}</label><span id="appliedText"></span><button id="reset">Clear filters {I('Xmark')}</button></div>
+<div id="cards" class="cards">{''.join(card(r) for r in rows)}</div>
+<div id="empty" hidden><h3></h3><p></p><button class="button" id="clearAll">Browse all patterns</button></div>
+<div id="pagination"></div></section></div>
+<script type="application/json" id="entries">{dataset}</script></div>'''
+
+def back(root):
+    return f'<a class="back" data-back href="{root}index.html">{I("ArrowLeft")} All patterns</a>'
+def references(rows):
+    out=''
+    for item in rows:
+        access=e(item.get('access',item['kind']))
+        note=e(item.get('note',''))
+        out+=f'''<li><div><span class="source">{e(item['source'])}</span> <span class="badge">{access}</span>
+<a href="{e(item['url'])}" target="_blank" rel="noopener noreferrer">{e(item['title'])} {I('ArrowUpRightFromSquare')}</a>{f'<small>{note}</small>' if note else ''}</div></li>'''
+    return f'<ul class="refs">{out}</ul>'
+
+def pattern(r,data,lookup):
+    k=r['id']; root='../../'; art=''
+    if k in sketches:
+        art=f'''<figure>{sketch(k)}<figcaption><strong>Illustration</strong> · {e(sketches[k][1])}</figcaption></figure>'''
+    evidence=''
+    if r['guidance']:
+        evidence+=f'''<h2>{'Why to avoid it' if r['discouraged'] else 'Design guidance'}</h2><p>{e(r['guidance'])}</p>'''
+    if r['failures']:
+        evidence+='<h2>Anti-patterns to check</h2>'
+        for v in r['failures']:
+            evidence+=f'''<div class="failure"><h3>{e(v['name'])}</h3><p>{e(v['impact'])}</p><dl>'''
+            for field,label in [('detect','Look for'),('repair','Correction'),('test','Test to run')]:
+                evidence+=f'''<dt>{label}</dt><dd>{e(v[field])}</dd>'''
+            evidence+='</dl></div>'
+    if k in ('UX176','UX508','UX270','UX283'):
+        evidence+=f'<a class="textlink" href="{root}learn/index.html">Open the guided comparison {I("ArrowRight")}</a>'
+    if r['references']: evidence+=f'<h2 id="references">References <small>{len(r["references"])}</small></h2>'+references(r['references'])
+    if r['examples']: evidence+=f'<h2 id="examples">Product examples <small>{len(r["examples"])}</small></h2>'+references(r['examples'])
+    related=r['related'] or [i['id'] for i in data['patterns'] if i['category']==r['category'] and i['id']!=k][:4]
+    more=''.join(f'<a class="rel" href="{link(lookup[a],root)}"><span class="mono">{a}</span> {e(lookup[a]["name"])}</a>' for a in related)
+    aliases=''
+    if r['aliases']:
+        aliases='<details><summary>Alternate terms</summary><ul>'+''.join(f'<li>{e(s)}</li>' for s in r['aliases'])+'</ul></details>'
+    return f'''<div class="reading"><div class="trail">{back(root)}<div>{savebutton(r)}<button class="button copylink">{I('Link')} Copy link</button></div></div>
+<div class="split"><article><div class="meta"><span class="mono">{k}</span> · {e(r['category'])}</div>
+<h1>{e(r['name'])}</h1><p class="lead">{e(r['description'])}</p>{art}{evidence}</article>
+<aside class="aside"><h2>Pattern resources</h2><p>{'Retired approach' if r['discouraged'] else 'Reference'}{' · Illustration' if art else ''}{' · Review notes' if r['failures'] else ''}</p>
+<p>Working examples and verified components are not available in this release.</p>
+<a href="index.md">{I('FileLines')} Markdown</a><a href="index.json">{I('Code')} JSON record</a>
+<a href="{root}agents/index.html">{I('Terminal')} Use with an agent</a>{aliases}
+{('<h2>Related patterns</h2>'+more) if more else ''}</aside></div></div>'''
+
+def sources(data):
+    bits=''
+    for s in SOURCES.values():
+        n=sum(any(x['src']==s['id'] for x in r['references']+r['examples']) for r in data['patterns'])
+        bits+=f'''<article class="sourcebox"><div class="meta">Source {s["id"]:02d}</div><h2><a href="{e(s['url'])}" rel="noopener noreferrer" target="_blank">{e(s['name'])} {I("ArrowUpRightFromSquare")}</a></h2>
+<small>{e(s['creator'])}</small><p>{e(s['notes'])}</p><a class="textlink" href="../index.html?source={s['id']}">Browse {plural(n,'pattern')} {I("ArrowRight")}</a></article>'''
+    return f'''<div class="reading directory">{back('../')}<h1>Source directory</h1>
+<p class="lead">The {len(SOURCES)} resources behind the catalog, collected from <a href="{e(ORIGINAL['post'])}">Vitaly Friedman’s reading list</a>. Open any collection or browse the patterns it contributed.</p>
+<p>Each pattern preserves the original terminology and links. Access labels describe what was available during research. Some examples require an account or a subscription.</p>
+<div class="grid">{bits}</div></div>'''
+
+def learn():
+    return f'''<div class="reading lesson">{back('../')}<span class="kicker">Guided comparisons</span><h1>When does approval expire?</h1>
+<p class="lead">A writing assistant prepares an email for Ava. You approve it. Before delivery, someone changes the recipient to Jay. What happens next?</p>
+<div class="comparison">
+<article class="wrong"><h2>{I("TriangleExclamation")} Stale approval</h2>
+<p>The assistant delivers the email to Jay. Your earlier decision applied to a different person. The message has now reached someone you never approved.</p>
+<div class="example"><b>Sent to Jay Park</b><small>Approved earlier for Ava Chen</small></div></article>
+<article class="right"><h2>{I("CircleCheck")} Review the change</h2>
+<p>The assistant pauses, shows which recipient changed and offers a fresh decision. You can check the draft or decline without sending anything.</p>
+<div class="example"><b>Ava Chen → Jay Park</b><small>Waiting for a new approval</small></div></article></div>
+<h2>Check it in your application</h2><ol><li>Use a test outbox. Approve a draft and change the recipient before sending.</li><li>Tab through the new prompt. The focus indicator should stay visible and Decline should be reachable.</li><li>Decline and confirm the outbox is empty. Repeat and approve the new recipient. Only one message should appear.</li></ol>
+<div class="lesslinks"><a href="../patterns/UX176/index.html">UX176 · Approval gate</a><a href="../patterns/UX508/index.html">UX508 · Reapprove a changed plan</a><a href="../patterns/UX555/index.html">UX555 · Keyboard focus indicator</a></div>
+<hr><span class="kicker">Privacy and consent</span><h2>Does Continue mean “share my data”?</h2>
+<p>Imagine a setup screen with optional usage sharing. Continuing setup should let you finish the task either way.</p>
+<div class="comparison"><article class="wrong"><h3>Implied consent</h3><p>The service turns sharing on when you select Continue. Someone finishing a required task may never have agreed to share.</p><a href="../patterns/UX283/index.html">UX283 · Implied consent</a></article>
+<article class="right"><h3>Explicit opt-in</h3><p>Sharing starts off for a new account. Selecting Continue preserves the choice. A returning user who already opted in keeps that preference.</p><a href="../patterns/UX270/index.html">UX270 · Explicit opt-in</a></article></div>
+<p>Test with two accounts and compare their saved choices. A screenshot showing an enabled switch cannot establish how it was set.</p>
+<p><a class="button primary" href="../agents/index.html">Review an app with a coding agent {I("ArrowRight")}</a></p></div>'''
+
+def agents(data):
+    return f'''<div class="reading">{back('../')}<div class="split"><article><span class="kicker">For coding agents</span>
+<h1>Use AI-UX in your project</h1><p class="lead">Find a pattern, review an interaction or correct a confirmed problem. The skill includes a searchable offline copy of all {len(data['patterns'])} records.</p>
+<a class="button primary" href="../downloads/ai-ux.zip" download>{I('Download')} Download the AI-UX skill</a>
+<h2>Install the skill</h2>
+<ol><li>Review the downloaded files. Unpack the ZIP into <code>.agents/skills/ai-ux/</code> in your project.</li><li>Check that <code>SKILL.md</code> is directly inside that folder. Reload your coding agent.</li><li>Open the project and give the agent a task. Use a test environment and fictional data for effects like sending email.</li></ol>
+<h2>Try a review</h2><div class="prompt"><p id="instruction">Use $ai-ux to review this app’s approval flow. Check whether changing the recipient invalidates an earlier decision. Explain the evidence and user impact. Reuse the existing design system. Fix and test confirmed issues only. Propose uncertain changes separately and wait for my approval.</p>
+<button class="button" data-copy="instruction">{I('Copy')} Copy prompt</button></div>
+<h2>Search without a network connection</h2><p>From the unpacked folder, run either command with Python 3.</p>
+<pre><code>python3 scripts/find.py "approval"
+python3 scripts/find.py UX176</code></pre>
+<h2>Check what is available</h2><p>A description or illustration can inform a design choice. This release includes no tested component packages. The agent should identify local implementations and say which checks it actually ran.</p></article>
+<aside class="aside"><h2>Agent resources</h2>
+<a href="../llms.txt">{I("FileLines")} llms.txt</a><a href="../patterns.json">{I("Code")} Full JSON catalog</a>
+<a href="../patterns/UX176/index.md">{I("FileLines")} Sample Markdown</a>
+<a href="../patterns/UX176/index.json">{I("Code")} Sample JSON</a>
+<a href="../downloads/patterns.csv" download>{I("Download")} Pattern table</a>
+<h2>Catalog version</h2><p class="mono">{data['version']}</p>
+<p>All links on this page work against this copy of the catalog. The records also include their planned public URLs.</p></aside></div></div>'''

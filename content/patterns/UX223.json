@@ -1,0 +1,20 @@
+{
+  "id": "UX223",
+  "cat": "Progress and monitoring",
+  "name": "Performance tips",
+  "desc": "Suggest a specific change to reduce waiting, cost or resource use, with its expected tradeoff.",
+  "refs": [
+    {
+      "key": "P129",
+      "src": 2,
+      "title": "Performance Optimization Tips",
+      "url": "https://aiuxplayground.com/pattern/performance-optimization-tips#evidence",
+      "kind": "Pattern page",
+      "access": "Public",
+      "note": "The Evidence section compares product implementations."
+    }
+  ],
+  "cases": [],
+  "sites": 1,
+  "sources": 1
+}

@@ -1,0 +1,20 @@
+{
+  "id": "UX472",
+  "cat": "Data visualization",
+  "name": "Regional comparison map",
+  "desc": "Use geographic areas to compare a measure across locations with a clear key and selectable regions.",
+  "refs": [
+    {
+      "key": "A240",
+      "src": 1,
+      "title": "AI Search / Regions",
+      "url": "https://www.affectui.com/screens/brand-regions",
+      "kind": "Screen",
+      "access": "Pro code",
+      "note": "Public visual reference. Code requires Pro."
+    }
+  ],
+  "cases": [],
+  "sites": 1,
+  "sources": 1
+}

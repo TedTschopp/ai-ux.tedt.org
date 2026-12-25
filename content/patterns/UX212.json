@@ -1,0 +1,71 @@
+{
+  "id": "UX212",
+  "cat": "Progress and monitoring",
+  "name": "Schedule a task",
+  "desc": "Define when a task should run, how it repeats and how to disable or change the next run.",
+  "refs": [
+    {
+      "key": "H36",
+      "src": 20,
+      "title": "Scheduled actions and automation triggers",
+      "url": "https://www.aidesign.guide/agentic-ux-patterns/scheduled-actions-and-automation-triggers",
+      "kind": "Product comparison",
+      "access": "Public",
+      "note": "Products include ChatGPT, Gemini, Devin."
+    },
+    {
+      "key": "P62",
+      "src": 2,
+      "title": "Scheduled Tasks & Recurring Actions",
+      "url": "https://aiuxplayground.com/pattern/scheduled-tasks#evidence",
+      "kind": "Pattern page",
+      "access": "Public",
+      "note": "The Evidence section compares product implementations."
+    },
+    {
+      "key": "A162",
+      "src": 1,
+      "title": "Scheduled Runs",
+      "url": "https://www.affectui.com/components/scheduled-runs",
+      "kind": "Component",
+      "access": "Pro code",
+      "note": "Public visual reference. Code requires Pro."
+    },
+    {
+      "key": "A219",
+      "src": 1,
+      "title": "Agent / Schedules",
+      "url": "https://www.affectui.com/screens/agent-schedules",
+      "kind": "Screen",
+      "access": "Pro code",
+      "note": "Public visual reference. Code requires Pro."
+    },
+    {
+      "key": "U19",
+      "src": 13,
+      "title": "Scheduling",
+      "url": "https://aiverse.design/patterns",
+      "kind": "Index entry",
+      "access": "Coming soon",
+      "note": "Listed as upcoming on the index."
+    }
+  ],
+  "cases": [
+    {
+      "src": 13,
+      "title": "Copilot's automations scheduling",
+      "url": "https://aiverse.design/browse/copilot-automations-scheduling",
+      "tag": "Scheduling",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Manus scheduling a task",
+      "url": "https://aiverse.design/browse/manuss-scheduling-task",
+      "tag": "Scheduling",
+      "kind": "Tagged example"
+    }
+  ],
+  "sites": 4,
+  "sources": 4
+}

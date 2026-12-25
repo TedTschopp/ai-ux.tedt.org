@@ -1,0 +1,29 @@
+{
+  "id": "UX301",
+  "cat": "Sign-in and security",
+  "name": "Connection status indicator",
+  "desc": "Present the connection’s protection status near the destination and explain any warning in plain language.",
+  "refs": [
+    {
+      "key": "I65",
+      "src": 10,
+      "title": "Indicating something is not secure",
+      "url": "https://catalogue.projectsbyif.com/patterns/indicating-something-is-not-secure/",
+      "kind": "Pattern page",
+      "access": "Public",
+      "note": ""
+    },
+    {
+      "key": "I66",
+      "src": 10,
+      "title": "Indicating something is secure",
+      "url": "https://catalogue.projectsbyif.com/patterns/indicating-something-is-secure/",
+      "kind": "Pattern page",
+      "access": "Public",
+      "note": ""
+    }
+  ],
+  "cases": [],
+  "sites": 1,
+  "sources": 1
+}

@@ -1,0 +1,111 @@
+{
+  "id": "UX081",
+  "cat": "Context and personalization",
+  "name": "Connect an external service",
+  "desc": "Walk a person through linking an account and indicate exactly what data or actions the connection permits.",
+  "refs": [
+    {
+      "key": "S16",
+      "src": 7,
+      "title": "Connectors",
+      "url": "https://www.shapeof.ai/patterns/connectors",
+      "kind": "Pattern page",
+      "access": "Public",
+      "note": "The Examples section follows the pattern guidance."
+    },
+    {
+      "key": "A116",
+      "src": 1,
+      "title": "Integration Settings",
+      "url": "https://www.affectui.com/components/integration-settings",
+      "kind": "Component",
+      "access": "Pro code",
+      "note": "Public visual reference. Code requires Pro."
+    },
+    {
+      "key": "T49",
+      "src": 4,
+      "title": "Connect Integration",
+      "url": "https://ai-interaction.com/atlas/human",
+      "kind": "Atlas collection",
+      "access": "Public",
+      "note": "Find “Connect Integration” in the list."
+    },
+    {
+      "key": "U15",
+      "src": 13,
+      "title": "MCP connectors",
+      "url": "https://aiverse.design/patterns/instructing-mcp",
+      "kind": "Gallery",
+      "access": "Pro gallery",
+      "note": "Public description. Full gallery requires sign-in."
+    }
+  ],
+  "cases": [
+    {
+      "src": 13,
+      "title": "Claude Duet's all settings",
+      "url": "https://aiverse.design/browse/claude-duet-settings",
+      "tag": "MCP connectors",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Claude Duet's plugin (MCP) store",
+      "url": "https://aiverse.design/browse/claude-duet-plugin-mcp-store",
+      "tag": "MCP connectors",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Cobot's agent workflow builder",
+      "url": "https://aiverse.design/browse/cobot-workflow-builder",
+      "tag": "MCP connectors",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Cobot's MCP workflow creation",
+      "url": "https://aiverse.design/browse/cobot-mcp-workflow",
+      "tag": "MCP connectors",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Codex's importing from cursor",
+      "url": "https://aiverse.design/browse/codex-importing-cursor",
+      "tag": "MCP connectors",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Codex's open in another app",
+      "url": "https://aiverse.design/browse/codex-open-in",
+      "tag": "MCP connectors",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Cofounder's MCP tool suggestions while prompting",
+      "url": "https://aiverse.design/browse/cofounder-connectors",
+      "tag": "MCP connectors",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Devrev's connectors",
+      "url": "https://aiverse.design/browse/devrev-connectors",
+      "tag": "MCP connectors",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Dia's calling MCP and context",
+      "url": "https://aiverse.design/browse/dia-mcp",
+      "tag": "MCP connectors",
+      "kind": "Tagged example"
+    }
+  ],
+  "sites": 4,
+  "sources": 4
+}

@@ -1,0 +1,20 @@
+{
+  "id": "UX299",
+  "cat": "Sign-in and security",
+  "name": "Passive automation check",
+  "desc": "Use interaction signals during sign-in to determine whether an explicit challenge is needed.",
+  "refs": [
+    {
+      "key": "I51",
+      "src": 10,
+      "title": "Prevent automated sign-ins with behaviour analysis",
+      "url": "https://catalogue.projectsbyif.com/patterns/prevent-automated-sign-ins-with-behaviour-analysis/",
+      "kind": "Pattern page",
+      "access": "Public",
+      "note": ""
+    }
+  ],
+  "cases": [],
+  "sites": 1,
+  "sources": 1
+}

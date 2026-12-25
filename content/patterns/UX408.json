@@ -1,0 +1,20 @@
+{
+  "id": "UX408",
+  "cat": "Operations and diagnostics",
+  "name": "Risk and policy map",
+  "desc": "Highlight which agents, categories or operations need attention because of policy risk or repeated exceptions.",
+  "refs": [
+    {
+      "key": "K47",
+      "src": 9,
+      "title": "Risk & Policy Heatmaps",
+      "url": "https://agenticuxpatterns.com/patterns/risk-and-policy-heatmaps",
+      "kind": "Demo",
+      "access": "Public",
+      "note": "Dustin Kirk’s interactive example."
+    }
+  ],
+  "cases": [],
+  "sites": 1,
+  "sources": 1
+}

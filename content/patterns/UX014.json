@@ -1,0 +1,47 @@
+{
+  "id": "UX014",
+  "cat": "Discovery and onboarding",
+  "name": "Practice sandbox",
+  "desc": "Let users explore unfamiliar actions on sample data or in an isolated preview before they affect live work.",
+  "refs": [
+    {
+      "key": "K3",
+      "src": 9,
+      "title": "Sandboxed Playgrounds",
+      "url": "https://agenticuxpatterns.com/patterns/sandboxed-playgrounds",
+      "kind": "Demo",
+      "access": "Public",
+      "note": "Dustin Kirk’s interactive example."
+    },
+    {
+      "key": "H28",
+      "src": 20,
+      "title": "Simulated and live test runs",
+      "url": "https://www.aidesign.guide/agentic-ux-patterns/simulated-and-live-test-runs",
+      "kind": "Product comparison",
+      "access": "Public",
+      "note": "Products include Salesforce Agentforce, Intercom."
+    },
+    {
+      "key": "P157",
+      "src": 2,
+      "title": "Sandbox Preview",
+      "url": "https://aiuxplayground.com/pattern/sandbox-preview#evidence",
+      "kind": "Pattern page",
+      "access": "Public",
+      "note": "The Evidence section compares product implementations."
+    },
+    {
+      "key": "S46",
+      "src": 7,
+      "title": "Playground",
+      "url": "https://www.shapeof.ai/patterns/playground",
+      "kind": "Title only",
+      "access": "Empty detail page",
+      "note": "Published title only. No worked example was visible."
+    }
+  ],
+  "cases": [],
+  "sites": 4,
+  "sources": 4
+}

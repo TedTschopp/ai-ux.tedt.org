@@ -1,0 +1,47 @@
+{
+  "id": "UX457",
+  "cat": "Interface components",
+  "name": "Dropdown actions",
+  "desc": "Group secondary commands under a compact trigger and reveal them when requested.",
+  "refs": [
+    {
+      "key": "A95",
+      "src": 1,
+      "title": "Dropdown Menu",
+      "url": "https://www.affectui.com/components/dropdown-menu",
+      "kind": "Component",
+      "access": "Free code",
+      "note": "Public visual reference. Free component code."
+    },
+    {
+      "key": "C15",
+      "src": 2,
+      "title": "iOS 26 Menu",
+      "url": "https://aiuxplayground.com/kits/ios-26/menu",
+      "kind": "UI kit",
+      "access": "Public",
+      "note": "Prototype component from AI UX Playground’s independent UI kit."
+    },
+    {
+      "key": "C57",
+      "src": 2,
+      "title": "iOS 27 Menu",
+      "url": "https://aiuxplayground.com/kits/ios-27/menu",
+      "kind": "UI kit",
+      "access": "Public",
+      "note": "Prototype component from AI UX Playground’s independent UI kit."
+    },
+    {
+      "key": "C126",
+      "src": 2,
+      "title": "Wireframe Menu",
+      "url": "https://aiuxplayground.com/kits/wireframe/menu",
+      "kind": "UI kit",
+      "access": "Public",
+      "note": "Prototype component from AI UX Playground’s independent UI kit."
+    }
+  ],
+  "cases": [],
+  "sites": 2,
+  "sources": 2
+}

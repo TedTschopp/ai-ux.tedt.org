@@ -1,0 +1,56 @@
+{
+  "id": "UX220",
+  "cat": "Progress and monitoring",
+  "name": "Resource dashboard",
+  "desc": "Show trends in consumption, cost and throughput with filters for time, project or model.",
+  "refs": [
+    {
+      "key": "P130",
+      "src": 2,
+      "title": "Resource Usage Dashboard",
+      "url": "https://aiuxplayground.com/pattern/resource-usage-dashboard#evidence",
+      "kind": "Pattern page",
+      "access": "Public",
+      "note": "The Evidence section compares product implementations."
+    },
+    {
+      "key": "A225",
+      "src": 1,
+      "title": "Agent / Usage",
+      "url": "https://www.affectui.com/screens/agent-usage",
+      "kind": "Screen",
+      "access": "Pro code",
+      "note": "Public visual reference. Code requires Pro."
+    },
+    {
+      "key": "A125",
+      "src": 1,
+      "title": "Metering Chart",
+      "url": "https://www.affectui.com/components/metering-chart",
+      "kind": "Component",
+      "access": "Pro code",
+      "note": "Public visual reference. Code requires Pro."
+    },
+    {
+      "key": "A131",
+      "src": 1,
+      "title": "Model Usage",
+      "url": "https://www.affectui.com/components/model-usage",
+      "kind": "Component",
+      "access": "Pro code",
+      "note": "Public visual reference. Code requires Pro."
+    },
+    {
+      "key": "A308",
+      "src": 1,
+      "title": "How to show AI agent costs and token usage",
+      "url": "https://www.affectui.com/guides/ai-agent-costs-token-usage-ui",
+      "kind": "Guide",
+      "access": "Public",
+      "note": ""
+    }
+  ],
+  "cases": [],
+  "sites": 2,
+  "sources": 2
+}

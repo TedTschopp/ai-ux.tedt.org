@@ -1,0 +1,38 @@
+{
+  "id": "UX179",
+  "cat": "Delegation and permissions",
+  "name": "Standing approval",
+  "desc": "Remember approval only within an explicit scope. Make the duration, exceptions and revocation path easy to find.",
+  "refs": [
+    {
+      "key": "H20",
+      "src": 20,
+      "title": "Scoped approval prompt (“Yes, and don't ask again”)",
+      "url": "https://www.aidesign.guide/agentic-ux-patterns/scoped-approval-prompt-yes-and-don-t-ask-again",
+      "kind": "Product comparison",
+      "access": "Public",
+      "note": "Products include Claude Code, Codex, Gemini CLI."
+    },
+    {
+      "key": "E19",
+      "src": 6,
+      "title": "Standing approval",
+      "url": "https://www.agentexperiences.com/axd/patterns#standing-approval",
+      "kind": "Pattern section",
+      "access": "Public",
+      "note": ""
+    },
+    {
+      "key": "B4",
+      "src": 6,
+      "title": "What Your User Agreed To When They Clicked \"Don't Ask Again\"",
+      "url": "https://www.agentexperiences.com/blog/dont-ask-again-permission",
+      "kind": "Field notes",
+      "access": "Public",
+      "note": ""
+    }
+  ],
+  "cases": [],
+  "sites": 2,
+  "sources": 2
+}

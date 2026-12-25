@@ -1,0 +1,38 @@
+{
+  "id": "UX115",
+  "cat": "Results and editing",
+  "name": "Regenerate the whole result",
+  "desc": "Request another attempt from the same input while retaining enough context to compare it with the original.",
+  "refs": [
+    {
+      "key": "S53",
+      "src": 7,
+      "title": "Regenerate",
+      "url": "https://www.shapeof.ai/patterns/regenerate",
+      "kind": "Pattern page",
+      "access": "Public",
+      "note": "The Examples section follows the pattern guidance."
+    },
+    {
+      "key": "L26",
+      "src": 14,
+      "title": "Full Result Regeneration",
+      "url": "https://www.aiuxpatterns.com/pattern-full-regeneration.html",
+      "kind": "Pattern page",
+      "access": "Public",
+      "note": ""
+    },
+    {
+      "key": "A42",
+      "src": 1,
+      "title": "AI Answer",
+      "url": "https://www.affectui.com/components/ai-answer",
+      "kind": "Component",
+      "access": "Pro code",
+      "note": "Public visual reference. Code requires Pro."
+    }
+  ],
+  "cases": [],
+  "sites": 3,
+  "sources": 3
+}

@@ -1,0 +1,124 @@
+{
+  "id": "UX182",
+  "cat": "Delegation and permissions",
+  "name": "Guardrail configuration",
+  "desc": "Let administrators define hard boundaries on what the agent may do and show when those rules take effect.",
+  "refs": [
+    {
+      "key": "G20",
+      "src": 5,
+      "title": "Design for safety guardrails",
+      "url": "https://www.agenticpathdesign.com/ai-patterns/design-for-safety-guadrails",
+      "kind": "Pattern page",
+      "access": "Public",
+      "note": "Sharang Sharma’s GenAI design guidance."
+    },
+    {
+      "key": "A207",
+      "src": 1,
+      "title": "Agent / Guardrails",
+      "url": "https://www.affectui.com/screens/agent-guardrails",
+      "kind": "Screen",
+      "access": "Pro code",
+      "note": "Public visual reference. Code requires Pro."
+    },
+    {
+      "key": "W24",
+      "src": 11,
+      "title": "Guidelines vs. Guardrails",
+      "url": "https://www.voiceofai.io/chapters/guidelines-guardrails",
+      "kind": "Handbook",
+      "access": "Public",
+      "note": "Handbook chapter. Examples appear in the browser after the page loads."
+    },
+    {
+      "key": "R30",
+      "src": 17,
+      "title": "Designing Guardrails and Permissions",
+      "url": "https://ai-design-patterns.com/#table-of-contents",
+      "kind": "Course outline",
+      "access": "Outline only",
+      "note": "Lesson 30 in the public outline. Listed as upcoming."
+    },
+    {
+      "key": "N2",
+      "src": 18,
+      "title": "Complex products and agent UX",
+      "url": "https://maven.com/web-adventures/design-patterns-ai-interfaces#outcomes",
+      "kind": "Course outline",
+      "access": "Outline only",
+      "note": ""
+    },
+    {
+      "key": "Z22",
+      "src": 21,
+      "title": "Encoding Governance on Agentic Design Systems",
+      "url": "https://www.intodesignsystems.com/agenda/towards-an-agentic-design-system",
+      "kind": "Session abstract",
+      "access": "Abstract only",
+      "note": "Public session description. Recording access may vary."
+    },
+    {
+      "key": "U8",
+      "src": 13,
+      "title": "Guardrails & permissions",
+      "url": "https://aiverse.design/patterns",
+      "kind": "Index entry",
+      "access": "Coming soon",
+      "note": "Listed as upcoming on the index."
+    }
+  ],
+  "cases": [
+    {
+      "src": 13,
+      "title": "Bevel's agent settings",
+      "url": "https://aiverse.design/browse/bevel-agent-settings",
+      "tag": "Guardrails & permissions",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "ChatGPT Atlas's onboarding",
+      "url": "https://aiverse.design/browse/atlas-onboarding",
+      "tag": "Guardrails & permissions",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Claude Duet's all settings",
+      "url": "https://aiverse.design/browse/claude-duet-settings",
+      "tag": "Guardrails & permissions",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Copilot's cost spending policy management",
+      "url": "https://aiverse.design/browse/copilot-cost-spending-policy",
+      "tag": "Guardrails & permissions",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Copilot's permission for credits",
+      "url": "https://aiverse.design/browse/copilot-permission-for-credits",
+      "tag": "Guardrails & permissions",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Copilot's requesting access for agents",
+      "url": "https://aiverse.design/browse/copilot-requesting-access",
+      "tag": "Guardrails & permissions",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Supabase's permissions control",
+      "url": "https://aiverse.design/browse/supabase-permissions",
+      "tag": "Guardrails & permissions",
+      "kind": "Tagged example"
+    }
+  ],
+  "sites": 7,
+  "sources": 7
+}

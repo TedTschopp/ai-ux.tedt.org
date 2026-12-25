@@ -1,0 +1,38 @@
+{
+  "id": "UX216",
+  "cat": "Progress and monitoring",
+  "name": "Upfront cost estimate",
+  "desc": "Estimate the price or credits needed for the proposed work and offer a chance to change scope first.",
+  "refs": [
+    {
+      "key": "P139",
+      "src": 2,
+      "title": "Pre-Task Cost Estimate",
+      "url": "https://aiuxplayground.com/pattern/pre-task-cost-estimate#evidence",
+      "kind": "Pattern page",
+      "access": "Public",
+      "note": "The Evidence section compares product implementations."
+    },
+    {
+      "key": "S19",
+      "src": 7,
+      "title": "Cost estimates",
+      "url": "https://www.shapeof.ai/patterns/cost-estimates",
+      "kind": "Pattern page",
+      "access": "Public",
+      "note": "The Examples section follows the pattern guidance."
+    },
+    {
+      "key": "A308",
+      "src": 1,
+      "title": "How to show AI agent costs and token usage",
+      "url": "https://www.affectui.com/guides/ai-agent-costs-token-usage-ui",
+      "kind": "Guide",
+      "access": "Public",
+      "note": ""
+    }
+  ],
+  "cases": [],
+  "sites": 3,
+  "sources": 3
+}

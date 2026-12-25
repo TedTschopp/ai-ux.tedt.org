@@ -1,0 +1,20 @@
+{
+  "id": "UX072",
+  "cat": "Prompts and inputs",
+  "name": "Model compatibility check",
+  "desc": "Show which models fit the available hardware and how changing model settings affects the fit.",
+  "refs": [
+    {
+      "key": "A127",
+      "src": 1,
+      "title": "Model Fit",
+      "url": "https://www.affectui.com/components/model-fit",
+      "kind": "Component",
+      "access": "Pro code",
+      "note": "Public visual reference. Code requires Pro."
+    }
+  ],
+  "cases": [],
+  "sites": 1,
+  "sources": 1
+}

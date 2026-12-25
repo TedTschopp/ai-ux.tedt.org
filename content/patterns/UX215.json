@@ -1,0 +1,47 @@
+{
+  "id": "UX215",
+  "cat": "Progress and monitoring",
+  "name": "Live usage meter",
+  "desc": "Show consumed resources and remaining allowance during a run so users can intervene before costs accumulate.",
+  "refs": [
+    {
+      "key": "H10",
+      "src": 20,
+      "title": "Context-window and cost meter",
+      "url": "https://www.aidesign.guide/agentic-ux-patterns/context-window-and-cost-meter",
+      "kind": "Product comparison",
+      "access": "Public",
+      "note": "Products include Claude Code, VS Code Copilot, Cursor."
+    },
+    {
+      "key": "P147",
+      "src": 2,
+      "title": "Running Meters",
+      "url": "https://aiuxplayground.com/pattern/running-meters#evidence",
+      "kind": "Pattern page",
+      "access": "Public",
+      "note": "The Evidence section compares product implementations."
+    },
+    {
+      "key": "A199",
+      "src": 1,
+      "title": "Usage Meter",
+      "url": "https://www.affectui.com/components/usage-meter",
+      "kind": "Component",
+      "access": "Pro code",
+      "note": "Public visual reference. Code requires Pro."
+    },
+    {
+      "key": "A187",
+      "src": 1,
+      "title": "Token Budget",
+      "url": "https://www.affectui.com/components/token-budget",
+      "kind": "Component",
+      "access": "Pro code",
+      "note": "Public visual reference. Code requires Pro."
+    }
+  ],
+  "cases": [],
+  "sites": 3,
+  "sources": 3
+}

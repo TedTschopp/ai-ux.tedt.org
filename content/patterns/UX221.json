@@ -1,0 +1,38 @@
+{
+  "id": "UX221",
+  "cat": "Progress and monitoring",
+  "name": "Usage forecast",
+  "desc": "Project demand from usage history and flag when the current plan is likely to run out.",
+  "refs": [
+    {
+      "key": "A189",
+      "src": 1,
+      "title": "Token Forecast",
+      "url": "https://www.affectui.com/components/token-forecast",
+      "kind": "Component",
+      "access": "Pro code",
+      "note": "Public visual reference. Code requires Pro."
+    },
+    {
+      "key": "A236",
+      "src": 1,
+      "title": "AI Chat / Spend Planner",
+      "url": "https://www.affectui.com/screens/ai-chat-spend",
+      "kind": "Screen",
+      "access": "Pro code",
+      "note": "Public visual reference. Code requires Pro."
+    },
+    {
+      "key": "T9",
+      "src": 4,
+      "title": "Forecast",
+      "url": "https://ai-interaction.com/atlas/task/task_forecast",
+      "kind": "Atlas reference",
+      "access": "Public",
+      "note": "See the example and design guidance for this action."
+    }
+  ],
+  "cases": [],
+  "sites": 2,
+  "sources": 2
+}

@@ -1,0 +1,29 @@
+{
+  "id": "UX194",
+  "cat": "Progress and monitoring",
+  "name": "Start a run",
+  "desc": "Show the task about to start and provide an explicit control that changes to a running state once activated.",
+  "refs": [
+    {
+      "key": "J4",
+      "src": 3,
+      "title": "Attempt",
+      "url": "https://www.agentexperiences.com/axd/journey-map#attempt",
+      "kind": "Journey step",
+      "access": "Public",
+      "note": ""
+    },
+    {
+      "key": "T35",
+      "src": 4,
+      "title": "Start Process",
+      "url": "https://ai-interaction.com/atlas/task/human_start_process",
+      "kind": "Atlas reference",
+      "access": "Public",
+      "note": "See the example and design guidance for this action."
+    }
+  ],
+  "cases": [],
+  "sites": 2,
+  "sources": 2
+}

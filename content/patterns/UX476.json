@@ -1,0 +1,20 @@
+{
+  "id": "UX476",
+  "cat": "Visual feedback",
+  "name": "Gradient text emphasis",
+  "desc": "Use a color transition within a short heading or key phrase to draw attention to it.",
+  "refs": [
+    {
+      "key": "A294",
+      "src": 1,
+      "title": "Gradient Text",
+      "url": "https://www.affectui.com/motion/gradient-text",
+      "kind": "Motion",
+      "access": "Pro code",
+      "note": "Public visual reference. Code requires Pro."
+    }
+  ],
+  "cases": [],
+  "sites": 1,
+  "sources": 1
+}

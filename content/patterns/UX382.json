@@ -1,0 +1,56 @@
+{
+  "id": "UX382",
+  "cat": "Agent coordination",
+  "name": "Handoff timeline",
+  "desc": "Show the sequence of owners, when responsibility changed and what material moved with the task.",
+  "refs": [
+    {
+      "key": "A108",
+      "src": 1,
+      "title": "Handoff Relay",
+      "url": "https://www.affectui.com/components/handoff-relay",
+      "kind": "Component",
+      "access": "Pro code",
+      "note": "Public visual reference. Code requires Pro."
+    },
+    {
+      "key": "A110",
+      "src": 1,
+      "title": "Handoff Swimlanes",
+      "url": "https://www.affectui.com/components/handoff-swimlanes",
+      "kind": "Component",
+      "access": "Pro code",
+      "note": "Public visual reference. Code requires Pro."
+    },
+    {
+      "key": "A227",
+      "src": 1,
+      "title": "Agent Run / Handoffs",
+      "url": "https://www.affectui.com/screens/agent-handoffs",
+      "kind": "Screen",
+      "access": "Pro code",
+      "note": "Public visual reference. Code requires Pro."
+    },
+    {
+      "key": "A22",
+      "src": 1,
+      "title": "Agent Metro Map",
+      "url": "https://www.affectui.com/components/agent-metro-map",
+      "kind": "Component",
+      "access": "Pro code",
+      "note": "Public visual reference. Code requires Pro."
+    },
+    {
+      "key": "A14",
+      "src": 1,
+      "title": "Agent Handoff",
+      "url": "https://www.affectui.com/components/agent-handoff",
+      "kind": "Component",
+      "access": "Pro code",
+      "note": "Public visual reference. Code requires Pro."
+    }
+  ],
+  "cases": [],
+  "sites": 1,
+  "sources": 1
+}

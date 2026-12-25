@@ -1,0 +1,29 @@
+{
+  "id": "UX362",
+  "cat": "Agent coordination",
+  "name": "Save a workflow as a skill",
+  "desc": "Package a successful sequence of actions for reuse and make it available from a skills library.",
+  "refs": [
+    {
+      "key": "H51",
+      "src": 20,
+      "title": "Save a workflow as a skill",
+      "url": "https://www.aidesign.guide/agentic-ux-patterns/save-a-workflow-as-a-skill",
+      "kind": "Product comparison",
+      "access": "Public",
+      "note": "Products include ChatGPT, Shopify Sidekick."
+    },
+    {
+      "key": "A220",
+      "src": 1,
+      "title": "Agent / Skills",
+      "url": "https://www.affectui.com/screens/agent-skills",
+      "kind": "Screen",
+      "access": "Pro code",
+      "note": "Public visual reference. Code requires Pro."
+    }
+  ],
+  "cases": [],
+  "sites": 2,
+  "sources": 2
+}

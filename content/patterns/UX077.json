@@ -1,0 +1,47 @@
+{
+  "id": "UX077",
+  "cat": "Prompts and inputs",
+  "name": "Tone controls",
+  "desc": "Change formality, warmth or assertiveness with a slider or two-dimensional control and preview the effect.",
+  "refs": [
+    {
+      "key": "P87",
+      "src": 2,
+      "title": "Tone Sliders",
+      "url": "https://aiuxplayground.com/pattern/tone-slider#evidence",
+      "kind": "Pattern page",
+      "access": "Public",
+      "note": "The Evidence section compares product implementations."
+    },
+    {
+      "key": "S68",
+      "src": 7,
+      "title": "Voice and tone",
+      "url": "https://www.shapeof.ai/patterns/voice-and-tone",
+      "kind": "Pattern page",
+      "access": "Public",
+      "note": "The Examples section follows the pattern guidance."
+    },
+    {
+      "key": "W12",
+      "src": 11,
+      "title": "The Persona Matrix",
+      "url": "https://www.voiceofai.io/chapters/persona-matrix",
+      "kind": "Handbook",
+      "access": "Public",
+      "note": "Handbook chapter. Examples appear in the browser after the page loads."
+    },
+    {
+      "key": "F3",
+      "src": 16,
+      "title": "Content creation controls",
+      "url": "https://uxdesign.cc/how-can-ai-ui-capture-intent-d7a6d0393ded",
+      "kind": "Article section",
+      "access": "Medium",
+      "note": "Section 3 of 3."
+    }
+  ],
+  "cases": [],
+  "sites": 4,
+  "sources": 4
+}

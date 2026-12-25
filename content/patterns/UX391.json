@@ -1,0 +1,29 @@
+{
+  "id": "UX391",
+  "cat": "Operations and diagnostics",
+  "name": "Approval bottlenecks",
+  "desc": "Highlight time lost waiting for human input and link delays to the decisions that blocked progress.",
+  "refs": [
+    {
+      "key": "A51",
+      "src": 1,
+      "title": "Blocked on You",
+      "url": "https://www.affectui.com/components/blocked-on-you",
+      "kind": "Component",
+      "access": "Pro code",
+      "note": "Public visual reference. Code requires Pro."
+    },
+    {
+      "key": "A37",
+      "src": 1,
+      "title": "Agent Time Split",
+      "url": "https://www.affectui.com/components/agent-time-split",
+      "kind": "Component",
+      "access": "Pro code",
+      "note": "Public visual reference. Code requires Pro."
+    }
+  ],
+  "cases": [],
+  "sites": 1,
+  "sources": 1
+}

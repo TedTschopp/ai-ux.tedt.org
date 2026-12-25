@@ -1,0 +1,38 @@
+{
+  "id": "UX501",
+  "cat": "Interface components",
+  "name": "Command-line interaction",
+  "desc": "Allow technical users to invoke tools and inspect their results using typed commands in a terminal.",
+  "refs": [
+    {
+      "key": "X20",
+      "src": 4,
+      "title": "CLI / Terminal",
+      "url": "https://ai-interaction.com/atlas/touchpoints",
+      "kind": "Touchpoint",
+      "access": "Public",
+      "note": "Find “CLI / Terminal” in the touchpoint list."
+    },
+    {
+      "key": "Z2",
+      "src": 21,
+      "title": "How to build a CLI for your Design System",
+      "url": "https://www.intodesignsystems.com/agenda/build-a-cli-for-your-design-system",
+      "kind": "Session abstract",
+      "access": "Abstract only",
+      "note": "Public session description. Recording access may vary."
+    },
+    {
+      "key": "S32",
+      "src": 7,
+      "title": "IDE / terminal / CLI",
+      "url": "https://www.shapeof.ai/patterns/ide-terminal-cli",
+      "kind": "Title only",
+      "access": "Empty detail page",
+      "note": "Published title only. No worked example was visible."
+    }
+  ],
+  "cases": [],
+  "sites": 3,
+  "sources": 3
+}

@@ -1,0 +1,38 @@
+{
+  "id": "UX322",
+  "cat": "Voice and multimodal interaction",
+  "name": "Cooperative dialogue",
+  "desc": "Keep replies relevant, clear and proportionate to the request. Ask about one unresolved detail at a time.",
+  "refs": [
+    {
+      "key": "E56",
+      "src": 6,
+      "title": "Helpful communication",
+      "url": "https://www.agentexperiences.com/axd/design-principles",
+      "kind": "Guide",
+      "access": "Public",
+      "note": ""
+    },
+    {
+      "key": "W2",
+      "src": 11,
+      "title": "The Cooperative Principle",
+      "url": "https://www.voiceofai.io/chapters/cooperative-principle",
+      "kind": "Handbook",
+      "access": "Public",
+      "note": "Handbook chapter. Examples appear in the browser after the page loads."
+    },
+    {
+      "key": "R23",
+      "src": 17,
+      "title": "Conversational UIs",
+      "url": "https://ai-design-patterns.com/#table-of-contents",
+      "kind": "Course outline",
+      "access": "Outline only",
+      "note": "Lesson 23 in the public outline. Listed as upcoming."
+    }
+  ],
+  "cases": [],
+  "sites": 3,
+  "sources": 3
+}

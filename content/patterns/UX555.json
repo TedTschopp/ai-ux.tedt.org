@@ -1,0 +1,39 @@
+{
+  "id": "UX555",
+  "cat": "Visual feedback",
+  "name": "Keyboard focus indicator",
+  "desc": "Outline the active control as someone moves through the interface with a keyboard. Keep the ring visible within tight layouts.",
+  "refs": [
+    {
+      "key": "DD2",
+      "src": 1,
+      "title": "Focus – Design system",
+      "url": "https://www.affectui.com/design-system/focus",
+      "kind": "Guide",
+      "access": "Public",
+      "note": "Visual and interaction rules for affectUI components."
+    }
+  ],
+  "cases": [],
+  "sites": 1,
+  "sources": 1,
+  "guidance": "Keep the keyboard focus visible as it moves. Check the control at the edge of a scrolled container.",
+  "aliases": [
+    "tab key",
+    "focus ring",
+    "keyboard navigation"
+  ],
+  "related": [
+    "UX176",
+    "UX448"
+  ],
+  "failures": [
+    {
+      "name": "Invisible focus",
+      "impact": "People who navigate by keyboard lose their position.",
+      "detect": "Tab across each interactive element at normal size and zoom. Check clipping and sticky overlays.",
+      "repair": "Restore a visible focus indicator using the host design tokens. Scroll the control into view when needed.",
+      "test": "Verify the full path in both themes and ensure focus is visible in a narrow window."
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "id": "UX240",
+  "cat": "Evidence and trust",
+  "name": "Counterfactual explanation",
+  "desc": "Explain how changing a particular input could have produced a different decision.",
+  "refs": [
+    {
+      "key": "I22",
+      "src": 10,
+      "title": "Counterfactual explanation",
+      "url": "https://catalogue.projectsbyif.com/patterns/counterfactual-explanation/",
+      "kind": "Pattern page",
+      "access": "Public",
+      "note": ""
+    }
+  ],
+  "cases": [],
+  "sites": 1,
+  "sources": 1
+}

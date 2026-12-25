@@ -1,0 +1,56 @@
+{
+  "id": "UX181",
+  "cat": "Delegation and permissions",
+  "name": "Agent permission settings",
+  "desc": "Centralize what agents can read, write or share. Show inherited roles and let an authorized user amend them.",
+  "refs": [
+    {
+      "key": "K48",
+      "src": 9,
+      "title": "Access & Permission Tiers for Agents",
+      "url": "https://agenticuxpatterns.com/patterns/access-permission-tiers",
+      "kind": "Demo",
+      "access": "Public",
+      "note": "Dustin Kirk’s interactive example."
+    },
+    {
+      "key": "H26",
+      "src": 20,
+      "title": "Agent consent and behaviour settings",
+      "url": "https://www.aidesign.guide/agentic-ux-patterns/agent-consent-and-behaviour-settings",
+      "kind": "Product comparison",
+      "access": "Public",
+      "note": "Products include Quicken, Clay, ChatGPT."
+    },
+    {
+      "key": "G16",
+      "src": 5,
+      "title": "Design user controls for automation",
+      "url": "https://www.agenticpathdesign.com/ai-patterns/define-user-controls-for-automation",
+      "kind": "Pattern page",
+      "access": "Public",
+      "note": "Sharang Sharma’s GenAI design guidance."
+    },
+    {
+      "key": "A215",
+      "src": 1,
+      "title": "Agent / Permissions",
+      "url": "https://www.affectui.com/screens/agent-permissions",
+      "kind": "Screen",
+      "access": "Pro code",
+      "note": "Public visual reference. Code requires Pro."
+    },
+    {
+      "key": "A190",
+      "src": 1,
+      "title": "Tool Access Map",
+      "url": "https://www.affectui.com/components/tool-access-map",
+      "kind": "Component",
+      "access": "Pro code",
+      "note": "Public visual reference. Code requires Pro."
+    }
+  ],
+  "cases": [],
+  "sites": 4,
+  "sources": 4
+}

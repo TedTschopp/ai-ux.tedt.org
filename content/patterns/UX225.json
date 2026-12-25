@@ -1,0 +1,29 @@
+{
+  "id": "UX225",
+  "cat": "Evidence and trust",
+  "name": "Generated-content watermark",
+  "desc": "Attach an indicator to generated material so its origin can remain apparent when the item leaves the app.",
+  "refs": [
+    {
+      "key": "S69",
+      "src": 7,
+      "title": "Watermark",
+      "url": "https://www.shapeof.ai/patterns/watermark",
+      "kind": "Pattern page",
+      "access": "Public",
+      "note": "The Examples section follows the pattern guidance."
+    },
+    {
+      "key": "I37",
+      "src": 10,
+      "title": "Watermarking",
+      "url": "https://catalogue.projectsbyif.com/patterns/watermarking/",
+      "kind": "Pattern page",
+      "access": "Public",
+      "note": ""
+    }
+  ],
+  "cases": [],
+  "sites": 2,
+  "sources": 2
+}

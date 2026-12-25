@@ -1,0 +1,234 @@
+{
+  "id": "UX176",
+  "cat": "Delegation and permissions",
+  "name": "Approval gate",
+  "desc": "Pause before a consequential step, explain what will change and let the user approve, edit or decline the action.",
+  "refs": [
+    {
+      "key": "H20",
+      "src": 20,
+      "title": "Scoped approval prompt (“Yes, and don't ask again”)",
+      "url": "https://www.aidesign.guide/agentic-ux-patterns/scoped-approval-prompt-yes-and-don-t-ask-again",
+      "kind": "Product comparison",
+      "access": "Public",
+      "note": "Products include Claude Code, Codex, Gemini CLI."
+    },
+    {
+      "key": "P25",
+      "src": 2,
+      "title": "Human in the loop",
+      "url": "https://aiuxplayground.com/pattern/human-in-the-loop#evidence",
+      "kind": "Pattern page",
+      "access": "Public",
+      "note": "The Evidence section compares product implementations."
+    },
+    {
+      "key": "P138",
+      "src": 2,
+      "title": "Suggest / Confirm / Execute",
+      "url": "https://aiuxplayground.com/pattern/suggest-confirm-execute#evidence",
+      "kind": "Pattern page",
+      "access": "Public",
+      "note": "The Evidence section compares product implementations."
+    },
+    {
+      "key": "K10",
+      "src": 9,
+      "title": "Human-in-the-Loop (HITL) Gates",
+      "url": "https://agenticuxpatterns.com/patterns/human-in-the-loop-hitl-gates",
+      "kind": "Pattern page",
+      "access": "Public",
+      "note": "Design guidance for agent interfaces."
+    },
+    {
+      "key": "E37",
+      "src": 6,
+      "title": "Human in the Loop (HITL)",
+      "url": "https://www.agentexperiences.com/axd/patterns#hitl",
+      "kind": "Pattern section",
+      "access": "Public",
+      "note": ""
+    },
+    {
+      "key": "A43",
+      "src": 1,
+      "title": "Approval Card",
+      "url": "https://www.affectui.com/components/approval-card",
+      "kind": "Component",
+      "access": "Pro code",
+      "note": "Public visual reference. Code requires Pro."
+    },
+    {
+      "key": "A44",
+      "src": 1,
+      "title": "Approval Gates",
+      "url": "https://www.affectui.com/components/approval-gates",
+      "kind": "Component",
+      "access": "Pro code",
+      "note": "Public visual reference. Code requires Pro."
+    },
+    {
+      "key": "D7",
+      "src": 2,
+      "title": "What is Human-in-the-Loop UX? A 2026 Guide with ChatGPT, Gemini & Perplexity Examples",
+      "url": "https://aiuxplayground.com/guides/how-to-design-human-in-the-loop#require-approval-before-the-model-acts",
+      "kind": "Illustrated guide",
+      "access": "Public",
+      "note": "Opens the relevant section in the illustrated guide."
+    },
+    {
+      "key": "D11",
+      "src": 2,
+      "title": "The trust stack: 7 patterns that make AI feel safe to use",
+      "url": "https://aiuxplayground.com/guides/trust-stack#5-human-in-the-loop-the-override-valve",
+      "kind": "Illustrated guide",
+      "access": "Public",
+      "note": "Opens the relevant section in the illustrated guide."
+    },
+    {
+      "key": "A304",
+      "src": 1,
+      "title": "Human-in-the-loop UI: approvals, permissions and autonomy",
+      "url": "https://www.affectui.com/guides/human-in-the-loop-ui",
+      "kind": "Guide",
+      "access": "Public",
+      "note": ""
+    },
+    {
+      "key": "A310",
+      "src": 1,
+      "title": "Approval UI for AI agents: what to show before an agent acts",
+      "url": "https://www.affectui.com/guides/approval-ui-ai-agents",
+      "kind": "Guide",
+      "access": "Public",
+      "note": ""
+    },
+    {
+      "key": "T32",
+      "src": 4,
+      "title": "Review & Approve",
+      "url": "https://ai-interaction.com/atlas/task/human_review",
+      "kind": "Atlas reference",
+      "access": "Public",
+      "note": "See the example and design guidance for this action."
+    },
+    {
+      "key": "E38",
+      "src": 6,
+      "title": "Human-in-the-loop",
+      "url": "https://www.agentexperiences.com/axd/interaction-models",
+      "kind": "Guide",
+      "access": "Public",
+      "note": ""
+    },
+    {
+      "key": "R30",
+      "src": 17,
+      "title": "Designing Guardrails and Permissions",
+      "url": "https://ai-design-patterns.com/#table-of-contents",
+      "kind": "Course outline",
+      "access": "Outline only",
+      "note": "Lesson 30 in the public outline. Listed as upcoming."
+    },
+    {
+      "key": "N2",
+      "src": 18,
+      "title": "Complex products and agent UX",
+      "url": "https://maven.com/web-adventures/design-patterns-ai-interfaces#outcomes",
+      "kind": "Course outline",
+      "access": "Outline only",
+      "note": ""
+    },
+    {
+      "key": "L29",
+      "src": 14,
+      "title": "Agent Action Review & Confirm",
+      "url": "https://www.aiuxpatterns.com/patterns.html",
+      "kind": "Index entry",
+      "access": "Index only",
+      "note": "The card has no separate page. Find its title in the index."
+    }
+  ],
+  "cases": [
+    {
+      "src": 2,
+      "title": "Alexa for Shopping: Conversation, Price Alert, and Auto Buy",
+      "url": "https://aiuxplayground.com/teardowns/alexa-for-shopping/shopping",
+      "tag": "Human in the loop",
+      "kind": "Linked review"
+    },
+    {
+      "src": 2,
+      "title": "ChatGPT Human-in-the-Loop UX: Clarify & Handoff Patterns",
+      "url": "https://aiuxplayground.com/teardowns/chatgpt/human-loop",
+      "tag": "Human in the loop",
+      "kind": "Linked review"
+    },
+    {
+      "src": 2,
+      "title": "ChatGPT Intelligent UI: GPT-6 Generative UI Teardown",
+      "url": "https://aiuxplayground.com/teardowns/chatgpt/intelligent-ui",
+      "tag": "Human in the loop",
+      "kind": "Linked review"
+    },
+    {
+      "src": 2,
+      "title": "ChatGPT vs Gemini vs Perplexity: Human-in-the-Loop UX Compared",
+      "url": "https://aiuxplayground.com/teardowns/compare/human-in-the-loop",
+      "tag": "Human in the loop",
+      "kind": "Linked review"
+    },
+    {
+      "src": 2,
+      "title": "Gemini Human-in-the-Loop UX: Gmail Draft & Send Gate",
+      "url": "https://aiuxplayground.com/teardowns/gemini/human-loop",
+      "tag": "Human in the loop",
+      "kind": "Linked review"
+    },
+    {
+      "src": 2,
+      "title": "How to Design an AI Feature: Step-by-Step",
+      "url": "https://aiuxplayground.com/guides/how-to-design-an-ai-feature",
+      "tag": "Human in the loop",
+      "kind": "Linked review"
+    },
+    {
+      "src": 2,
+      "title": "Perplexity Human-in-the-Loop UX: Connector Permissions",
+      "url": "https://aiuxplayground.com/teardowns/perplexity/human-loop",
+      "tag": "Human in the loop",
+      "kind": "Linked review"
+    }
+  ],
+  "sites": 9,
+  "sources": 9,
+  "guidance": "Pause before a consequential action. Show the exact change, the affected people and a way to decline.",
+  "aliases": [
+    "ask before sending",
+    "confirm before sending",
+    "human approval",
+    "review an action",
+    "approval dialog"
+  ],
+  "related": [
+    "UX508",
+    "UX555",
+    "UX166"
+  ],
+  "failures": [
+    {
+      "name": "Action starts before approval",
+      "impact": "The user can no longer prevent a mistake.",
+      "detect": "Observe the simulated outbox before any decision. A preview must leave it empty.",
+      "repair": "Move the effect behind the affirmative action. Declining or closing must discard pending authorization.",
+      "test": "Decline and assert zero sends. Approve a fresh draft once and assert one send."
+    },
+    {
+      "name": "Decline is unreachable",
+      "impact": "A keyboard user has no practical way to refuse.",
+      "detect": "Navigate with Tab and Shift+Tab and watch the visible focus.",
+      "repair": "Use accessible controls for both decisions and restore focus on close.",
+      "test": "Reach Decline without a pointer. Activate it and verify that the previous screen regains focus."
+    }
+  ]
+}

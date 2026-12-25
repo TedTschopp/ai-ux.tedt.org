@@ -1,0 +1,46 @@
+{
+  "id": "UX102",
+  "cat": "Results and editing",
+  "name": "Output format picker",
+  "desc": "Let users request a table, outline, image or other format appropriate to the next task.",
+  "refs": [
+    {
+      "key": "P97",
+      "src": 2,
+      "title": "Output Format Selection",
+      "url": "https://aiuxplayground.com/pattern/output-format-selection#evidence",
+      "kind": "Pattern page",
+      "access": "Public",
+      "note": "The Evidence section compares product implementations."
+    },
+    {
+      "key": "S13",
+      "src": 7,
+      "title": "Transform",
+      "url": "https://www.shapeof.ai/patterns/change-form",
+      "kind": "Pattern page",
+      "access": "Public",
+      "note": "The Examples section follows the pattern guidance."
+    },
+    {
+      "key": "K15",
+      "src": 9,
+      "title": "User-Directed Tool Use & Output Mode Selection",
+      "url": "https://agenticuxpatterns.com/patterns/user-directed-tool-use",
+      "kind": "Pattern page",
+      "access": "Public",
+      "note": "Design guidance for agent interfaces."
+    }
+  ],
+  "cases": [
+    {
+      "src": 2,
+      "title": "ChatGPT Intelligent UI: GPT-6 Generative UI Teardown",
+      "url": "https://aiuxplayground.com/teardowns/chatgpt/intelligent-ui",
+      "tag": "Output Format Selection",
+      "kind": "Linked review"
+    }
+  ],
+  "sites": 3,
+  "sources": 3
+}

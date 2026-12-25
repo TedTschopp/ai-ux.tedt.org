@@ -1,0 +1,20 @@
+{
+  "id": "UX356",
+  "cat": "Shopping and payments",
+  "name": "Return risk guidance",
+  "desc": "Flag a possible mismatch before purchase and offer a more suitable alternative or additional fit information.",
+  "refs": [
+    {
+      "key": "P82",
+      "src": 2,
+      "title": "Return Prediction",
+      "url": "https://aiuxplayground.com/pattern/return-prediction#evidence",
+      "kind": "Pattern page",
+      "access": "Public",
+      "note": "The Evidence section compares product implementations."
+    }
+  ],
+  "cases": [],
+  "sites": 1,
+  "sources": 1
+}

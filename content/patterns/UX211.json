@@ -1,0 +1,38 @@
+{
+  "id": "UX211",
+  "cat": "Progress and monitoring",
+  "name": "Catch-up summary",
+  "desc": "Summarize what changed during the user’s absence and put unresolved decisions first.",
+  "refs": [
+    {
+      "key": "A47",
+      "src": 1,
+      "title": "Away Summary",
+      "url": "https://www.affectui.com/components/away-summary",
+      "kind": "Component",
+      "access": "Pro code",
+      "note": "Public visual reference. Code requires Pro."
+    },
+    {
+      "key": "A28",
+      "src": 1,
+      "title": "Agent Recap",
+      "url": "https://www.affectui.com/components/agent-recap",
+      "kind": "Component",
+      "access": "Pro code",
+      "note": "Public visual reference. Code requires Pro."
+    },
+    {
+      "key": "B3",
+      "src": 6,
+      "title": "Designing for Agent Work Nobody Is Watching",
+      "url": "https://www.agentexperiences.com/blog/background-agent-work",
+      "kind": "Field notes",
+      "access": "Public",
+      "note": ""
+    }
+  ],
+  "cases": [],
+  "sites": 2,
+  "sources": 2
+}

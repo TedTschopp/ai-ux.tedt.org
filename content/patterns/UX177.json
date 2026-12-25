@@ -1,0 +1,56 @@
+{
+  "id": "UX177",
+  "cat": "Delegation and permissions",
+  "name": "Confidence-based escalation",
+  "desc": "Route uncertain or high-impact decisions to a human reviewer using a threshold visible to the team.",
+  "refs": [
+    {
+      "key": "K36",
+      "src": 9,
+      "title": "Escalation & Fallback Routing",
+      "url": "https://agenticuxpatterns.com/patterns/escalation-fallback-routing",
+      "kind": "Demo",
+      "access": "Public",
+      "note": "Dustin Kirk’s interactive example."
+    },
+    {
+      "key": "P48",
+      "src": 2,
+      "title": "Escalation Thresholds",
+      "url": "https://aiuxplayground.com/pattern/escalation-thresholds#evidence",
+      "kind": "Pattern page",
+      "access": "Public",
+      "note": "The Evidence section compares product implementations."
+    },
+    {
+      "key": "E14",
+      "src": 6,
+      "title": "Graceful escalation",
+      "url": "https://www.agentexperiences.com/axd/patterns#graceful-escalation",
+      "kind": "Pattern section",
+      "access": "Public",
+      "note": ""
+    },
+    {
+      "key": "A73",
+      "src": 1,
+      "title": "Confidence Gate",
+      "url": "https://www.affectui.com/components/confidence-gate",
+      "kind": "Component",
+      "access": "Pro code",
+      "note": "Public visual reference. Code requires Pro."
+    },
+    {
+      "key": "N2",
+      "src": 18,
+      "title": "Complex products and agent UX",
+      "url": "https://maven.com/web-adventures/design-patterns-ai-interfaces#outcomes",
+      "kind": "Course outline",
+      "access": "Outline only",
+      "note": ""
+    }
+  ],
+  "cases": [],
+  "sites": 5,
+  "sources": 5
+}

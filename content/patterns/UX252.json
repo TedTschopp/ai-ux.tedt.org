@@ -1,0 +1,29 @@
+{
+  "id": "UX252",
+  "cat": "Feedback and recovery",
+  "name": "Report content",
+  "desc": "Flag an unsafe or misleading item for review without having to discard the whole conversation.",
+  "refs": [
+    {
+      "key": "T39",
+      "src": 4,
+      "title": "Flag Content",
+      "url": "https://ai-interaction.com/atlas/task/human_flag",
+      "kind": "Atlas reference",
+      "access": "Public",
+      "note": "See the example and design guidance for this action."
+    },
+    {
+      "key": "W25",
+      "src": 11,
+      "title": "Hallucination & Bias",
+      "url": "https://www.voiceofai.io/chapters/hallucination-bias",
+      "kind": "Handbook",
+      "access": "Public",
+      "note": "Handbook chapter. Examples appear in the browser after the page loads."
+    }
+  ],
+  "cases": [],
+  "sites": 2,
+  "sources": 2
+}

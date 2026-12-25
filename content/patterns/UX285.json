@@ -1,0 +1,29 @@
+{
+  "id": "UX285",
+  "cat": "Sign-in and security",
+  "name": "Account sign-in",
+  "desc": "Establish the current identity before opening personal records or privileged actions.",
+  "refs": [
+    {
+      "key": "W18",
+      "src": 11,
+      "title": "Intro to Multi-Agent Systems Vol 1",
+      "url": "https://www.voiceofai.io/chapters/multi-agent-systems-vol-1",
+      "kind": "Handbook",
+      "access": "Public",
+      "note": "Handbook chapter. Examples appear in the browser after the page loads."
+    },
+    {
+      "key": "T47",
+      "src": 4,
+      "title": "Authenticate / Identify",
+      "url": "https://ai-interaction.com/atlas/human",
+      "kind": "Atlas collection",
+      "access": "Public",
+      "note": "Find “Authenticate / Identify” in the list."
+    }
+  ],
+  "cases": [],
+  "sites": 2,
+  "sources": 2
+}

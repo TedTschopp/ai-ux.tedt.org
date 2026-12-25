@@ -1,0 +1,47 @@
+{
+  "id": "UX191",
+  "cat": "Delegation and permissions",
+  "name": "Take over directly",
+  "desc": "Let a user assume control of the live tool or browser when an agent is stuck or the task becomes sensitive.",
+  "refs": [
+    {
+      "key": "H24",
+      "src": 20,
+      "title": "Take control of the agent's browser",
+      "url": "https://www.aidesign.guide/agentic-ux-patterns/take-control-of-the-agent-s-browser",
+      "kind": "Product comparison",
+      "access": "Public",
+      "note": "Products include Manus, ChatGPT, Perplexity."
+    },
+    {
+      "key": "I35",
+      "src": 10,
+      "title": "Stop and takeover",
+      "url": "https://catalogue.projectsbyif.com/patterns/stop-and-takeover/",
+      "kind": "Pattern page",
+      "access": "Public",
+      "note": ""
+    },
+    {
+      "key": "E15",
+      "src": 6,
+      "title": "Human takeover",
+      "url": "https://www.agentexperiences.com/axd/patterns#human-takeover",
+      "kind": "Pattern section",
+      "access": "Public",
+      "note": ""
+    },
+    {
+      "key": "A72",
+      "src": 1,
+      "title": "Computer Use",
+      "url": "https://www.affectui.com/components/computer-use",
+      "kind": "Component",
+      "access": "Pro code",
+      "note": "Public visual reference. Code requires Pro."
+    }
+  ],
+  "cases": [],
+  "sites": 4,
+  "sources": 4
+}

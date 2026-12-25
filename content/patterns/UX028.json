@@ -1,0 +1,29 @@
+{
+  "id": "UX028",
+  "cat": "Conversation and navigation",
+  "name": "Contextual shortcuts",
+  "desc": "Bring frequently needed actions close to the object or task they affect, including keyboard shortcuts.",
+  "refs": [
+    {
+      "key": "P116",
+      "src": 2,
+      "title": "Contextual Shortcuts",
+      "url": "https://aiuxplayground.com/pattern/contextual-shortcuts#evidence",
+      "kind": "Pattern page",
+      "access": "Public",
+      "note": "The Evidence section compares product implementations."
+    },
+    {
+      "key": "A118",
+      "src": 1,
+      "title": "Kbd",
+      "url": "https://www.affectui.com/components/kbd",
+      "kind": "Component",
+      "access": "Free code",
+      "note": "Public visual reference. Free component code."
+    }
+  ],
+  "cases": [],
+  "sites": 2,
+  "sources": 2
+}

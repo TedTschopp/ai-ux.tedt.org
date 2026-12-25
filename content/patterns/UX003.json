@@ -1,0 +1,129 @@
+{
+  "id": "UX003",
+  "cat": "Discovery and onboarding",
+  "name": "AI identity cues",
+  "desc": "Use a consistent name, color or avatar to distinguish machine contributions from people’s messages and edits.",
+  "refs": [
+    {
+      "key": "S8",
+      "src": 7,
+      "title": "Avatar",
+      "url": "https://www.shapeof.ai/patterns/avatar",
+      "kind": "Pattern page",
+      "access": "Public",
+      "note": "The Examples section follows the pattern guidance."
+    },
+    {
+      "key": "S15",
+      "src": 7,
+      "title": "Color",
+      "url": "https://www.shapeof.ai/patterns/color",
+      "kind": "Pattern page",
+      "access": "Public",
+      "note": "The Examples section follows the pattern guidance."
+    },
+    {
+      "key": "S41",
+      "src": 7,
+      "title": "Name",
+      "url": "https://www.shapeof.ai/patterns/name",
+      "kind": "Pattern page",
+      "access": "Public",
+      "note": "The Examples section follows the pattern guidance."
+    },
+    {
+      "key": "A46",
+      "src": 1,
+      "title": "Avatar",
+      "url": "https://www.affectui.com/components/avatar",
+      "kind": "Component",
+      "access": "Free code",
+      "note": "Public visual reference. Free component code."
+    },
+    {
+      "key": "X9",
+      "src": 4,
+      "title": "Avatar/Character",
+      "url": "https://ai-interaction.com/atlas/touchpoints",
+      "kind": "Touchpoint",
+      "access": "Public",
+      "note": "Find “Avatar/Character” in the touchpoint list."
+    },
+    {
+      "key": "U4",
+      "src": 13,
+      "title": "Branding",
+      "url": "https://aiverse.design/patterns/discovering-branding",
+      "kind": "Gallery",
+      "access": "Pro gallery",
+      "note": "Public description. Full gallery requires sign-in."
+    }
+  ],
+  "cases": [
+    {
+      "src": 13,
+      "title": "Bevel's personality selection",
+      "url": "https://aiverse.design/browse/bevel-personality-selection",
+      "tag": "Branding",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "ChatGPT's halloween delight",
+      "url": "https://aiverse.design/browse/chatgpt-halloween-delight",
+      "tag": "Branding",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Claude's cute avatar",
+      "url": "https://aiverse.design/browse/claude-avatar-animation",
+      "tag": "Branding",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Codex's delightful avatar",
+      "url": "https://aiverse.design/browse/codex-avatar-delight",
+      "tag": "Branding",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Github's animated character",
+      "url": "https://aiverse.design/browse/github-animated-character",
+      "tag": "Branding",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Langchain chat's tracing costs",
+      "url": "https://aiverse.design/browse/langchain-chat",
+      "tag": "Branding",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Rabbit R1's Conversational actions",
+      "url": "https://aiverse.design/browse/rabbit-r1-s-conversational-actions",
+      "tag": "Branding",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Reve's loading state",
+      "url": "https://aiverse.design/browse/reve-loading",
+      "tag": "Branding",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Zed.dev's granular code editing",
+      "url": "https://aiverse.design/browse/zed-dev-granular-code-editing",
+      "tag": "Branding",
+      "kind": "Tagged example"
+    }
+  ],
+  "sites": 4,
+  "sources": 4
+}

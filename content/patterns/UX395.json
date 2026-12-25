@@ -1,0 +1,29 @@
+{
+  "id": "UX395",
+  "cat": "Operations and diagnostics",
+  "name": "Findings list",
+  "desc": "Bring results from several workers into one reviewable list while showing how much of the investigation remains.",
+  "refs": [
+    {
+      "key": "A9",
+      "src": 1,
+      "title": "Agent Findings",
+      "url": "https://www.affectui.com/components/agent-findings",
+      "kind": "Component",
+      "access": "Pro code",
+      "note": "Public visual reference. Code requires Pro."
+    },
+    {
+      "key": "A211",
+      "src": 1,
+      "title": "Agent / Investigation",
+      "url": "https://www.affectui.com/screens/agent-investigation",
+      "kind": "Screen",
+      "access": "Pro code",
+      "note": "Public visual reference. Code requires Pro."
+    }
+  ],
+  "cases": [],
+  "sites": 1,
+  "sources": 1
+}

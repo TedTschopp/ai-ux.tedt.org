@@ -1,0 +1,38 @@
+{
+  "id": "UX526",
+  "cat": "Interface components",
+  "name": "Swipeable carousel",
+  "desc": "Let users page horizontally through cards. Dots or a glimpse of the next card help convey position and direction.",
+  "refs": [
+    {
+      "key": "C21",
+      "src": 2,
+      "title": "iOS 26 Pager and page control",
+      "url": "https://aiuxplayground.com/kits/ios-26/pager",
+      "kind": "UI kit",
+      "access": "Public",
+      "note": "Prototype component from AI UX Playground’s independent UI kit."
+    },
+    {
+      "key": "C63",
+      "src": 2,
+      "title": "iOS 27 Pager and page control",
+      "url": "https://aiuxplayground.com/kits/ios-27/pager",
+      "kind": "UI kit",
+      "access": "Public",
+      "note": "Prototype component from AI UX Playground’s independent UI kit."
+    },
+    {
+      "key": "C100",
+      "src": 2,
+      "title": "Wireframe Carousel and page dots",
+      "url": "https://aiuxplayground.com/kits/wireframe/carousel",
+      "kind": "UI kit",
+      "access": "Public",
+      "note": "Prototype component from AI UX Playground’s independent UI kit."
+    }
+  ],
+  "cases": [],
+  "sites": 1,
+  "sources": 1
+}

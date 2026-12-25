@@ -1,0 +1,47 @@
+{
+  "id": "UX369",
+  "cat": "Agent coordination",
+  "name": "Live collaborator presence",
+  "desc": "Show the people or agents currently working on a shared object and where their attention is focused.",
+  "refs": [
+    {
+      "key": "P26",
+      "src": 2,
+      "title": "Live Presence",
+      "url": "https://aiuxplayground.com/pattern/live-presence#evidence",
+      "kind": "Pattern page",
+      "access": "Public",
+      "note": "The Evidence section compares product implementations."
+    },
+    {
+      "key": "A7",
+      "src": 1,
+      "title": "Agent Cursors",
+      "url": "https://www.affectui.com/components/agent-cursors",
+      "kind": "Component",
+      "access": "Pro code",
+      "note": "Public visual reference. Code requires Pro."
+    },
+    {
+      "key": "M1",
+      "src": 15,
+      "title": "Ambient Co-presence",
+      "url": "https://maggieappleton.com/ambient-copresence",
+      "kind": "Essay",
+      "access": "Public",
+      "note": ""
+    },
+    {
+      "key": "U41",
+      "src": 13,
+      "title": "Shared spaces",
+      "url": "https://aiverse.design/patterns/observing-shared-spaces",
+      "kind": "Preview",
+      "access": "Account",
+      "note": "Additional entry in the public sitemap."
+    }
+  ],
+  "cases": [],
+  "sites": 4,
+  "sources": 4
+}

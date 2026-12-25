@@ -1,0 +1,47 @@
+{
+  "id": "UX248",
+  "cat": "Evidence and trust",
+  "name": "Human review of test runs",
+  "desc": "Let designers compare a simulation with a live run and examine failures before rolling out changes.",
+  "refs": [
+    {
+      "key": "H28",
+      "src": 20,
+      "title": "Simulated and live test runs",
+      "url": "https://www.aidesign.guide/agentic-ux-patterns/simulated-and-live-test-runs",
+      "kind": "Product comparison",
+      "access": "Public",
+      "note": "Products include Salesforce Agentforce, Intercom."
+    },
+    {
+      "key": "G18",
+      "src": 5,
+      "title": "Design for model evaluation",
+      "url": "https://www.agenticpathdesign.com/ai-patterns/design-for-model-evaluation",
+      "kind": "Pattern page",
+      "access": "Public",
+      "note": "Sharang Sharma’s GenAI design guidance."
+    },
+    {
+      "key": "W22",
+      "src": 11,
+      "title": "AI Evals Vol 1",
+      "url": "https://www.voiceofai.io/chapters/ai-evals-vol-1",
+      "kind": "Handbook",
+      "access": "Public",
+      "note": "Handbook chapter. Examples appear in the browser after the page loads."
+    },
+    {
+      "key": "U37",
+      "src": 13,
+      "title": "Evaluation / Testing",
+      "url": "https://aiverse.design/patterns",
+      "kind": "Index entry",
+      "access": "Coming soon",
+      "note": "Listed as upcoming on the index."
+    }
+  ],
+  "cases": [],
+  "sites": 4,
+  "sources": 4
+}

@@ -1,0 +1,81 @@
+{
+  "id": "UX036",
+  "cat": "Conversation and navigation",
+  "name": "Follow-up prompts",
+  "desc": "Suggest a few next questions tied to a specific answer so the user can continue without composing a new request.",
+  "refs": [
+    {
+      "key": "H5",
+      "src": 20,
+      "title": "Prompt starters and suggested follow-ups",
+      "url": "https://www.aidesign.guide/agentic-ux-patterns/prompt-starters-and-suggested-follow-ups",
+      "kind": "Product comparison",
+      "access": "Public",
+      "note": "Products include Hootsuite, Unify, Customer.io."
+    },
+    {
+      "key": "P14",
+      "src": 2,
+      "title": "Follow-up Chips",
+      "url": "https://aiuxplayground.com/pattern/follow-up-chips#evidence",
+      "kind": "Pattern page",
+      "access": "Public",
+      "note": "The Evidence section compares product implementations."
+    },
+    {
+      "key": "D12",
+      "src": 2,
+      "title": "The AI chat interface playbook: 5 patterns worth shipping",
+      "url": "https://aiuxplayground.com/guides/ai-chat-playbook#3-follow-up-chips-guide-the-conversation",
+      "kind": "Illustrated guide",
+      "access": "Public",
+      "note": "Opens the relevant section in the illustrated guide."
+    }
+  ],
+  "cases": [
+    {
+      "src": 2,
+      "title": "Alexa for Shopping: Conversation, Price Alert, and Auto Buy",
+      "url": "https://aiuxplayground.com/teardowns/alexa-for-shopping/shopping",
+      "tag": "Follow-up Chips",
+      "kind": "Linked review"
+    },
+    {
+      "src": 2,
+      "title": "ChatGPT vs Claude vs Perplexity vs Gemini: Output & Artifacts UX",
+      "url": "https://aiuxplayground.com/teardowns/compare/output-artifacts-refinement",
+      "tag": "Follow-up Chips",
+      "kind": "Linked review"
+    },
+    {
+      "src": 2,
+      "title": "Google AI Mode Interface Design: Composer UX",
+      "url": "https://aiuxplayground.com/teardowns/google-ai-mode/composer",
+      "tag": "Follow-up Chips",
+      "kind": "Linked review"
+    },
+    {
+      "src": 2,
+      "title": "Google Gemini Output UX: Tables, Sources & Export",
+      "url": "https://aiuxplayground.com/teardowns/gemini/output",
+      "tag": "Follow-up Chips",
+      "kind": "Linked review"
+    },
+    {
+      "src": 2,
+      "title": "Notion AI Onboarding UX: Prompt Starters",
+      "url": "https://aiuxplayground.com/teardowns/notion/onboarding",
+      "tag": "Follow-up Chips",
+      "kind": "Linked review"
+    },
+    {
+      "src": 2,
+      "title": "Perplexity Output UX: Structured Answers & Follow-Ups",
+      "url": "https://aiuxplayground.com/teardowns/perplexity/output",
+      "tag": "Follow-up Chips",
+      "kind": "Linked review"
+    }
+  ],
+  "sites": 2,
+  "sources": 2
+}

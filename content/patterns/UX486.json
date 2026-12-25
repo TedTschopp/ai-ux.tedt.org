@@ -1,0 +1,20 @@
+{
+  "id": "UX486",
+  "cat": "Progress and monitoring",
+  "name": "Location trigger",
+  "desc": "Start an action on arrival or departure from a chosen area and show the places where that rule applies.",
+  "refs": [
+    {
+      "key": "I46",
+      "src": 10,
+      "title": "Location-based event",
+      "url": "https://catalogue.projectsbyif.com/patterns/location-based-event/",
+      "kind": "Pattern page",
+      "access": "Public",
+      "note": ""
+    }
+  ],
+  "cases": [],
+  "sites": 1,
+  "sources": 1
+}

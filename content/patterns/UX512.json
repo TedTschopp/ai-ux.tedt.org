@@ -1,0 +1,29 @@
+{
+  "id": "UX512",
+  "cat": "Results and editing",
+  "name": "Export a deliverable",
+  "desc": "Separate a finished output from the surrounding conversation and offer a portable format appropriate to the next task.",
+  "refs": [
+    {
+      "key": "D4",
+      "src": 2,
+      "title": "How to Design AI Output, Artifacts & Refinement UX",
+      "url": "https://aiuxplayground.com/guides/how-to-design-ai-output-artifacts#pattern-spine-refine-version-and-export",
+      "kind": "Illustrated guide",
+      "access": "Public",
+      "note": "Opens the relevant section in the illustrated guide."
+    },
+    {
+      "key": "X21",
+      "src": 4,
+      "title": "Document / Report",
+      "url": "https://ai-interaction.com/atlas/touchpoints",
+      "kind": "Touchpoint",
+      "access": "Public",
+      "note": "Find “Document / Report” in the touchpoint list."
+    }
+  ],
+  "cases": [],
+  "sites": 2,
+  "sources": 2
+}

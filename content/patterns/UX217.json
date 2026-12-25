@@ -1,0 +1,94 @@
+{
+  "id": "UX217",
+  "cat": "Progress and monitoring",
+  "name": "Itemized usage and cost",
+  "desc": "Explain charges by model, step or tool and distinguish a single request from cumulative spend.",
+  "refs": [
+    {
+      "key": "P124",
+      "src": 2,
+      "title": "Cost Transparency",
+      "url": "https://aiuxplayground.com/pattern/cost-transparency#evidence",
+      "kind": "Pattern page",
+      "access": "Public",
+      "note": "The Evidence section compares product implementations."
+    },
+    {
+      "key": "A80",
+      "src": 1,
+      "title": "Cost Waterfall",
+      "url": "https://www.affectui.com/components/cost-waterfall",
+      "kind": "Component",
+      "access": "Pro code",
+      "note": "Public visual reference. Code requires Pro."
+    },
+    {
+      "key": "A188",
+      "src": 1,
+      "title": "Token Flow",
+      "url": "https://www.affectui.com/components/token-flow",
+      "kind": "Component",
+      "access": "Pro code",
+      "note": "Public visual reference. Code requires Pro."
+    },
+    {
+      "key": "A213",
+      "src": 1,
+      "title": "Agent / Model Usage",
+      "url": "https://www.affectui.com/screens/agent-analytics",
+      "kind": "Screen",
+      "access": "Pro code",
+      "note": "Public visual reference. Code requires Pro."
+    },
+    {
+      "key": "A131",
+      "src": 1,
+      "title": "Model Usage",
+      "url": "https://www.affectui.com/components/model-usage",
+      "kind": "Component",
+      "access": "Pro code",
+      "note": "Public visual reference. Code requires Pro."
+    },
+    {
+      "key": "A308",
+      "src": 1,
+      "title": "How to show AI agent costs and token usage",
+      "url": "https://www.affectui.com/guides/ai-agent-costs-token-usage-ui",
+      "kind": "Guide",
+      "access": "Public",
+      "note": ""
+    }
+  ],
+  "cases": [
+    {
+      "src": 2,
+      "title": "DeepSeek Interface Design: Composer UX Analysis",
+      "url": "https://aiuxplayground.com/teardowns/deepseek/composer",
+      "tag": "Cost Transparency",
+      "kind": "Linked review"
+    },
+    {
+      "src": 2,
+      "title": "GLM (Z.ai) Interface Design: Composer UX Analysis",
+      "url": "https://aiuxplayground.com/teardowns/z-ai/composer",
+      "tag": "Cost Transparency",
+      "kind": "Linked review"
+    },
+    {
+      "src": 2,
+      "title": "Kimi Interface Design: Composer UX Analysis",
+      "url": "https://aiuxplayground.com/teardowns/kimi/composer",
+      "tag": "Cost Transparency",
+      "kind": "Linked review"
+    },
+    {
+      "src": 2,
+      "title": "Qwen UX Teardown: Composer",
+      "url": "https://aiuxplayground.com/teardowns/qwen/composer",
+      "tag": "Cost Transparency",
+      "kind": "Linked review"
+    }
+  ],
+  "sites": 2,
+  "sources": 2
+}

@@ -1,0 +1,38 @@
+{
+  "id": "UX096",
+  "cat": "Context and personalization",
+  "name": "Project instructions",
+  "desc": "Attach standing guidance to a project so collaborators and agents can inspect the rules that apply there.",
+  "refs": [
+    {
+      "key": "K40",
+      "src": 9,
+      "title": "Agent Context Repository & Workspace Profiles",
+      "url": "https://agenticuxpatterns.com/patterns/context-repository-profile-store",
+      "kind": "Demo",
+      "access": "Public",
+      "note": "Dustin Kirk’s interactive example."
+    },
+    {
+      "key": "H48",
+      "src": 20,
+      "title": "Project instruction files (AGENTS.md / CLAUDE.md / GEMINI.md)",
+      "url": "https://www.aidesign.guide/agentic-ux-patterns/project-instruction-files-agents-md-claude-md-gemini-md",
+      "kind": "Product comparison",
+      "access": "Public",
+      "note": "Products include Gemini CLI, Claude Code, Codex."
+    },
+    {
+      "key": "Z20",
+      "src": 21,
+      "title": "From Markdown to Scripts: Automating Design Systems",
+      "url": "https://www.intodesignsystems.com/agenda/from-markdown-to-scripts",
+      "kind": "Session abstract",
+      "access": "Abstract only",
+      "note": "Public session description. Recording access may vary."
+    }
+  ],
+  "cases": [],
+  "sites": 3,
+  "sources": 3
+}

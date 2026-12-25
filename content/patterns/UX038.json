@@ -1,0 +1,37 @@
+{
+  "id": "UX038",
+  "cat": "Conversation and navigation",
+  "name": "Share a conversation",
+  "desc": "Create a link to a session and make clear which messages and attachments the recipient will see.",
+  "refs": [
+    {
+      "key": "P28",
+      "src": 2,
+      "title": "Shared Session Link",
+      "url": "https://aiuxplayground.com/pattern/shared-session-link#evidence",
+      "kind": "Pattern page",
+      "access": "Public",
+      "note": "The Evidence section compares product implementations."
+    },
+    {
+      "key": "I55",
+      "src": 10,
+      "title": "Sharing using a private link",
+      "url": "https://catalogue.projectsbyif.com/patterns/sharing-using-a-private-link/",
+      "kind": "Pattern page",
+      "access": "Public",
+      "note": ""
+    }
+  ],
+  "cases": [
+    {
+      "src": 2,
+      "title": "Granola Teardown: AI Meeting Notes Without a Bot",
+      "url": "https://aiuxplayground.com/teardowns/granola/meeting-notes",
+      "tag": "Shared Session Link",
+      "kind": "Linked review"
+    }
+  ],
+  "sites": 2,
+  "sources": 2
+}

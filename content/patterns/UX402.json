@@ -1,0 +1,20 @@
+{
+  "id": "UX402",
+  "cat": "Operations and diagnostics",
+  "name": "Time allocation",
+  "desc": "Break elapsed time into active work, tool use, waiting and idle periods.",
+  "refs": [
+    {
+      "key": "A37",
+      "src": 1,
+      "title": "Agent Time Split",
+      "url": "https://www.affectui.com/components/agent-time-split",
+      "kind": "Component",
+      "access": "Pro code",
+      "note": "Public visual reference. Code requires Pro."
+    }
+  ],
+  "cases": [],
+  "sites": 1,
+  "sources": 1
+}

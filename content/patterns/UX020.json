@@ -1,0 +1,47 @@
+{
+  "id": "UX020",
+  "cat": "Conversation and navigation",
+  "name": "Embedded conversation",
+  "desc": "Open a short exchange within a document or task so the person can ask a question without leaving the relevant material.",
+  "refs": [
+    {
+      "key": "S34",
+      "src": 7,
+      "title": "Inline Action",
+      "url": "https://www.shapeof.ai/patterns/inline-action",
+      "kind": "Pattern page",
+      "access": "Public",
+      "note": "The Examples section follows the pattern guidance."
+    },
+    {
+      "key": "E2",
+      "src": 6,
+      "title": "Inline chat",
+      "url": "https://www.agentexperiences.com/axd/patterns#inline-chat",
+      "kind": "Pattern section",
+      "access": "Public",
+      "note": ""
+    },
+    {
+      "key": "E5",
+      "src": 6,
+      "title": "Contextual AI actions",
+      "url": "https://www.agentexperiences.com/axd/patterns#contextual-actions",
+      "kind": "Pattern section",
+      "access": "Public",
+      "note": ""
+    },
+    {
+      "key": "R19",
+      "src": 17,
+      "title": "Scaffolding (Part 2)",
+      "url": "https://ai-design-patterns.com/#table-of-contents",
+      "kind": "Course outline",
+      "access": "Outline only",
+      "note": "Lesson 19 in the public outline."
+    }
+  ],
+  "cases": [],
+  "sites": 3,
+  "sources": 3
+}

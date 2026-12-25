@@ -1,0 +1,29 @@
+{
+  "id": "UX533",
+  "cat": "Interface components",
+  "name": "Share sheet",
+  "desc": "Present people, apps and actions that can receive the selected content, preserving its type and context.",
+  "refs": [
+    {
+      "key": "C30",
+      "src": 2,
+      "title": "iOS 26 Share sheet",
+      "url": "https://aiuxplayground.com/kits/ios-26/share-sheet",
+      "kind": "UI kit",
+      "access": "Public",
+      "note": "Prototype component from AI UX Playground’s independent UI kit."
+    },
+    {
+      "key": "C73",
+      "src": 2,
+      "title": "iOS 27 Share sheet",
+      "url": "https://aiuxplayground.com/kits/ios-27/share-sheet",
+      "kind": "UI kit",
+      "access": "Public",
+      "note": "Prototype component from AI UX Playground’s independent UI kit."
+    }
+  ],
+  "cases": [],
+  "sites": 1,
+  "sources": 1
+}

@@ -1,0 +1,29 @@
+{
+  "id": "UX426",
+  "cat": "Collaboration and knowledge",
+  "name": "Folder navigation",
+  "desc": "Group items in named collections, then drill down into the items and actions belonging to one folder.",
+  "refs": [
+    {
+      "key": "A248",
+      "src": 1,
+      "title": "Folders / Detail",
+      "url": "https://www.affectui.com/screens/folder",
+      "kind": "Screen",
+      "access": "Pro code",
+      "note": "Public visual reference. Code requires Pro."
+    },
+    {
+      "key": "A249",
+      "src": 1,
+      "title": "Folders / Overview",
+      "url": "https://www.affectui.com/screens/files",
+      "kind": "Screen",
+      "access": "Pro code",
+      "note": "Public visual reference. Code requires Pro."
+    }
+  ],
+  "cases": [],
+  "sites": 1,
+  "sources": 1
+}

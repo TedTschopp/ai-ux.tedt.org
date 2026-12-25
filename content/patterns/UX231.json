@@ -1,0 +1,78 @@
+{
+  "id": "UX231",
+  "cat": "Evidence and trust",
+  "name": "Source browser",
+  "desc": "Collect references in a panel with previews so readers can inspect the evidence without losing their place.",
+  "refs": [
+    {
+      "key": "H16",
+      "src": 20,
+      "title": "Inline citations and sources panel",
+      "url": "https://www.aidesign.guide/agentic-ux-patterns/inline-citations-and-sources-panel",
+      "kind": "Product comparison",
+      "access": "Public",
+      "note": "Products include NotebookLM, Perplexity, ChatGPT."
+    },
+    {
+      "key": "P105",
+      "src": 2,
+      "title": "Source Browser",
+      "url": "https://aiuxplayground.com/pattern/source-browser#evidence",
+      "kind": "Pattern page",
+      "access": "Public",
+      "note": "The Evidence section compares product implementations."
+    },
+    {
+      "key": "P103",
+      "src": 2,
+      "title": "Citations",
+      "url": "https://aiuxplayground.com/pattern/citations#evidence",
+      "kind": "Pattern page",
+      "access": "Public",
+      "note": "The Evidence section compares product implementations."
+    },
+    {
+      "key": "G12",
+      "src": 5,
+      "title": "Provide data sources",
+      "url": "https://www.agenticpathdesign.com/ai-patterns/provide-data-sources",
+      "kind": "Pattern page",
+      "access": "Public",
+      "note": "Sharang Sharma’s GenAI design guidance."
+    },
+    {
+      "key": "D2",
+      "src": 2,
+      "title": "How to Design AI Citations & Sources UX",
+      "url": "https://aiuxplayground.com/guides/how-to-design-ai-citations#claim-level-chips-or-answer-level-audit",
+      "kind": "Illustrated guide",
+      "access": "Public",
+      "note": "Opens the relevant section in the illustrated guide."
+    }
+  ],
+  "cases": [
+    {
+      "src": 2,
+      "title": "ChatGPT Citations UX: Inline Chips, Popovers & Sources",
+      "url": "https://aiuxplayground.com/teardowns/chatgpt/citations",
+      "tag": "Source Browser",
+      "kind": "Linked review"
+    },
+    {
+      "src": 2,
+      "title": "ChatGPT vs Perplexity: Citations & Sources UX Compared",
+      "url": "https://aiuxplayground.com/teardowns/compare/trust-privacy-settings",
+      "tag": "Source Browser",
+      "kind": "Linked review"
+    },
+    {
+      "src": 2,
+      "title": "Perplexity Citations UX: Source Chips & Trust Signals",
+      "url": "https://aiuxplayground.com/teardowns/perplexity/citations",
+      "tag": "Source Browser",
+      "kind": "Linked review"
+    }
+  ],
+  "sites": 3,
+  "sources": 3
+}

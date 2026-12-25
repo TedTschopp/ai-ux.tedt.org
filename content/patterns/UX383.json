@@ -1,0 +1,29 @@
+{
+  "id": "UX383",
+  "cat": "Agent coordination",
+  "name": "Inter-agent messages",
+  "desc": "Let an observer inspect the messages exchanged among agents, including who sent each request and who responded.",
+  "refs": [
+    {
+      "key": "A64",
+      "src": 1,
+      "title": "Collaboration Stream",
+      "url": "https://www.affectui.com/components/collaboration-stream",
+      "kind": "Component",
+      "access": "Pro code",
+      "note": "Public visual reference. Code requires Pro."
+    },
+    {
+      "key": "A31",
+      "src": 1,
+      "title": "Agent Sequence",
+      "url": "https://www.affectui.com/components/agent-sequence",
+      "kind": "Component",
+      "access": "Pro code",
+      "note": "Public visual reference. Code requires Pro."
+    }
+  ],
+  "cases": [],
+  "sites": 1,
+  "sources": 1
+}

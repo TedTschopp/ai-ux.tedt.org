@@ -1,0 +1,20 @@
+{
+  "id": "UX497",
+  "cat": "Design system workflows",
+  "name": "Local design review",
+  "desc": "Run a critique or audit on a local model when design material must stay on the designer’s device.",
+  "refs": [
+    {
+      "key": "Z6",
+      "src": 21,
+      "title": "Local LLMs as a Designer",
+      "url": "https://www.intodesignsystems.com/agenda/local-llms-as-a-designer-bahrenburg",
+      "kind": "Session abstract",
+      "access": "Abstract only",
+      "note": "Public session description. Recording access may vary."
+    }
+  ],
+  "cases": [],
+  "sites": 1,
+  "sources": 1
+}

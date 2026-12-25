@@ -1,0 +1,20 @@
+{
+  "id": "UX289",
+  "cat": "Sign-in and security",
+  "name": "Physical letter access",
+  "desc": "Connect a mailed document to an online record using a printed code the recipient can enter or scan.",
+  "refs": [
+    {
+      "key": "I1",
+      "src": 10,
+      "title": "Access through a letter",
+      "url": "https://catalogue.projectsbyif.com/patterns/access-through-a-letter/",
+      "kind": "Pattern page",
+      "access": "Public",
+      "note": ""
+    }
+  ],
+  "cases": [],
+  "sites": 1,
+  "sources": 1
+}

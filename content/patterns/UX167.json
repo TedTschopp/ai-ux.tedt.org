@@ -1,0 +1,56 @@
+{
+  "id": "UX167",
+  "cat": "Delegation and permissions",
+  "name": "Graduated autonomy",
+  "desc": "Increase an agent’s authority in stages as it demonstrates competence. Let users reduce that authority again.",
+  "refs": [
+    {
+      "key": "H52",
+      "src": 20,
+      "title": "Trust Levels Playground",
+      "url": "https://www.aidesign.guide/tools/trust-levels-playground",
+      "kind": "Demo",
+      "access": "Public",
+      "note": ""
+    },
+    {
+      "key": "G5",
+      "src": 5,
+      "title": "Progressive AI adoption",
+      "url": "https://www.agenticpathdesign.com/ai-patterns/progressive-ai-adoption",
+      "kind": "Pattern page",
+      "access": "Public",
+      "note": "Sharang Sharma’s GenAI design guidance."
+    },
+    {
+      "key": "E54",
+      "src": 6,
+      "title": "Progressive automation",
+      "url": "https://www.agentexperiences.com/blog/agentic-ux-patterns-real-life-scenarios",
+      "kind": "Guide",
+      "access": "Public",
+      "note": ""
+    },
+    {
+      "key": "B5",
+      "src": 6,
+      "title": "How an AI Agent Should Earn More Freedom",
+      "url": "https://www.agentexperiences.com/blog/earning-agent-autonomy",
+      "kind": "Field notes",
+      "access": "Public",
+      "note": ""
+    },
+    {
+      "key": "N2",
+      "src": 18,
+      "title": "Complex products and agent UX",
+      "url": "https://maven.com/web-adventures/design-patterns-ai-interfaces#outcomes",
+      "kind": "Course outline",
+      "access": "Outline only",
+      "note": ""
+    }
+  ],
+  "cases": [],
+  "sites": 4,
+  "sources": 4
+}

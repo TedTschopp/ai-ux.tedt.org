@@ -1,0 +1,38 @@
+{
+  "id": "UX315",
+  "cat": "Voice and multimodal interaction",
+  "name": "Wake-word activation",
+  "desc": "Remain idle until a recognizable cue begins a session. Signal activation and provide an obvious way to stop listening.",
+  "refs": [
+    {
+      "key": "P151",
+      "src": 2,
+      "title": "Activation Boundaries",
+      "url": "https://aiuxplayground.com/pattern/activation-boundaries#evidence",
+      "kind": "Pattern page",
+      "access": "Public",
+      "note": "The Evidence section compares product implementations."
+    },
+    {
+      "key": "V8",
+      "src": 8,
+      "title": "Ambient or wake word",
+      "url": "https://uxdesign.cc/8-voice-aiux-patterns-81324c8feaa0",
+      "kind": "Article section",
+      "access": "Medium",
+      "note": "Section 8 of the voice study."
+    },
+    {
+      "key": "X14",
+      "src": 4,
+      "title": "Speaker",
+      "url": "https://ai-interaction.com/atlas/touchpoints",
+      "kind": "Touchpoint",
+      "access": "Public",
+      "note": "Find “Speaker” in the touchpoint list."
+    }
+  ],
+  "cases": [],
+  "sites": 3,
+  "sources": 3
+}

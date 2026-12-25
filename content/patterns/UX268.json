@@ -1,0 +1,38 @@
+{
+  "id": "UX268",
+  "cat": "Data and consent",
+  "name": "Just-in-time consent",
+  "desc": "Request access when a user reaches the feature that needs it, with enough context for a meaningful choice.",
+  "refs": [
+    {
+      "key": "S17",
+      "src": 7,
+      "title": "Consent",
+      "url": "https://www.shapeof.ai/patterns/consent",
+      "kind": "Pattern page",
+      "access": "Public",
+      "note": "The Examples section follows the pattern guidance."
+    },
+    {
+      "key": "I11",
+      "src": 10,
+      "title": "Just-in-time consent",
+      "url": "https://catalogue.projectsbyif.com/patterns/just-in-time-consent/",
+      "kind": "Pattern page",
+      "access": "Public",
+      "note": ""
+    },
+    {
+      "key": "E16",
+      "src": 6,
+      "title": "Scoped permission",
+      "url": "https://www.agentexperiences.com/axd/patterns#scoped-permission",
+      "kind": "Pattern section",
+      "access": "Public",
+      "note": ""
+    }
+  ],
+  "cases": [],
+  "sites": 3,
+  "sources": 3
+}

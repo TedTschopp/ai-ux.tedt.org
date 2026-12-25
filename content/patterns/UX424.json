@@ -1,0 +1,20 @@
+{
+  "id": "UX424",
+  "cat": "Collaboration and knowledge",
+  "name": "Project summary card",
+  "desc": "Show a project’s progress and participants in a compact card that expands to reveal individual tasks.",
+  "refs": [
+    {
+      "key": "A144",
+      "src": 1,
+      "title": "Project Card",
+      "url": "https://www.affectui.com/components/project-card",
+      "kind": "Component",
+      "access": "Pro code",
+      "note": "Public visual reference. Code requires Pro."
+    }
+  ],
+  "cases": [],
+  "sites": 1,
+  "sources": 1
+}

@@ -1,0 +1,29 @@
+{
+  "id": "UX205",
+  "cat": "Progress and monitoring",
+  "name": "Research activity feed",
+  "desc": "List queries and discoveries as the report takes shape, with links from findings to evidence.",
+  "refs": [
+    {
+      "key": "H17",
+      "src": 20,
+      "title": "Deep-research activity feed",
+      "url": "https://www.aidesign.guide/agentic-ux-patterns/deep-research-activity-feed",
+      "kind": "Product comparison",
+      "access": "Public",
+      "note": "Products include ChatGPT, Gemini, Perplexity."
+    },
+    {
+      "key": "A91",
+      "src": 1,
+      "title": "Deep Research Progress",
+      "url": "https://www.affectui.com/components/deep-research-progress",
+      "kind": "Component",
+      "access": "Pro code",
+      "note": "Public visual reference. Code requires Pro."
+    }
+  ],
+  "cases": [],
+  "sites": 2,
+  "sources": 2
+}

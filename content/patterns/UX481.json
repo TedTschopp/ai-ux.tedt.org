@@ -1,0 +1,29 @@
+{
+  "id": "UX481",
+  "cat": "Search and understanding",
+  "name": "Segmentation brush",
+  "desc": "Show the automatically selected region and let the user paint over inaccurate edges before applying an edit.",
+  "refs": [
+    {
+      "key": "P43",
+      "src": 2,
+      "title": "Background Removal",
+      "url": "https://aiuxplayground.com/pattern/background-removal#evidence",
+      "kind": "Pattern page",
+      "access": "Public",
+      "note": "The Evidence section compares product implementations."
+    },
+    {
+      "key": "T12",
+      "src": 4,
+      "title": "Segment",
+      "url": "https://ai-interaction.com/atlas/task/task_segment",
+      "kind": "Atlas reference",
+      "access": "Public",
+      "note": "See the example and design guidance for this action."
+    }
+  ],
+  "cases": [],
+  "sites": 2,
+  "sources": 2
+}

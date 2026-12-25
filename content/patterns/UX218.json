@@ -1,0 +1,38 @@
+{
+  "id": "UX218",
+  "cat": "Progress and monitoring",
+  "name": "Credit balance",
+  "desc": "Display remaining credits and the cost of a generation next to the consuming action.",
+  "refs": [
+    {
+      "key": "P124",
+      "src": 2,
+      "title": "Cost Transparency",
+      "url": "https://aiuxplayground.com/pattern/cost-transparency#evidence",
+      "kind": "Pattern page",
+      "access": "Public",
+      "note": "The Evidence section compares product implementations."
+    },
+    {
+      "key": "L18",
+      "src": 14,
+      "title": "Generation Tokens",
+      "url": "https://www.aiuxpatterns.com/pattern-generation-tokens.html",
+      "kind": "Pattern page",
+      "access": "Public",
+      "note": ""
+    },
+    {
+      "key": "A199",
+      "src": 1,
+      "title": "Usage Meter",
+      "url": "https://www.affectui.com/components/usage-meter",
+      "kind": "Component",
+      "access": "Pro code",
+      "note": "Public visual reference. Code requires Pro."
+    }
+  ],
+  "cases": [],
+  "sites": 3,
+  "sources": 3
+}

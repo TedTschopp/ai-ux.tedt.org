@@ -1,0 +1,56 @@
+{
+  "id": "UX553",
+  "cat": "Design system workflows",
+  "name": "Annotated wireframes",
+  "desc": "Connect numbered markers to explanatory notes, highlight the relevant control and record questions or unresolved details.",
+  "refs": [
+    {
+      "key": "C132",
+      "src": 2,
+      "title": "Wireframe Callout",
+      "url": "https://aiuxplayground.com/kits/wireframe/callout",
+      "kind": "UI kit",
+      "access": "Public",
+      "note": "Prototype component from AI UX Playground’s independent UI kit."
+    },
+    {
+      "key": "C133",
+      "src": 2,
+      "title": "Wireframe Notes",
+      "url": "https://aiuxplayground.com/kits/wireframe/notes",
+      "kind": "UI kit",
+      "access": "Public",
+      "note": "Prototype component from AI UX Playground’s independent UI kit."
+    },
+    {
+      "key": "C134",
+      "src": 2,
+      "title": "Wireframe Sticky note",
+      "url": "https://aiuxplayground.com/kits/wireframe/note",
+      "kind": "UI kit",
+      "access": "Public",
+      "note": "Prototype component from AI UX Playground’s independent UI kit."
+    },
+    {
+      "key": "C135",
+      "src": 2,
+      "title": "Wireframe Highlight",
+      "url": "https://aiuxplayground.com/kits/wireframe/highlight",
+      "kind": "UI kit",
+      "access": "Public",
+      "note": "Prototype component from AI UX Playground’s independent UI kit."
+    },
+    {
+      "key": "C136",
+      "src": 2,
+      "title": "Wireframe TBD",
+      "url": "https://aiuxplayground.com/kits/wireframe/tbd",
+      "kind": "UI kit",
+      "access": "Public",
+      "note": "Prototype component from AI UX Playground’s independent UI kit."
+    }
+  ],
+  "cases": [],
+  "sites": 1,
+  "sources": 1
+}

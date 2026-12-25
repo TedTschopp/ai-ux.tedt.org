@@ -1,0 +1,65 @@
+{
+  "id": "UX437",
+  "cat": "Interface components",
+  "name": "Task-specific sidebar",
+  "desc": "Group navigation and recent items around the user’s current job, such as research, support or managing automations.",
+  "refs": [
+    {
+      "key": "A270",
+      "src": 1,
+      "title": "Agent Ops Sidebar",
+      "url": "https://www.affectui.com/blocks/agent-ops-sidebar",
+      "kind": "UI block",
+      "access": "Pro code",
+      "note": "Public visual reference. Code requires Pro."
+    },
+    {
+      "key": "A273",
+      "src": 1,
+      "title": "Automation Sidebar",
+      "url": "https://www.affectui.com/blocks/automation-sidebar",
+      "kind": "UI block",
+      "access": "Pro code",
+      "note": "Public visual reference. Code requires Pro."
+    },
+    {
+      "key": "A282",
+      "src": 1,
+      "title": "Platform Sidebar",
+      "url": "https://www.affectui.com/blocks/platform-sidebar",
+      "kind": "UI block",
+      "access": "Pro code",
+      "note": "Public visual reference. Code requires Pro."
+    },
+    {
+      "key": "A284",
+      "src": 1,
+      "title": "Research Sidebar",
+      "url": "https://www.affectui.com/blocks/research-sidebar",
+      "kind": "UI block",
+      "access": "Pro code",
+      "note": "Public visual reference. Code requires Pro."
+    },
+    {
+      "key": "A287",
+      "src": 1,
+      "title": "Support Sidebar",
+      "url": "https://www.affectui.com/blocks/support-sidebar",
+      "kind": "UI block",
+      "access": "Pro code",
+      "note": "Public visual reference. Code requires Pro."
+    },
+    {
+      "key": "C51",
+      "src": 2,
+      "title": "iOS 27 Sidebar",
+      "url": "https://aiuxplayground.com/kits/ios-27/sidebar",
+      "kind": "UI kit",
+      "access": "Public",
+      "note": "Prototype component from AI UX Playground’s independent UI kit."
+    }
+  ],
+  "cases": [],
+  "sites": 2,
+  "sources": 2
+}

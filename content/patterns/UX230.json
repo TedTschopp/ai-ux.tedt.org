@@ -1,0 +1,380 @@
+{
+  "id": "UX230",
+  "cat": "Evidence and trust",
+  "name": "Inline citations",
+  "desc": "Attach source markers to individual claims and make the relevant supporting passage easy to open.",
+  "refs": [
+    {
+      "key": "K25",
+      "src": 9,
+      "title": "Source Anchoring & Grounding",
+      "url": "https://agenticuxpatterns.com/patterns/source-anchoring-grounding",
+      "kind": "Demo",
+      "access": "Public",
+      "note": "Dustin Kirk’s interactive example."
+    },
+    {
+      "key": "H16",
+      "src": 20,
+      "title": "Inline citations and sources panel",
+      "url": "https://www.aidesign.guide/agentic-ux-patterns/inline-citations-and-sources-panel",
+      "kind": "Product comparison",
+      "access": "Public",
+      "note": "Products include NotebookLM, Perplexity, ChatGPT."
+    },
+    {
+      "key": "P103",
+      "src": 2,
+      "title": "Citations",
+      "url": "https://aiuxplayground.com/pattern/citations#evidence",
+      "kind": "Pattern page",
+      "access": "Public",
+      "note": "The Evidence section compares product implementations."
+    },
+    {
+      "key": "G12",
+      "src": 5,
+      "title": "Provide data sources",
+      "url": "https://www.agenticpathdesign.com/ai-patterns/provide-data-sources",
+      "kind": "Pattern page",
+      "access": "Public",
+      "note": "Sharang Sharma’s GenAI design guidance."
+    },
+    {
+      "key": "S14",
+      "src": 7,
+      "title": "Citations",
+      "url": "https://www.shapeof.ai/patterns/citations",
+      "kind": "Pattern page",
+      "access": "Public",
+      "note": "The Examples section follows the pattern guidance."
+    },
+    {
+      "key": "L22",
+      "src": 14,
+      "title": "Show Citations",
+      "url": "https://www.aiuxpatterns.com/pattern-result-citations.html",
+      "kind": "Pattern page",
+      "access": "Public",
+      "note": ""
+    },
+    {
+      "key": "E7",
+      "src": 6,
+      "title": "Citations",
+      "url": "https://www.agentexperiences.com/axd/patterns#citations",
+      "kind": "Pattern section",
+      "access": "Public",
+      "note": ""
+    },
+    {
+      "key": "A62",
+      "src": 1,
+      "title": "Cited Answer",
+      "url": "https://www.affectui.com/components/cited-answer",
+      "kind": "Component",
+      "access": "Pro code",
+      "note": "Public visual reference. Code requires Pro."
+    },
+    {
+      "key": "A42",
+      "src": 1,
+      "title": "AI Answer",
+      "url": "https://www.affectui.com/components/ai-answer",
+      "kind": "Component",
+      "access": "Pro code",
+      "note": "Public visual reference. Code requires Pro."
+    },
+    {
+      "key": "D2",
+      "src": 2,
+      "title": "How to Design AI Citations & Sources UX",
+      "url": "https://aiuxplayground.com/guides/how-to-design-ai-citations#the-core-pattern-attach-evidence-to-claims",
+      "kind": "Illustrated guide",
+      "access": "Public",
+      "note": "Opens the relevant section in the illustrated guide."
+    },
+    {
+      "key": "D8",
+      "src": 2,
+      "title": "Designing better AI chat (part 2 of 2)",
+      "url": "https://aiuxplayground.com/guides/designing-better-ai-chat-part-2#1-trust-is-not-a-vibe-it-is-evidence",
+      "kind": "Illustrated guide",
+      "access": "Public",
+      "note": "Opens the relevant section in the illustrated guide."
+    },
+    {
+      "key": "D11",
+      "src": 2,
+      "title": "The trust stack: 7 patterns that make AI feel safe to use",
+      "url": "https://aiuxplayground.com/guides/trust-stack#1-citations-show-your-work",
+      "kind": "Illustrated guide",
+      "access": "Public",
+      "note": "Opens the relevant section in the illustrated guide."
+    },
+    {
+      "key": "U31",
+      "src": 13,
+      "title": "Citations & traceability",
+      "url": "https://aiverse.design/patterns/observing-citations",
+      "kind": "Gallery",
+      "access": "Pro gallery",
+      "note": "Public description. Full gallery requires sign-in."
+    },
+    {
+      "key": "R15",
+      "src": 17,
+      "title": "Context Awareness",
+      "url": "https://ai-design-patterns.com/#table-of-contents",
+      "kind": "Course outline",
+      "access": "Outline only",
+      "note": "Lesson 15 in the public outline."
+    }
+  ],
+  "cases": [
+    {
+      "src": 2,
+      "title": "Ask Maps by Google Maps: Chat Beside the Map",
+      "url": "https://aiuxplayground.com/teardowns/google-maps/ask-maps",
+      "tag": "Citations",
+      "kind": "Linked review"
+    },
+    {
+      "src": 2,
+      "title": "Ask YouTube: Guides Built From Video",
+      "url": "https://aiuxplayground.com/teardowns/youtube/ask-youtube",
+      "tag": "Citations",
+      "kind": "Linked review"
+    },
+    {
+      "src": 2,
+      "title": "ChatGPT Citations UX: Inline Chips, Popovers & Sources",
+      "url": "https://aiuxplayground.com/teardowns/chatgpt/citations",
+      "tag": "Citations",
+      "kind": "Linked review"
+    },
+    {
+      "src": 2,
+      "title": "ChatGPT Intelligent UI: GPT-6 Generative UI Teardown",
+      "url": "https://aiuxplayground.com/teardowns/chatgpt/intelligent-ui",
+      "tag": "Citations",
+      "kind": "Linked review"
+    },
+    {
+      "src": 2,
+      "title": "ChatGPT vs Perplexity: Citations & Sources UX Compared",
+      "url": "https://aiuxplayground.com/teardowns/compare/trust-privacy-settings",
+      "tag": "Citations",
+      "kind": "Linked review"
+    },
+    {
+      "src": 2,
+      "title": "Google AI Mode Interface Design: Composer UX",
+      "url": "https://aiuxplayground.com/teardowns/google-ai-mode/composer",
+      "tag": "Citations",
+      "kind": "Linked review"
+    },
+    {
+      "src": 2,
+      "title": "Granola Teardown: AI Meeting Notes Without a Bot",
+      "url": "https://aiuxplayground.com/teardowns/granola/meeting-notes",
+      "tag": "Citations",
+      "kind": "Linked review"
+    },
+    {
+      "src": 2,
+      "title": "How to Design an AI Feature: Step-by-Step",
+      "url": "https://aiuxplayground.com/guides/how-to-design-an-ai-feature",
+      "tag": "Citations",
+      "kind": "Linked review"
+    },
+    {
+      "src": 2,
+      "title": "Perplexity Citations UX: Source Chips & Trust Signals",
+      "url": "https://aiuxplayground.com/teardowns/perplexity/citations",
+      "tag": "Citations",
+      "kind": "Linked review"
+    },
+    {
+      "src": 13,
+      "title": "Acrobat's PDF Chat",
+      "url": "https://aiverse.design/browse/acrobat-s-pdf-chat",
+      "tag": "Citations & traceability",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Arc Search's browse for me",
+      "url": "https://aiverse.design/browse/arc-search-s-browse-for-me",
+      "tag": "Citations & traceability",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Delphi's citations",
+      "url": "https://aiverse.design/browse/delphi-citations",
+      "tag": "Citations & traceability",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Gemini's AI Sources",
+      "url": "https://aiverse.design/browse/gemini-ai-sources",
+      "tag": "Citations & traceability",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Gemini's double check response",
+      "url": "https://aiverse.design/browse/gemini-doublecheck",
+      "tag": "Citations & traceability",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Google's Search",
+      "url": "https://aiverse.design/browse/google-search",
+      "tag": "Citations & traceability",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Granola's context referencing",
+      "url": "https://aiverse.design/browse/granola-s-context-referencing",
+      "tag": "Citations & traceability",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "H2O's Chat",
+      "url": "https://aiverse.design/browse/h2o-chat",
+      "tag": "Citations & traceability",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Jenni AI's Chatbot",
+      "url": "https://aiverse.design/browse/jenni-ai-chatbot",
+      "tag": "Citations & traceability",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Legora's autofill action",
+      "url": "https://aiverse.design/browse/legora-autofill-action",
+      "tag": "Citations & traceability",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Legora's citations in a table",
+      "url": "https://aiverse.design/browse/legora-tabular-citations",
+      "tag": "Citations & traceability",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Meta AI's thinking steps",
+      "url": "https://aiverse.design/browse/metaai-thinking-steps",
+      "tag": "Citations & traceability",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Microsoft Bing's search",
+      "url": "https://aiverse.design/browse/bing-search",
+      "tag": "Citations & traceability",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "New Computer's Dot assistant",
+      "url": "https://aiverse.design/browse/new-computer-s-dot-assistant",
+      "tag": "Citations & traceability",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Notion's Q&A",
+      "url": "https://aiverse.design/browse/notion-q-a",
+      "tag": "Citations & traceability",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Notion's Search",
+      "url": "https://aiverse.design/browse/notion-search",
+      "tag": "Citations & traceability",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "NVIDIA's RTX Chatbot",
+      "url": "https://aiverse.design/browse/nvidia-rtx-chatbot",
+      "tag": "Citations & traceability",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Orbital's citing source for real estate docs",
+      "url": "https://aiverse.design/browse/orbital-citing-source-for-real-estate-docs",
+      "tag": "Citations & traceability",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "PDF to Chat",
+      "url": "https://aiverse.design/browse/pdf-to-chat",
+      "tag": "Citations & traceability",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Perplexity's Chatbot",
+      "url": "https://aiverse.design/browse/perplexity-chatbot",
+      "tag": "Citations & traceability",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Reducto's document parsing",
+      "url": "https://aiverse.design/browse/reducto-document-parsing",
+      "tag": "Citations & traceability",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Sana AI's conversational chat",
+      "url": "https://aiverse.design/browse/sana-ai-s-conversational-chat",
+      "tag": "Citations & traceability",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Vic AI's invoice traceability",
+      "url": "https://aiverse.design/browse/vicai-invoice-traceability",
+      "tag": "Citations & traceability",
+      "kind": "Tagged example"
+    }
+  ],
+  "sites": 10,
+  "sources": 10,
+  "guidance": "Keep a citation close to the claim. Give it a meaningful label and link to the relevant passage.",
+  "aliases": [
+    "source attribution",
+    "link to evidence"
+  ],
+  "related": [
+    "UX232",
+    "UX506"
+  ],
+  "failures": [
+    {
+      "name": "Misplaced citation",
+      "impact": "A source beside one sentence can appear to validate the entire paragraph.",
+      "detect": "Follow the citation and match the linked passage to the individual claim.",
+      "repair": "Move the link to the supported claim. Qualify or remove an unsupported assertion.",
+      "test": "Use a fixture with two claims and one supporting source. Confirm the association visually and by keyboard."
+    }
+  ]
+}

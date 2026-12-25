@@ -1,0 +1,74 @@
+{
+  "id": "UX445",
+  "cat": "Interface components",
+  "name": "Empty state",
+  "desc": "Explain why a view has no items and supply a next step, such as creating one or clearing a filter.",
+  "refs": [
+    {
+      "key": "A98",
+      "src": 1,
+      "title": "Empty State",
+      "url": "https://www.affectui.com/components/empty-state",
+      "kind": "Component",
+      "access": "Free code",
+      "note": "Public visual reference. Free component code."
+    },
+    {
+      "key": "C40",
+      "src": 2,
+      "title": "iOS 26 Empty state",
+      "url": "https://aiuxplayground.com/kits/ios-26/empty-state",
+      "kind": "UI kit",
+      "access": "Public",
+      "note": "Prototype component from AI UX Playground’s independent UI kit."
+    },
+    {
+      "key": "C85",
+      "src": 2,
+      "title": "iOS 27 Empty state",
+      "url": "https://aiuxplayground.com/kits/ios-27/empty-state",
+      "kind": "UI kit",
+      "access": "Public",
+      "note": "Prototype component from AI UX Playground’s independent UI kit."
+    },
+    {
+      "key": "C122",
+      "src": 2,
+      "title": "Wireframe Empty state",
+      "url": "https://aiuxplayground.com/kits/wireframe/empty",
+      "kind": "UI kit",
+      "access": "Public",
+      "note": "Prototype component from AI UX Playground’s independent UI kit."
+    },
+    {
+      "key": "D1",
+      "src": 2,
+      "title": "The Eight States Every AI Feature Needs Before Launch",
+      "url": "https://aiuxplayground.com/guides/ai-feature-launch-states#empty",
+      "kind": "Illustrated guide",
+      "access": "Public",
+      "note": "Opens the relevant section in the illustrated guide."
+    },
+    {
+      "key": "D6",
+      "src": 2,
+      "title": "How to Design AI Onboarding & First-Value UX",
+      "url": "https://aiuxplayground.com/guides/how-to-design-ai-onboarding#pattern-spine-examples-empty-states-and-progressive-unlock",
+      "kind": "Illustrated guide",
+      "access": "Public",
+      "note": "Opens the relevant section in the illustrated guide."
+    },
+    {
+      "key": "D15",
+      "src": 2,
+      "title": "Onboarding users to AI: 4 patterns that shorten the blank prompt",
+      "url": "https://aiuxplayground.com/guides/ai-onboarding#2-empty-state-design-turn-blank-into-helpful",
+      "kind": "Illustrated guide",
+      "access": "Public",
+      "note": "Opens the relevant section in the illustrated guide."
+    }
+  ],
+  "cases": [],
+  "sites": 2,
+  "sources": 2
+}

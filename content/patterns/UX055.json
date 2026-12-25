@@ -1,0 +1,38 @@
+{
+  "id": "UX055",
+  "cat": "Prompts and inputs",
+  "name": "Edit and resubmit",
+  "desc": "Allow a user to change a submitted request and run it again with the relevant prior context.",
+  "refs": [
+    {
+      "key": "K17",
+      "src": 9,
+      "title": "Edit Request",
+      "url": "https://agenticuxpatterns.com/patterns/edit-request",
+      "kind": "Demo",
+      "access": "Public",
+      "note": "Dustin Kirk’s interactive example."
+    },
+    {
+      "key": "S9",
+      "src": 7,
+      "title": "Branches",
+      "url": "https://www.shapeof.ai/patterns/branches",
+      "kind": "Pattern page",
+      "access": "Public",
+      "note": "The Examples section follows the pattern guidance."
+    },
+    {
+      "key": "A145",
+      "src": 1,
+      "title": "Prompt History",
+      "url": "https://www.affectui.com/components/prompt-history",
+      "kind": "Component",
+      "access": "Pro code",
+      "note": "Public visual reference. Code requires Pro."
+    }
+  ],
+  "cases": [],
+  "sites": 3,
+  "sources": 3
+}

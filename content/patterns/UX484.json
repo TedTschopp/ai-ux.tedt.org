@@ -1,0 +1,38 @@
+{
+  "id": "UX484",
+  "cat": "Data visualization",
+  "name": "Prediction interval",
+  "desc": "Show a plausible range around a numerical estimate or trend so readers can judge the uncertainty of a forecast.",
+  "refs": [
+    {
+      "key": "T7",
+      "src": 4,
+      "title": "Estimate",
+      "url": "https://ai-interaction.com/atlas/task/task_estimate",
+      "kind": "Atlas reference",
+      "access": "Public",
+      "note": "See the example and design guidance for this action."
+    },
+    {
+      "key": "T9",
+      "src": 4,
+      "title": "Forecast",
+      "url": "https://ai-interaction.com/atlas/task/task_forecast",
+      "kind": "Atlas reference",
+      "access": "Public",
+      "note": "See the example and design guidance for this action."
+    },
+    {
+      "key": "T16",
+      "src": 4,
+      "title": "Regress",
+      "url": "https://ai-interaction.com/atlas/task/task_regress",
+      "kind": "Atlas reference",
+      "access": "Public",
+      "note": "See the example and design guidance for this action."
+    }
+  ],
+  "cases": [],
+  "sites": 1,
+  "sources": 1
+}

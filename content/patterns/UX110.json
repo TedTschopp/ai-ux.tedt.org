@@ -1,0 +1,130 @@
+{
+  "id": "UX110",
+  "cat": "Results and editing",
+  "name": "Rendered preview",
+  "desc": "Display the working result of code, markup or a generated design next to the material that produced it.",
+  "refs": [
+    {
+      "key": "H39",
+      "src": 20,
+      "title": "Canvas / artifact pane with versions",
+      "url": "https://www.aidesign.guide/agentic-ux-patterns/canvas-artifact-pane-with-versions",
+      "kind": "Product comparison",
+      "access": "Public",
+      "note": "Products include Claude, ChatGPT, Le Chat."
+    },
+    {
+      "key": "L23",
+      "src": 14,
+      "title": "Result Rendered Preview",
+      "url": "https://www.aiuxpatterns.com/pattern-result-rendered-preview.html",
+      "kind": "Pattern page",
+      "access": "Public",
+      "note": ""
+    },
+    {
+      "key": "U24",
+      "src": 13,
+      "title": "Preview",
+      "url": "https://aiverse.design/patterns/observing-preview",
+      "kind": "Gallery",
+      "access": "Free account",
+      "note": "Public description. Full gallery requires sign-in."
+    }
+  ],
+  "cases": [
+    {
+      "src": 13,
+      "title": "Antigravity's overseeing agent working",
+      "url": "https://aiverse.design/browse/antigravity-overseeing-agent",
+      "tag": "Preview",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Clay AI's efficient testing to save credits",
+      "url": "https://aiverse.design/browse/clay-s-ai-effective-testing-while-saving-credits",
+      "tag": "Preview",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Clay AI's natural language to formulae",
+      "url": "https://aiverse.design/browse/clay-ai-natural-language-to-condition-formulae-for-actions",
+      "tag": "Preview",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Cofounder's replay",
+      "url": "https://aiverse.design/browse/cofounder-replay",
+      "tag": "Preview",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Dia's autopilot",
+      "url": "https://aiverse.design/browse/dia-autopilot",
+      "tag": "Preview",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Hex's Magic Debug code",
+      "url": "https://aiverse.design/browse/hex-magic-debug-code",
+      "tag": "Preview",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Hex's Magic Edit code",
+      "url": "https://aiverse.design/browse/hex-magic-edit-code",
+      "tag": "Preview",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Hex's Magic Explain code",
+      "url": "https://aiverse.design/browse/hex-magic-explain-code",
+      "tag": "Preview",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Kimi's replay",
+      "url": "https://aiverse.design/browse/kimi-replay",
+      "tag": "Preview",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Origami's multiple artifacts",
+      "url": "https://aiverse.design/browse/origami-multiple-artifacts",
+      "tag": "Preview",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Perplexity's browser playing wordle",
+      "url": "https://aiverse.design/browse/perplexity-browser-cowork",
+      "tag": "Preview",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Zed.dev's granular code editing",
+      "url": "https://aiverse.design/browse/zed-dev-granular-code-editing",
+      "tag": "Preview",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Zed.dev's next edit prediction",
+      "url": "https://aiverse.design/browse/zed-dev-assistive-next-edit-prediction",
+      "tag": "Preview",
+      "kind": "Tagged example"
+    }
+  ],
+  "sites": 3,
+  "sources": 3
+}

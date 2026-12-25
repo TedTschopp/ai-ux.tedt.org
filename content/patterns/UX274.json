@@ -1,0 +1,20 @@
+{
+  "id": "UX274",
+  "cat": "Data and consent",
+  "name": "Third-party sharing consent",
+  "desc": "Name the recipient and the information being shared before asking whether to continue.",
+  "refs": [
+    {
+      "key": "I38",
+      "src": 10,
+      "title": "Consent to data sharing with a third party",
+      "url": "https://catalogue.projectsbyif.com/patterns/consent-to-data-sharing-with-a-third-party/",
+      "kind": "Pattern page",
+      "access": "Public",
+      "note": ""
+    }
+  ],
+  "cases": [],
+  "sites": 1,
+  "sources": 1
+}

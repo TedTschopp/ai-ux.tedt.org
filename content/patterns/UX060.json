@@ -1,0 +1,272 @@
+{
+  "id": "UX060",
+  "cat": "Prompts and inputs",
+  "name": "Multimodal prompt",
+  "desc": "Combine text, images, files or speech in one request and show how the parts fit together.",
+  "refs": [
+    {
+      "key": "P40",
+      "src": 2,
+      "title": "Multimodal Input",
+      "url": "https://aiuxplayground.com/pattern/multimodal-input#evidence",
+      "kind": "Pattern page",
+      "access": "Public",
+      "note": "The Evidence section compares product implementations."
+    },
+    {
+      "key": "W1",
+      "src": 11,
+      "title": "The Modality Matrix",
+      "url": "https://www.voiceofai.io/chapters/modality-matrix",
+      "kind": "Handbook",
+      "access": "Public",
+      "note": "Handbook chapter. Examples appear in the browser after the page loads."
+    },
+    {
+      "key": "U12",
+      "src": 13,
+      "title": "Multi-modal input",
+      "url": "https://aiverse.design/patterns/instructing-multimodal",
+      "kind": "Gallery",
+      "access": "Pro gallery",
+      "note": "Public description. Full gallery requires sign-in."
+    },
+    {
+      "key": "R20",
+      "src": 17,
+      "title": "Interaction Design",
+      "url": "https://ai-design-patterns.com/#table-of-contents",
+      "kind": "Course outline",
+      "access": "Outline only",
+      "note": "Lesson 20 in the public outline."
+    }
+  ],
+  "cases": [
+    {
+      "src": 2,
+      "title": "Google AI Mode Interface Design: Composer UX",
+      "url": "https://aiuxplayground.com/teardowns/google-ai-mode/composer",
+      "tag": "Multimodal Input",
+      "kind": "Linked review"
+    },
+    {
+      "src": 13,
+      "title": "Arc's Pinch to Summarize",
+      "url": "https://aiverse.design/browse/arc-pinch-to-summarize",
+      "tag": "Multi-modal input",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Brilliant Lab's Frame",
+      "url": "https://aiverse.design/browse/brilliant-lab-s-frame",
+      "tag": "Multi-modal input",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Claude's voice input on desktop",
+      "url": "https://aiverse.design/browse/claude-desktop-voice-input",
+      "tag": "Multi-modal input",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Decohere's image reference",
+      "url": "https://aiverse.design/browse/decohere-s-image-reference",
+      "tag": "Multi-modal input",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Figma's dual tone to edit text from a 2D matrix",
+      "url": "https://aiverse.design/browse/figma-s-dual-tone-to-edit-text-from-a-2d-matrix",
+      "tag": "Multi-modal input",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Firefly's structure reference & editing",
+      "url": "https://aiverse.design/browse/firefly-s-structure-reference-editing",
+      "tag": "Multi-modal input",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Flora's image to image creation",
+      "url": "https://aiverse.design/browse/flora-image-to-image-creation",
+      "tag": "Multi-modal input",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Flora's image variant matrix generator",
+      "url": "https://aiverse.design/browse/flora-image-variant-matrix-generator",
+      "tag": "Multi-modal input",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Gemini's chat image input",
+      "url": "https://aiverse.design/browse/gemini-chat-image-input",
+      "tag": "Multi-modal input",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Generating images by overlapping",
+      "url": "https://aiverse.design/browse/generating-images-by-overlapping",
+      "tag": "Multi-modal input",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Goodnotes's text predict",
+      "url": "https://aiverse.design/browse/goodnotes-text-predict",
+      "tag": "Multi-modal input",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Google AI Studio's draw input",
+      "url": "https://aiverse.design/browse/google-studio-draw-input",
+      "tag": "Multi-modal input",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Google Chrome's visual search",
+      "url": "https://aiverse.design/browse/google-lens-visual-search",
+      "tag": "Multi-modal input",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Humane ai pin's hand gestures",
+      "url": "https://aiverse.design/browse/humane-ai-pin-s-hand-gestures",
+      "tag": "Multi-modal input",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Humane ai pin's palm gestures",
+      "url": "https://aiverse.design/browse/humane-ai-pin",
+      "tag": "Multi-modal input",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Hunger station's eye tracking to choose food item",
+      "url": "https://aiverse.design/browse/hunger-station-s-eye-tracking-to-choose-food-item",
+      "tag": "Multi-modal input",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Ideogram's canvas combining images with AI",
+      "url": "https://aiverse.design/browse/ideogram-canvas-combining-images-with-ai",
+      "tag": "Multi-modal input",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Image generation by remixing",
+      "url": "https://aiverse.design/browse/image-generation-by-remixing",
+      "tag": "Multi-modal input",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "iPadOS's calculator solving math problems in your handwritting",
+      "url": "https://aiverse.design/browse/ipados-calculator-solving-math-problems-in-your-handwritting",
+      "tag": "Multi-modal input",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "iPadOS's image generation using a rough sketch",
+      "url": "https://aiverse.design/browse/ipados-image-generation-using-a-rough-sketch",
+      "tag": "Multi-modal input",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "JAWS's Audio guide to look at the camera for blind people",
+      "url": "https://aiverse.design/browse/jaws-audio-guide-for-clear-webcam-view",
+      "tag": "Multi-modal input",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Karumi's auto-mute for where user's chatting",
+      "url": "https://aiverse.design/browse/karumi-auto-mute",
+      "tag": "Multi-modal input",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Karumi's chatbar with voice mode",
+      "url": "https://aiverse.design/browse/karumi-chatbar-with-voice-mode",
+      "tag": "Multi-modal input",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Krea AI's Realtime image generation",
+      "url": "https://aiverse.design/browse/krea-ai-s-realtime-image-generation",
+      "tag": "Multi-modal input",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "New Computer's Dot assistant",
+      "url": "https://aiverse.design/browse/new-computer-s-dot-assistant",
+      "tag": "Multi-modal input",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Photomath's scan to get step-by-step solution",
+      "url": "https://aiverse.design/browse/photomath-s-scan-to-get-step-by-step-solution",
+      "tag": "Multi-modal input",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Roomsmith's adding objects by drawing",
+      "url": "https://aiverse.design/browse/roomsmith-drawing-objects",
+      "tag": "Multi-modal input",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "RunwayML's multi-modal moodboard",
+      "url": "https://aiverse.design/browse/runway-multimodal",
+      "tag": "Multi-modal input",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Samsung's circle to search",
+      "url": "https://aiverse.design/browse/samsung-s-circle-to-search",
+      "tag": "Multi-modal input",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "v0's Vercel Screenshot to Code",
+      "url": "https://aiverse.design/browse/v0-vercel-screenshot-to-code",
+      "tag": "Multi-modal input",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Variant's UI style picker",
+      "url": "https://aiverse.design/browse/variant-ui-stylepicker",
+      "tag": "Multi-modal input",
+      "kind": "Tagged example"
+    }
+  ],
+  "sites": 4,
+  "sources": 4
+}

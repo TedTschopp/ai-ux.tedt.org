@@ -1,0 +1,185 @@
+{
+  "id": "UX197",
+  "cat": "Progress and monitoring",
+  "name": "Real-time run workspace",
+  "desc": "Place the request, materials, progress and output together so the user can inspect a job without leaving its context.",
+  "refs": [
+    {
+      "key": "A41",
+      "src": 1,
+      "title": "Agent Workbench",
+      "url": "https://www.affectui.com/components/agent-workbench",
+      "kind": "Component",
+      "access": "Pro code",
+      "note": "Public visual reference. Code requires Pro."
+    },
+    {
+      "key": "A218",
+      "src": 1,
+      "title": "Agent / Run Detail",
+      "url": "https://www.affectui.com/screens/agent-run-detail",
+      "kind": "Screen",
+      "access": "Pro code",
+      "note": "Public visual reference. Code requires Pro."
+    },
+    {
+      "key": "A228",
+      "src": 1,
+      "title": "AI Chat / Agent Run",
+      "url": "https://www.affectui.com/screens/ai-chat-agents",
+      "kind": "Screen",
+      "access": "Pro code",
+      "note": "Public visual reference. Code requires Pro."
+    },
+    {
+      "key": "A235",
+      "src": 1,
+      "title": "AI Chat / Run",
+      "url": "https://www.affectui.com/screens/agent-run",
+      "kind": "Screen",
+      "access": "Pro code",
+      "note": "Public visual reference. Code requires Pro."
+    },
+    {
+      "key": "A315",
+      "src": 1,
+      "title": "Agent UI in React: tasks, progress and human control",
+      "url": "https://www.affectui.com/guides/agent-ui-react",
+      "kind": "Guide",
+      "access": "Public",
+      "note": ""
+    },
+    {
+      "key": "U29",
+      "src": 13,
+      "title": "Agent observability",
+      "url": "https://aiverse.design/patterns",
+      "kind": "Index entry",
+      "access": "Coming soon",
+      "note": "Listed as upcoming on the index."
+    }
+  ],
+  "cases": [
+    {
+      "src": 13,
+      "title": "Antigravity's agent action history",
+      "url": "https://aiverse.design/browse/antigravity-agent-action-history",
+      "tag": "Agent observability",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Claude code's inbox of multiple agents",
+      "url": "https://aiverse.design/browse/claude-code-multiple-agents",
+      "tag": "Agent observability",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Cofounder's replay",
+      "url": "https://aiverse.design/browse/cofounder-replay",
+      "tag": "Agent observability",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Cresta's agent handoff",
+      "url": "https://aiverse.design/browse/cresta-agent-handoff",
+      "tag": "Agent observability",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Cresta's command center",
+      "url": "https://aiverse.design/browse/cresta-command-center",
+      "tag": "Agent observability",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Cursor's computer use",
+      "url": "https://aiverse.design/browse/cursor-computer-use",
+      "tag": "Agent observability",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Cursor's tool call density slider",
+      "url": "https://aiverse.design/browse/cursor-tool-call-density-slider",
+      "tag": "Agent observability",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Dia's autopilot",
+      "url": "https://aiverse.design/browse/dia-autopilot",
+      "tag": "Agent observability",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Hyperagent's command center",
+      "url": "https://aiverse.design/browse/hyperagent-command-center",
+      "tag": "Agent observability",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Intent's orchestration of coding agents",
+      "url": "https://aiverse.design/browse/intent-orchestration",
+      "tag": "Agent observability",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Kimi's agent swarm",
+      "url": "https://aiverse.design/browse/kimi-swarm",
+      "tag": "Agent observability",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Kimi's replay",
+      "url": "https://aiverse.design/browse/kimi-replay",
+      "tag": "Agent observability",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Manus credit usage",
+      "url": "https://aiverse.design/browse/manus-credit-usage",
+      "tag": "Agent observability",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Manus parallel chats states",
+      "url": "https://aiverse.design/browse/manus-chat-status",
+      "tag": "Agent observability",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Origami's inbox of tasks",
+      "url": "https://aiverse.design/browse/origami-inbox",
+      "tag": "Agent observability",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Roro's multiple agents orchestration",
+      "url": "https://aiverse.design/browse/roro-multipleagents",
+      "tag": "Agent observability",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Tldraw computer's infinite canvas",
+      "url": "https://aiverse.design/browse/tldraw-computer-infinite-canvas",
+      "tag": "Agent observability",
+      "kind": "Tagged example"
+    }
+  ],
+  "sites": 2,
+  "sources": 2
+}

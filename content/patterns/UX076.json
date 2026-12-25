@@ -1,0 +1,120 @@
+{
+  "id": "UX076",
+  "cat": "Prompts and inputs",
+  "name": "Persona selection",
+  "desc": "Choose a role or point of view for the assistant and preview how that will change the result.",
+  "refs": [
+    {
+      "key": "K38",
+      "src": 9,
+      "title": "Agent Persona Profiles & Settings",
+      "url": "https://agenticuxpatterns.com/patterns/preference-persona-settings",
+      "kind": "Demo",
+      "access": "Public",
+      "note": "Dustin Kirk’s interactive example."
+    },
+    {
+      "key": "P88",
+      "src": 2,
+      "title": "Persona Selector",
+      "url": "https://aiuxplayground.com/pattern/persona-selector#evidence",
+      "kind": "Pattern page",
+      "access": "Public",
+      "note": "The Evidence section compares product implementations."
+    },
+    {
+      "key": "S45",
+      "src": 7,
+      "title": "Personality",
+      "url": "https://www.shapeof.ai/patterns/personality",
+      "kind": "Pattern page",
+      "access": "Public",
+      "note": "The Examples section follows the pattern guidance."
+    },
+    {
+      "key": "R16 R25",
+      "src": 17,
+      "title": "Onboarding AI Features · Designing Input UX (Part 2)",
+      "url": "https://ai-design-patterns.com/#table-of-contents",
+      "kind": "Course outline",
+      "access": "Outline only",
+      "note": "Lessons 16 and 25 in the public outline. Lesson 16 is upcoming."
+    },
+    {
+      "key": "N1",
+      "src": 18,
+      "title": "Design patterns for AI products",
+      "url": "https://maven.com/web-adventures/design-patterns-ai-interfaces#outcomes",
+      "kind": "Course outline",
+      "access": "Outline only",
+      "note": ""
+    }
+  ],
+  "cases": [
+    {
+      "src": 2,
+      "title": "ChatGPT Interface Design: Composer & Input Bar UX",
+      "url": "https://aiuxplayground.com/teardowns/chatgpt/composer",
+      "tag": "Persona Selector",
+      "kind": "Linked review"
+    },
+    {
+      "src": 2,
+      "title": "ChatGPT UX Teardown: Personalization & memory",
+      "url": "https://aiuxplayground.com/teardowns/chatgpt/personalization",
+      "tag": "Persona Selector",
+      "kind": "Linked review"
+    },
+    {
+      "src": 2,
+      "title": "ChatGPT vs Claude vs Perplexity: Personalization & Memory UX",
+      "url": "https://aiuxplayground.com/teardowns/compare/personalization-memory",
+      "tag": "Persona Selector",
+      "kind": "Linked review"
+    },
+    {
+      "src": 2,
+      "title": "Claude Interface Design: Composer & Skills UX",
+      "url": "https://aiuxplayground.com/teardowns/claude/composer",
+      "tag": "Persona Selector",
+      "kind": "Linked review"
+    },
+    {
+      "src": 2,
+      "title": "Claude UX Teardown: Personalization & memory",
+      "url": "https://aiuxplayground.com/teardowns/claude/personalization",
+      "tag": "Persona Selector",
+      "kind": "Linked review"
+    },
+    {
+      "src": 2,
+      "title": "Google Gemini Interface Design: Composer UX",
+      "url": "https://aiuxplayground.com/teardowns/gemini/composer",
+      "tag": "Persona Selector",
+      "kind": "Linked review"
+    },
+    {
+      "src": 2,
+      "title": "Lovable Interface Design: Build Composer UX",
+      "url": "https://aiuxplayground.com/teardowns/lovable/composer",
+      "tag": "Persona Selector",
+      "kind": "Linked review"
+    },
+    {
+      "src": 2,
+      "title": "Perplexity Interface Design: Search Composer UX",
+      "url": "https://aiuxplayground.com/teardowns/perplexity/composer",
+      "tag": "Persona Selector",
+      "kind": "Linked review"
+    },
+    {
+      "src": 2,
+      "title": "Perplexity UX Teardown: Personalization & memory",
+      "url": "https://aiuxplayground.com/teardowns/perplexity/personalization",
+      "tag": "Persona Selector",
+      "kind": "Linked review"
+    }
+  ],
+  "sites": 5,
+  "sources": 5
+}

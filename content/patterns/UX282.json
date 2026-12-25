@@ -1,0 +1,29 @@
+{
+  "id": "UX282",
+  "cat": "Data and consent",
+  "name": "Share an agent",
+  "desc": "Identify who can run a shared assistant and which knowledge or answers they may see through it.",
+  "refs": [
+    {
+      "key": "K48",
+      "src": 9,
+      "title": "Access & Permission Tiers for Agents",
+      "url": "https://agenticuxpatterns.com/patterns/access-permission-tiers",
+      "kind": "Demo",
+      "access": "Public",
+      "note": "Dustin Kirk’s interactive example."
+    },
+    {
+      "key": "H50",
+      "src": 20,
+      "title": "Share an agent and check who can see its answers",
+      "url": "https://www.aidesign.guide/agentic-ux-patterns/share-an-agent-and-check-who-can-see-its-answers",
+      "kind": "Product comparison",
+      "access": "Public",
+      "note": "Products include Notion, SharePoint in Teams."
+    }
+  ],
+  "cases": [],
+  "sites": 2,
+  "sources": 2
+}

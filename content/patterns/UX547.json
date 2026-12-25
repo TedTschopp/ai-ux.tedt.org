@@ -1,0 +1,20 @@
+{
+  "id": "UX547",
+  "cat": "Interface components",
+  "name": "Radio group",
+  "desc": "Display all available choices together and let users select one, clearing the previously selected option.",
+  "refs": [
+    {
+      "key": "C113",
+      "src": 2,
+      "title": "Wireframe Radio",
+      "url": "https://aiuxplayground.com/kits/wireframe/radio",
+      "kind": "UI kit",
+      "access": "Public",
+      "note": "Prototype component from AI UX Playground’s independent UI kit."
+    }
+  ],
+  "cases": [],
+  "sites": 1,
+  "sources": 1
+}

@@ -1,0 +1,20 @@
+{
+  "id": "UX032",
+  "cat": "Conversation and navigation",
+  "name": "Pin a message",
+  "desc": "Keep a message visible or easy to revisit as the conversation grows.",
+  "refs": [
+    {
+      "key": "P54",
+      "src": 2,
+      "title": "Message Pinning",
+      "url": "https://aiuxplayground.com/pattern/message-pinning#evidence",
+      "kind": "Pattern page",
+      "access": "Public",
+      "note": "The Evidence section compares product implementations."
+    }
+  ],
+  "cases": [],
+  "sites": 1,
+  "sources": 1
+}

@@ -1,0 +1,38 @@
+{
+  "id": "UX264",
+  "cat": "Feedback and recovery",
+  "name": "Escalation routing",
+  "desc": "Route unresolved tasks to an appropriate specialist or fallback channel with a short account of prior attempts.",
+  "refs": [
+    {
+      "key": "K36",
+      "src": 9,
+      "title": "Escalation & Fallback Routing",
+      "url": "https://agenticuxpatterns.com/patterns/escalation-fallback-routing",
+      "kind": "Demo",
+      "access": "Public",
+      "note": "Dustin Kirk’s interactive example."
+    },
+    {
+      "key": "E14",
+      "src": 6,
+      "title": "Graceful escalation",
+      "url": "https://www.agentexperiences.com/axd/patterns#graceful-escalation",
+      "kind": "Pattern section",
+      "access": "Public",
+      "note": ""
+    },
+    {
+      "key": "W18",
+      "src": 11,
+      "title": "Intro to Multi-Agent Systems Vol 1",
+      "url": "https://www.voiceofai.io/chapters/multi-agent-systems-vol-1",
+      "kind": "Handbook",
+      "access": "Public",
+      "note": "Handbook chapter. Examples appear in the browser after the page loads."
+    }
+  ],
+  "cases": [],
+  "sites": 3,
+  "sources": 3
+}

@@ -1,0 +1,47 @@
+{
+  "id": "UX023",
+  "cat": "Conversation and navigation",
+  "name": "Chat home with context",
+  "desc": "Combine a prominent prompt field with recent activity, connected tools or suggested tasks on the starting screen.",
+  "refs": [
+    {
+      "key": "S20",
+      "src": 7,
+      "title": "Initial CTA",
+      "url": "https://www.shapeof.ai/patterns/cta",
+      "kind": "Pattern page",
+      "access": "Public",
+      "note": "The Examples section follows the pattern guidance."
+    },
+    {
+      "key": "A232",
+      "src": 1,
+      "title": "AI Chat / Overview",
+      "url": "https://www.affectui.com/screens/assistant-overview",
+      "kind": "Screen",
+      "access": "Pro code",
+      "note": "Public visual reference. Code requires Pro."
+    },
+    {
+      "key": "A237",
+      "src": 1,
+      "title": "AI Chat / Start",
+      "url": "https://www.affectui.com/screens/assistant-home",
+      "kind": "Screen",
+      "access": "Pro code",
+      "note": "Public visual reference. Code requires Pro."
+    },
+    {
+      "key": "D3",
+      "src": 2,
+      "title": "How to Design AI Chat Composer UX",
+      "url": "https://aiuxplayground.com/guides/how-to-design-ai-chat-composer#what-composer-ux-actually-means",
+      "kind": "Illustrated guide",
+      "access": "Public",
+      "note": "Opens the relevant section in the illustrated guide."
+    }
+  ],
+  "cases": [],
+  "sites": 3,
+  "sources": 3
+}

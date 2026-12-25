@@ -1,0 +1,83 @@
+{
+  "id": "UX019",
+  "cat": "Conversation and navigation",
+  "name": "Full-page conversation",
+  "desc": "Give a conversation the main workspace when the user’s task revolves around a dialogue and its history.",
+  "refs": [
+    {
+      "key": "E4",
+      "src": 6,
+      "title": "Full-screen chat",
+      "url": "https://www.agentexperiences.com/axd/patterns#fullscreen-chat",
+      "kind": "Pattern section",
+      "access": "Public",
+      "note": ""
+    },
+    {
+      "key": "C34",
+      "src": 2,
+      "title": "iOS 26 Messages",
+      "url": "https://aiuxplayground.com/kits/ios-26/messages",
+      "kind": "UI kit",
+      "access": "Public",
+      "note": "Prototype component from AI UX Playground’s independent UI kit."
+    },
+    {
+      "key": "C79",
+      "src": 2,
+      "title": "iOS 27 Messages",
+      "url": "https://aiuxplayground.com/kits/ios-27/messages",
+      "kind": "UI kit",
+      "access": "Public",
+      "note": "Prototype component from AI UX Playground’s independent UI kit."
+    },
+    {
+      "key": "C108",
+      "src": 2,
+      "title": "Wireframe Chat",
+      "url": "https://aiuxplayground.com/kits/wireframe/chat",
+      "kind": "UI kit",
+      "access": "Public",
+      "note": "Prototype component from AI UX Playground’s independent UI kit."
+    },
+    {
+      "key": "A302",
+      "src": 1,
+      "title": "React components for AI chat interfaces",
+      "url": "https://www.affectui.com/guides/ai-chat-ui-components-react",
+      "kind": "Guide",
+      "access": "Public",
+      "note": ""
+    },
+    {
+      "key": "Q2",
+      "src": 2,
+      "title": "Chat UX Framework",
+      "url": "https://aiuxplayground.com/frameworks/chat-ux",
+      "kind": "Framework",
+      "access": "Public",
+      "note": "Related framework that puts the interaction in context."
+    },
+    {
+      "key": "X6",
+      "src": 4,
+      "title": "Chat Interface",
+      "url": "https://ai-interaction.com/atlas/touchpoints",
+      "kind": "Touchpoint",
+      "access": "Public",
+      "note": "Find “Chat Interface” in the touchpoint list."
+    },
+    {
+      "key": "R18",
+      "src": 17,
+      "title": "Scaffolding (Part 1)",
+      "url": "https://ai-design-patterns.com/#table-of-contents",
+      "kind": "Course outline",
+      "access": "Outline only",
+      "note": "Lesson 18 in the public outline."
+    }
+  ],
+  "cases": [],
+  "sites": 5,
+  "sources": 5
+}

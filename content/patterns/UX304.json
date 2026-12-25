@@ -1,0 +1,20 @@
+{
+  "id": "UX304",
+  "cat": "Sign-in and security",
+  "name": "Security settings",
+  "desc": "Group sign-in policies, identity provider settings and two-step verification in a single management area.",
+  "refs": [
+    {
+      "key": "A266",
+      "src": 1,
+      "title": "Settings / Security",
+      "url": "https://www.affectui.com/screens/settings-security",
+      "kind": "Screen",
+      "access": "Pro code",
+      "note": "Public visual reference. Code requires Pro."
+    }
+  ],
+  "cases": [],
+  "sites": 1,
+  "sources": 1
+}

@@ -1,0 +1,56 @@
+{
+  "id": "UX051",
+  "cat": "Prompts and inputs",
+  "name": "Contextual prompt controls",
+  "desc": "Show relevant chips, ranges or dropdowns as the request develops, so intent can be narrowed without rewriting it.",
+  "refs": [
+    {
+      "key": "G14",
+      "src": 5,
+      "title": "Provide contextual input parameters",
+      "url": "https://www.agenticpathdesign.com/ai-patterns/provide-contextual-input-parameters",
+      "kind": "Pattern page",
+      "access": "Public",
+      "note": "Sharang Sharma’s GenAI design guidance."
+    },
+    {
+      "key": "L10",
+      "src": 14,
+      "title": "Configurable Controls",
+      "url": "https://www.aiuxpatterns.com/pattern-configure-controls.html",
+      "kind": "Pattern page",
+      "access": "Public",
+      "note": ""
+    },
+    {
+      "key": "F1 F3",
+      "src": 16,
+      "title": "Search controls · Content creation controls",
+      "url": "https://uxdesign.cc/how-can-ai-ui-capture-intent-d7a6d0393ded",
+      "kind": "Article section",
+      "access": "Medium",
+      "note": "Sections 1 and 3 of the article."
+    },
+    {
+      "key": "R24",
+      "src": 17,
+      "title": "Designing Input UX (Part 1)",
+      "url": "https://ai-design-patterns.com/#table-of-contents",
+      "kind": "Course outline",
+      "access": "Outline only",
+      "note": "Lesson 24 in the public outline."
+    },
+    {
+      "key": "N1",
+      "src": 18,
+      "title": "Design patterns for AI products",
+      "url": "https://maven.com/web-adventures/design-patterns-ai-interfaces#outcomes",
+      "kind": "Course outline",
+      "access": "Outline only",
+      "note": ""
+    }
+  ],
+  "cases": [],
+  "sites": 5,
+  "sources": 5
+}

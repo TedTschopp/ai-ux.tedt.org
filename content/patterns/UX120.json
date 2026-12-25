@@ -1,0 +1,20 @@
+{
+  "id": "UX120",
+  "cat": "Results and editing",
+  "name": "Output usage analytics",
+  "desc": "Display how often a generated item was used, shared or revised so its author can evaluate its utility.",
+  "refs": [
+    {
+      "key": "P100",
+      "src": 2,
+      "title": "Output Analytics",
+      "url": "https://aiuxplayground.com/pattern/output-analytics#evidence",
+      "kind": "Pattern page",
+      "access": "Public",
+      "note": "The Evidence section compares product implementations."
+    }
+  ],
+  "cases": [],
+  "sites": 1,
+  "sources": 1
+}

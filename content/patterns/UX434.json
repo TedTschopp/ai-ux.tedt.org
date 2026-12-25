@@ -1,0 +1,20 @@
+{
+  "id": "UX434",
+  "cat": "Shopping and payments",
+  "name": "Invoice adjustment",
+  "desc": "Show the original invoice and its credit note together so people can reconcile line items and revised totals.",
+  "refs": [
+    {
+      "key": "A275",
+      "src": 1,
+      "title": "Invoice & Credit Note",
+      "url": "https://www.affectui.com/blocks/invoice-credit",
+      "kind": "UI block",
+      "access": "Pro code",
+      "note": "Public visual reference. Code requires Pro."
+    }
+  ],
+  "cases": [],
+  "sites": 1,
+  "sources": 1
+}

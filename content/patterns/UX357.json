@@ -1,0 +1,20 @@
+{
+  "id": "UX357",
+  "cat": "Shopping and payments",
+  "name": "Personalized checkout",
+  "desc": "Prefill relevant payment, address and delivery preferences while keeping each choice reviewable.",
+  "refs": [
+    {
+      "key": "P83",
+      "src": 2,
+      "title": "Personalized Checkout",
+      "url": "https://aiuxplayground.com/pattern/personalized-checkout#evidence",
+      "kind": "Pattern page",
+      "access": "Public",
+      "note": "The Evidence section compares product implementations."
+    }
+  ],
+  "cases": [],
+  "sites": 1,
+  "sources": 1
+}

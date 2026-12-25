@@ -1,0 +1,29 @@
+{
+  "id": "UX505",
+  "cat": "Feedback and recovery",
+  "name": "Report a wrong citation",
+  "desc": "Give readers a way to flag a mismatched source at the affected claim and preserve enough context to correct it.",
+  "refs": [
+    {
+      "key": "P103",
+      "src": 2,
+      "title": "Citations",
+      "url": "https://aiuxplayground.com/pattern/citations#evidence",
+      "kind": "Pattern page",
+      "access": "Public",
+      "note": "The Evidence section compares product implementations."
+    },
+    {
+      "key": "D2",
+      "src": 2,
+      "title": "How to Design AI Citations & Sources UX",
+      "url": "https://aiuxplayground.com/guides/how-to-design-ai-citations#pattern-spine-preview-audit-and-correction",
+      "kind": "Illustrated guide",
+      "access": "Public",
+      "note": "Opens the relevant section in the illustrated guide."
+    }
+  ],
+  "cases": [],
+  "sites": 1,
+  "sources": 1
+}

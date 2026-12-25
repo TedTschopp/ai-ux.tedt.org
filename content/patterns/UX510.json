@@ -1,0 +1,20 @@
+{
+  "id": "UX510",
+  "cat": "Progress and monitoring",
+  "name": "Partial blockage",
+  "desc": "Keep independent work moving while one decision waits for a person. Identify exactly what is blocked.",
+  "refs": [
+    {
+      "key": "B3",
+      "src": 6,
+      "title": "Designing for Agent Work Nobody Is Watching",
+      "url": "https://www.agentexperiences.com/blog/background-agent-work",
+      "kind": "Field notes",
+      "access": "Public",
+      "note": ""
+    }
+  ],
+  "cases": [],
+  "sites": 1,
+  "sources": 1
+}

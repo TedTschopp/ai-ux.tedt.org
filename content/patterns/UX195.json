@@ -1,0 +1,47 @@
+{
+  "id": "UX195",
+  "cat": "Progress and monitoring",
+  "name": "Live plan checklist",
+  "desc": "Show the current step, completed work and remaining items. Update the list when the plan changes.",
+  "refs": [
+    {
+      "key": "H13",
+      "src": 20,
+      "title": "Live plan / to-do checklist",
+      "url": "https://www.aidesign.guide/agentic-ux-patterns/live-plan-to-do-checklist",
+      "kind": "Product comparison",
+      "access": "Public",
+      "note": "Products include Cursor, Codex, Relevance AI."
+    },
+    {
+      "key": "E22",
+      "src": 6,
+      "title": "Live plan",
+      "url": "https://www.agentexperiences.com/axd/patterns#live-plan",
+      "kind": "Pattern section",
+      "access": "Public",
+      "note": ""
+    },
+    {
+      "key": "A26",
+      "src": 1,
+      "title": "Agent Plan",
+      "url": "https://www.affectui.com/components/agent-plan",
+      "kind": "Component",
+      "access": "Pro code",
+      "note": "Public visual reference. Code requires Pro."
+    },
+    {
+      "key": "A235",
+      "src": 1,
+      "title": "AI Chat / Run",
+      "url": "https://www.affectui.com/screens/agent-run",
+      "kind": "Screen",
+      "access": "Pro code",
+      "note": "Public visual reference. Code requires Pro."
+    }
+  ],
+  "cases": [],
+  "sites": 3,
+  "sources": 3
+}

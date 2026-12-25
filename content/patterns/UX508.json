@@ -1,0 +1,39 @@
+{
+  "id": "UX508",
+  "cat": "Delegation and permissions",
+  "name": "Reapprove a changed plan",
+  "desc": "When an approved plan changes materially, show the difference and request a fresh decision before exceeding its original scope.",
+  "refs": [
+    {
+      "key": "B2",
+      "src": 6,
+      "title": "Your Agent's Architecture Is a UX Decision",
+      "url": "https://www.agentexperiences.com/blog/agent-architecture-ux-decision",
+      "kind": "Field notes",
+      "access": "Public",
+      "note": ""
+    }
+  ],
+  "cases": [],
+  "sites": 1,
+  "sources": 1,
+  "guidance": "Treat an approval as permission for the version the person saw. Reopen the decision when the recipient, scope, amount or other material detail changes.",
+  "aliases": [
+    "recipient changed",
+    "approve again",
+    "authorization invalidation"
+  ],
+  "related": [
+    "UX176",
+    "UX178"
+  ],
+  "failures": [
+    {
+      "name": "Stale approval",
+      "impact": "A revised plan can affect someone the user never approved.",
+      "detect": "Approve a draft, change the recipient before execution and try to proceed.",
+      "repair": "Tie approval to the reviewed action. Invalidate it on material change and show the difference.",
+      "test": "Assert zero sends until the new recipient is explicitly approved. A declined revision must stay unsent."
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "id": "UX469",
+  "cat": "Data visualization",
+  "name": "Metric card",
+  "desc": "Display one important number with units, comparison and a small trend when it aids interpretation.",
+  "refs": [
+    {
+      "key": "A173",
+      "src": 1,
+      "title": "Stat Card",
+      "url": "https://www.affectui.com/components/stat-card",
+      "kind": "Component",
+      "access": "Pro code",
+      "note": "Public visual reference. Code requires Pro."
+    },
+    {
+      "key": "A119",
+      "src": 1,
+      "title": "KPI Chart",
+      "url": "https://www.affectui.com/components/kpi-chart",
+      "kind": "Component",
+      "access": "Pro code",
+      "note": "Public visual reference. Code requires Pro."
+    }
+  ],
+  "cases": [],
+  "sites": 1,
+  "sources": 1
+}

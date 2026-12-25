@@ -1,0 +1,20 @@
+{
+  "id": "UX405",
+  "cat": "Operations and diagnostics",
+  "name": "Rule evaluation table",
+  "desc": "List candidate rules, highlight matched conditions and show which rule produced the outcome.",
+  "refs": [
+    {
+      "key": "A89",
+      "src": 1,
+      "title": "Decision Table",
+      "url": "https://www.affectui.com/components/decision-table",
+      "kind": "Component",
+      "access": "Pro code",
+      "note": "Public visual reference. Code requires Pro."
+    }
+  ],
+  "cases": [],
+  "sites": 1,
+  "sources": 1
+}

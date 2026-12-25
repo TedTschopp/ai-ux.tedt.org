@@ -1,0 +1,74 @@
+{
+  "id": "UX013",
+  "cat": "Discovery and onboarding",
+  "name": "Progressive feature release",
+  "desc": "Introduce new capabilities after earlier tasks are familiar, so users can learn in stages.",
+  "refs": [
+    {
+      "key": "P120",
+      "src": 2,
+      "title": "Progressive Feature Unlock",
+      "url": "https://aiuxplayground.com/pattern/progressive-feature-unlock#evidence",
+      "kind": "Pattern page",
+      "access": "Public",
+      "note": "The Evidence section compares product implementations."
+    },
+    {
+      "key": "G5",
+      "src": 5,
+      "title": "Progressive AI adoption",
+      "url": "https://www.agenticpathdesign.com/ai-patterns/progressive-ai-adoption",
+      "kind": "Pattern page",
+      "access": "Public",
+      "note": "Sharang Sharma’s GenAI design guidance."
+    },
+    {
+      "key": "D15",
+      "src": 2,
+      "title": "Onboarding users to AI: 4 patterns that shorten the blank prompt",
+      "url": "https://aiuxplayground.com/guides/ai-onboarding#3-progressive-feature-unlock-prevent-overwhelm",
+      "kind": "Illustrated guide",
+      "access": "Public",
+      "note": "Opens the relevant section in the illustrated guide."
+    }
+  ],
+  "cases": [
+    {
+      "src": 2,
+      "title": "Lovable Onboarding UX: Role & Setup Wizard",
+      "url": "https://aiuxplayground.com/teardowns/lovable/onboarding",
+      "tag": "Progressive Feature Unlock",
+      "kind": "Linked review"
+    },
+    {
+      "src": 2,
+      "title": "Manus UX Teardown: Onboarding",
+      "url": "https://aiuxplayground.com/teardowns/manus/onboarding",
+      "tag": "Progressive Feature Unlock",
+      "kind": "Linked review"
+    },
+    {
+      "src": 2,
+      "title": "Manus vs DeepSeek vs Perplexity vs Lovable: Pricing & Upgrade UX",
+      "url": "https://aiuxplayground.com/teardowns/compare/pricing-upgrade",
+      "tag": "Progressive Feature Unlock",
+      "kind": "Linked review"
+    },
+    {
+      "src": 2,
+      "title": "Notion AI vs Lovable vs Manus: Onboarding & First-Value UX",
+      "url": "https://aiuxplayground.com/teardowns/compare/ai-onboarding-first-value",
+      "tag": "Progressive Feature Unlock",
+      "kind": "Linked review"
+    },
+    {
+      "src": 2,
+      "title": "Perplexity UX Teardown: Personalization & memory",
+      "url": "https://aiuxplayground.com/teardowns/perplexity/personalization",
+      "tag": "Progressive Feature Unlock",
+      "kind": "Linked review"
+    }
+  ],
+  "sites": 2,
+  "sources": 2
+}

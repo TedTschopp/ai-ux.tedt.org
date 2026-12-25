@@ -1,0 +1,20 @@
+{
+  "id": "UX238",
+  "cat": "Evidence and trust",
+  "name": "Evidence timeline",
+  "desc": "Show how new sources changed the system’s assessment over the course of a task.",
+  "refs": [
+    {
+      "key": "A49",
+      "src": 1,
+      "title": "Belief Trail",
+      "url": "https://www.affectui.com/components/belief-trail",
+      "kind": "Component",
+      "access": "Pro code",
+      "note": "Public visual reference. Code requires Pro."
+    }
+  ],
+  "cases": [],
+  "sites": 1,
+  "sources": 1
+}

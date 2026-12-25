@@ -1,0 +1,65 @@
+# AI-UX.tedt.org
+
+AI-UX is a searchable design pattern library for people and coding agents. The first release has 557 reference entries. The 24 illustrations are static, and the ten entries with review notes contain proposed checks. The verified component and interactive example counts both start at zero.
+
+## Local preview
+
+Run these commands from the project directory with Python 3.10 or newer.
+
+```sh
+python3 build.py
+python3 -m http.server 8641 --bind 127.0.0.1 --directory dist
+```
+
+Visit [the local catalog](http://127.0.0.1:8641/). The local header uses a snapshot of TedT.org’s assets. For rehearsal, Tools, Learn and AI Library menu links go to their respective local pages. The other sites and source links are external. Browser bookmarks are stored locally when storage is available.
+
+## Author a pattern
+
+Edit the JSON file for the chosen ID under `content/patterns/`. To create a draft, use an unused ID. This example is illustrative.
+
+```sh
+python3 tools/new_pattern.py UX558 "Resume a paused draft" "Feedback and recovery" "Review pending changes before you resume a draft."
+```
+
+Keep the ID when the title changes. Use `aliases` for additional search terms, `related` for IDs, `guidance` for original advice and `failures` for the name, impact, detection method, repair and test. See UX176 for an example and UX283 for a discouraged practice. For new entries, `refs` and `cases` can start empty. The historic source numbers refer to the directory in `content/original.json`. Keep the baseline intact. Changes to the original references need separate reconciliation, including the original labels and fragment links. Record corrections explicitly before updating the baseline.
+
+For AI-assisted authoring, give the agent a task such as “Review UX176 against UX508. Draft an additional failure case, keep the original links, run the site checks and show me the private preview. Do not publish.” For GitHub authoring, use the pattern proposal and pull request templates. Keep unapproved work in a private workspace. Review the exact changes before any public push.
+
+## Build and verify
+
+```sh
+python3 build.py
+python3 build.py --candidate
+python3 tools/review.py
+```
+
+The builder generates permanent pattern pages, Markdown, per-pattern JSON, the full index, CSV, sitemap, agent instructions and skill archive. The site has no runtime framework or build dependency beyond Python. The site and the offline skill use the same structured data. The source skill template gets its generated index during the build. Install from the finished archive in `dist/downloads/`.
+
+The candidate uses the central TedT.org header and production indexing settings. The local preview keeps those assets local and blocks indexing. Never put a private preview on an unrestricted host. The read-only GitHub workflow checks builds and has no deployment step.
+
+For browser tests, keep the loopback server running in another terminal. Use Node 22 or newer with Playwright, its Chromium browser and axe-core installed.
+
+```sh
+npm install --no-save --ignore-scripts playwright@1.62.1 axe-core@4.10.3
+npx --no-install playwright install chromium
+node tests/browser.cjs
+```
+
+The optional host rehearsal uses a separately built TedT.org site and the downloaded AI Library archive. Set `HEADER_TEST_BUILD` and `AGENT_ARCHIVE` to those paths before running `node tests/hosts.cjs`. Browser traffic stays on test fixtures.
+
+## Release handoff
+
+The build creates `review/release/` with a local preview ZIP, a candidate site ZIP, staged integrations and a manifest. The review ID covers the packages. The rehearsal checks that an absent, rejected or old ID cannot match and that a modified archive fails. Matching a checksum proves content identity only. It does not grant permission to publish.
+
+1. Compare the actual release with the manifest. Share the private preview, changed IDs, test results and limitations with Ted. Obtain explicit approval for the specific batch. If any package changes, regenerate the manifest, retest and obtain a new decision.
+2. Before public release, confirm ownership of the host, certificate, expected DNS and publishing destination. Check that any automatic upstream deployments cannot run before approval. Back up prior routes and record the last working revisions.
+3. Release the approved static site to AI-UX.tedt.org first. Verify HTTPS, all canonical pattern URLs, Markdown, JSON, CSV, the skill and the version. Only then activate the linked entry points.
+4. The integrations archive keeps projects separate. Apply both patches in `tedt.org/` to the central site and run its build and shared header tests. Place `tools.tedt.org/tool-src/_tools/ai-ux.md` in the Tools catalog source tree and rebuild. Submit the unpacked `submissions/ai-ux/` directory to the AI Library using its contributor process. Validate generated output and check the downloaded payload against the approved files.
+5. Test all public routes, both themes, keyboard access, search by ID and the downloaded skill in a clean environment. Record each public version. If an upstream build changes the reviewed content, hold it for another review.
+6. If a route fails, pause dependent changes. Restore the affected host’s last approved artifact, or remove its new entry point during a first launch. Confirm the recovery on the public URL before retrying.
+
+## Sources and assets
+
+The 21 source collections came from [Vitaly Friedman’s post](https://www.linkedin.com/posts/vitalyfriedman_ux-design-ugcPost-7535288424174526464-womH/). Original URLs and access labels are retained as research references. Product examples link to their owners. The UI illustrations are original HTML and CSS with fictional sample data. External sources retain their own terms.
+
+The bundled Inter and Cal Sans fonts and Font Awesome icons retain their notices under `assets/`. The shared header and housemark are from TedT.org. The candidate uses the [shared header contract](https://github.com/TedTschopp/tedt.org/blob/main/docs/global-header.md).

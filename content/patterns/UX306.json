@@ -1,0 +1,38 @@
+{
+  "id": "UX306",
+  "cat": "Voice and multimodal interaction",
+  "name": "Spoken commands",
+  "desc": "Allow a short spoken instruction to trigger a known action, with confirmation appropriate to its consequences.",
+  "refs": [
+    {
+      "key": "P71",
+      "src": 2,
+      "title": "Voice Commands",
+      "url": "https://aiuxplayground.com/pattern/voice-commands#evidence",
+      "kind": "Pattern page",
+      "access": "Public",
+      "note": "The Evidence section compares product implementations."
+    },
+    {
+      "key": "T43",
+      "src": 4,
+      "title": "Voice Command",
+      "url": "https://ai-interaction.com/atlas/task/human_voice_command",
+      "kind": "Atlas reference",
+      "access": "Public",
+      "note": "See the example and design guidance for this action."
+    },
+    {
+      "key": "X10",
+      "src": 4,
+      "title": "Voice Interface",
+      "url": "https://ai-interaction.com/atlas/touchpoints",
+      "kind": "Touchpoint",
+      "access": "Public",
+      "note": "Find “Voice Interface” in the touchpoint list."
+    }
+  ],
+  "cases": [],
+  "sites": 2,
+  "sources": 2
+}

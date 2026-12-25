@@ -1,0 +1,65 @@
+{
+  "id": "UX018",
+  "cat": "Discovery and onboarding",
+  "name": "Personalized recommendations",
+  "desc": "Rank items by their likely relevance to this person and show the signals that influenced a recommendation.",
+  "refs": [
+    {
+      "key": "P45",
+      "src": 2,
+      "title": "Smart Recommendations",
+      "url": "https://aiuxplayground.com/pattern/smart-recommendations#evidence",
+      "kind": "Pattern page",
+      "access": "Public",
+      "note": "The Evidence section compares product implementations."
+    },
+    {
+      "key": "A170",
+      "src": 1,
+      "title": "Smart Recommendation",
+      "url": "https://www.affectui.com/components/smart-recommendation",
+      "kind": "Component",
+      "access": "Free code",
+      "note": "Public visual reference. Free component code."
+    }
+  ],
+  "cases": [
+    {
+      "src": 2,
+      "title": "Alexa for Shopping: Conversation, Price Alert, and Auto Buy",
+      "url": "https://aiuxplayground.com/teardowns/alexa-for-shopping/shopping",
+      "tag": "Smart Recommendations",
+      "kind": "Linked review"
+    },
+    {
+      "src": 2,
+      "title": "Ask Maps by Google Maps: Chat Beside the Map",
+      "url": "https://aiuxplayground.com/teardowns/google-maps/ask-maps",
+      "tag": "Smart Recommendations",
+      "kind": "Linked review"
+    },
+    {
+      "src": 2,
+      "title": "Ask YouTube: Guides Built From Video",
+      "url": "https://aiuxplayground.com/teardowns/youtube/ask-youtube",
+      "tag": "Smart Recommendations",
+      "kind": "Linked review"
+    },
+    {
+      "src": 2,
+      "title": "ChatGPT Wallet Teardown: Agent Payment Approval UX",
+      "url": "https://aiuxplayground.com/teardowns/chatgpt/wallet",
+      "tag": "Smart Recommendations",
+      "kind": "Linked review"
+    },
+    {
+      "src": 2,
+      "title": "Perplexity Shopping UX: Discovery Feed & Instant Buy",
+      "url": "https://aiuxplayground.com/teardowns/perplexity/shopping",
+      "tag": "Smart Recommendations",
+      "kind": "Linked review"
+    }
+  ],
+  "sites": 2,
+  "sources": 2
+}

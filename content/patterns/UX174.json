@@ -1,0 +1,20 @@
+{
+  "id": "UX174",
+  "cat": "Delegation and permissions",
+  "name": "Upcoming action notice",
+  "desc": "Warn that a consequential step is about to happen, with time and a clear way to intervene.",
+  "refs": [
+    {
+      "key": "I29",
+      "src": 10,
+      "title": "Notice of upcoming action",
+      "url": "https://catalogue.projectsbyif.com/patterns/notice-of-upcoming-action/",
+      "kind": "Pattern page",
+      "access": "Public",
+      "note": ""
+    }
+  ],
+  "cases": [],
+  "sites": 1,
+  "sources": 1
+}

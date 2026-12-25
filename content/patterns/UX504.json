@@ -1,0 +1,38 @@
+{
+  "id": "UX504",
+  "cat": "Feedback and recovery",
+  "name": "Refusal with alternatives",
+  "desc": "Explain why a request cannot be fulfilled and offer a permitted next step the person can actually take.",
+  "refs": [
+    {
+      "key": "G20",
+      "src": 5,
+      "title": "Design for safety guardrails",
+      "url": "https://www.agenticpathdesign.com/ai-patterns/design-for-safety-guadrails",
+      "kind": "Pattern page",
+      "access": "Public",
+      "note": "Sharang Sharma’s GenAI design guidance."
+    },
+    {
+      "key": "D1",
+      "src": 2,
+      "title": "The Eight States Every AI Feature Needs Before Launch",
+      "url": "https://aiuxplayground.com/guides/ai-feature-launch-states#refusal",
+      "kind": "Illustrated guide",
+      "access": "Public",
+      "note": "Opens the relevant section in the illustrated guide."
+    },
+    {
+      "key": "W24",
+      "src": 11,
+      "title": "Guidelines vs. Guardrails",
+      "url": "https://www.voiceofai.io/chapters/guidelines-guardrails",
+      "kind": "Handbook",
+      "access": "Public",
+      "note": "Handbook chapter. Examples appear in the browser after the page loads."
+    }
+  ],
+  "cases": [],
+  "sites": 3,
+  "sources": 3
+}

@@ -1,0 +1,28 @@
+{
+  "id": "UX345",
+  "cat": "Shopping and payments",
+  "name": "Merchant identification",
+  "desc": "Name the actual seller and show who handles payment, delivery and returns before checkout.",
+  "refs": [
+    {
+      "key": "P5",
+      "src": 2,
+      "title": "Merchant of Record",
+      "url": "https://aiuxplayground.com/pattern/merchant-of-record#evidence",
+      "kind": "Pattern page",
+      "access": "Public",
+      "note": "The Evidence section compares product implementations."
+    }
+  ],
+  "cases": [
+    {
+      "src": 2,
+      "title": "ChatGPT Wallet Teardown: Agent Payment Approval UX",
+      "url": "https://aiuxplayground.com/teardowns/chatgpt/wallet",
+      "tag": "Merchant of Record",
+      "kind": "Linked review"
+    }
+  ],
+  "sites": 1,
+  "sources": 1
+}

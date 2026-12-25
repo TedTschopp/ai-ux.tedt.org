@@ -1,0 +1,29 @@
+{
+  "id": "UX502",
+  "cat": "Agent coordination",
+  "name": "Competing proposals",
+  "desc": "Give separate agents opposing positions to explore before a reviewer evaluates the competing arguments.",
+  "refs": [
+    {
+      "key": "E33",
+      "src": 6,
+      "title": "Debate / Adversarial",
+      "url": "https://www.agentexperiences.com/axd/patterns#debate",
+      "kind": "Pattern section",
+      "access": "Public",
+      "note": ""
+    },
+    {
+      "key": "A5",
+      "src": 1,
+      "title": "Agent Consensus",
+      "url": "https://www.affectui.com/components/agent-consensus",
+      "kind": "Component",
+      "access": "Pro code",
+      "note": "Public visual reference. Code requires Pro."
+    }
+  ],
+  "cases": [],
+  "sites": 2,
+  "sources": 2
+}

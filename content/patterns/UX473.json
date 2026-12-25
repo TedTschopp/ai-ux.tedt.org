@@ -1,0 +1,29 @@
+{
+  "id": "UX473",
+  "cat": "Data visualization",
+  "name": "Event timeline",
+  "desc": "Arrange results or changes in time order so people can reconstruct the sequence and inspect individual events.",
+  "refs": [
+    {
+      "key": "A201",
+      "src": 1,
+      "title": "Workflow Run Timeline",
+      "url": "https://www.affectui.com/components/workflow-run-timeline",
+      "kind": "Component",
+      "access": "Pro code",
+      "note": "Public visual reference. Code requires Pro."
+    },
+    {
+      "key": "L24",
+      "src": 14,
+      "title": "Timeline",
+      "url": "https://www.aiuxpatterns.com/patterns.html",
+      "kind": "Index entry",
+      "access": "Index only",
+      "note": "The card has no separate page. Find its title in the index."
+    }
+  ],
+  "cases": [],
+  "sites": 2,
+  "sources": 2
+}

@@ -1,0 +1,47 @@
+{
+  "id": "UX310",
+  "cat": "Voice and multimodal interaction",
+  "name": "Live voice session",
+  "desc": "Keep a two-way call open with visible controls for speaking, muting, interrupting and ending the conversation.",
+  "refs": [
+    {
+      "key": "H11",
+      "src": 20,
+      "title": "Voice mode orb and live transcript",
+      "url": "https://www.aidesign.guide/agentic-ux-patterns/voice-mode-orb-and-live-transcript",
+      "kind": "Product comparison",
+      "access": "Public",
+      "note": "Products include ChatGPT, Meta AI, Gemini."
+    },
+    {
+      "key": "A200",
+      "src": 1,
+      "title": "Voice Session",
+      "url": "https://www.affectui.com/components/voice-session",
+      "kind": "Component",
+      "access": "Pro code",
+      "note": "Public visual reference. Code requires Pro."
+    },
+    {
+      "key": "V1",
+      "src": 8,
+      "title": "Avatar video or voice call",
+      "url": "https://uxdesign.cc/8-voice-aiux-patterns-81324c8feaa0",
+      "kind": "Article section",
+      "access": "Medium",
+      "note": "Section 1 of the voice study."
+    },
+    {
+      "key": "X10",
+      "src": 4,
+      "title": "Voice Interface",
+      "url": "https://ai-interaction.com/atlas/touchpoints",
+      "kind": "Touchpoint",
+      "access": "Public",
+      "note": "Find “Voice Interface” in the touchpoint list."
+    }
+  ],
+  "cases": [],
+  "sites": 4,
+  "sources": 4
+}

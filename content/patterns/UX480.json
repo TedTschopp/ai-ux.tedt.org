@@ -1,0 +1,20 @@
+{
+  "id": "UX480",
+  "cat": "Search and understanding",
+  "name": "Object detection overlay",
+  "desc": "Draw a boundary around each detected object and let the user inspect how reliable each detection is.",
+  "refs": [
+    {
+      "key": "T5",
+      "src": 4,
+      "title": "Detect",
+      "url": "https://ai-interaction.com/atlas/task/task_detect",
+      "kind": "Atlas reference",
+      "access": "Public",
+      "note": "See the example and design guidance for this action."
+    }
+  ],
+  "cases": [],
+  "sites": 1,
+  "sources": 1
+}

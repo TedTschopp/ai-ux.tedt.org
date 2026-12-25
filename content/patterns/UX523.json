@@ -1,0 +1,29 @@
+{
+  "id": "UX523",
+  "cat": "Interface components",
+  "name": "Persistent mini player",
+  "desc": "Keep playback controls next to navigation so a person can pause or resume media while browsing other sections.",
+  "refs": [
+    {
+      "key": "C9",
+      "src": 2,
+      "title": "iOS 26 Bottom accessory",
+      "url": "https://aiuxplayground.com/kits/ios-26/accessory",
+      "kind": "UI kit",
+      "access": "Public",
+      "note": "Prototype component from AI UX Playground’s independent UI kit."
+    },
+    {
+      "key": "C49",
+      "src": 2,
+      "title": "iOS 27 Bottom accessory",
+      "url": "https://aiuxplayground.com/kits/ios-27/accessory",
+      "kind": "UI kit",
+      "access": "Public",
+      "note": "Prototype component from AI UX Playground’s independent UI kit."
+    }
+  ],
+  "cases": [],
+  "sites": 1,
+  "sources": 1
+}

@@ -1,0 +1,29 @@
+{
+  "id": "UX071",
+  "cat": "Prompts and inputs",
+  "name": "Model library",
+  "desc": "Manage which models are installed or available and choose defaults for the workspace.",
+  "refs": [
+    {
+      "key": "S39",
+      "src": 7,
+      "title": "Model management",
+      "url": "https://www.shapeof.ai/patterns/model-management",
+      "kind": "Pattern page",
+      "access": "Public",
+      "note": "The Examples section follows the pattern guidance."
+    },
+    {
+      "key": "A261",
+      "src": 1,
+      "title": "Settings / Models",
+      "url": "https://www.affectui.com/screens/settings-models",
+      "kind": "Screen",
+      "access": "Pro code",
+      "note": "Public visual reference. Code requires Pro."
+    }
+  ],
+  "cases": [],
+  "sites": 2,
+  "sources": 2
+}

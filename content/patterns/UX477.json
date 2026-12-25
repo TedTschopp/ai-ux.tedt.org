@@ -1,0 +1,20 @@
+{
+  "id": "UX477",
+  "cat": "Visual feedback",
+  "name": "Animated number change",
+  "desc": "Move between an old and a new numeric value so a change in a metric is perceptible.",
+  "refs": [
+    {
+      "key": "A298",
+      "src": 1,
+      "title": "Number Ticker",
+      "url": "https://www.affectui.com/motion/number-ticker",
+      "kind": "Motion",
+      "access": "Free code",
+      "note": "Public visual reference. Free component code."
+    }
+  ],
+  "cases": [],
+  "sites": 1,
+  "sources": 1
+}

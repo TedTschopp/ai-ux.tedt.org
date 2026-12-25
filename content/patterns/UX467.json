@@ -1,0 +1,56 @@
+{
+  "id": "UX467",
+  "cat": "Interface components",
+  "name": "Transient notification",
+  "desc": "Acknowledge an event with a short message that leaves the current task available. Stack simultaneous notices predictably.",
+  "refs": [
+    {
+      "key": "A185",
+      "src": 1,
+      "title": "Toaster",
+      "url": "https://www.affectui.com/components/toaster",
+      "kind": "Component",
+      "access": "Pro code",
+      "note": "Public visual reference. Code requires Pro."
+    },
+    {
+      "key": "A133",
+      "src": 1,
+      "title": "Notification Stack",
+      "url": "https://www.affectui.com/components/notification-stack",
+      "kind": "Component",
+      "access": "Free code",
+      "note": "Public visual reference. Free component code."
+    },
+    {
+      "key": "C31",
+      "src": 2,
+      "title": "iOS 26 HUD",
+      "url": "https://aiuxplayground.com/kits/ios-26/hud",
+      "kind": "UI kit",
+      "access": "Public",
+      "note": "Prototype component from AI UX Playground’s independent UI kit."
+    },
+    {
+      "key": "C74",
+      "src": 2,
+      "title": "iOS 27 HUD",
+      "url": "https://aiuxplayground.com/kits/ios-27/hud",
+      "kind": "UI kit",
+      "access": "Public",
+      "note": "Prototype component from AI UX Playground’s independent UI kit."
+    },
+    {
+      "key": "C127",
+      "src": 2,
+      "title": "Wireframe Toast",
+      "url": "https://aiuxplayground.com/kits/wireframe/toast",
+      "kind": "UI kit",
+      "access": "Public",
+      "note": "Prototype component from AI UX Playground’s independent UI kit."
+    }
+  ],
+  "cases": [],
+  "sites": 2,
+  "sources": 2
+}

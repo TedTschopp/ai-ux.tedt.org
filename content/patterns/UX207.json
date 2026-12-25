@@ -1,0 +1,65 @@
+{
+  "id": "UX207",
+  "cat": "Progress and monitoring",
+  "name": "Activity history",
+  "desc": "Record the sequence of events, who initiated each change, when it happened and its outcome.",
+  "refs": [
+    {
+      "key": "K22",
+      "src": 9,
+      "title": "Activity Timeline & Audit Log",
+      "url": "https://agenticuxpatterns.com/patterns/activity-timeline-audit-log",
+      "kind": "Demo",
+      "access": "Public",
+      "note": "Dustin Kirk’s interactive example."
+    },
+    {
+      "key": "P110",
+      "src": 2,
+      "title": "Audit Trail",
+      "url": "https://aiuxplayground.com/pattern/audit-trail#evidence",
+      "kind": "Pattern page",
+      "access": "Public",
+      "note": "The Evidence section compares product implementations."
+    },
+    {
+      "key": "I60",
+      "src": 10,
+      "title": "Activity log",
+      "url": "https://catalogue.projectsbyif.com/patterns/activity-log/",
+      "kind": "Pattern page",
+      "access": "Public",
+      "note": ""
+    },
+    {
+      "key": "E13",
+      "src": 6,
+      "title": "Action audit and undo",
+      "url": "https://www.agentexperiences.com/axd/patterns#action-audit-undo",
+      "kind": "Pattern section",
+      "access": "Public",
+      "note": ""
+    },
+    {
+      "key": "A1",
+      "src": 1,
+      "title": "Agent Activity Log",
+      "url": "https://www.affectui.com/components/agent-activity-log",
+      "kind": "Component",
+      "access": "Pro code",
+      "note": "Public visual reference. Code requires Pro."
+    },
+    {
+      "key": "A204",
+      "src": 1,
+      "title": "Agent / Activity",
+      "url": "https://www.affectui.com/screens/agent-activity",
+      "kind": "Screen",
+      "access": "Pro code",
+      "note": "Public visual reference. Code requires Pro."
+    }
+  ],
+  "cases": [],
+  "sites": 5,
+  "sources": 5
+}

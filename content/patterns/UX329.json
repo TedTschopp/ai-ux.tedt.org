@@ -1,0 +1,29 @@
+{
+  "id": "UX329",
+  "cat": "Voice and multimodal interaction",
+  "name": "Voice likeness consent",
+  "desc": "Explain the intended use of a recorded voice and get permission before using it to produce synthetic speech.",
+  "refs": [
+    {
+      "key": "P68",
+      "src": 2,
+      "title": "Voice Cloning",
+      "url": "https://aiuxplayground.com/pattern/voice-cloning#evidence",
+      "kind": "Pattern page",
+      "access": "Public",
+      "note": "The Evidence section compares product implementations."
+    },
+    {
+      "key": "Y2",
+      "src": 12,
+      "title": "Voice consent",
+      "url": "https://medium.com/design-bootcamp/designing-audio-ai-people-actually-trust-25ccf6144292",
+      "kind": "Article section",
+      "access": "Medium",
+      "note": "Guideline 2 of 7."
+    }
+  ],
+  "cases": [],
+  "sites": 2,
+  "sources": 2
+}

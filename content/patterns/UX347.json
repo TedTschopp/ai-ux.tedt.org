@@ -1,0 +1,28 @@
+{
+  "id": "UX347",
+  "cat": "Shopping and payments",
+  "name": "Agent spending limits",
+  "desc": "Define how much an agent may spend, with which merchants and for how long, and expose the remaining allowance.",
+  "refs": [
+    {
+      "key": "P4",
+      "src": 2,
+      "title": "Agent Spending Limit",
+      "url": "https://aiuxplayground.com/pattern/agent-spending-limit#evidence",
+      "kind": "Pattern page",
+      "access": "Public",
+      "note": "The Evidence section compares product implementations."
+    }
+  ],
+  "cases": [
+    {
+      "src": 2,
+      "title": "ChatGPT Wallet Teardown: Agent Payment Approval UX",
+      "url": "https://aiuxplayground.com/teardowns/chatgpt/wallet",
+      "tag": "Agent Spending Limit",
+      "kind": "Linked review"
+    }
+  ],
+  "sites": 1,
+  "sources": 1
+}

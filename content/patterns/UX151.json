@@ -1,0 +1,20 @@
+{
+  "id": "UX151",
+  "cat": "Search and understanding",
+  "name": "Prompt exploration",
+  "desc": "Show related queries and their relationships so someone can explore the ways people ask about a topic.",
+  "refs": [
+    {
+      "key": "A239",
+      "src": 1,
+      "title": "AI Search / Prompt Explorer",
+      "url": "https://www.affectui.com/screens/prompt-explorer",
+      "kind": "Screen",
+      "access": "Pro code",
+      "note": "Public visual reference. Code requires Pro."
+    }
+  ],
+  "cases": [],
+  "sites": 1,
+  "sources": 1
+}

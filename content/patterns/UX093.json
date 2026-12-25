@@ -1,0 +1,38 @@
+{
+  "id": "UX093",
+  "cat": "Context and personalization",
+  "name": "Learning from corrections",
+  "desc": "Show how feedback changes a future default and give the user a way to reverse the learning.",
+  "refs": [
+    {
+      "key": "A103",
+      "src": 1,
+      "title": "Feedback Memory",
+      "url": "https://www.affectui.com/components/feedback-memory",
+      "kind": "Component",
+      "access": "Pro code",
+      "note": "Public visual reference. Code requires Pro."
+    },
+    {
+      "key": "T53",
+      "src": 4,
+      "title": "Harvest",
+      "url": "https://ai-interaction.com/atlas/ai",
+      "kind": "Atlas collection",
+      "access": "Public",
+      "note": "Find “Harvest” in the list."
+    },
+    {
+      "key": "U38",
+      "src": 13,
+      "title": "Memory",
+      "url": "https://aiverse.design/patterns/adapting-memory",
+      "kind": "Gallery",
+      "access": "Pro gallery",
+      "note": "Public description. Full gallery requires sign-in."
+    }
+  ],
+  "cases": [],
+  "sites": 3,
+  "sources": 3
+}

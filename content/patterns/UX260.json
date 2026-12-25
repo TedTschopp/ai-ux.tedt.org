@@ -1,0 +1,20 @@
+{
+  "id": "UX260",
+  "cat": "Feedback and recovery",
+  "name": "Repair agreement",
+  "desc": "Restate the correction, what will change and what will be preserved before acting on a complaint.",
+  "refs": [
+    {
+      "key": "P160",
+      "src": 2,
+      "title": "Repair Contract",
+      "url": "https://aiuxplayground.com/pattern/repair-contract#evidence",
+      "kind": "Pattern page",
+      "access": "Public",
+      "note": "The Evidence section compares product implementations."
+    }
+  ],
+  "cases": [],
+  "sites": 1,
+  "sources": 1
+}

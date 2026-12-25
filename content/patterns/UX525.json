@@ -1,0 +1,38 @@
+{
+  "id": "UX525",
+  "cat": "Progress and monitoring",
+  "name": "Determinate progress",
+  "desc": "Show the measured fraction of a task that has finished with a filling bar or ring.",
+  "refs": [
+    {
+      "key": "C16",
+      "src": 2,
+      "title": "iOS 26 Progress, waveform, timer",
+      "url": "https://aiuxplayground.com/kits/ios-26/progress",
+      "kind": "UI kit",
+      "access": "Public",
+      "note": "Prototype component from AI UX Playground’s independent UI kit."
+    },
+    {
+      "key": "C58",
+      "src": 2,
+      "title": "iOS 27 Progress, waveform, timer",
+      "url": "https://aiuxplayground.com/kits/ios-27/progress",
+      "kind": "UI kit",
+      "access": "Public",
+      "note": "Prototype component from AI UX Playground’s independent UI kit."
+    },
+    {
+      "key": "C118",
+      "src": 2,
+      "title": "Wireframe Progress bar",
+      "url": "https://aiuxplayground.com/kits/wireframe/progress",
+      "kind": "UI kit",
+      "access": "Public",
+      "note": "Prototype component from AI UX Playground’s independent UI kit."
+    }
+  ],
+  "cases": [],
+  "sites": 1,
+  "sources": 1
+}

@@ -1,0 +1,29 @@
+{
+  "id": "UX539",
+  "cat": "Visual feedback",
+  "name": "Transparency adjustment",
+  "desc": "Let people adjust surface opacity and see the result immediately so they can choose a readable setting.",
+  "refs": [
+    {
+      "key": "C41",
+      "src": 2,
+      "title": "iOS 27 Liquid Glass",
+      "url": "https://aiuxplayground.com/kits/ios-27/glass",
+      "kind": "UI kit",
+      "access": "Public",
+      "note": "Prototype component from AI UX Playground’s independent UI kit."
+    },
+    {
+      "key": "C67",
+      "src": 2,
+      "title": "iOS 27 Liquid Glass setting",
+      "url": "https://aiuxplayground.com/kits/ios-27/glass-setting",
+      "kind": "UI kit",
+      "access": "Public",
+      "note": "Prototype component from AI UX Playground’s independent UI kit."
+    }
+  ],
+  "cases": [],
+  "sites": 1,
+  "sources": 1
+}

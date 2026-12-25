@@ -1,0 +1,56 @@
+{
+  "id": "UX043",
+  "cat": "Prompts and inputs",
+  "name": "Free-text prompt",
+  "desc": "Accept an open request in the user’s own words and make submission and editing obvious.",
+  "refs": [
+    {
+      "key": "S43",
+      "src": 7,
+      "title": "Open input",
+      "url": "https://www.shapeof.ai/patterns/open-input",
+      "kind": "Pattern page",
+      "access": "Public",
+      "note": "The Examples section follows the pattern guidance."
+    },
+    {
+      "key": "L1",
+      "src": 14,
+      "title": "Raw Text Input",
+      "url": "https://www.aiuxpatterns.com/pattern-raw-text-input.html",
+      "kind": "Pattern page",
+      "access": "Public",
+      "note": ""
+    },
+    {
+      "key": "A60",
+      "src": 1,
+      "title": "Chat Composer",
+      "url": "https://www.affectui.com/components/chat-composer",
+      "kind": "Component",
+      "access": "Pro code",
+      "note": "Public visual reference. Code requires Pro."
+    },
+    {
+      "key": "T29",
+      "src": 4,
+      "title": "Type Input",
+      "url": "https://ai-interaction.com/atlas/task/human_type_input",
+      "kind": "Atlas reference",
+      "access": "Public",
+      "note": "See the example and design guidance for this action."
+    },
+    {
+      "key": "R20",
+      "src": 17,
+      "title": "Interaction Design",
+      "url": "https://ai-design-patterns.com/#table-of-contents",
+      "kind": "Course outline",
+      "access": "Outline only",
+      "note": "Lesson 20 in the public outline."
+    }
+  ],
+  "cases": [],
+  "sites": 5,
+  "sources": 5
+}

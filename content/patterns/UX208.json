@@ -1,0 +1,83 @@
+{
+  "id": "UX208",
+  "cat": "Progress and monitoring",
+  "name": "Live background task list",
+  "desc": "Keep running jobs accessible after the user leaves the original page, with state, owner and actions for each.",
+  "refs": [
+    {
+      "key": "H30",
+      "src": 20,
+      "title": "Background/cloud agent sessions with PR status",
+      "url": "https://www.aidesign.guide/agentic-ux-patterns/background-cloud-agent-sessions-with-pr-status",
+      "kind": "Product comparison",
+      "access": "Public",
+      "note": "Products include Cursor, Devin, Codex."
+    },
+    {
+      "key": "P128",
+      "src": 2,
+      "title": "Batch Processing Queue",
+      "url": "https://aiuxplayground.com/pattern/batch-processing-queue#evidence",
+      "kind": "Pattern page",
+      "access": "Public",
+      "note": "The Evidence section compares product implementations."
+    },
+    {
+      "key": "E21",
+      "src": 6,
+      "title": "Background task list",
+      "url": "https://www.agentexperiences.com/axd/patterns#agent-task-list",
+      "kind": "Pattern section",
+      "access": "Public",
+      "note": ""
+    },
+    {
+      "key": "A27",
+      "src": 1,
+      "title": "Agent Queue",
+      "url": "https://www.affectui.com/components/agent-queue",
+      "kind": "Component",
+      "access": "Pro code",
+      "note": "Public visual reference. Code requires Pro."
+    },
+    {
+      "key": "A36",
+      "src": 1,
+      "title": "Agent Task Queue",
+      "url": "https://www.affectui.com/components/agent-task-queue",
+      "kind": "Component",
+      "access": "Pro code",
+      "note": "Public visual reference. Code requires Pro."
+    },
+    {
+      "key": "A222",
+      "src": 1,
+      "title": "Agent / Tasks",
+      "url": "https://www.affectui.com/screens/agent-tasks",
+      "kind": "Screen",
+      "access": "Pro code",
+      "note": "Public visual reference. Code requires Pro."
+    },
+    {
+      "key": "D13",
+      "src": 2,
+      "title": "Designing for AI agents: 6 UX patterns",
+      "url": "https://aiuxplayground.com/guides/designing-ai-agents#3-task-queue-manage-parallel-work",
+      "kind": "Illustrated guide",
+      "access": "Public",
+      "note": "Opens the relevant section in the illustrated guide."
+    },
+    {
+      "key": "B3",
+      "src": 6,
+      "title": "Designing for Agent Work Nobody Is Watching",
+      "url": "https://www.agentexperiences.com/blog/background-agent-work",
+      "kind": "Field notes",
+      "access": "Public",
+      "note": ""
+    }
+  ],
+  "cases": [],
+  "sites": 4,
+  "sources": 4
+}

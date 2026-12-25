@@ -1,0 +1,168 @@
+{
+  "id": "UX070",
+  "cat": "Prompts and inputs",
+  "name": "Model picker",
+  "desc": "Compare models by capabilities, cost and speed, then select the model for the next task.",
+  "refs": [
+    {
+      "key": "H9",
+      "src": 20,
+      "title": "Model picker, effort slider and agent tiers",
+      "url": "https://www.aidesign.guide/agentic-ux-patterns/model-picker-effort-slider-and-agent-tiers",
+      "kind": "Product comparison",
+      "access": "Public",
+      "note": "Products include Replit, Rox, ChatGPT."
+    },
+    {
+      "key": "P127",
+      "src": 2,
+      "title": "Model Selection UI",
+      "url": "https://aiuxplayground.com/pattern/model-selection-ui#evidence",
+      "kind": "Pattern page",
+      "access": "Public",
+      "note": "The Evidence section compares product implementations."
+    },
+    {
+      "key": "S39",
+      "src": 7,
+      "title": "Model management",
+      "url": "https://www.shapeof.ai/patterns/model-management",
+      "kind": "Pattern page",
+      "access": "Public",
+      "note": "The Examples section follows the pattern guidance."
+    },
+    {
+      "key": "I18",
+      "src": 10,
+      "title": "Choose the model",
+      "url": "https://catalogue.projectsbyif.com/patterns/choose-the-model/",
+      "kind": "Pattern page",
+      "access": "Public",
+      "note": ""
+    },
+    {
+      "key": "L15",
+      "src": 14,
+      "title": "Model Selection",
+      "url": "https://www.aiuxpatterns.com/pattern-modal-selection.html",
+      "kind": "Pattern page",
+      "access": "Public",
+      "note": ""
+    },
+    {
+      "key": "A128",
+      "src": 1,
+      "title": "Model Picker",
+      "url": "https://www.affectui.com/components/model-picker",
+      "kind": "Component",
+      "access": "Pro code",
+      "note": "Public visual reference. Code requires Pro."
+    },
+    {
+      "key": "D10",
+      "src": 2,
+      "title": "Claude vs ChatGPT: composer design choices",
+      "url": "https://aiuxplayground.com/guides/claude-vs-chatgpt-composer#model-capability-selection-explicit-labels-vs-bundled-experiences",
+      "kind": "Illustrated guide",
+      "access": "Public",
+      "note": "Opens the relevant section in the illustrated guide."
+    },
+    {
+      "key": "A307",
+      "src": 1,
+      "title": "Model picker UI: letting users choose an LLM",
+      "url": "https://www.affectui.com/guides/model-picker-ui",
+      "kind": "Guide",
+      "access": "Public",
+      "note": ""
+    }
+  ],
+  "cases": [
+    {
+      "src": 2,
+      "title": "ChatGPT vs Claude vs Perplexity vs Gemini: Composer UX Compared",
+      "url": "https://aiuxplayground.com/teardowns/compare/design-the-composer",
+      "tag": "Model Selection UI",
+      "kind": "Linked review"
+    },
+    {
+      "src": 2,
+      "title": "Claude vs Gemini vs Perplexity vs Grok: Model & Mode Picker UX",
+      "url": "https://aiuxplayground.com/teardowns/compare/model-mode-selection",
+      "tag": "Model Selection UI",
+      "kind": "Linked review"
+    },
+    {
+      "src": 2,
+      "title": "DeepSeek Interface Design: Composer UX Analysis",
+      "url": "https://aiuxplayground.com/teardowns/deepseek/composer",
+      "tag": "Model Selection UI",
+      "kind": "Linked review"
+    },
+    {
+      "src": 2,
+      "title": "GLM (Z.ai) Interface Design: Composer UX Analysis",
+      "url": "https://aiuxplayground.com/teardowns/z-ai/composer",
+      "tag": "Model Selection UI",
+      "kind": "Linked review"
+    },
+    {
+      "src": 2,
+      "title": "Google AI Mode Interface Design: Composer UX",
+      "url": "https://aiuxplayground.com/teardowns/google-ai-mode/composer",
+      "tag": "Model Selection UI",
+      "kind": "Linked review"
+    },
+    {
+      "src": 2,
+      "title": "Grok Interface Design: Composer UX Analysis",
+      "url": "https://aiuxplayground.com/teardowns/grok/composer",
+      "tag": "Model Selection UI",
+      "kind": "Linked review"
+    },
+    {
+      "src": 2,
+      "title": "Kimi Interface Design: Composer UX Analysis",
+      "url": "https://aiuxplayground.com/teardowns/kimi/composer",
+      "tag": "Model Selection UI",
+      "kind": "Linked review"
+    },
+    {
+      "src": 2,
+      "title": "Manus UX Teardown: Composer",
+      "url": "https://aiuxplayground.com/teardowns/manus/composer",
+      "tag": "Model Selection UI",
+      "kind": "Linked review"
+    },
+    {
+      "src": 2,
+      "title": "Manus vs DeepSeek vs Perplexity vs Lovable: Pricing & Upgrade UX",
+      "url": "https://aiuxplayground.com/teardowns/compare/pricing-upgrade",
+      "tag": "Model Selection UI",
+      "kind": "Linked review"
+    },
+    {
+      "src": 2,
+      "title": "Perplexity Interface Design: Search Composer UX",
+      "url": "https://aiuxplayground.com/teardowns/perplexity/composer",
+      "tag": "Model Selection UI",
+      "kind": "Linked review"
+    },
+    {
+      "src": 2,
+      "title": "Perplexity Output UX: Structured Answers & Follow-Ups",
+      "url": "https://aiuxplayground.com/teardowns/perplexity/output",
+      "tag": "Model Selection UI",
+      "kind": "Linked review"
+    },
+    {
+      "src": 2,
+      "title": "Qwen UX Teardown: Composer",
+      "url": "https://aiuxplayground.com/teardowns/qwen/composer",
+      "tag": "Model Selection UI",
+      "kind": "Linked review"
+    }
+  ],
+  "sites": 6,
+  "sources": 6
+}

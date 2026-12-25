@@ -1,0 +1,38 @@
+{
+  "id": "UX134",
+  "cat": "Results and editing",
+  "name": "Style presets",
+  "desc": "Apply a named visual or writing style without configuring every parameter separately.",
+  "refs": [
+    {
+      "key": "S47",
+      "src": 7,
+      "title": "Preset styles",
+      "url": "https://www.shapeof.ai/patterns/preset-styles",
+      "kind": "Pattern page",
+      "access": "Public",
+      "note": "The Examples section follows the pattern guidance."
+    },
+    {
+      "key": "R25",
+      "src": 17,
+      "title": "Designing Input UX (Part 2)",
+      "url": "https://ai-design-patterns.com/#table-of-contents",
+      "kind": "Course outline",
+      "access": "Outline only",
+      "note": "Lesson 25 in the public outline."
+    },
+    {
+      "key": "N1",
+      "src": 18,
+      "title": "Design patterns for AI products",
+      "url": "https://maven.com/web-adventures/design-patterns-ai-interfaces#outcomes",
+      "kind": "Course outline",
+      "access": "Outline only",
+      "note": ""
+    }
+  ],
+  "cases": [],
+  "sites": 3,
+  "sources": 3
+}

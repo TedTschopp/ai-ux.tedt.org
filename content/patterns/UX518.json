@@ -1,0 +1,29 @@
+{
+  "id": "UX518",
+  "cat": "Interface components",
+  "name": "Home gesture indicator",
+  "desc": "Mark the screen edge where a swipe returns to the home screen. Keep application controls clear of that area.",
+  "refs": [
+    {
+      "key": "C3",
+      "src": 2,
+      "title": "iOS 26 Home Indicator",
+      "url": "https://aiuxplayground.com/kits/ios-26/home-indicator",
+      "kind": "UI kit",
+      "access": "Public",
+      "note": "Prototype component from AI UX Playground’s independent UI kit."
+    },
+    {
+      "key": "C43",
+      "src": 2,
+      "title": "iOS 27 Home Indicator",
+      "url": "https://aiuxplayground.com/kits/ios-27/home-indicator",
+      "kind": "UI kit",
+      "access": "Public",
+      "note": "Prototype component from AI UX Playground’s independent UI kit."
+    }
+  ],
+  "cases": [],
+  "sites": 1,
+  "sources": 1
+}

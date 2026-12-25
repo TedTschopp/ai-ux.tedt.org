@@ -1,0 +1,20 @@
+{
+  "id": "UX379",
+  "cat": "Agent coordination",
+  "name": "Isolated workspaces",
+  "desc": "Keep parallel attempts in separate work areas until their results can be safely compared or combined.",
+  "refs": [
+    {
+      "key": "H37",
+      "src": 20,
+      "title": "Isolated workspaces for parallel agents",
+      "url": "https://www.aidesign.guide/agentic-ux-patterns/parallel-workspaces",
+      "kind": "Product comparison",
+      "access": "Public",
+      "note": "Products include Codex, VS Code Copilot, Cursor."
+    }
+  ],
+  "cases": [],
+  "sites": 1,
+  "sources": 1
+}

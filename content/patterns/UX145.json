@@ -1,0 +1,47 @@
+{
+  "id": "UX145",
+  "cat": "Results and editing",
+  "name": "Infinite canvas",
+  "desc": "Use a pannable, zoomable surface for arranging ideas, references and generated alternatives spatially.",
+  "refs": [
+    {
+      "key": "P131",
+      "src": 2,
+      "title": "Infinite Canvas",
+      "url": "https://aiuxplayground.com/pattern/infinite-canvas#evidence",
+      "kind": "Pattern page",
+      "access": "Public",
+      "note": "The Evidence section compares product implementations."
+    },
+    {
+      "key": "UU3",
+      "src": 13,
+      "title": "A new way to design prompts",
+      "url": "https://aiverse.design/insights/new-way-to-design-prompts",
+      "kind": "Preview",
+      "access": "Free account",
+      "note": "Public introduction. The rest of the essay requires sign-in."
+    },
+    {
+      "key": "UU6",
+      "src": 13,
+      "title": "A design canvas for your code",
+      "url": "https://aiverse.design/insights/design-canvas",
+      "kind": "Preview",
+      "access": "Free account",
+      "note": "Public introduction. The rest of the essay requires sign-in."
+    },
+    {
+      "key": "R19",
+      "src": 17,
+      "title": "Scaffolding (Part 2)",
+      "url": "https://ai-design-patterns.com/#table-of-contents",
+      "kind": "Course outline",
+      "access": "Outline only",
+      "note": "Lesson 19 in the public outline."
+    }
+  ],
+  "cases": [],
+  "sites": 3,
+  "sources": 3
+}

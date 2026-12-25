@@ -1,0 +1,29 @@
+{
+  "id": "UX339",
+  "cat": "Voice and multimodal interaction",
+  "name": "Spatial navigation",
+  "desc": "Let people move through a three-dimensional workspace and keep a stable reference for location and orientation.",
+  "refs": [
+    {
+      "key": "T45",
+      "src": 4,
+      "title": "Navigate Space",
+      "url": "https://ai-interaction.com/atlas/task/human_navigate_space",
+      "kind": "Atlas reference",
+      "access": "Public",
+      "note": "See the example and design guidance for this action."
+    },
+    {
+      "key": "X29 X15",
+      "src": 4,
+      "title": "3D Space · VR Headset",
+      "url": "https://ai-interaction.com/atlas/touchpoints",
+      "kind": "Touchpoint",
+      "access": "Public",
+      "note": "Find the named items in the touchpoint list."
+    }
+  ],
+  "cases": [],
+  "sites": 1,
+  "sources": 1
+}

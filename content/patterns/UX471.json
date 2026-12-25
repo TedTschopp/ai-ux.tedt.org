@@ -1,0 +1,29 @@
+{
+  "id": "UX471",
+  "cat": "Data visualization",
+  "name": "Trend chart",
+  "desc": "Show how a measure changes over time and let readers inspect a particular point.",
+  "refs": [
+    {
+      "key": "A198",
+      "src": 1,
+      "title": "Trend Chart",
+      "url": "https://www.affectui.com/components/trend-chart",
+      "kind": "Component",
+      "access": "Pro code",
+      "note": "Public visual reference. Code requires Pro."
+    },
+    {
+      "key": "A119",
+      "src": 1,
+      "title": "KPI Chart",
+      "url": "https://www.affectui.com/components/kpi-chart",
+      "kind": "Component",
+      "access": "Pro code",
+      "note": "Public visual reference. Code requires Pro."
+    }
+  ],
+  "cases": [],
+  "sites": 1,
+  "sources": 1
+}

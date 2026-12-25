@@ -1,0 +1,20 @@
+{
+  "id": "UX538",
+  "cat": "Visual feedback",
+  "name": "Scroll-edge separation",
+  "desc": "Introduce a tint or divider as content moves behind a fixed bar, keeping the controls and the scrolling area distinct.",
+  "refs": [
+    {
+      "key": "C50",
+      "src": 2,
+      "title": "iOS 27 Hard scroll edge",
+      "url": "https://aiuxplayground.com/kits/ios-27/scroll-edge-hard",
+      "kind": "UI kit",
+      "access": "Public",
+      "note": "Prototype component from AI UX Playground’s independent UI kit."
+    }
+  ],
+  "cases": [],
+  "sites": 1,
+  "sources": 1
+}

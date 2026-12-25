@@ -1,0 +1,56 @@
+{
+  "id": "UX021",
+  "cat": "Conversation and navigation",
+  "name": "Side-panel copilot",
+  "desc": "Dock an assistant beside the working file and indicate which material it can see.",
+  "refs": [
+    {
+      "key": "H3",
+      "src": 20,
+      "title": "Docked side-panel copilot with a context chip",
+      "url": "https://www.aidesign.guide/agentic-ux-patterns/docked-side-panel-copilot-with-a-context-chip",
+      "kind": "Product comparison",
+      "access": "Public",
+      "note": "Products include Semrush, Fabric, Microsoft 365 Copilot."
+    },
+    {
+      "key": "E3",
+      "src": 6,
+      "title": "Sidebar chat",
+      "url": "https://www.agentexperiences.com/axd/patterns#sidebar-chat",
+      "kind": "Pattern section",
+      "access": "Public",
+      "note": ""
+    },
+    {
+      "key": "A228",
+      "src": 1,
+      "title": "AI Chat / Agent Run",
+      "url": "https://www.affectui.com/screens/ai-chat-agents",
+      "kind": "Screen",
+      "access": "Pro code",
+      "note": "Public visual reference. Code requires Pro."
+    },
+    {
+      "key": "A230",
+      "src": 1,
+      "title": "AI Chat / Double Sidebar",
+      "url": "https://www.affectui.com/screens/agent-chat-rail",
+      "kind": "Screen",
+      "access": "Pro code",
+      "note": "Public visual reference. Code requires Pro."
+    },
+    {
+      "key": "R18",
+      "src": 17,
+      "title": "Scaffolding (Part 1)",
+      "url": "https://ai-design-patterns.com/#table-of-contents",
+      "kind": "Course outline",
+      "access": "Outline only",
+      "note": "Lesson 18 in the public outline."
+    }
+  ],
+  "cases": [],
+  "sites": 4,
+  "sources": 4
+}

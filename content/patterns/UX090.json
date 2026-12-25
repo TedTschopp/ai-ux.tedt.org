@@ -1,0 +1,74 @@
+{
+  "id": "UX090",
+  "cat": "Context and personalization",
+  "name": "Memory scope",
+  "desc": "Choose whether information applies to one session, a project or the broader account.",
+  "refs": [
+    {
+      "key": "K40",
+      "src": 9,
+      "title": "Agent Context Repository & Workspace Profiles",
+      "url": "https://agenticuxpatterns.com/patterns/context-repository-profile-store",
+      "kind": "Demo",
+      "access": "Public",
+      "note": "Dustin Kirk’s interactive example."
+    },
+    {
+      "key": "P159",
+      "src": 2,
+      "title": "Memory Scope Toggle",
+      "url": "https://aiuxplayground.com/pattern/memory-scope-toggle#evidence",
+      "kind": "Pattern page",
+      "access": "Public",
+      "note": "The Evidence section compares product implementations."
+    },
+    {
+      "key": "W17",
+      "src": 11,
+      "title": "Context and Memory Design",
+      "url": "https://www.voiceofai.io/chapters/context-and-memory",
+      "kind": "Handbook",
+      "access": "Public",
+      "note": "Handbook chapter. Examples appear in the browser after the page loads."
+    }
+  ],
+  "cases": [
+    {
+      "src": 2,
+      "title": "ChatGPT UX Teardown: Personalization & memory",
+      "url": "https://aiuxplayground.com/teardowns/chatgpt/personalization",
+      "tag": "Memory Scope Toggle",
+      "kind": "Linked review"
+    },
+    {
+      "src": 2,
+      "title": "ChatGPT vs Claude vs Perplexity: Personalization & Memory UX",
+      "url": "https://aiuxplayground.com/teardowns/compare/personalization-memory",
+      "tag": "Memory Scope Toggle",
+      "kind": "Linked review"
+    },
+    {
+      "src": 2,
+      "title": "Claude UX Teardown: Personalization & memory",
+      "url": "https://aiuxplayground.com/teardowns/claude/personalization",
+      "tag": "Memory Scope Toggle",
+      "kind": "Linked review"
+    },
+    {
+      "src": 2,
+      "title": "Granola Teardown: AI Meeting Notes Without a Bot",
+      "url": "https://aiuxplayground.com/teardowns/granola/meeting-notes",
+      "tag": "Memory Scope Toggle",
+      "kind": "Linked review"
+    },
+    {
+      "src": 2,
+      "title": "Perplexity UX Teardown: Personalization & memory",
+      "url": "https://aiuxplayground.com/teardowns/perplexity/personalization",
+      "tag": "Memory Scope Toggle",
+      "kind": "Linked review"
+    }
+  ],
+  "sites": 3,
+  "sources": 3
+}

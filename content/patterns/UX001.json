@@ -1,0 +1,47 @@
+{
+  "id": "UX001",
+  "cat": "Discovery and onboarding",
+  "name": "AI entry point",
+  "desc": "Give the assistant a predictable starting place, such as a persistent launcher or a prompt field in the header.",
+  "refs": [
+    {
+      "key": "E1",
+      "src": 6,
+      "title": "Entry point",
+      "url": "https://www.agentexperiences.com/axd/patterns#launcher",
+      "kind": "Pattern section",
+      "access": "Public",
+      "note": ""
+    },
+    {
+      "key": "C77",
+      "src": 2,
+      "title": "iOS 27 Search or Ask",
+      "url": "https://aiuxplayground.com/kits/ios-27/assistant",
+      "kind": "UI kit",
+      "access": "Public",
+      "note": "Prototype component from AI UX Playground’s independent UI kit."
+    },
+    {
+      "key": "E41",
+      "src": 6,
+      "title": "One entry point",
+      "url": "https://www.agentexperiences.com/axd/entry-points",
+      "kind": "Guide",
+      "access": "Public",
+      "note": ""
+    },
+    {
+      "key": "R13",
+      "src": 17,
+      "title": "Feature Discoverability",
+      "url": "https://ai-design-patterns.com/#table-of-contents",
+      "kind": "Course outline",
+      "access": "Outline only",
+      "note": "Lesson 13 in the public outline."
+    }
+  ],
+  "cases": [],
+  "sites": 3,
+  "sources": 3
+}

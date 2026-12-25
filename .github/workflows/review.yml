@@ -1,0 +1,38 @@
+name: Review AI-UX
+on: [pull_request, workflow_dispatch]
+permissions:
+  contents: read
+jobs:
+  review:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Build and compare all records
+        run: |
+          python3 build.py
+          python3 build.py --candidate
+          python3 tools/review.py
+      - name: Check the local preview
+        run: |
+          npm install --no-save --ignore-scripts playwright@1.62.1 axe-core@4.10.3
+          npx --no-install playwright install --with-deps chromium
+          python3 -m http.server 8641 --directory dist --bind 127.0.0.1 &
+          server=$!
+          trap 'kill "$server"' EXIT
+          node tests/browser.cjs
+      - name: Write review summary
+        run: |
+          echo '### AI-UX verification' >> "$GITHUB_STEP_SUMMARY"
+          echo 'No deployment. Review locally before publication.' >> "$GITHUB_STEP_SUMMARY"
+          echo '~~~' >> "$GITHUB_STEP_SUMMARY"
+          cat review/verification.json review/release/release.json >> "$GITHUB_STEP_SUMMARY"
+          echo '~~~' >> "$GITHUB_STEP_SUMMARY"

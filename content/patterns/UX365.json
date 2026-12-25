@@ -1,0 +1,47 @@
+{
+  "id": "UX365",
+  "cat": "Agent coordination",
+  "name": "Agent hierarchy",
+  "desc": "Show which agent manages each specialist and the boundaries of the work delegated down the tree.",
+  "refs": [
+    {
+      "key": "E29",
+      "src": 6,
+      "title": "Hierarchical Agents",
+      "url": "https://www.agentexperiences.com/axd/patterns#hierarchical",
+      "kind": "Pattern section",
+      "access": "Public",
+      "note": ""
+    },
+    {
+      "key": "A24",
+      "src": 1,
+      "title": "Agent Org Chart",
+      "url": "https://www.affectui.com/components/agent-org-chart",
+      "kind": "Component",
+      "access": "Pro code",
+      "note": "Public visual reference. Code requires Pro."
+    },
+    {
+      "key": "A40",
+      "src": 1,
+      "title": "Agent Tree",
+      "url": "https://www.affectui.com/components/agent-tree",
+      "kind": "Component",
+      "access": "Pro code",
+      "note": "Public visual reference. Code requires Pro."
+    },
+    {
+      "key": "A6",
+      "src": 1,
+      "title": "Agent Crew",
+      "url": "https://www.affectui.com/components/agent-crew",
+      "kind": "Component",
+      "access": "Pro code",
+      "note": "Public visual reference. Code requires Pro."
+    }
+  ],
+  "cases": [],
+  "sites": 2,
+  "sources": 2
+}

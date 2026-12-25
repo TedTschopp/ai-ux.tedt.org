@@ -1,0 +1,38 @@
+{
+  "id": "UX087",
+  "cat": "Context and personalization",
+  "name": "Context handoff",
+  "desc": "Transfer a compact task state to another session or agent when a working context runs out or changes hands.",
+  "refs": [
+    {
+      "key": "K34",
+      "src": 9,
+      "title": "Agent Handover Briefs",
+      "url": "https://agenticuxpatterns.com/patterns/agent-handover-briefs",
+      "kind": "Demo",
+      "access": "Public",
+      "note": "Dustin Kirk’s interactive example."
+    },
+    {
+      "key": "P148",
+      "src": 2,
+      "title": "Context Portability",
+      "url": "https://aiuxplayground.com/pattern/context-portability#evidence",
+      "kind": "Pattern page",
+      "access": "Public",
+      "note": "The Evidence section compares product implementations."
+    },
+    {
+      "key": "A78",
+      "src": 1,
+      "title": "Context Relay",
+      "url": "https://www.affectui.com/components/context-relay",
+      "kind": "Component",
+      "access": "Pro code",
+      "note": "Public visual reference. Code requires Pro."
+    }
+  ],
+  "cases": [],
+  "sites": 3,
+  "sources": 3
+}

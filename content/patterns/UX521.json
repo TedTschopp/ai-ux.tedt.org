@@ -1,0 +1,29 @@
+{
+  "id": "UX521",
+  "cat": "Interface components",
+  "name": "Search field",
+  "desc": "Provide a dedicated field for finding items, with a clear way to cancel the search or clear the query.",
+  "refs": [
+    {
+      "key": "C7",
+      "src": 2,
+      "title": "iOS 26 Search Bar",
+      "url": "https://aiuxplayground.com/kits/ios-26/search",
+      "kind": "UI kit",
+      "access": "Public",
+      "note": "Prototype component from AI UX Playground’s independent UI kit."
+    },
+    {
+      "key": "C47",
+      "src": 2,
+      "title": "iOS 27 Search Bar",
+      "url": "https://aiuxplayground.com/kits/ios-27/search",
+      "kind": "UI kit",
+      "access": "Public",
+      "note": "Prototype component from AI UX Playground’s independent UI kit."
+    }
+  ],
+  "cases": [],
+  "sites": 1,
+  "sources": 1
+}

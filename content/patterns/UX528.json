@@ -1,0 +1,38 @@
+{
+  "id": "UX528",
+  "cat": "Interface components",
+  "name": "Filter chips",
+  "desc": "Offer compact, selectable filters close to the results. Make the active subset and removal control clear.",
+  "refs": [
+    {
+      "key": "C23",
+      "src": 2,
+      "title": "iOS 26 Chips",
+      "url": "https://aiuxplayground.com/kits/ios-26/chips",
+      "kind": "UI kit",
+      "access": "Public",
+      "note": "Prototype component from AI UX Playground’s independent UI kit."
+    },
+    {
+      "key": "C65",
+      "src": 2,
+      "title": "iOS 27 Chips",
+      "url": "https://aiuxplayground.com/kits/ios-27/chips",
+      "kind": "UI kit",
+      "access": "Public",
+      "note": "Prototype component from AI UX Playground’s independent UI kit."
+    },
+    {
+      "key": "C116",
+      "src": 2,
+      "title": "Wireframe Chips",
+      "url": "https://aiuxplayground.com/kits/wireframe/chips",
+      "kind": "UI kit",
+      "access": "Public",
+      "note": "Prototype component from AI UX Playground’s independent UI kit."
+    }
+  ],
+  "cases": [],
+  "sites": 1,
+  "sources": 1
+}

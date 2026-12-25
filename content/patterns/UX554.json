@@ -1,0 +1,29 @@
+{
+  "id": "UX554",
+  "cat": "Design system workflows",
+  "name": "User flow diagram",
+  "desc": "Connect a series of screens with arrows and gesture markers to explain what takes someone from one state to the next.",
+  "refs": [
+    {
+      "key": "C137",
+      "src": 2,
+      "title": "Wireframe Flow",
+      "url": "https://aiuxplayground.com/kits/wireframe/flow",
+      "kind": "UI kit",
+      "access": "Public",
+      "note": "Prototype component from AI UX Playground’s independent UI kit."
+    },
+    {
+      "key": "C138",
+      "src": 2,
+      "title": "Wireframe Gestures",
+      "url": "https://aiuxplayground.com/kits/wireframe/gestures",
+      "kind": "UI kit",
+      "access": "Public",
+      "note": "Prototype component from AI UX Playground’s independent UI kit."
+    }
+  ],
+  "cases": [],
+  "sites": 1,
+  "sources": 1
+}

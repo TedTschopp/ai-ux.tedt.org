@@ -1,0 +1,211 @@
+{
+  "id": "UX251",
+  "cat": "Feedback and recovery",
+  "name": "Feedback and corrections",
+  "desc": "Let the user identify a problem, supply a correction and understand how their input will be used.",
+  "refs": [
+    {
+      "key": "P95",
+      "src": 2,
+      "title": "Feedback",
+      "url": "https://aiuxplayground.com/pattern/feedback-loops#evidence",
+      "kind": "Pattern page",
+      "access": "Public",
+      "note": "The Evidence section compares product implementations."
+    },
+    {
+      "key": "G21",
+      "src": 5,
+      "title": "Design to capture user feedback",
+      "url": "https://www.agenticpathdesign.com/ai-patterns/capture-user-feedback",
+      "kind": "Pattern page",
+      "access": "Public",
+      "note": "Sharang Sharma’s GenAI design guidance."
+    },
+    {
+      "key": "T34",
+      "src": 4,
+      "title": "Provide Feedback",
+      "url": "https://ai-interaction.com/atlas/task/human_provide_feedback",
+      "kind": "Atlas reference",
+      "access": "Public",
+      "note": "See the example and design guidance for this action."
+    },
+    {
+      "key": "U39",
+      "src": 13,
+      "title": "Feedback",
+      "url": "https://aiverse.design/patterns/adapting-feedback",
+      "kind": "Gallery",
+      "access": "Free account",
+      "note": "Public description. Full gallery requires sign-in."
+    },
+    {
+      "key": "N3",
+      "src": 18,
+      "title": "Trust and confidence",
+      "url": "https://maven.com/web-adventures/design-patterns-ai-interfaces#outcomes",
+      "kind": "Course outline",
+      "access": "Outline only",
+      "note": ""
+    }
+  ],
+  "cases": [
+    {
+      "src": 2,
+      "title": "Ask YouTube: Guides Built From Video",
+      "url": "https://aiuxplayground.com/teardowns/youtube/ask-youtube",
+      "tag": "Feedback",
+      "kind": "Linked review"
+    },
+    {
+      "src": 2,
+      "title": "ChatGPT Output UX: Response Refinement & Editing",
+      "url": "https://aiuxplayground.com/teardowns/chatgpt/output",
+      "tag": "Feedback",
+      "kind": "Linked review"
+    },
+    {
+      "src": 2,
+      "title": "ChatGPT vs Claude vs Perplexity vs Gemini: Output & Artifacts UX",
+      "url": "https://aiuxplayground.com/teardowns/compare/output-artifacts-refinement",
+      "tag": "Feedback",
+      "kind": "Linked review"
+    },
+    {
+      "src": 2,
+      "title": "Claude Output UX: In-Thread Replies & Feedback",
+      "url": "https://aiuxplayground.com/teardowns/claude/output",
+      "tag": "Feedback",
+      "kind": "Linked review"
+    },
+    {
+      "src": 2,
+      "title": "Google Gemini Output UX: Tables, Sources & Export",
+      "url": "https://aiuxplayground.com/teardowns/gemini/output",
+      "tag": "Feedback",
+      "kind": "Linked review"
+    },
+    {
+      "src": 2,
+      "title": "Perplexity Citations UX: Source Chips & Trust Signals",
+      "url": "https://aiuxplayground.com/teardowns/perplexity/citations",
+      "tag": "Feedback",
+      "kind": "Linked review"
+    },
+    {
+      "src": 2,
+      "title": "Perplexity Output UX: Structured Answers & Follow-Ups",
+      "url": "https://aiuxplayground.com/teardowns/perplexity/output",
+      "tag": "Feedback",
+      "kind": "Linked review"
+    },
+    {
+      "src": 13,
+      "title": "Amazon's user feedback",
+      "url": "https://aiverse.design/browse/amazon-feedback",
+      "tag": "Feedback",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Arc Search's browse for me",
+      "url": "https://aiverse.design/browse/arc-search-s-browse-for-me",
+      "tag": "Feedback",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "ChatGPT's voice mode inline",
+      "url": "https://aiverse.design/browse/chatgpt-voice",
+      "tag": "Feedback",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Claude code's feedback collection",
+      "url": "https://aiverse.design/browse/claude-code-feedback",
+      "tag": "Feedback",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Copilot's voice mode",
+      "url": "https://aiverse.design/browse/copilot-voice-mode",
+      "tag": "Feedback",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Creasta's collecting feedback",
+      "url": "https://aiverse.design/browse/creasta-collecting-feedback",
+      "tag": "Feedback",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Figma Make's feedback collection",
+      "url": "https://aiverse.design/browse/figma-make-feedback",
+      "tag": "Feedback",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Figma's drag to create content",
+      "url": "https://aiverse.design/browse/figma-s-drag-to-create-content",
+      "tag": "Feedback",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Figma's text to image prompt input",
+      "url": "https://aiverse.design/browse/figma-s-text-to-image-prompt-input",
+      "tag": "Feedback",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Gemini's voice input",
+      "url": "https://aiverse.design/browse/gemini-voice",
+      "tag": "Feedback",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Gmail's 'Help me write' draft email",
+      "url": "https://aiverse.design/browse/gmail-draft-email",
+      "tag": "Feedback",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Lex's page Chat bot",
+      "url": "https://aiverse.design/browse/lex-page-chat-bot",
+      "tag": "Feedback",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Meter's generative UI",
+      "url": "https://aiverse.design/browse/meter-generative-ui",
+      "tag": "Feedback",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Stripe Docs's search with natural language",
+      "url": "https://aiverse.design/browse/stripe-docs",
+      "tag": "Feedback",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Youtube's user feedback",
+      "url": "https://aiverse.design/browse/youtube-user-feedback",
+      "tag": "Feedback",
+      "kind": "Tagged example"
+    }
+  ],
+  "sites": 5,
+  "sources": 5
+}

@@ -1,0 +1,47 @@
+{
+  "id": "UX061",
+  "cat": "Prompts and inputs",
+  "name": "Image as input",
+  "desc": "Let people supply an image as the subject of a question or as a starting point for a transformation.",
+  "refs": [
+    {
+      "key": "P40",
+      "src": 2,
+      "title": "Multimodal Input",
+      "url": "https://aiuxplayground.com/pattern/multimodal-input#evidence",
+      "kind": "Pattern page",
+      "access": "Public",
+      "note": "The Evidence section compares product implementations."
+    },
+    {
+      "key": "L2",
+      "src": 14,
+      "title": "Image Input",
+      "url": "https://www.aiuxpatterns.com/pattern-image.html",
+      "kind": "Pattern page",
+      "access": "Public",
+      "note": ""
+    },
+    {
+      "key": "U12",
+      "src": 13,
+      "title": "Multi-modal input",
+      "url": "https://aiverse.design/patterns/instructing-multimodal",
+      "kind": "Gallery",
+      "access": "Pro gallery",
+      "note": "Public description. Full gallery requires sign-in."
+    },
+    {
+      "key": "R20",
+      "src": 17,
+      "title": "Interaction Design",
+      "url": "https://ai-design-patterns.com/#table-of-contents",
+      "kind": "Course outline",
+      "access": "Outline only",
+      "note": "Lesson 20 in the public outline."
+    }
+  ],
+  "cases": [],
+  "sites": 4,
+  "sources": 4
+}

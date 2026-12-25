@@ -1,0 +1,20 @@
+{
+  "id": "UX419",
+  "cat": "Collaboration and knowledge",
+  "name": "User-made workflows",
+  "desc": "Give people flexible building blocks they can combine to make workflows for their own tasks.",
+  "refs": [
+    {
+      "key": "M6",
+      "src": 15,
+      "title": "Folk Interfaces",
+      "url": "https://maggieappleton.com/folk-interfaces",
+      "kind": "Essay",
+      "access": "Public",
+      "note": ""
+    }
+  ],
+  "cases": [],
+  "sites": 1,
+  "sources": 1
+}

@@ -1,0 +1,20 @@
+{
+  "id": "UX278",
+  "cat": "Data and consent",
+  "name": "Trusted emergency access",
+  "desc": "Let a person designate someone who can access specified information under exceptional circumstances.",
+  "refs": [
+    {
+      "key": "I4",
+      "src": 10,
+      "title": "Emergency contacts",
+      "url": "https://catalogue.projectsbyif.com/patterns/emergency-contacts/",
+      "kind": "Pattern page",
+      "access": "Public",
+      "note": ""
+    }
+  ],
+  "cases": [],
+  "sites": 1,
+  "sources": 1
+}

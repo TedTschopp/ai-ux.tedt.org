@@ -1,0 +1,20 @@
+{
+  "id": "UX488",
+  "cat": "Context and personalization",
+  "name": "Brand identity setup",
+  "desc": "Prepopulate an assistant’s brand and naming preferences from a supplied source, then let the owner correct the suggestions.",
+  "refs": [
+    {
+      "key": "A254",
+      "src": 1,
+      "title": "Onboarding / Brand",
+      "url": "https://www.affectui.com/screens/onboarding-brand",
+      "kind": "Screen",
+      "access": "Pro code",
+      "note": "Public visual reference. Code requires Pro."
+    }
+  ],
+  "cases": [],
+  "sites": 1,
+  "sources": 1
+}

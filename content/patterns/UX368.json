@@ -1,0 +1,65 @@
+{
+  "id": "UX368",
+  "cat": "Agent coordination",
+  "name": "Multi-agent workspace",
+  "desc": "Display a team’s activity, messages and outputs around the common assignment so the user can coordinate the work.",
+  "refs": [
+    {
+      "key": "A132",
+      "src": 1,
+      "title": "Multi-Agent Run",
+      "url": "https://www.affectui.com/components/multi-agent-run",
+      "kind": "Component",
+      "access": "Pro code",
+      "note": "Public visual reference. Code requires Pro."
+    },
+    {
+      "key": "A277",
+      "src": 1,
+      "title": "Live Session",
+      "url": "https://www.affectui.com/blocks/live-session",
+      "kind": "UI block",
+      "access": "Pro code",
+      "note": "Public visual reference. Code requires Pro."
+    },
+    {
+      "key": "A229",
+      "src": 1,
+      "title": "AI Chat / Agents",
+      "url": "https://www.affectui.com/screens/agent-chat",
+      "kind": "Screen",
+      "access": "Pro code",
+      "note": "Public visual reference. Code requires Pro."
+    },
+    {
+      "key": "A6",
+      "src": 1,
+      "title": "Agent Crew",
+      "url": "https://www.affectui.com/components/agent-crew",
+      "kind": "Component",
+      "access": "Pro code",
+      "note": "Public visual reference. Code requires Pro."
+    },
+    {
+      "key": "UU5",
+      "src": 13,
+      "title": "How Hebbia designed their AI agents for finance",
+      "url": "https://aiverse.design/insights/how-hebbia-designed-their-ai-agents",
+      "kind": "Preview",
+      "access": "Free account",
+      "note": "Public introduction. The rest of the essay requires sign-in."
+    },
+    {
+      "key": "Z7",
+      "src": 21,
+      "title": "Build a Design Team of AI Agents",
+      "url": "https://www.intodesignsystems.com/agenda/design-team-of-ai-agents-bumble",
+      "kind": "Session abstract",
+      "access": "Abstract only",
+      "note": "Public session description. Recording access may vary."
+    }
+  ],
+  "cases": [],
+  "sites": 3,
+  "sources": 3
+}

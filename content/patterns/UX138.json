@@ -1,0 +1,29 @@
+{
+  "id": "UX138",
+  "cat": "Results and editing",
+  "name": "Image enhancement",
+  "desc": "Increase image resolution while letting people compare the result against the original.",
+  "refs": [
+    {
+      "key": "P41",
+      "src": 2,
+      "title": "Image Upscaling",
+      "url": "https://aiuxplayground.com/pattern/image-upscaling#evidence",
+      "kind": "Pattern page",
+      "access": "Public",
+      "note": "The Evidence section compares product implementations."
+    },
+    {
+      "key": "D14",
+      "src": 2,
+      "title": "Visual AI patterns from Midjourney, Figma, and Runway",
+      "url": "https://aiuxplayground.com/guides/visual-ai-patterns#3-image-upscaling-enhance-with-ai",
+      "kind": "Illustrated guide",
+      "access": "Public",
+      "note": "Opens the relevant section in the illustrated guide."
+    }
+  ],
+  "cases": [],
+  "sites": 1,
+  "sources": 1
+}

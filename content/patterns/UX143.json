@@ -1,0 +1,20 @@
+{
+  "id": "UX143",
+  "cat": "Results and editing",
+  "name": "Generate a theme",
+  "desc": "Derive coordinated design values from a brief or reference, with a preview of the theme across components.",
+  "refs": [
+    {
+      "key": "P133",
+      "src": 2,
+      "title": "Theme Generation",
+      "url": "https://aiuxplayground.com/pattern/theme-gen#evidence",
+      "kind": "Pattern page",
+      "access": "Public",
+      "note": "The Evidence section compares product implementations."
+    }
+  ],
+  "cases": [],
+  "sites": 1,
+  "sources": 1
+}

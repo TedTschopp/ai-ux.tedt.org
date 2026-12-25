@@ -1,0 +1,20 @@
+{
+  "id": "UX393",
+  "cat": "Operations and diagnostics",
+  "name": "Plan versus outcome",
+  "desc": "Align expected and actual execution so that extra steps, delays and missed work are easy to spot.",
+  "refs": [
+    {
+      "key": "A140",
+      "src": 1,
+      "title": "Plan vs Actual",
+      "url": "https://www.affectui.com/components/plan-vs-actual",
+      "kind": "Component",
+      "access": "Pro code",
+      "note": "Public visual reference. Code requires Pro."
+    }
+  ],
+  "cases": [],
+  "sites": 1,
+  "sources": 1
+}

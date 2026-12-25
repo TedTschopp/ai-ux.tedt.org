@@ -1,0 +1,47 @@
+{
+  "id": "UX463",
+  "cat": "Interface components",
+  "name": "Modal dialog",
+  "desc": "Focus attention on a decision or short task and return the user to the original view on completion or dismissal.",
+  "refs": [
+    {
+      "key": "A93",
+      "src": 1,
+      "title": "Dialog",
+      "url": "https://www.affectui.com/components/dialog",
+      "kind": "Component",
+      "access": "Free code",
+      "note": "Public visual reference. Free component code."
+    },
+    {
+      "key": "C25",
+      "src": 2,
+      "title": "iOS 26 Alert",
+      "url": "https://aiuxplayground.com/kits/ios-26/alert",
+      "kind": "UI kit",
+      "access": "Public",
+      "note": "Prototype component from AI UX Playground’s independent UI kit."
+    },
+    {
+      "key": "C68",
+      "src": 2,
+      "title": "iOS 27 Alert",
+      "url": "https://aiuxplayground.com/kits/ios-27/alert",
+      "kind": "UI kit",
+      "access": "Public",
+      "note": "Prototype component from AI UX Playground’s independent UI kit."
+    },
+    {
+      "key": "C124",
+      "src": 2,
+      "title": "Wireframe Dialog",
+      "url": "https://aiuxplayground.com/kits/wireframe/dialog",
+      "kind": "UI kit",
+      "access": "Public",
+      "note": "Prototype component from AI UX Playground’s independent UI kit."
+    }
+  ],
+  "cases": [],
+  "sites": 2,
+  "sources": 2
+}

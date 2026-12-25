@@ -1,0 +1,29 @@
+{
+  "id": "UX140",
+  "cat": "Results and editing",
+  "name": "Remove an object",
+  "desc": "Mark an unwanted object and preview how the system fills the gap from nearby visual context.",
+  "refs": [
+    {
+      "key": "P44",
+      "src": 2,
+      "title": "Object Removal",
+      "url": "https://aiuxplayground.com/pattern/object-removal#evidence",
+      "kind": "Pattern page",
+      "access": "Public",
+      "note": "The Evidence section compares product implementations."
+    },
+    {
+      "key": "T12",
+      "src": 4,
+      "title": "Segment",
+      "url": "https://ai-interaction.com/atlas/task/task_segment",
+      "kind": "Atlas reference",
+      "access": "Public",
+      "note": "See the example and design guidance for this action."
+    }
+  ],
+  "cases": [],
+  "sites": 2,
+  "sources": 2
+}

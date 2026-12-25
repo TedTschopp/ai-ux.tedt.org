@@ -1,0 +1,56 @@
+{
+  "id": "UX074",
+  "cat": "Prompts and inputs",
+  "name": "Effort and precision controls",
+  "desc": "Let a person trade speed for depth or adjust how strictly a result must follow constraints.",
+  "refs": [
+    {
+      "key": "H9",
+      "src": 20,
+      "title": "Model picker, effort slider and agent tiers",
+      "url": "https://www.aidesign.guide/agentic-ux-patterns/model-picker-effort-slider-and-agent-tiers",
+      "kind": "Product comparison",
+      "access": "Public",
+      "note": "Products include Replit, Rox, ChatGPT."
+    },
+    {
+      "key": "S44",
+      "src": 7,
+      "title": "Parameters",
+      "url": "https://www.shapeof.ai/patterns/parameters",
+      "kind": "Pattern page",
+      "access": "Public",
+      "note": "The Examples section follows the pattern guidance."
+    },
+    {
+      "key": "T46",
+      "src": 4,
+      "title": "Adjust Control",
+      "url": "https://ai-interaction.com/atlas/task/human_adjust_control",
+      "kind": "Atlas reference",
+      "access": "Public",
+      "note": "See the example and design guidance for this action."
+    },
+    {
+      "key": "R8 R28",
+      "src": 17,
+      "title": "Slow AI vs. Fast AI · Refinement UX",
+      "url": "https://ai-design-patterns.com/#table-of-contents",
+      "kind": "Course outline",
+      "access": "Outline only",
+      "note": "Lessons 8 and 28 in the public outline."
+    },
+    {
+      "key": "N1",
+      "src": 18,
+      "title": "Design patterns for AI products",
+      "url": "https://maven.com/web-adventures/design-patterns-ai-interfaces#outcomes",
+      "kind": "Course outline",
+      "access": "Outline only",
+      "note": ""
+    }
+  ],
+  "cases": [],
+  "sites": 5,
+  "sources": 5
+}

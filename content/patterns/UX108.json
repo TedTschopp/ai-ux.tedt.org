@@ -1,0 +1,38 @@
+{
+  "id": "UX108",
+  "cat": "Results and editing",
+  "name": "Generated table or grid",
+  "desc": "Place multiple results in rows and columns that people can sort, compare and edit in bulk.",
+  "refs": [
+    {
+      "key": "A82",
+      "src": 1,
+      "title": "Data Table",
+      "url": "https://www.affectui.com/components/data-table",
+      "kind": "Component",
+      "access": "Pro code",
+      "note": "Public visual reference. Code requires Pro."
+    },
+    {
+      "key": "R19",
+      "src": 17,
+      "title": "Scaffolding (Part 2)",
+      "url": "https://ai-design-patterns.com/#table-of-contents",
+      "kind": "Course outline",
+      "access": "Outline only",
+      "note": "Lesson 19 in the public outline."
+    },
+    {
+      "key": "S59",
+      "src": 7,
+      "title": "Spreadsheet",
+      "url": "https://www.shapeof.ai/patterns/spreadsheet",
+      "kind": "Title only",
+      "access": "Empty detail page",
+      "note": "Published title only. No worked example was visible."
+    }
+  ],
+  "cases": [],
+  "sites": 3,
+  "sources": 3
+}

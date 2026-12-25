@@ -1,0 +1,48 @@
+{
+  "id": "UX277",
+  "cat": "Data and consent",
+  "name": "Sensitive data masking",
+  "desc": "Conceal private values in a preview, conversation or shared screen and control when they can be revealed.",
+  "refs": [
+    {
+      "key": "P104",
+      "src": 2,
+      "title": "Privacy Filters",
+      "url": "https://aiuxplayground.com/pattern/privacy-blur#evidence",
+      "kind": "Pattern page",
+      "access": "Public",
+      "note": "The Evidence section compares product implementations."
+    },
+    {
+      "key": "I12",
+      "src": 10,
+      "title": "Masking personal data",
+      "url": "https://catalogue.projectsbyif.com/patterns/masking-personal-data/",
+      "kind": "Pattern page",
+      "access": "Public",
+      "note": ""
+    }
+  ],
+  "cases": [],
+  "sites": 2,
+  "sources": 2,
+  "guidance": "Hide private values until someone deliberately reveals them. Make it easy to conceal them again.",
+  "aliases": [
+    "hide private information",
+    "redact",
+    "sensitive data"
+  ],
+  "related": [
+    "UX270",
+    "UX166"
+  ],
+  "failures": [
+    {
+      "name": "Cosmetic masking",
+      "impact": "A covered value can still appear in copied text or an accessible label.",
+      "detect": "Use synthetic data and inspect the masked control, its accessible name and its copy action.",
+      "repair": "Keep the full value out of the masked presentation. Reveal it only on deliberate request.",
+      "test": "Confirm masked copy and accessible text omit the fixture value before reveal and after hiding again."
+    }
+  ]
+}

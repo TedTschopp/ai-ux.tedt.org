@@ -1,0 +1,162 @@
+{
+  "id": "UX017",
+  "cat": "Discovery and onboarding",
+  "name": "Proactive suggestions",
+  "desc": "Suggest an action based on the current task and explain why it appears now. Keep dismissal within reach.",
+  "refs": [
+    {
+      "key": "H6",
+      "src": 20,
+      "title": "Proactive suggestions with a reason",
+      "url": "https://www.aidesign.guide/agentic-ux-patterns/proactive-suggestions-with-a-reason",
+      "kind": "Product comparison",
+      "access": "Public",
+      "note": "Products include Linear, Shopify Sidekick."
+    },
+    {
+      "key": "P113",
+      "src": 2,
+      "title": "Contextual AI Suggestions",
+      "url": "https://aiuxplayground.com/pattern/contextual-ai-suggestions#evidence",
+      "kind": "Pattern page",
+      "access": "Public",
+      "note": "The Evidence section compares product implementations."
+    },
+    {
+      "key": "S42",
+      "src": 7,
+      "title": "Nudges",
+      "url": "https://www.shapeof.ai/patterns/nudges",
+      "kind": "Pattern page",
+      "access": "Public",
+      "note": "The Examples section follows the pattern guidance."
+    },
+    {
+      "key": "U5",
+      "src": 13,
+      "title": "Proactive suggestions",
+      "url": "https://aiverse.design/patterns/discovering-proactive",
+      "kind": "Gallery",
+      "access": "Pro gallery",
+      "note": "Public description. Full gallery requires sign-in."
+    },
+    {
+      "key": "N1",
+      "src": 18,
+      "title": "Design patterns for AI products",
+      "url": "https://maven.com/web-adventures/design-patterns-ai-interfaces#outcomes",
+      "kind": "Course outline",
+      "access": "Outline only",
+      "note": ""
+    }
+  ],
+  "cases": [
+    {
+      "src": 13,
+      "title": "Amazon's select to chat",
+      "url": "https://aiverse.design/browse/amazon-select-to-chat",
+      "tag": "Proactive suggestions",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Arc's smart renaming",
+      "url": "https://aiverse.design/browse/arc-s-smart-renaming",
+      "tag": "Proactive suggestions",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Chatgpt's smart suggestion for categorization",
+      "url": "https://aiverse.design/browse/chatgpt-smart-suggestion-categorization",
+      "tag": "Proactive suggestions",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Claude Code's suggested task",
+      "url": "https://aiverse.design/browse/claude-code-suggested-task",
+      "tag": "Proactive suggestions",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Cursor's suggested action",
+      "url": "https://aiverse.design/browse/cursor-suggested-action-based-on-prompt",
+      "tag": "Proactive suggestions",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Figma's drag to create content",
+      "url": "https://aiverse.design/browse/figma-s-drag-to-create-content",
+      "tag": "Proactive suggestions",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Gmail's compose email",
+      "url": "https://aiverse.design/browse/gmail-compose-email-2",
+      "tag": "Proactive suggestions",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Google AI Studio's chat sections",
+      "url": "https://aiverse.design/browse/google-chat-sections",
+      "tag": "Proactive suggestions",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "LinkedIn's ask anything chatbot",
+      "url": "https://aiverse.design/browse/linkedin-s-ask-anything-chatbot",
+      "tag": "Proactive suggestions",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Nothing's smart to-do list",
+      "url": "https://aiverse.design/browse/nothing-smart-todolist",
+      "tag": "Proactive suggestions",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Origami's next steps suggestions",
+      "url": "https://aiverse.design/browse/origami-next-steps-suggestions",
+      "tag": "Proactive suggestions",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Polymet's AI design suggestions",
+      "url": "https://aiverse.design/browse/polymet-s-ai-design-suggestions",
+      "tag": "Proactive suggestions",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Salesforce's proactice agent",
+      "url": "https://aiverse.design/browse/salesforce-proactice-agent",
+      "tag": "Proactive suggestions",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Youtube Music's AI generated playlist with human input",
+      "url": "https://aiverse.design/browse/youtube-music-ai-generated-playlist",
+      "tag": "Proactive suggestions",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Zed.dev's next edit prediction",
+      "url": "https://aiverse.design/browse/zed-dev-assistive-next-edit-prediction",
+      "tag": "Proactive suggestions",
+      "kind": "Tagged example"
+    }
+  ],
+  "sites": 5,
+  "sources": 5
+}

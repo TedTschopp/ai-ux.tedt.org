@@ -1,0 +1,56 @@
+{
+  "id": "UX178",
+  "cat": "Delegation and permissions",
+  "name": "One-time permission",
+  "desc": "Allow access for the current operation only, without extending it to future requests.",
+  "refs": [
+    {
+      "key": "H20",
+      "src": 20,
+      "title": "Scoped approval prompt (“Yes, and don't ask again”)",
+      "url": "https://www.aidesign.guide/agentic-ux-patterns/scoped-approval-prompt-yes-and-don-t-ask-again",
+      "kind": "Product comparison",
+      "access": "Public",
+      "note": "Products include Claude Code, Codex, Gemini CLI."
+    },
+    {
+      "key": "I30",
+      "src": 10,
+      "title": "One-time access",
+      "url": "https://catalogue.projectsbyif.com/patterns/one-time-access/",
+      "kind": "Pattern page",
+      "access": "Public",
+      "note": ""
+    },
+    {
+      "key": "E16",
+      "src": 6,
+      "title": "Scoped permission",
+      "url": "https://www.agentexperiences.com/axd/patterns#scoped-permission",
+      "kind": "Pattern section",
+      "access": "Public",
+      "note": ""
+    }
+  ],
+  "cases": [],
+  "sites": 3,
+  "sources": 3,
+  "guidance": "Make the duration clear. Use the grant for the approved operation only.",
+  "aliases": [
+    "allow once",
+    "single use"
+  ],
+  "related": [
+    "UX166",
+    "UX508"
+  ],
+  "failures": [
+    {
+      "name": "Reused one-time grant",
+      "impact": "A later request can run without a new decision.",
+      "detect": "Try two independent operations using one approval in a test fixture.",
+      "repair": "Consume the grant once. Require a new decision for a new operation.",
+      "test": "Allow the first request and confirm a second distinct request pauses. Check that a retry cannot duplicate the first effect."
+    }
+  ]
+}

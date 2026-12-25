@@ -1,0 +1,47 @@
+{
+  "id": "UX423",
+  "cat": "Collaboration and knowledge",
+  "name": "Task board",
+  "desc": "Group cards by status or priority and let people move work between columns or inspect a single item.",
+  "refs": [
+    {
+      "key": "K35",
+      "src": 9,
+      "title": "Assignment Board & Work Queues",
+      "url": "https://agenticuxpatterns.com/patterns/assignment-board-work-queues",
+      "kind": "Demo",
+      "access": "Public",
+      "note": "Dustin Kirk’s interactive example."
+    },
+    {
+      "key": "A251",
+      "src": 1,
+      "title": "Kanban Board",
+      "url": "https://www.affectui.com/screens/kanban",
+      "kind": "Screen",
+      "access": "Pro code",
+      "note": "Public visual reference. Code requires Pro."
+    },
+    {
+      "key": "A288",
+      "src": 1,
+      "title": "Task Board",
+      "url": "https://www.affectui.com/blocks/task-board",
+      "kind": "UI block",
+      "access": "Pro code",
+      "note": "Public visual reference. Code requires Pro."
+    },
+    {
+      "key": "A92",
+      "src": 1,
+      "title": "Delegate Board",
+      "url": "https://www.affectui.com/components/delegate-board",
+      "kind": "Component",
+      "access": "Pro code",
+      "note": "Public visual reference. Code requires Pro."
+    }
+  ],
+  "cases": [],
+  "sites": 2,
+  "sources": 2
+}

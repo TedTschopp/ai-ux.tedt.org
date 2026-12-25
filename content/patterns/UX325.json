@@ -1,0 +1,20 @@
+{
+  "id": "UX325",
+  "cat": "Voice and multimodal interaction",
+  "name": "Silence versus misunderstood input",
+  "desc": "Handle a silent turn differently from an unrecognized answer so the prompt addresses the actual failure.",
+  "refs": [
+    {
+      "key": "W8",
+      "src": 11,
+      "title": "Error Recovery Loops",
+      "url": "https://www.voiceofai.io/chapters/error-recovery",
+      "kind": "Handbook",
+      "access": "Public",
+      "note": "Handbook chapter. Examples appear in the browser after the page loads."
+    }
+  ],
+  "cases": [],
+  "sites": 1,
+  "sources": 1
+}

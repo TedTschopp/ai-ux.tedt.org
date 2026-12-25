@@ -1,0 +1,29 @@
+{
+  "id": "UX132",
+  "cat": "Results and editing",
+  "name": "Synthesize sources",
+  "desc": "Combine information from several references into one account while preserving the relationship to each source.",
+  "refs": [
+    {
+      "key": "S63",
+      "src": 7,
+      "title": "Synthesis",
+      "url": "https://www.shapeof.ai/patterns/synthesis",
+      "kind": "Pattern page",
+      "access": "Public",
+      "note": "The Examples section follows the pattern guidance."
+    },
+    {
+      "key": "T17",
+      "src": 4,
+      "title": "Synthesize",
+      "url": "https://ai-interaction.com/atlas/task/task_synthesize",
+      "kind": "Atlas reference",
+      "access": "Public",
+      "note": "See the example and design guidance for this action."
+    }
+  ],
+  "cases": [],
+  "sites": 2,
+  "sources": 2
+}

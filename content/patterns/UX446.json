@@ -1,0 +1,56 @@
+{
+  "id": "UX446",
+  "cat": "Interface components",
+  "name": "Status badge",
+  "desc": "Attach a count, state or category to an item with a compact label that remains understandable without color.",
+  "refs": [
+    {
+      "key": "A48",
+      "src": 1,
+      "title": "Badge",
+      "url": "https://www.affectui.com/components/badge",
+      "kind": "Component",
+      "access": "Free code",
+      "note": "Public visual reference. Free component code."
+    },
+    {
+      "key": "C39",
+      "src": 2,
+      "title": "iOS 26 Badge",
+      "url": "https://aiuxplayground.com/kits/ios-26/badge",
+      "kind": "UI kit",
+      "access": "Public",
+      "note": "Prototype component from AI UX Playground’s independent UI kit."
+    },
+    {
+      "key": "C84",
+      "src": 2,
+      "title": "iOS 27 Badge",
+      "url": "https://aiuxplayground.com/kits/ios-27/badge",
+      "kind": "UI kit",
+      "access": "Public",
+      "note": "Prototype component from AI UX Playground’s independent UI kit."
+    },
+    {
+      "key": "C105",
+      "src": 2,
+      "title": "Wireframe Badge",
+      "url": "https://aiuxplayground.com/kits/wireframe/badge",
+      "kind": "UI kit",
+      "access": "Public",
+      "note": "Prototype component from AI UX Playground’s independent UI kit."
+    },
+    {
+      "key": "C106",
+      "src": 2,
+      "title": "Wireframe Tag",
+      "url": "https://aiuxplayground.com/kits/wireframe/tag",
+      "kind": "UI kit",
+      "access": "Public",
+      "note": "Prototype component from AI UX Playground’s independent UI kit."
+    }
+  ],
+  "cases": [],
+  "sites": 2,
+  "sources": 2
+}

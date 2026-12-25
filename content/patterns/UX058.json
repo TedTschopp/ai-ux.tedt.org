@@ -1,0 +1,38 @@
+{
+  "id": "UX058",
+  "cat": "Prompts and inputs",
+  "name": "Initial task brief",
+  "desc": "Capture the goal, scope and desired outcome of an agent’s assignment before work starts.",
+  "refs": [
+    {
+      "key": "A229",
+      "src": 1,
+      "title": "AI Chat / Agents",
+      "url": "https://www.affectui.com/screens/agent-chat",
+      "kind": "Screen",
+      "access": "Pro code",
+      "note": "Public visual reference. Code requires Pro."
+    },
+    {
+      "key": "E48",
+      "src": 6,
+      "title": "Delegation loop",
+      "url": "https://www.agentexperiences.com/applications/delegation",
+      "kind": "Guide",
+      "access": "Public",
+      "note": ""
+    },
+    {
+      "key": "L28",
+      "src": 14,
+      "title": "AI Agent Initial Command",
+      "url": "https://www.aiuxpatterns.com/patterns.html",
+      "kind": "Index entry",
+      "access": "Index only",
+      "note": "The card has no separate page. Find its title in the index."
+    }
+  ],
+  "cases": [],
+  "sites": 3,
+  "sources": 3
+}

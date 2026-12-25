@@ -1,0 +1,20 @@
+{
+  "id": "UX353",
+  "cat": "Shopping and payments",
+  "name": "Price alert",
+  "desc": "Let shoppers track an item and receive a notification when the price reaches a chosen level.",
+  "refs": [
+    {
+      "key": "P79",
+      "src": 2,
+      "title": "Price Drop Alerts",
+      "url": "https://aiuxplayground.com/pattern/price-drop-alerts#evidence",
+      "kind": "Pattern page",
+      "access": "Public",
+      "note": "The Evidence section compares product implementations."
+    }
+  ],
+  "cases": [],
+  "sites": 1,
+  "sources": 1
+}

@@ -1,0 +1,76 @@
+{
+  "id": "UX269",
+  "cat": "Data and consent",
+  "name": "Granular consent",
+  "desc": "Separate uses of data or capabilities into independent choices instead of asking people to authorize them as a package.",
+  "refs": [
+    {
+      "key": "P141",
+      "src": 2,
+      "title": "Granular Consent",
+      "url": "https://aiuxplayground.com/pattern/granular-consent#evidence",
+      "kind": "Pattern page",
+      "access": "Public",
+      "note": "The Evidence section compares product implementations."
+    },
+    {
+      "key": "K13",
+      "src": 9,
+      "title": "Scoped Permissions & Tool Consent",
+      "url": "https://agenticuxpatterns.com/patterns/scoped-permissions-tool-consent",
+      "kind": "Pattern page",
+      "access": "Public",
+      "note": "Design guidance for agent interfaces."
+    },
+    {
+      "key": "D7",
+      "src": 2,
+      "title": "What is Human-in-the-Loop UX? A 2026 Guide with ChatGPT, Gemini & Perplexity Examples",
+      "url": "https://aiuxplayground.com/guides/how-to-design-human-in-the-loop#pattern-spine",
+      "kind": "Illustrated guide",
+      "access": "Public",
+      "note": "Opens the relevant section in the illustrated guide."
+    },
+    {
+      "key": "T48",
+      "src": 4,
+      "title": "Grant / Revoke Consent",
+      "url": "https://ai-interaction.com/atlas/human",
+      "kind": "Atlas collection",
+      "access": "Public",
+      "note": "Find “Grant / Revoke Consent” in the list."
+    }
+  ],
+  "cases": [
+    {
+      "src": 2,
+      "title": "ChatGPT vs Gemini vs Perplexity: Human-in-the-Loop UX Compared",
+      "url": "https://aiuxplayground.com/teardowns/compare/human-in-the-loop",
+      "tag": "Granular Consent",
+      "kind": "Linked review"
+    },
+    {
+      "src": 2,
+      "title": "ChatGPT Wallet Teardown: Agent Payment Approval UX",
+      "url": "https://aiuxplayground.com/teardowns/chatgpt/wallet",
+      "tag": "Granular Consent",
+      "kind": "Linked review"
+    },
+    {
+      "src": 2,
+      "title": "Granola Teardown: AI Meeting Notes Without a Bot",
+      "url": "https://aiuxplayground.com/teardowns/granola/meeting-notes",
+      "tag": "Granular Consent",
+      "kind": "Linked review"
+    },
+    {
+      "src": 2,
+      "title": "Perplexity Human-in-the-Loop UX: Connector Permissions",
+      "url": "https://aiuxplayground.com/teardowns/perplexity/human-loop",
+      "tag": "Granular Consent",
+      "kind": "Linked review"
+    }
+  ],
+  "sites": 3,
+  "sources": 3
+}

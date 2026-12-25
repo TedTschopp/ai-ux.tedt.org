@@ -1,0 +1,20 @@
+{
+  "id": "UX119",
+  "cat": "Results and editing",
+  "name": "Share an output",
+  "desc": "Publish or send a particular result with explicit visibility controls, independently of its surrounding conversation.",
+  "refs": [
+    {
+      "key": "P99",
+      "src": 2,
+      "title": "Output Sharing",
+      "url": "https://aiuxplayground.com/pattern/output-sharing#evidence",
+      "kind": "Pattern page",
+      "access": "Public",
+      "note": "The Evidence section compares product implementations."
+    }
+  ],
+  "cases": [],
+  "sites": 1,
+  "sources": 1
+}

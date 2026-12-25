@@ -1,0 +1,56 @@
+{
+  "id": "UX474",
+  "cat": "Visual feedback",
+  "name": "Animated backdrop",
+  "desc": "Use a slowly changing gradient or grid as a background layer while maintaining readable foreground content.",
+  "refs": [
+    {
+      "key": "A291",
+      "src": 1,
+      "title": "Apricot Gradient",
+      "url": "https://www.affectui.com/motion/apricot-gradient",
+      "kind": "Motion",
+      "access": "Pro code",
+      "note": "Public visual reference. Code requires Pro."
+    },
+    {
+      "key": "A293",
+      "src": 1,
+      "title": "Gradient Floor",
+      "url": "https://www.affectui.com/motion/gradient-floor",
+      "kind": "Motion",
+      "access": "Pro code",
+      "note": "Public visual reference. Code requires Pro."
+    },
+    {
+      "key": "A295",
+      "src": 1,
+      "title": "Grid Background",
+      "url": "https://www.affectui.com/motion/grid-background",
+      "kind": "Motion",
+      "access": "Free code",
+      "note": "Public visual reference. Free component code."
+    },
+    {
+      "key": "A296",
+      "src": 1,
+      "title": "Iris Gradient",
+      "url": "https://www.affectui.com/motion/iris-gradient",
+      "kind": "Motion",
+      "access": "Pro code",
+      "note": "Public visual reference. Code requires Pro."
+    },
+    {
+      "key": "A297",
+      "src": 1,
+      "title": "Lagoon Gradient",
+      "url": "https://www.affectui.com/motion/lagoon-gradient",
+      "kind": "Motion",
+      "access": "Pro code",
+      "note": "Public visual reference. Code requires Pro."
+    }
+  ],
+  "cases": [],
+  "sites": 1,
+  "sources": 1
+}

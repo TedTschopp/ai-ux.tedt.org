@@ -1,0 +1,29 @@
+{
+  "id": "UX300",
+  "cat": "Sign-in and security",
+  "name": "Unusual activity alert",
+  "desc": "Show a suspicious login or transaction in context and ask the owner to confirm or report it.",
+  "refs": [
+    {
+      "key": "P102",
+      "src": 2,
+      "title": "Fraud Alert",
+      "url": "https://aiuxplayground.com/pattern/fraud-detection#evidence",
+      "kind": "Pattern page",
+      "access": "Public",
+      "note": "The Evidence section compares product implementations."
+    },
+    {
+      "key": "I59",
+      "src": 10,
+      "title": "Unusual activity check",
+      "url": "https://catalogue.projectsbyif.com/patterns/unusual-activity-check/",
+      "kind": "Pattern page",
+      "access": "Public",
+      "note": ""
+    }
+  ],
+  "cases": [],
+  "sites": 2,
+  "sources": 2
+}

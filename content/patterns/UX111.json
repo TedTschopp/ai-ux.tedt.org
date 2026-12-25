@@ -1,0 +1,104 @@
+{
+  "id": "UX111",
+  "cat": "Results and editing",
+  "name": "Artifact workspace",
+  "desc": "Keep the evolving document or prototype in a dedicated work area next to the conversation that created it.",
+  "refs": [
+    {
+      "key": "H39",
+      "src": 20,
+      "title": "Canvas / artifact pane with versions",
+      "url": "https://www.aidesign.guide/agentic-ux-patterns/canvas-artifact-pane-with-versions",
+      "kind": "Product comparison",
+      "access": "Public",
+      "note": "Products include Claude, ChatGPT, Le Chat."
+    },
+    {
+      "key": "P12",
+      "src": 2,
+      "title": "Chat Artifacts",
+      "url": "https://aiuxplayground.com/pattern/chat-artifact#evidence",
+      "kind": "Pattern page",
+      "access": "Public",
+      "note": "The Evidence section compares product implementations."
+    },
+    {
+      "key": "D4",
+      "src": 2,
+      "title": "How to Design AI Output, Artifacts & Refinement UX",
+      "url": "https://aiuxplayground.com/guides/how-to-design-ai-output-artifacts#the-core-pattern-promote-deliverables-out-of-the-bubble",
+      "kind": "Illustrated guide",
+      "access": "Public",
+      "note": "Opens the relevant section in the illustrated guide."
+    },
+    {
+      "key": "S3",
+      "src": 7,
+      "title": "Artifacts",
+      "url": "https://www.shapeof.ai/patterns/artifacts",
+      "kind": "Title only",
+      "access": "Empty detail page",
+      "note": "Published title only. No worked example was visible."
+    }
+  ],
+  "cases": [
+    {
+      "src": 2,
+      "title": "Alexa for Shopping: Conversation, Price Alert, and Auto Buy",
+      "url": "https://aiuxplayground.com/teardowns/alexa-for-shopping/shopping",
+      "tag": "Chat Artifacts",
+      "kind": "Linked review"
+    },
+    {
+      "src": 2,
+      "title": "Ask Maps by Google Maps: Chat Beside the Map",
+      "url": "https://aiuxplayground.com/teardowns/google-maps/ask-maps",
+      "tag": "Chat Artifacts",
+      "kind": "Linked review"
+    },
+    {
+      "src": 2,
+      "title": "Ask YouTube: Guides Built From Video",
+      "url": "https://aiuxplayground.com/teardowns/youtube/ask-youtube",
+      "tag": "Chat Artifacts",
+      "kind": "Linked review"
+    },
+    {
+      "src": 2,
+      "title": "ChatGPT Intelligent UI: GPT-6 Generative UI Teardown",
+      "url": "https://aiuxplayground.com/teardowns/chatgpt/intelligent-ui",
+      "tag": "Chat Artifacts",
+      "kind": "Linked review"
+    },
+    {
+      "src": 2,
+      "title": "ChatGPT Output UX: Response Refinement & Editing",
+      "url": "https://aiuxplayground.com/teardowns/chatgpt/output",
+      "tag": "Chat Artifacts",
+      "kind": "Linked review"
+    },
+    {
+      "src": 2,
+      "title": "ChatGPT vs Claude vs Perplexity vs Gemini: Output & Artifacts UX",
+      "url": "https://aiuxplayground.com/teardowns/compare/output-artifacts-refinement",
+      "tag": "Chat Artifacts",
+      "kind": "Linked review"
+    },
+    {
+      "src": 2,
+      "title": "Claude Artifacts UX: Split Pane & Preview Design",
+      "url": "https://aiuxplayground.com/teardowns/claude/artifacts",
+      "tag": "Chat Artifacts",
+      "kind": "Linked review"
+    },
+    {
+      "src": 2,
+      "title": "Google AI Mode Interface Design: Composer UX",
+      "url": "https://aiuxplayground.com/teardowns/google-ai-mode/composer",
+      "tag": "Chat Artifacts",
+      "kind": "Linked review"
+    }
+  ],
+  "sites": 3,
+  "sources": 3
+}

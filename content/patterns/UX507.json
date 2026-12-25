@@ -1,0 +1,29 @@
+{
+  "id": "UX507",
+  "cat": "Delegation and permissions",
+  "name": "Renew or expire authority",
+  "desc": "Put a time limit on standing permissions and return to a narrower setting when the term ends or performance slips.",
+  "refs": [
+    {
+      "key": "B5",
+      "src": 6,
+      "title": "How an AI Agent Should Earn More Freedom",
+      "url": "https://www.agentexperiences.com/blog/earning-agent-autonomy",
+      "kind": "Field notes",
+      "access": "Public",
+      "note": ""
+    },
+    {
+      "key": "B4",
+      "src": 6,
+      "title": "What Your User Agreed To When They Clicked \"Don't Ask Again\"",
+      "url": "https://www.agentexperiences.com/blog/dont-ask-again-permission",
+      "kind": "Field notes",
+      "access": "Public",
+      "note": ""
+    }
+  ],
+  "cases": [],
+  "sites": 1,
+  "sources": 1
+}

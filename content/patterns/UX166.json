@@ -1,0 +1,84 @@
+{
+  "id": "UX166",
+  "cat": "Delegation and permissions",
+  "name": "Permission by action",
+  "desc": "Give separate levels of authority for different operations, such as reading records versus changing them.",
+  "refs": [
+    {
+      "key": "H26",
+      "src": 20,
+      "title": "Agent consent and behaviour settings",
+      "url": "https://www.aidesign.guide/agentic-ux-patterns/agent-consent-and-behaviour-settings",
+      "kind": "Product comparison",
+      "access": "Public",
+      "note": "Products include Quicken, Clay, ChatGPT."
+    },
+    {
+      "key": "P143",
+      "src": 2,
+      "title": "Per-Action Autonomy",
+      "url": "https://aiuxplayground.com/pattern/per-action-autonomy#evidence",
+      "kind": "Pattern page",
+      "access": "Public",
+      "note": "The Evidence section compares product implementations."
+    },
+    {
+      "key": "G16",
+      "src": 5,
+      "title": "Design user controls for automation",
+      "url": "https://www.agenticpathdesign.com/ai-patterns/define-user-controls-for-automation",
+      "kind": "Pattern page",
+      "access": "Public",
+      "note": "Sharang Sharma’s GenAI design guidance."
+    },
+    {
+      "key": "K13",
+      "src": 9,
+      "title": "Scoped Permissions & Tool Consent",
+      "url": "https://agenticuxpatterns.com/patterns/scoped-permissions-tool-consent",
+      "kind": "Pattern page",
+      "access": "Public",
+      "note": "Design guidance for agent interfaces."
+    },
+    {
+      "key": "E16",
+      "src": 6,
+      "title": "Scoped permission",
+      "url": "https://www.agentexperiences.com/axd/patterns#scoped-permission",
+      "kind": "Pattern section",
+      "access": "Public",
+      "note": ""
+    },
+    {
+      "key": "B5",
+      "src": 6,
+      "title": "How an AI Agent Should Earn More Freedom",
+      "url": "https://www.agentexperiences.com/blog/earning-agent-autonomy",
+      "kind": "Field notes",
+      "access": "Public",
+      "note": ""
+    }
+  ],
+  "cases": [],
+  "sites": 5,
+  "sources": 5,
+  "guidance": "Separate permission for reading from permission for changing a record.",
+  "aliases": [
+    "read only",
+    "scope permission",
+    "authorize writes"
+  ],
+  "related": [
+    "UX178",
+    "UX176"
+  ],
+  "failures": [
+    {
+      "name": "One grant covers unrelated actions",
+      "impact": "Someone approving a lookup may unknowingly authorize an edit.",
+      "detect": "Use a simulated service and observe the action requested after a read-only choice.",
+      "repair": "Ask separately for the new operation and enforce the restriction in the service.",
+      "test": "Allow a read. Confirm a write remains blocked and the fixture record is unchanged."
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "UX204",
+  "cat": "Progress and monitoring",
+  "name": "Expandable tool log",
+  "desc": "Collapse individual actions into readable rows with details such as parameters, returned data and failures available on demand.",
+  "refs": [
+    {
+      "key": "H14",
+      "src": 20,
+      "title": "Collapsible tool-call / action log rows",
+      "url": "https://www.aidesign.guide/agentic-ux-patterns/collapsible-tool-call-action-log-rows",
+      "kind": "Product comparison",
+      "access": "Public",
+      "note": "Products include Emergent, Lightfield, Claude Code."
+    },
+    {
+      "key": "A192",
+      "src": 1,
+      "title": "Tool Call Card",
+      "url": "https://www.affectui.com/components/tool-call-card",
+      "kind": "Component",
+      "access": "Free code",
+      "note": "Public visual reference. Free component code."
+    },
+    {
+      "key": "A224",
+      "src": 1,
+      "title": "Agent / Tool Calls",
+      "url": "https://www.affectui.com/screens/agent-tool-calls",
+      "kind": "Screen",
+      "access": "Pro code",
+      "note": "Public visual reference. Code requires Pro."
+    },
+    {
+      "key": "A221",
+      "src": 1,
+      "title": "Agent / Step Inspector",
+      "url": "https://www.affectui.com/screens/agent-step-inspector",
+      "kind": "Screen",
+      "access": "Pro code",
+      "note": "Public visual reference. Code requires Pro."
+    },
+    {
+      "key": "A313",
+      "src": 1,
+      "title": "MCP UI in React: tool calls, results and approvals",
+      "url": "https://www.affectui.com/guides/mcp-ui-react",
+      "kind": "Guide",
+      "access": "Public",
+      "note": ""
+    },
+    {
+      "key": "A305",
+      "src": 1,
+      "title": "How to show tool calls in an AI agent UI",
+      "url": "https://www.affectui.com/guides/tool-calls-agent-ui",
+      "kind": "Guide",
+      "access": "Public",
+      "note": ""
+    }
+  ],
+  "cases": [],
+  "sites": 2,
+  "sources": 2
+}

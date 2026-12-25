@@ -1,0 +1,20 @@
+{
+  "id": "UX288",
+  "cat": "Sign-in and security",
+  "name": "Federated registration",
+  "desc": "Allow a new user to create a profile from an existing provider account and review the information transferred.",
+  "refs": [
+    {
+      "key": "I57",
+      "src": 10,
+      "title": "Sign-up with another account",
+      "url": "https://catalogue.projectsbyif.com/patterns/sign-up-with-another-account/",
+      "kind": "Pattern page",
+      "access": "Public",
+      "note": ""
+    }
+  ],
+  "cases": [],
+  "sites": 1,
+  "sources": 1
+}

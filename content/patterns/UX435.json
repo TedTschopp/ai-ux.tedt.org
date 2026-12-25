@@ -1,0 +1,29 @@
+{
+  "id": "UX435",
+  "cat": "Shopping and payments",
+  "name": "Customer logos and testimonials",
+  "desc": "Use recognizable customer marks or attributed testimonials to show who uses a service and what they report.",
+  "refs": [
+    {
+      "key": "A278",
+      "src": 1,
+      "title": "Logo Marquee",
+      "url": "https://www.affectui.com/blocks/logo-marquee",
+      "kind": "UI block",
+      "access": "Free code",
+      "note": "Public visual reference. Free component code."
+    },
+    {
+      "key": "A289",
+      "src": 1,
+      "title": "Testimonial Wall",
+      "url": "https://www.affectui.com/blocks/testimonial-wall",
+      "kind": "UI block",
+      "access": "Free code",
+      "note": "Public visual reference. Free component code."
+    }
+  ],
+  "cases": [],
+  "sites": 1,
+  "sources": 1
+}

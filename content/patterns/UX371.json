@@ -1,0 +1,20 @@
+{
+  "id": "UX371",
+  "cat": "Agent coordination",
+  "name": "Partition and aggregate",
+  "desc": "Divide a large collection into slices, repeat the same operation on each and combine the partial results.",
+  "refs": [
+    {
+      "key": "E32",
+      "src": 6,
+      "title": "MapReduce",
+      "url": "https://www.agentexperiences.com/axd/patterns#map-reduce",
+      "kind": "Pattern section",
+      "access": "Public",
+      "note": ""
+    }
+  ],
+  "cases": [],
+  "sites": 1,
+  "sources": 1
+}

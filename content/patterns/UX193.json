@@ -1,0 +1,56 @@
+{
+  "id": "UX193",
+  "cat": "Delegation and permissions",
+  "name": "Steer or queue",
+  "desc": "Accept a correction during a run and let the person choose whether it changes current work or waits for the next step.",
+  "refs": [
+    {
+      "key": "K12",
+      "src": 9,
+      "title": "Steerability & Polite Interruption",
+      "url": "https://agenticuxpatterns.com/patterns/steerability-polite-interruption",
+      "kind": "Demo",
+      "access": "Public",
+      "note": "Dustin Kirk’s interactive example."
+    },
+    {
+      "key": "H22",
+      "src": 20,
+      "title": "Steer or queue while the agent runs",
+      "url": "https://www.aidesign.guide/agentic-ux-patterns/steer-or-queue-while-the-agent-runs",
+      "kind": "Product comparison",
+      "access": "Public",
+      "note": "Products include VS Code Copilot, Codex, Lovable."
+    },
+    {
+      "key": "E20",
+      "src": 6,
+      "title": "Steer or queue",
+      "url": "https://www.agentexperiences.com/axd/patterns#steer-or-queue",
+      "kind": "Pattern section",
+      "access": "Public",
+      "note": ""
+    },
+    {
+      "key": "A33",
+      "src": 1,
+      "title": "Agent Steering",
+      "url": "https://www.affectui.com/components/agent-steering",
+      "kind": "Component",
+      "access": "Pro code",
+      "note": "Public visual reference. Code requires Pro."
+    },
+    {
+      "key": "B1",
+      "src": 6,
+      "title": "Steering an AI Agent While It Works",
+      "url": "https://www.agentexperiences.com/blog/steering-a-running-agent",
+      "kind": "Field notes",
+      "access": "Public",
+      "note": ""
+    }
+  ],
+  "cases": [],
+  "sites": 4,
+  "sources": 4
+}

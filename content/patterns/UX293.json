@@ -1,0 +1,47 @@
+{
+  "id": "UX293",
+  "cat": "Sign-in and security",
+  "name": "One-time verification code",
+  "desc": "Collect a temporary code from a text message or authenticator, then make success or expiry clear.",
+  "refs": [
+    {
+      "key": "I47",
+      "src": 10,
+      "title": "Multi-factor authentication using a code generator",
+      "url": "https://catalogue.projectsbyif.com/patterns/multi-factor-authentication-using-a-code-generator/",
+      "kind": "Pattern page",
+      "access": "Public",
+      "note": ""
+    },
+    {
+      "key": "I48",
+      "src": 10,
+      "title": "Multi-factor authentication using text message",
+      "url": "https://catalogue.projectsbyif.com/patterns/multi-factor-authentication-using-text-message/",
+      "kind": "Pattern page",
+      "access": "Public",
+      "note": ""
+    },
+    {
+      "key": "A135",
+      "src": 1,
+      "title": "OTP Input",
+      "url": "https://www.affectui.com/components/otp-input",
+      "kind": "Component",
+      "access": "Free code",
+      "note": "Public visual reference. Free component code."
+    },
+    {
+      "key": "X7",
+      "src": 4,
+      "title": "SMS / Text",
+      "url": "https://ai-interaction.com/atlas/touchpoints",
+      "kind": "Touchpoint",
+      "access": "Public",
+      "note": "Find “SMS / Text” in the touchpoint list."
+    }
+  ],
+  "cases": [],
+  "sites": 3,
+  "sources": 3
+}

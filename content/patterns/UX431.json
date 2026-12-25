@@ -1,0 +1,38 @@
+{
+  "id": "UX431",
+  "cat": "Collaboration and knowledge",
+  "name": "Profile and account menu",
+  "desc": "Keep identity information and frequently used account or workspace settings together.",
+  "refs": [
+    {
+      "key": "A142",
+      "src": 1,
+      "title": "Profile Menu",
+      "url": "https://www.affectui.com/components/profile-menu",
+      "kind": "Component",
+      "access": "Free code",
+      "note": "Public visual reference. Free component code."
+    },
+    {
+      "key": "A265",
+      "src": 1,
+      "title": "Settings / Profile",
+      "url": "https://www.affectui.com/screens/settings-profile",
+      "kind": "Screen",
+      "access": "Pro code",
+      "note": "Public visual reference. Code requires Pro."
+    },
+    {
+      "key": "A260",
+      "src": 1,
+      "title": "Settings / General",
+      "url": "https://www.affectui.com/screens/settings-general",
+      "kind": "Screen",
+      "access": "Pro code",
+      "note": "Public visual reference. Code requires Pro."
+    }
+  ],
+  "cases": [],
+  "sites": 1,
+  "sources": 1
+}

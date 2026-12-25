@@ -1,0 +1,151 @@
+{
+  "id": "UX067",
+  "cat": "Prompts and inputs",
+  "name": "Context chips and mentions",
+  "desc": "Attach a person, file or project by name and show it as a removable token beside the prompt.",
+  "refs": [
+    {
+      "key": "H7",
+      "src": 20,
+      "title": "@-mentions and context chips",
+      "url": "https://www.aidesign.guide/agentic-ux-patterns/mentions-and-context-chips",
+      "kind": "Product comparison",
+      "access": "Public",
+      "note": "Products include Notion, VS Code Copilot, Codex."
+    },
+    {
+      "key": "H3",
+      "src": 20,
+      "title": "Docked side-panel copilot with a context chip",
+      "url": "https://www.aidesign.guide/agentic-ux-patterns/docked-side-panel-copilot-with-a-context-chip",
+      "kind": "Product comparison",
+      "access": "Public",
+      "note": "Products include Semrush, Fabric, Microsoft 365 Copilot."
+    },
+    {
+      "key": "P9",
+      "src": 2,
+      "title": "Context Chip Management",
+      "url": "https://aiuxplayground.com/pattern/context-chip-management#evidence",
+      "kind": "Pattern page",
+      "access": "Public",
+      "note": "The Evidence section compares product implementations."
+    },
+    {
+      "key": "P32",
+      "src": 2,
+      "title": "Context Mentions",
+      "url": "https://aiuxplayground.com/pattern/mention#evidence",
+      "kind": "Pattern page",
+      "access": "Public",
+      "note": "The Evidence section compares product implementations."
+    },
+    {
+      "key": "D3",
+      "src": 2,
+      "title": "How to Design AI Chat Composer UX",
+      "url": "https://aiuxplayground.com/guides/how-to-design-ai-chat-composer#pattern-spine-tools-context-and-multimodal-intake",
+      "kind": "Illustrated guide",
+      "access": "Public",
+      "note": "Opens the relevant section in the illustrated guide."
+    },
+    {
+      "key": "D9",
+      "src": 2,
+      "title": "Designing better AI chat (part 1 of 2)",
+      "url": "https://aiuxplayground.com/guides/designing-better-ai-chat-part-1#2-replace-mystery-mode-with-explicit-control",
+      "kind": "Illustrated guide",
+      "access": "Public",
+      "note": "Opens the relevant section in the illustrated guide."
+    },
+    {
+      "key": "D12",
+      "src": 2,
+      "title": "The AI chat interface playbook: 5 patterns worth shipping",
+      "url": "https://aiuxplayground.com/guides/ai-chat-playbook#2-context-mentions-reference-anything-with",
+      "kind": "Illustrated guide",
+      "access": "Public",
+      "note": "Opens the relevant section in the illustrated guide."
+    },
+    {
+      "key": "D10",
+      "src": 2,
+      "title": "Claude vs ChatGPT: composer design choices",
+      "url": "https://aiuxplayground.com/guides/claude-vs-chatgpt-composer#the-composer-more-than-an-input-box",
+      "kind": "Illustrated guide",
+      "access": "Public",
+      "note": "Opens the relevant section in the illustrated guide."
+    },
+    {
+      "key": "UU3",
+      "src": 13,
+      "title": "A new way to design prompts",
+      "url": "https://aiverse.design/insights/new-way-to-design-prompts",
+      "kind": "Preview",
+      "access": "Free account",
+      "note": "Public introduction. The rest of the essay requires sign-in."
+    },
+    {
+      "key": "R15",
+      "src": 17,
+      "title": "Context Awareness",
+      "url": "https://ai-design-patterns.com/#table-of-contents",
+      "kind": "Course outline",
+      "access": "Outline only",
+      "note": "Lesson 15 in the public outline."
+    }
+  ],
+  "cases": [
+    {
+      "src": 2,
+      "title": "ChatGPT Interface Design: Composer & Input Bar UX",
+      "url": "https://aiuxplayground.com/teardowns/chatgpt/composer",
+      "tag": "Context Chip Management",
+      "kind": "Linked review"
+    },
+    {
+      "src": 2,
+      "title": "Claude Interface Design: Composer & Skills UX",
+      "url": "https://aiuxplayground.com/teardowns/claude/composer",
+      "tag": "Context Chip Management",
+      "kind": "Linked review"
+    },
+    {
+      "src": 2,
+      "title": "DeepSeek Interface Design: Composer UX Analysis",
+      "url": "https://aiuxplayground.com/teardowns/deepseek/composer",
+      "tag": "Context Chip Management",
+      "kind": "Linked review"
+    },
+    {
+      "src": 2,
+      "title": "Google AI Mode Interface Design: Composer UX",
+      "url": "https://aiuxplayground.com/teardowns/google-ai-mode/composer",
+      "tag": "Context Chip Management",
+      "kind": "Linked review"
+    },
+    {
+      "src": 2,
+      "title": "Google Gemini Interface Design: Composer UX",
+      "url": "https://aiuxplayground.com/teardowns/gemini/composer",
+      "tag": "Context Chip Management",
+      "kind": "Linked review"
+    },
+    {
+      "src": 2,
+      "title": "Grok Interface Design: Composer UX Analysis",
+      "url": "https://aiuxplayground.com/teardowns/grok/composer",
+      "tag": "Context Chip Management",
+      "kind": "Linked review"
+    },
+    {
+      "src": 2,
+      "title": "Perplexity Interface Design: Search Composer UX",
+      "url": "https://aiuxplayground.com/teardowns/perplexity/composer",
+      "tag": "Context Chip Management",
+      "kind": "Linked review"
+    }
+  ],
+  "sites": 4,
+  "sources": 4
+}

@@ -1,0 +1,29 @@
+{
+  "id": "UX536",
+  "cat": "Conversation and navigation",
+  "name": "Group conversation",
+  "desc": "Identify senders in a shared thread and let the group combine text, voice and attachments.",
+  "refs": [
+    {
+      "key": "C37",
+      "src": 2,
+      "title": "iOS 26 Audio and group chats",
+      "url": "https://aiuxplayground.com/kits/ios-26/message-group",
+      "kind": "UI kit",
+      "access": "Public",
+      "note": "Prototype component from AI UX Playground’s independent UI kit."
+    },
+    {
+      "key": "C82",
+      "src": 2,
+      "title": "iOS 27 Audio and group chats",
+      "url": "https://aiuxplayground.com/kits/ios-27/message-group",
+      "kind": "UI kit",
+      "access": "Public",
+      "note": "Prototype component from AI UX Playground’s independent UI kit."
+    }
+  ],
+  "cases": [],
+  "sites": 1,
+  "sources": 1
+}

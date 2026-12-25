@@ -1,0 +1,29 @@
+{
+  "id": "UX412",
+  "cat": "Operations and diagnostics",
+  "name": "Conversation quality dashboard",
+  "desc": "Review outcomes such as recognition, handoffs and repeated turns to locate points of friction in dialogue.",
+  "refs": [
+    {
+      "key": "W26",
+      "src": 11,
+      "title": "Voice Technical KPIs",
+      "url": "https://www.voiceofai.io/chapters/metrics-kpis",
+      "kind": "Handbook",
+      "access": "Public",
+      "note": "Handbook chapter. Examples appear in the browser after the page loads."
+    },
+    {
+      "key": "W27",
+      "src": 11,
+      "title": "Conversation Quality",
+      "url": "https://www.voiceofai.io/chapters/conversation-quality",
+      "kind": "Handbook",
+      "access": "Public",
+      "note": "Handbook chapter. Examples appear in the browser after the page loads."
+    }
+  ],
+  "cases": [],
+  "sites": 1,
+  "sources": 1
+}

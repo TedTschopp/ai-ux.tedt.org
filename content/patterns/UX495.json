@@ -1,0 +1,65 @@
+{
+  "id": "UX495",
+  "cat": "Design system workflows",
+  "name": "Design to code handoff",
+  "desc": "Carry a design’s component references and intent into implementation and compare the coded result against the original.",
+  "refs": [
+    {
+      "key": "Z27",
+      "src": 21,
+      "title": "Miro AI Design System: MCP + Claude Code Skills Playbook",
+      "url": "https://www.intodesignsystems.com/blog/miro-ai-design-system-mcp-claude-code-skills",
+      "kind": "Article",
+      "access": "Public",
+      "note": ""
+    },
+    {
+      "key": "Z28",
+      "src": 21,
+      "title": "Spotify Design System: How Spotify Is Making Encore AI-Ready",
+      "url": "https://www.intodesignsystems.com/blog/how-spotify-design-system-ai-ready",
+      "kind": "Article",
+      "access": "Public",
+      "note": ""
+    },
+    {
+      "key": "N4",
+      "src": 18,
+      "title": "AI-ready design systems",
+      "url": "https://maven.com/web-adventures/design-patterns-ai-interfaces#outcomes",
+      "kind": "Course outline",
+      "access": "Outline only",
+      "note": ""
+    },
+    {
+      "key": "Z8",
+      "src": 21,
+      "title": "Vibe Coding from Figma to Storybook",
+      "url": "https://www.intodesignsystems.com/agenda/vibe-coding-from-figma-to-production",
+      "kind": "Session abstract",
+      "access": "Abstract only",
+      "note": "Public session description. Recording access may vary."
+    },
+    {
+      "key": "Z15",
+      "src": 21,
+      "title": "How Designers Ship Production Code with AI",
+      "url": "https://www.intodesignsystems.com/agenda/how-designers-ship-production-code",
+      "kind": "Session abstract",
+      "access": "Abstract only",
+      "note": "Public session description. Recording access may vary."
+    },
+    {
+      "key": "Z18",
+      "src": 21,
+      "title": "The Path to an AI Enabled Design System at Miro",
+      "url": "https://www.intodesignsystems.com/agenda/ai-enabled-design-system-miro",
+      "kind": "Session abstract",
+      "access": "Abstract only",
+      "note": "Public session description. Recording access may vary."
+    }
+  ],
+  "cases": [],
+  "sites": 2,
+  "sources": 2
+}

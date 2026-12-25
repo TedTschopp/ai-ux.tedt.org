@@ -1,0 +1,47 @@
+{
+  "id": "UX468",
+  "cat": "Data visualization",
+  "name": "Metrics dashboard",
+  "desc": "Group related indicators with shared filters and routes to investigate the underlying records.",
+  "refs": [
+    {
+      "key": "A241",
+      "src": 1,
+      "title": "Analytics",
+      "url": "https://www.affectui.com/screens/analytics",
+      "kind": "Screen",
+      "access": "Pro code",
+      "note": "Public visual reference. Code requires Pro."
+    },
+    {
+      "key": "A276",
+      "src": 1,
+      "title": "KPI Board",
+      "url": "https://www.affectui.com/blocks/kpi-board",
+      "kind": "UI block",
+      "access": "Pro code",
+      "note": "Public visual reference. Code requires Pro."
+    },
+    {
+      "key": "A279",
+      "src": 1,
+      "title": "Metrics Dashboard",
+      "url": "https://www.affectui.com/blocks/metrics-dashboard",
+      "kind": "UI block",
+      "access": "Pro code",
+      "note": "Public visual reference. Code requires Pro."
+    },
+    {
+      "key": "X2",
+      "src": 4,
+      "title": "Web Dashboard",
+      "url": "https://ai-interaction.com/atlas/touchpoints",
+      "kind": "Touchpoint",
+      "access": "Public",
+      "note": "Find “Web Dashboard” in the touchpoint list."
+    }
+  ],
+  "cases": [],
+  "sites": 2,
+  "sources": 2
+}

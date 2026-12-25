@@ -1,0 +1,38 @@
+{
+  "id": "UX524",
+  "cat": "Interface components",
+  "name": "Grouped list rows",
+  "desc": "Use labeled rows to combine a primary item, supporting text and an optional value or control. Group related settings together.",
+  "refs": [
+    {
+      "key": "C10",
+      "src": 2,
+      "title": "iOS 26 List",
+      "url": "https://aiuxplayground.com/kits/ios-26/list",
+      "kind": "UI kit",
+      "access": "Public",
+      "note": "Prototype component from AI UX Playground’s independent UI kit."
+    },
+    {
+      "key": "C52",
+      "src": 2,
+      "title": "iOS 27 List",
+      "url": "https://aiuxplayground.com/kits/ios-27/list",
+      "kind": "UI kit",
+      "access": "Public",
+      "note": "Prototype component from AI UX Playground’s independent UI kit."
+    },
+    {
+      "key": "C97",
+      "src": 2,
+      "title": "Wireframe List",
+      "url": "https://aiuxplayground.com/kits/wireframe/list",
+      "kind": "UI kit",
+      "access": "Public",
+      "note": "Prototype component from AI UX Playground’s independent UI kit."
+    }
+  ],
+  "cases": [],
+  "sites": 1,
+  "sources": 1
+}

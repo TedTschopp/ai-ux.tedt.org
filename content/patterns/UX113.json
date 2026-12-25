@@ -1,0 +1,198 @@
+{
+  "id": "UX113",
+  "cat": "Results and editing",
+  "name": "Multiple candidate outputs",
+  "desc": "Present several possible answers together so users can choose a preferred result or combine useful parts.",
+  "refs": [
+    {
+      "key": "K28",
+      "src": 9,
+      "title": "Multiple Presented Options",
+      "url": "https://agenticuxpatterns.com/patterns/multiple-presented-options",
+      "kind": "Demo",
+      "access": "Public",
+      "note": "Dustin Kirk’s interactive example."
+    },
+    {
+      "key": "P22",
+      "src": 2,
+      "title": "Variation Picker",
+      "url": "https://aiuxplayground.com/pattern/variation-grid#evidence",
+      "kind": "Pattern page",
+      "access": "Public",
+      "note": "The Evidence section compares product implementations."
+    },
+    {
+      "key": "G9",
+      "src": 5,
+      "title": "Leverage multiple outputs",
+      "url": "https://www.agenticpathdesign.com/ai-patterns/leverage-multiple-outputs",
+      "kind": "Pattern page",
+      "access": "Public",
+      "note": "Sharang Sharma’s GenAI design guidance."
+    },
+    {
+      "key": "S66",
+      "src": 7,
+      "title": "Variations",
+      "url": "https://www.shapeof.ai/patterns/variations",
+      "kind": "Pattern page",
+      "access": "Public",
+      "note": "The Examples section follows the pattern guidance."
+    },
+    {
+      "key": "L20",
+      "src": 14,
+      "title": "Result Variations",
+      "url": "https://www.aiuxpatterns.com/pattern-result-variations.html",
+      "kind": "Pattern page",
+      "access": "Public",
+      "note": ""
+    },
+    {
+      "key": "D14",
+      "src": 2,
+      "title": "Visual AI patterns from Midjourney, Figma, and Runway",
+      "url": "https://aiuxplayground.com/guides/visual-ai-patterns#1-variation-grid-explore-the-possibility-space",
+      "kind": "Illustrated guide",
+      "access": "Public",
+      "note": "Opens the relevant section in the illustrated guide."
+    },
+    {
+      "key": "T37",
+      "src": 4,
+      "title": "Compare Options",
+      "url": "https://ai-interaction.com/atlas/task/human_compare",
+      "kind": "Atlas reference",
+      "access": "Public",
+      "note": "See the example and design guidance for this action."
+    },
+    {
+      "key": "T21",
+      "src": 4,
+      "title": "Generate",
+      "url": "https://ai-interaction.com/atlas/task/task_generate",
+      "kind": "Atlas reference",
+      "access": "Public",
+      "note": "See the example and design guidance for this action."
+    },
+    {
+      "key": "U25",
+      "src": 13,
+      "title": "Variations",
+      "url": "https://aiverse.design/patterns/observing-variations",
+      "kind": "Gallery",
+      "access": "Pro gallery",
+      "note": "Public description. Full gallery requires sign-in."
+    }
+  ],
+  "cases": [
+    {
+      "src": 13,
+      "title": "ChatGPT's image editing",
+      "url": "https://aiverse.design/browse/edit-images-in-chatgpt",
+      "tag": "Variations",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Dall-E's Images",
+      "url": "https://aiverse.design/browse/dall-e-images",
+      "tag": "Variations",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Decohere's image reference",
+      "url": "https://aiverse.design/browse/decohere-s-image-reference",
+      "tag": "Variations",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Decohere's realtime image creation",
+      "url": "https://aiverse.design/browse/decohere-s-realtime-image-creation",
+      "tag": "Variations",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Figma's text to image prompt input",
+      "url": "https://aiverse.design/browse/figma-s-text-to-image-prompt-input",
+      "tag": "Variations",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Firefly's generation fill",
+      "url": "https://aiverse.design/browse/firefly-s-generation-fill",
+      "tag": "Variations",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Firefly's text to image",
+      "url": "https://aiverse.design/browse/firefly-text-to-image",
+      "tag": "Variations",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Flora's image variant matrix generator",
+      "url": "https://aiverse.design/browse/flora-image-variant-matrix-generator",
+      "tag": "Variations",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Google Slides's (Duet AI)",
+      "url": "https://aiverse.design/browse/google-slides",
+      "tag": "Variations",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Grok's image generation",
+      "url": "https://aiverse.design/browse/grok-s-image-generation",
+      "tag": "Variations",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Instagram's story image creation",
+      "url": "https://aiverse.design/browse/instagram-story-image-creation",
+      "tag": "Variations",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Lumalabs's prompting assistance",
+      "url": "https://aiverse.design/browse/lumalabs-prompting-assistance",
+      "tag": "Variations",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Microsoft Powerpoint's Images",
+      "url": "https://aiverse.design/browse/microsoft-powerpoint-images",
+      "tag": "Variations",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Reve's variations",
+      "url": "https://aiverse.design/browse/reve-variations",
+      "tag": "Variations",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Variant's scroll to generate",
+      "url": "https://aiverse.design/browse/variant-scroll-generate",
+      "tag": "Variations",
+      "kind": "Tagged example"
+    }
+  ],
+  "sites": 7,
+  "sources": 7
+}

@@ -1,0 +1,20 @@
+{
+  "id": "UX556",
+  "cat": "Interface components",
+  "name": "Overlay stacking",
+  "desc": "Order menus, popovers and dialogs so the active layer remains visible and other controls cannot cover it.",
+  "refs": [
+    {
+      "key": "DD3",
+      "src": 1,
+      "title": "Layers – Design system",
+      "url": "https://www.affectui.com/design-system/layers",
+      "kind": "Guide",
+      "access": "Public",
+      "note": "Visual and interaction rules for affectUI components."
+    }
+  ],
+  "cases": [],
+  "sites": 1,
+  "sources": 1
+}

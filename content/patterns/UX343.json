@@ -1,0 +1,53 @@
+{
+  "id": "UX343",
+  "cat": "Shopping and payments",
+  "name": "In-context purchase",
+  "desc": "Show the item, price and purchase action inside the current experience and return a clear receipt.",
+  "refs": [
+    {
+      "key": "P1",
+      "src": 2,
+      "title": "Instant Buy",
+      "url": "https://aiuxplayground.com/pattern/instant-buy#evidence",
+      "kind": "Pattern page",
+      "access": "Public",
+      "note": "The Evidence section compares product implementations."
+    },
+    {
+      "key": "BB4",
+      "src": 6,
+      "title": "Flowers by Text: The Small Business an Agent Could Order From",
+      "url": "https://www.agentexperiences.com/blog/agent-bought-flowers-local-florist",
+      "kind": "Field notes",
+      "access": "Public",
+      "note": "Worked scenario in the Agent Experiences blog."
+    },
+    {
+      "key": "Q4",
+      "src": 2,
+      "title": "Agentic shopping Framework",
+      "url": "https://aiuxplayground.com/frameworks/agentic-shopping",
+      "kind": "Framework",
+      "access": "Public",
+      "note": "Related framework that puts the interaction in context."
+    }
+  ],
+  "cases": [
+    {
+      "src": 2,
+      "title": "Alexa for Shopping: Conversation, Price Alert, and Auto Buy",
+      "url": "https://aiuxplayground.com/teardowns/alexa-for-shopping/shopping",
+      "tag": "Instant Buy",
+      "kind": "Linked review"
+    },
+    {
+      "src": 2,
+      "title": "Perplexity Shopping UX: Discovery Feed & Instant Buy",
+      "url": "https://aiuxplayground.com/teardowns/perplexity/shopping",
+      "tag": "Instant Buy",
+      "kind": "Linked review"
+    }
+  ],
+  "sites": 2,
+  "sources": 2
+}

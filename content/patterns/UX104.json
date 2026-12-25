@@ -1,0 +1,289 @@
+{
+  "id": "UX104",
+  "cat": "Results and editing",
+  "name": "Multimodal answer",
+  "desc": "Combine text with media such as images or audio when a single format would leave part of the answer unclear.",
+  "refs": [
+    {
+      "key": "W11",
+      "src": 11,
+      "title": "The Voice-to-Visual Handoff",
+      "url": "https://www.voiceofai.io/chapters/handoffs",
+      "kind": "Handbook",
+      "access": "Public",
+      "note": "Handbook chapter. Examples appear in the browser after the page loads."
+    },
+    {
+      "key": "U28",
+      "src": 13,
+      "title": "Multi-modal output",
+      "url": "https://aiverse.design/patterns",
+      "kind": "Index entry",
+      "access": "Coming soon",
+      "note": "Listed as upcoming on the index."
+    }
+  ],
+  "cases": [
+    {
+      "src": 13,
+      "title": "Alexa's voice",
+      "url": "https://aiverse.design/browse/alexa-voice",
+      "tag": "Multi-modal output",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Canva's Images",
+      "url": "https://aiverse.design/browse/canva-images",
+      "tag": "Multi-modal output",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Dall-E's Images",
+      "url": "https://aiverse.design/browse/dall-e-images",
+      "tag": "Multi-modal output",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Decohere's image reference",
+      "url": "https://aiverse.design/browse/decohere-s-image-reference",
+      "tag": "Multi-modal output",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Decohere's realtime image creation",
+      "url": "https://aiverse.design/browse/decohere-s-realtime-image-creation",
+      "tag": "Multi-modal output",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Figma's text to image prompt input",
+      "url": "https://aiverse.design/browse/figma-s-text-to-image-prompt-input",
+      "tag": "Multi-modal output",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Firefly's generation fill",
+      "url": "https://aiverse.design/browse/firefly-s-generation-fill",
+      "tag": "Multi-modal output",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Firefly's structure reference & editing",
+      "url": "https://aiverse.design/browse/firefly-s-structure-reference-editing",
+      "tag": "Multi-modal output",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Firefly's text to image",
+      "url": "https://aiverse.design/browse/firefly-text-to-image",
+      "tag": "Multi-modal output",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Flora's image to image creation",
+      "url": "https://aiverse.design/browse/flora-image-to-image-creation",
+      "tag": "Multi-modal output",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Flora's image variant matrix generator",
+      "url": "https://aiverse.design/browse/flora-image-variant-matrix-generator",
+      "tag": "Multi-modal output",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Flying dog's Image Editing",
+      "url": "https://aiverse.design/browse/flying-dog-images",
+      "tag": "Multi-modal output",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Gemini's video generation",
+      "url": "https://aiverse.design/browse/gemini-image-to-video-generation",
+      "tag": "Multi-modal output",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Generating images by overlapping",
+      "url": "https://aiverse.design/browse/generating-images-by-overlapping",
+      "tag": "Multi-modal output",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Google Meet's (Duet AI)",
+      "url": "https://aiverse.design/browse/google-meet",
+      "tag": "Multi-modal output",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Google Slides's (Duet AI)",
+      "url": "https://aiverse.design/browse/google-slides",
+      "tag": "Multi-modal output",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Grok's image generation",
+      "url": "https://aiverse.design/browse/grok-s-image-generation",
+      "tag": "Multi-modal output",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Ideogram's canvas combining images with AI",
+      "url": "https://aiverse.design/browse/ideogram-canvas-combining-images-with-ai",
+      "tag": "Multi-modal output",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Image generation by remixing",
+      "url": "https://aiverse.design/browse/image-generation-by-remixing",
+      "tag": "Multi-modal output",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Instagram's reels language translation using Meta AI",
+      "url": "https://aiverse.design/browse/instagram-reels-language-translation-using-meta-ai",
+      "tag": "Multi-modal output",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "iPadOS's image generation using a rough sketch",
+      "url": "https://aiverse.design/browse/ipados-image-generation-using-a-rough-sketch",
+      "tag": "Multi-modal output",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "JAWS's Audio guide to look at the camera for blind people",
+      "url": "https://aiverse.design/browse/jaws-audio-guide-for-clear-webcam-view",
+      "tag": "Multi-modal output",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Krea AI's Realtime image generation",
+      "url": "https://aiverse.design/browse/krea-ai-s-realtime-image-generation",
+      "tag": "Multi-modal output",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Lumalabs's prompting assistance",
+      "url": "https://aiverse.design/browse/lumalabs-prompting-assistance",
+      "tag": "Multi-modal output",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Meta AI's Image editing",
+      "url": "https://aiverse.design/browse/meta-ai-image-editing",
+      "tag": "Multi-modal output",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Microsoft Powerpoint's Images",
+      "url": "https://aiverse.design/browse/microsoft-powerpoint-images",
+      "tag": "Multi-modal output",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Miro's image creation with editing",
+      "url": "https://aiverse.design/browse/miro-s-image-creation-with-editing",
+      "tag": "Multi-modal output",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "NotebookLM's video overview generation",
+      "url": "https://aiverse.design/browse/notebooklm-video-overview-generation",
+      "tag": "Multi-modal output",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Paper's image creation",
+      "url": "https://aiverse.design/browse/paper-image-create",
+      "tag": "Multi-modal output",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Playground's image generation",
+      "url": "https://aiverse.design/browse/playground-s-image-generation",
+      "tag": "Multi-modal output",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Poe's Chatbot Image gen",
+      "url": "https://aiverse.design/browse/poe-chatbot-image-gen",
+      "tag": "Multi-modal output",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Rabbit R1's Conversational actions",
+      "url": "https://aiverse.design/browse/rabbit-r1-s-conversational-actions",
+      "tag": "Multi-modal output",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "RunwayML's multi-modal moodboard",
+      "url": "https://aiverse.design/browse/runway-multimodal",
+      "tag": "Multi-modal output",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Samsung's photo editing",
+      "url": "https://aiverse.design/browse/samsung-s-photo-editing",
+      "tag": "Multi-modal output",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Tldraw computer's infinite canvas",
+      "url": "https://aiverse.design/browse/tldraw-computer-infinite-canvas",
+      "tag": "Multi-modal output",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Tolan's thinking sound voice mode",
+      "url": "https://aiverse.design/browse/tolan-thinking-voice-mode",
+      "tag": "Multi-modal output",
+      "kind": "Tagged example"
+    },
+    {
+      "src": 13,
+      "title": "Visual Electric's image generation",
+      "url": "https://aiverse.design/browse/visual-electric-generate",
+      "tag": "Multi-modal output",
+      "kind": "Tagged example"
+    }
+  ],
+  "sites": 2,
+  "sources": 2
+}

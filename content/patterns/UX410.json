@@ -1,0 +1,29 @@
+{
+  "id": "UX410",
+  "cat": "Operations and diagnostics",
+  "name": "Data flow and trust boundaries",
+  "desc": "Map where information travels across systems, showing sensitive paths and which steps consumed potentially unsafe input.",
+  "refs": [
+    {
+      "key": "A177",
+      "src": 1,
+      "title": "Taint Flow",
+      "url": "https://www.affectui.com/components/taint-flow",
+      "kind": "Component",
+      "access": "Pro code",
+      "note": "Public visual reference. Code requires Pro."
+    },
+    {
+      "key": "A182",
+      "src": 1,
+      "title": "Threat Model",
+      "url": "https://www.affectui.com/components/threat-model",
+      "kind": "Component",
+      "access": "Pro code",
+      "note": "Public visual reference. Code requires Pro."
+    }
+  ],
+  "cases": [],
+  "sites": 1,
+  "sources": 1
+}

@@ -1,0 +1,20 @@
+{
+  "id": "UX202",
+  "cat": "Progress and monitoring",
+  "name": "Time remaining estimate",
+  "desc": "Give a realistic wait estimate and revise it when the expected finish changes.",
+  "refs": [
+    {
+      "key": "P123",
+      "src": 2,
+      "title": "Processing Time Estimates",
+      "url": "https://aiuxplayground.com/pattern/processing-time-estimates#evidence",
+      "kind": "Pattern page",
+      "access": "Public",
+      "note": "The Evidence section compares product implementations."
+    }
+  ],
+  "cases": [],
+  "sites": 1,
+  "sources": 1
+}

@@ -1,0 +1,73 @@
+#!/usr/bin/env python3
+"""Build the local release. Never publish, change DNS or push to a remote."""
+import sys,os,shutil,hashlib,csv,io,tempfile
+from pathlib import Path
+sys.path.insert(0,str(Path(__file__).resolve().parent/'app'))
+import catalog as cat
+import pages
+
+def build(dest,live=False):
+    data=cat.compile_data(cat.records())
+    directory={r['id']:r for r in data['patterns']}
+    version=data['version']
+    def put(path,body):
+        f=dest/path
+        f.parent.mkdir(exist_ok=True,parents=True)
+        f.write_bytes(body.encode('utf8') if isinstance(body,str) else body)
+    def page(route,title,body,tab='Patterns',description=None):
+        put(route+'index.html',pages.wrap(body,title,data,route,tab,description,live))
+    for f in (cat.ROOT/'assets').rglob('*'):
+        if not f.is_file() or f.name.startswith('.') or f.name=='icons.json': continue
+        if live and f.parent.name=='header' and f.name!='embed.css':continue
+        put(f.relative_to(cat.ROOT),f.read_bytes())
+    put('patterns.json',cat.dump(data))
+    put('version.json',cat.dump(dict(version=version,count=len(directory),mode='candidate' if live else 'local')))
+    put('.nojekyll','')
+    put('robots.txt',('User-agent: *\nAllow: /\nSitemap: '+cat.BASE+'sitemap.xml\n') if live else 'User-agent: *\nDisallow: /\n')
+    put('llms.txt',f"""# AI-UX design patterns
+> {len(directory)} patterns by ID and user task. Catalog release {version}. Resolve paths against the current origin.
+
+- [Catalog and original sources](./patterns.json)
+- [Instructions and installation](./agents/)
+- [Download the AI-UX skill](./downloads/ai-ux.zip)
+- [Example record](./patterns/UX176/index.json)
+- [Example Markdown](./patterns/UX176/index.md)
+- [Guided comparisons](./learn/)
+
+Search patterns by id, name, description, category and aliases. Use each record's path plus index.json or index.md. Keep IDs and version together. Use status to distinguish illustrations and proposed checks from tested implementations. Respect the host design system. Do not implement a discouraged example.
+
+Investigate before editing. When fixes are requested, repair and test confirmed issues in scope. Propose uncertain changes separately. Wait for explicit approval on those changes and continue independent confirmed work. Do not take public or irreversible actions when testing.
+""")
+    page('','AI design patterns',pages.catalog(data))
+    page('learn/','Guided comparisons',pages.learn(),'Learn')
+    page('agents/','For coding agents',pages.agents(data),'For agents')
+    page('sources/','Source directory',pages.sources(data),'Sources')
+    buf=io.StringIO();w=csv.writer(buf)
+    w.writerow(['Pattern ID','Name','Category','Description','Page','Aliases','References','Product examples','Status'])
+    def safe(s): return "'"+s if s.lstrip().startswith(('=','+','-','@')) else s
+    for uid,r in directory.items():
+        route=r['path'].lstrip('/')
+        page(route,uid+' · '+r['name'],pages.pattern(r,data,directory),description=r['description'])
+        put(route+'index.md',cat.markdown(r,data))
+        put(route+'index.json',cat.dump(r))
+        w.writerow(map(safe,[uid,r['name'],r['category'],r['description'],r['url'],' | '.join(r['aliases']),
+            '\n'.join(t['source']+' · '+t['title']+' ['+t['access']+'] '+t['url'] for t in r['references']),
+            '\n'.join(t['title']+' '+t['url'] for t in r['examples']),'Discouraged' if r['discouraged'] else 'Reference']))
+    put('downloads/patterns.csv','\ufeff'+buf.getvalue())
+    cat.pack(dest/'downloads/ai-ux.zip',cat.skill_files(data))
+    urls=[cat.BASE+p for p in ('','agents/','learn/','sources/')]+[r['url'] for r in directory.values()]
+    put('sitemap.xml','<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'+''.join('<url><loc>'+url+'</loc></url>\n' for url in urls)+'</urlset>')
+    print(version,len(directory),'records,',len(urls),'pages')
+
+def main():
+    live=sys.argv[1:]==['--candidate']
+    if sys.argv[1:] and not live:raise SystemExit('Usage: python3 build.py [--candidate]')
+    out=cat.ROOT/('candidate' if live else 'dist')
+    with tempfile.TemporaryDirectory(dir=cat.ROOT,prefix='.build-') as tmp:
+        ready=Path(tmp)/'site'
+        build(ready,live)
+        if out.exists():
+            if out.is_symlink() or not (out/'version.json').is_file():raise RuntimeError('Unexpected output folder')
+            out.rename(Path(tmp)/'old')
+        ready.rename(out)
+if __name__=='__main__': main()

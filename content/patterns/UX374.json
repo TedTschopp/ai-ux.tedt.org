@@ -1,0 +1,29 @@
+{
+  "id": "UX374",
+  "cat": "Agent coordination",
+  "name": "Independent critique",
+  "desc": "Assign a separate reviewer to challenge a draft or propose corrections before the author revises it.",
+  "refs": [
+    {
+      "key": "E35",
+      "src": 6,
+      "title": "Critic-Actor",
+      "url": "https://www.agentexperiences.com/axd/patterns#critic-actor",
+      "kind": "Pattern section",
+      "access": "Public",
+      "note": ""
+    },
+    {
+      "key": "E34",
+      "src": 6,
+      "title": "Evaluator-Optimizer",
+      "url": "https://www.agentexperiences.com/axd/patterns#evaluator-optimizer",
+      "kind": "Pattern section",
+      "access": "Public",
+      "note": ""
+    }
+  ],
+  "cases": [],
+  "sites": 1,
+  "sources": 1
+}

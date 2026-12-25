@@ -1,0 +1,29 @@
+{
+  "id": "UX312",
+  "cat": "Voice and multimodal interaction",
+  "name": "AI phone call",
+  "desc": "Conduct an interactive task through a telephone call, introducing the assistant and providing a fallback to a person.",
+  "refs": [
+    {
+      "key": "W18",
+      "src": 11,
+      "title": "Intro to Multi-Agent Systems Vol 1",
+      "url": "https://www.voiceofai.io/chapters/multi-agent-systems-vol-1",
+      "kind": "Handbook",
+      "access": "Public",
+      "note": "Handbook chapter. Examples appear in the browser after the page loads."
+    },
+    {
+      "key": "V3",
+      "src": 8,
+      "title": "AI phone call",
+      "url": "https://uxdesign.cc/8-voice-aiux-patterns-81324c8feaa0",
+      "kind": "Article section",
+      "access": "Medium",
+      "note": "Section 3 of the voice study."
+    }
+  ],
+  "cases": [],
+  "sites": 2,
+  "sources": 2
+}

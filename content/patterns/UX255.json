@@ -1,0 +1,38 @@
+{
+  "id": "UX255",
+  "cat": "Feedback and recovery",
+  "name": "Partial success",
+  "desc": "Report successful and failed items separately, and make it possible to retry just the unresolved work.",
+  "refs": [
+    {
+      "key": "D1",
+      "src": 2,
+      "title": "The Eight States Every AI Feature Needs Before Launch",
+      "url": "https://aiuxplayground.com/guides/ai-feature-launch-states#partial",
+      "kind": "Illustrated guide",
+      "access": "Public",
+      "note": "Opens the relevant section in the illustrated guide."
+    },
+    {
+      "key": "J5",
+      "src": 3,
+      "title": "Interpret the result",
+      "url": "https://www.agentexperiences.com/axd/journey-map#interpret",
+      "kind": "Journey step",
+      "access": "Public",
+      "note": ""
+    },
+    {
+      "key": "E51",
+      "src": 6,
+      "title": "Partial success",
+      "url": "https://www.agentexperiences.com/applications/delegation",
+      "kind": "Guide",
+      "access": "Public",
+      "note": ""
+    }
+  ],
+  "cases": [],
+  "sites": 2,
+  "sources": 3
+}

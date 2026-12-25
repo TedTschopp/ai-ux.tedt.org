@@ -1,0 +1,65 @@
+{
+  "id": "UX206",
+  "cat": "Progress and monitoring",
+  "name": "Watch and replay an agent",
+  "desc": "Show the agent’s screen or actions live and let the user inspect earlier steps through a trace or replay.",
+  "refs": [
+    {
+      "key": "H19",
+      "src": 20,
+      "title": "Agent's computer pane, run trace and replay",
+      "url": "https://www.aidesign.guide/agentic-ux-patterns/agent-s-computer-pane-run-trace-and-replay",
+      "kind": "Product comparison",
+      "access": "Public",
+      "note": "Products include Manus, Lindy, Browserbase."
+    },
+    {
+      "key": "S58",
+      "src": 7,
+      "title": "Shared vision",
+      "url": "https://www.shapeof.ai/patterns/shared-vision",
+      "kind": "Pattern page",
+      "access": "Public",
+      "note": "The Examples section follows the pattern guidance."
+    },
+    {
+      "key": "A72",
+      "src": 1,
+      "title": "Computer Use",
+      "url": "https://www.affectui.com/components/computer-use",
+      "kind": "Component",
+      "access": "Pro code",
+      "note": "Public visual reference. Code requires Pro."
+    },
+    {
+      "key": "A290",
+      "src": 1,
+      "title": "Workflow Monitor",
+      "url": "https://www.affectui.com/blocks/workflow-monitor",
+      "kind": "UI block",
+      "access": "Pro code",
+      "note": "Public visual reference. Code requires Pro."
+    },
+    {
+      "key": "A286",
+      "src": 1,
+      "title": "Run Inspector",
+      "url": "https://www.affectui.com/blocks/run-inspector",
+      "kind": "UI block",
+      "access": "Pro code",
+      "note": "Public visual reference. Code requires Pro."
+    },
+    {
+      "key": "S10",
+      "src": 7,
+      "title": "Browser",
+      "url": "https://www.shapeof.ai/patterns/browser",
+      "kind": "Title only",
+      "access": "Empty detail page",
+      "note": "Published title only. No worked example was visible."
+    }
+  ],
+  "cases": [],
+  "sites": 3,
+  "sources": 3
+}

@@ -1,0 +1,29 @@
+{
+  "id": "UX086",
+  "cat": "Context and personalization",
+  "name": "Context compression",
+  "desc": "Condense older material as space runs low and identify what was summarized or left behind.",
+  "refs": [
+    {
+      "key": "A75",
+      "src": 1,
+      "title": "Context Compaction",
+      "url": "https://www.affectui.com/components/context-compaction",
+      "kind": "Component",
+      "access": "Pro code",
+      "note": "Public visual reference. Code requires Pro."
+    },
+    {
+      "key": "N1",
+      "src": 18,
+      "title": "Design patterns for AI products",
+      "url": "https://maven.com/web-adventures/design-patterns-ai-interfaces#outcomes",
+      "kind": "Course outline",
+      "access": "Outline only",
+      "note": ""
+    }
+  ],
+  "cases": [],
+  "sites": 2,
+  "sources": 2
+}

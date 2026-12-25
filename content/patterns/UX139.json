@@ -1,0 +1,20 @@
+{
+  "id": "UX139",
+  "cat": "Results and editing",
+  "name": "Remove a background",
+  "desc": "Separate the main subject from its surroundings and show the resulting cutout before applying it.",
+  "refs": [
+    {
+      "key": "P43",
+      "src": 2,
+      "title": "Background Removal",
+      "url": "https://aiuxplayground.com/pattern/background-removal#evidence",
+      "kind": "Pattern page",
+      "access": "Public",
+      "note": "The Evidence section compares product implementations."
+    }
+  ],
+  "cases": [],
+  "sites": 1,
+  "sources": 1
+}

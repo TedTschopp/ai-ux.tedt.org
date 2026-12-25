@@ -1,0 +1,29 @@
+{
+  "id": "UX466",
+  "cat": "Interface components",
+  "name": "Tooltip",
+  "desc": "Provide a brief description on focus or hover for an unfamiliar or space-constrained control.",
+  "refs": [
+    {
+      "key": "A195",
+      "src": 1,
+      "title": "Tooltip",
+      "url": "https://www.affectui.com/components/tooltip",
+      "kind": "Component",
+      "access": "Free code",
+      "note": "Public visual reference. Free component code."
+    },
+    {
+      "key": "C130",
+      "src": 2,
+      "title": "Wireframe Tooltip",
+      "url": "https://aiuxplayground.com/kits/wireframe/tooltip",
+      "kind": "UI kit",
+      "access": "Public",
+      "note": "Prototype component from AI UX Playground’s independent UI kit."
+    }
+  ],
+  "cases": [],
+  "sites": 2,
+  "sources": 2
+}

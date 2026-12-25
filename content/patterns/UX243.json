@@ -1,0 +1,38 @@
+{
+  "id": "UX243",
+  "cat": "Evidence and trust",
+  "name": "Competence history",
+  "desc": "Show how well a system has performed on relevant tasks over time, including cases where its performance declined.",
+  "refs": [
+    {
+      "key": "I33",
+      "src": 10,
+      "title": "Show competence",
+      "url": "https://catalogue.projectsbyif.com/patterns/show-competence/",
+      "kind": "Pattern page",
+      "access": "Public",
+      "note": ""
+    },
+    {
+      "key": "A247",
+      "src": 1,
+      "title": "Evals",
+      "url": "https://www.affectui.com/screens/evals",
+      "kind": "Screen",
+      "access": "Pro code",
+      "note": "Public visual reference. Code requires Pro."
+    },
+    {
+      "key": "W22",
+      "src": 11,
+      "title": "AI Evals Vol 1",
+      "url": "https://www.voiceofai.io/chapters/ai-evals-vol-1",
+      "kind": "Handbook",
+      "access": "Public",
+      "note": "Handbook chapter. Examples appear in the browser after the page loads."
+    }
+  ],
+  "cases": [],
+  "sites": 3,
+  "sources": 3
+}

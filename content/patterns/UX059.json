@@ -1,0 +1,102 @@
+{
+  "id": "UX059",
+  "cat": "Prompts and inputs",
+  "name": "Input mode switch",
+  "desc": "Switch between typing, recording and other ways to supply a request without erasing the draft.",
+  "refs": [
+    {
+      "key": "P10",
+      "src": 2,
+      "title": "Input Mode Toggle",
+      "url": "https://aiuxplayground.com/pattern/input-mode-toggle#evidence",
+      "kind": "Pattern page",
+      "access": "Public",
+      "note": "The Evidence section compares product implementations."
+    },
+    {
+      "key": "U7",
+      "src": 13,
+      "title": "Mode selection",
+      "url": "https://aiverse.design/patterns/discovering-mode",
+      "kind": "Gallery",
+      "access": "Pro gallery",
+      "note": "Public description. Full gallery requires sign-in."
+    },
+    {
+      "key": "R20",
+      "src": 17,
+      "title": "Interaction Design",
+      "url": "https://ai-design-patterns.com/#table-of-contents",
+      "kind": "Course outline",
+      "access": "Outline only",
+      "note": "Lesson 20 in the public outline."
+    }
+  ],
+  "cases": [
+    {
+      "src": 2,
+      "title": "ChatGPT Interface Design: Composer & Input Bar UX",
+      "url": "https://aiuxplayground.com/teardowns/chatgpt/composer",
+      "tag": "Input Mode Toggle",
+      "kind": "Linked review"
+    },
+    {
+      "src": 2,
+      "title": "DeepSeek Interface Design: Composer UX Analysis",
+      "url": "https://aiuxplayground.com/teardowns/deepseek/composer",
+      "tag": "Input Mode Toggle",
+      "kind": "Linked review"
+    },
+    {
+      "src": 2,
+      "title": "GLM (Z.ai) Interface Design: Composer UX Analysis",
+      "url": "https://aiuxplayground.com/teardowns/z-ai/composer",
+      "tag": "Input Mode Toggle",
+      "kind": "Linked review"
+    },
+    {
+      "src": 2,
+      "title": "Google AI Mode Interface Design: Composer UX",
+      "url": "https://aiuxplayground.com/teardowns/google-ai-mode/composer",
+      "tag": "Input Mode Toggle",
+      "kind": "Linked review"
+    },
+    {
+      "src": 2,
+      "title": "Kimi Interface Design: Composer UX Analysis",
+      "url": "https://aiuxplayground.com/teardowns/kimi/composer",
+      "tag": "Input Mode Toggle",
+      "kind": "Linked review"
+    },
+    {
+      "src": 2,
+      "title": "Lovable Interface Design: Build Composer UX",
+      "url": "https://aiuxplayground.com/teardowns/lovable/composer",
+      "tag": "Input Mode Toggle",
+      "kind": "Linked review"
+    },
+    {
+      "src": 2,
+      "title": "Manus UX Teardown: Composer",
+      "url": "https://aiuxplayground.com/teardowns/manus/composer",
+      "tag": "Input Mode Toggle",
+      "kind": "Linked review"
+    },
+    {
+      "src": 2,
+      "title": "Manus UX Teardown: Output & artifacts",
+      "url": "https://aiuxplayground.com/teardowns/manus/output",
+      "tag": "Input Mode Toggle",
+      "kind": "Linked review"
+    },
+    {
+      "src": 2,
+      "title": "Qwen UX Teardown: Composer",
+      "url": "https://aiuxplayground.com/teardowns/qwen/composer",
+      "tag": "Input Mode Toggle",
+      "kind": "Linked review"
+    }
+  ],
+  "sites": 3,
+  "sources": 3
+}
