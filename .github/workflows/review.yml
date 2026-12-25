@@ -16,6 +16,10 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
+      - name: Install locked dependencies and check approval logic
+        run: |
+          npm ci --prefix web --ignore-scripts --no-fund --no-audit
+          npm test --prefix web
       - name: Build and compare all records
         run: |
           python3 build.py
@@ -23,12 +27,16 @@ jobs:
           python3 tools/review.py
       - name: Check the local preview
         run: |
-          npm install --no-save --ignore-scripts playwright@1.62.1 axe-core@4.10.3
-          npx --no-install playwright install --with-deps chromium
+          web/node_modules/.bin/playwright install --with-deps chromium webkit
+          export NODE_PATH="$PWD/web/node_modules"
           python3 -m http.server 8641 --directory dist --bind 127.0.0.1 &
           server=$!
           trap 'kill "$server"' EXIT
           node tests/browser.cjs
+          node web/tests/hosts.cjs
+          AIUX_BASE=http://127.0.0.1:8641/learn/approval/ node web/tests/hosts.cjs
+          node tests/packages.cjs
+          node tests/decisions.cjs
       - name: Write review summary
         run: |
           echo '### AI-UX verification' >> "$GITHUB_STEP_SUMMARY"

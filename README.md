@@ -1,17 +1,18 @@
 # AI-UX.tedt.org
 
-AI-UX is a searchable design pattern library for people and coding agents. The first release has 557 reference entries. The 24 illustrations are static, and the ten entries with review notes contain proposed checks. The verified component and interactive example counts both start at zero.
+AI-UX is a searchable design pattern library for people and coding agents. The catalog includes 557 reference entries, 24 illustrations and ten entries with review notes. Milestone 5 starts with three web patterns. UX176, UX508 and UX555 include resettable examples, anti-pattern comparisons and reusable controls. The other 554 entries remain references. [See the web example guide](web/README.md) for integration and testing instructions.
 
 ## Local preview
 
-Run these commands from the project directory with Python 3.10 or newer.
+Run from the project directory with Python 3.10+ and a current Node 22.12+ or 24 installation with npm.
 
 ```sh
+npm ci --ignore-scripts --prefix web
 python3 build.py
 python3 -m http.server 8641 --bind 127.0.0.1 --directory dist
 ```
 
-Visit [the local catalog](http://127.0.0.1:8641/). The local header uses a snapshot of TedT.org’s assets. For rehearsal, Tools, Learn and AI Library menu links go to their respective local pages. The other sites and source links are external. Browser bookmarks are stored locally when storage is available.
+Visit [the local catalog](http://127.0.0.1:8641/) or [try the approval comparison](http://127.0.0.1:8641/learn/approval/). The local header uses a snapshot of TedT.org’s assets. For rehearsal, Tools, Learn and AI Library menu links go to their respective local pages. The other sites and source links are external. Browser bookmarks are stored locally when storage is available.
 
 ## Author a pattern
 
@@ -33,16 +34,21 @@ python3 build.py --candidate
 python3 tools/review.py
 ```
 
-The builder generates permanent pattern pages, Markdown, per-pattern JSON, the full index, CSV, sitemap, agent instructions and skill archive. The site has no runtime framework or build dependency beyond Python. The site and the offline skill use the same structured data. The source skill template gets its generated index during the build. Install from the finished archive in `dist/downloads/`.
+The builder generates permanent pattern pages, Markdown, per-pattern JSON, the full index, CSV, sitemap, agent instructions and skill archive. The builder compiles the component examples with the locked web dependencies. The catalog runs from static files. Only the selected example loads its framework. The default example uses plain JavaScript. The site and the offline skill use the same structured data. The source skill template gets its generated index during the build. Install from the finished archive in `dist/downloads/`.
 
 The candidate uses the central TedT.org header and production indexing settings. The local preview keeps those assets local and blocks indexing. Never put a private preview on an unrestricted host. The read-only GitHub workflow checks builds and has no deployment step.
 
-For browser tests, keep the loopback server running in another terminal. Use Node 22 or newer with Playwright, its Chromium browser and axe-core installed.
+For browser tests, keep the loopback server running in another terminal. Check the catalog, standalone examples, four integrations and the unpacked component starter. All decisions use fictional data.
 
 ```sh
-npm install --no-save --ignore-scripts playwright@1.62.1 axe-core@4.10.3
-npx --no-install playwright install chromium
+npm test --prefix web
+web/node_modules/.bin/playwright install chromium webkit
+export NODE_PATH="$PWD/web/node_modules"
 node tests/browser.cjs
+node web/tests/hosts.cjs
+AIUX_BASE=http://127.0.0.1:8641/learn/approval/ node web/tests/hosts.cjs
+node tests/packages.cjs
+node tests/decisions.cjs
 ```
 
 The optional host rehearsal uses a separately built TedT.org site and the downloaded AI Library archive. Set `HEADER_TEST_BUILD` and `AGENT_ARCHIVE` to those paths before running `node tests/hosts.cjs`. Browser traffic stays on test fixtures.
@@ -53,8 +59,8 @@ The build creates `review/release/` with a local preview ZIP, a candidate site Z
 
 1. Compare the actual release with the manifest. Share the private preview, changed IDs, test results and limitations with Ted. Obtain explicit approval for the specific batch. If any package changes, regenerate the manifest, retest and obtain a new decision.
 2. Before public release, confirm ownership of the host, certificate, expected DNS and publishing destination. Check that any automatic upstream deployments cannot run before approval. Back up prior routes and record the last working revisions.
-3. Release the approved static site to AI-UX.tedt.org first. Verify HTTPS, all canonical pattern URLs, Markdown, JSON, CSV, the skill and the version. Only then activate the linked entry points.
-4. The integrations archive keeps projects separate. Apply both patches in `tedt.org/` to the central site and run its build and shared header tests. Place `tools.tedt.org/tool-src/_tools/ai-ux.md` in the Tools catalog source tree and rebuild. Submit the unpacked `submissions/ai-ux/` directory to the AI Library using its contributor process. Validate generated output and check the downloaded payload against the approved files.
+3. Release the approved static site to AI-UX.tedt.org first. Verify HTTPS, all canonical pattern URLs, Markdown, JSON, CSV, the skill and the version. Then check the linked entry points.
+4. The Tools and Learn entries are already active. The integration archive refreshes the AI Library skill only. Submit the unpacked `submissions/ai-ux/` directory to the AI Library using its contributor process. Validate generated output and check the downloaded payload against the approved files.
 5. Test all public routes, both themes, keyboard access, search by ID and the downloaded skill in a clean environment. Record each public version. If an upstream build changes the reviewed content, hold it for another review.
 6. If a route fails, pause dependent changes. Restore the affected host’s last approved artifact, or remove its new entry point during a first launch. Confirm the recovery on the public URL before retrying.
 

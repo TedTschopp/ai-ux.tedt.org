@@ -5,6 +5,7 @@ from pathlib import Path
 sys.path.insert(0,str(Path(__file__).resolve().parent/'app'))
 import catalog as cat
 import pages
+import approval
 
 def build(dest,live=False):
     data=cat.compile_data(cat.records())
@@ -33,6 +34,11 @@ def build(dest,live=False):
 - [Example record](./patterns/UX176/index.json)
 - [Example Markdown](./patterns/UX176/index.md)
 - [Guided comparisons](./learn/)
+- [Approval examples](./learn/approval/)
+- [Reusable web components](./downloads/approval-components.zip)
+- [Four running host applications](./downloads/approval-examples.zip)
+
+UX176, UX508 and UX555 have working comparisons. Only the components archive is for reuse. The example applications also contain intentional failures.
 
 Search patterns by id, name, description, category and aliases. Use each record's path plus index.json or index.md. Keep IDs and version together. Use status to distinguish illustrations and proposed checks from tested implementations. Respect the host design system. Do not implement a discouraged example.
 
@@ -40,6 +46,7 @@ Investigate before editing. When fixes are requested, repair and test confirmed 
 """)
     page('','AI design patterns',pages.catalog(data))
     page('learn/','Guided comparisons',pages.learn(),'Learn')
+    page('learn/approval/','Approve an agent action',approval.lesson(directory),'Learn')
     page('agents/','For coding agents',pages.agents(data),'For agents')
     page('sources/','Source directory',pages.sources(data),'Sources')
     buf=io.StringIO();w=csv.writer(buf)
@@ -52,10 +59,11 @@ Investigate before editing. When fixes are requested, repair and test confirmed 
         put(route+'index.json',cat.dump(r))
         w.writerow(map(safe,[uid,r['name'],r['category'],r['description'],r['url'],' | '.join(r['aliases']),
             '\n'.join(t['source']+' · '+t['title']+' ['+t['access']+'] '+t['url'] for t in r['references']),
-            '\n'.join(t['title']+' '+t['url'] for t in r['examples']),'Discouraged' if r['discouraged'] else 'Reference']))
+            '\n'.join(t['title']+' '+t['url'] for t in r['examples']),'Discouraged' if r['discouraged'] else ('Interactive web component' if r['status']['interactive'] else 'Reference')]))
     put('downloads/patterns.csv','\ufeff'+buf.getvalue())
     cat.pack(dest/'downloads/ai-ux.zip',cat.skill_files(data))
-    urls=[cat.BASE+p for p in ('','agents/','learn/','sources/')]+[r['url'] for r in directory.values()]
+    approval.package(put,dest)
+    urls=[cat.BASE+p for p in ('','agents/','learn/','learn/approval/','sources/')]+[r['url'] for r in directory.values()]
     put('sitemap.xml','<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'+''.join('<url><loc>'+url+'</loc></url>\n' for url in urls)+'</urlset>')
     print(version,len(directory),'records,',len(urls),'pages')
 

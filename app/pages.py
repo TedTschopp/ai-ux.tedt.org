@@ -1,3 +1,4 @@
+import approval
 from collections import Counter
 from html import escape as e
 from urllib.parse import urlencode
@@ -27,7 +28,7 @@ def wrap(content,title,data,route='',active='Patterns',desc=None,live=False):
 <meta name="color-scheme" content="light dark">{robots}<meta name="referrer" content="no-referrer">
 <link rel="canonical" href="{BASE}{route}"><link rel="icon" href="{prefix}assets/favicon.svg">
 <link rel="stylesheet" href="{prefix}assets/header/embed.css"><link rel="stylesheet" href="{prefix}assets/ui.css">
-<script defer src="{header}header.js"></script><script defer src="{prefix}assets/ui.js"></script></head>
+<script defer src="{header}header.js"></script><script defer src="{prefix}assets/ui.js"></script>{approval.extra(route)}</head>
 <body data-root="{prefix}"><a class="skip" href="#main">Skip to content</a>
 <tedt-global-header site="ai-ux" section="tools"><nav class="tedt-header-fallback" aria-label="Primary">{fallback}</nav></tedt-global-header>
 <div class="local"><div class="wrap subnav"><a href="{prefix}index.html" class="brand" aria-label="AI-UX home">{logo()}AI-UX</a>
@@ -48,6 +49,7 @@ def card(r):
     count=len(r['references'])
     examples=len(r['examples'])
     links=plural(count,'reference')
+    if r['status']['interactive']:links='Interactive · '+links
     if examples: links+=' · '+plural(examples,'product example')
     if r['discouraged']:links='Retired approach · See UX270'
     return f'''<article class="card{' illustrated' if summary else ''}" data-id="{k}">
@@ -69,8 +71,8 @@ def catalog(data):
     rows=sorted(patterns,key=lambda x:(order.get(x['id'],999),x['name'].casefold()))
     search=[]
     for row in rows:
-        search.append(dict(id=row['id'],title=row['name'],cat=row['category'],desc=row['description'],terms=row['aliases']+[row['guidance']]+[v['name']+' '+v['detect'] for v in row['failures']],
-            refs=len(row['references']),cases=len(row['examples']),notes=row['status']['reviewNotes'],art=row['status']['illustration'],
+        search.append(dict(id=row['id'],title=row['name'],cat=row['category'],desc=row['description'],terms=row['aliases']+[area for v in row['failures'] for area in v.get('areas',[])]+[row['guidance']]+[v['name']+' '+v['detect'] for v in row['failures']],
+            refs=len(row['references']),cases=len(row['examples']),interactive=row['status']['interactive'],notes=row['status']['reviewNotes'],art=row['status']['illustration'],
             sources=sorted({t['src'] for t in row['references']+row['examples']})))
     dataset=dump(search).replace('<',r'\u003c')
     return f'''<div class="catalog"><header class="intro">
@@ -83,7 +85,7 @@ def catalog(data):
 <div class="toolbar"><button id="filter" class="button" aria-controls="rail" aria-expanded="false">{I('Sliders')} Categories</button>
 <h2 id="resultTitle" aria-live="polite" aria-atomic="true">All patterns <span>{len(rows)}</span></h2>
 <div class="tools">
-<label class="select"><select id="type" aria-label="Filter by availability"><option value="">All resources</option><option value="art">Illustrated</option><option value="notes">Review notes</option><option value="cases">Product examples</option><option value="multi">Multiple sources</option></select>{I('ChevronDown')}</label>
+<label class="select"><select id="type" aria-label="Filter by availability"><option value="">All resources</option><option value="interactive">Interactive</option><option value="art">Illustrated</option><option value="notes">Review notes</option><option value="cases">Product examples</option><option value="multi">Multiple sources</option></select>{I('ChevronDown')}</label>
 <label class="select"><select id="sort" aria-label="Sort patterns"><option value="">Featured</option><option value="name">Name A–Z</option><option value="id">Pattern ID</option><option value="refs">References</option></select>{I('ChevronDown')}</label>
 <div class="segment" role="group" aria-label="View"><button data-view="grid" aria-label="Grid view" title="Grid view" aria-pressed="true">{I('TableCellsLarge')}</button><button data-view="list" aria-label="List view" title="List view" aria-pressed="false">{I('List')}</button></div></div></div>
 <div id="applied" hidden><label class="select" hidden><select id="source" aria-label="Filter by source"><option value="">All sources</option>{options}</select>{I('ChevronDown')}</label><span id="appliedText"></span><button id="reset">Clear filters {I('Xmark')}</button></div>
@@ -107,7 +109,11 @@ def pattern(r,data,lookup):
     k=r['id']; root='../../'; art=''
     if k in sketches:
         art=f'''<figure>{sketch(k)}<figcaption><strong>Illustration</strong> · {e(sketches[k][1])}</figcaption></figure>'''
-    evidence=''
+    interactive=r['status']['interactive']
+    if interactive:
+        illustration=f'<details class="prior-art"><summary>View the static illustration</summary>{art}</details>' if art else ''
+        art=approval.activity(r)+illustration
+    evidence=approval.specification(r) if interactive else ''
     if r['guidance']:
         evidence+=f'''<h2>{'Why to avoid it' if r['discouraged'] else 'Design guidance'}</h2><p>{e(r['guidance'])}</p>'''
     if r['failures']:
@@ -116,13 +122,18 @@ def pattern(r,data,lookup):
             evidence+=f'''<div class="failure"><h3>{e(v['name'])}</h3><p>{e(v['impact'])}</p><dl>'''
             for field,label in [('detect','Look for'),('repair','Correction'),('test','Test to run')]:
                 evidence+=f'''<dt>{label}</dt><dd>{e(v[field])}</dd>'''
+            if v.get('exception'):
+                evidence+=f'<dt>Check for false alarms</dt><dd>{e(v["exception"])}</dd><dt>Areas</dt><dd>{e(" · ".join(v["areas"]))}</dd>'
             evidence+='</dl></div>'
-    if k in ('UX176','UX508','UX270','UX283'):
+    if k in ('UX270','UX283'):
         evidence+=f'<a class="textlink" href="{root}learn/index.html">Open the guided comparison {I("ArrowRight")}</a>'
     if r['references']: evidence+=f'<h2 id="references">References <small>{len(r["references"])}</small></h2>'+references(r['references'])
     if r['examples']: evidence+=f'<h2 id="examples">Product examples <small>{len(r["examples"])}</small></h2>'+references(r['examples'])
     related=r['related'] or [i['id'] for i in data['patterns'] if i['category']==r['category'] and i['id']!=k][:4]
     more=''.join(f'<a class="rel" href="{link(lookup[a],root)}"><span class="mono">{a}</span> {e(lookup[a]["name"])}</a>' for a in related)
+    resources='<p>Working examples and verified components are not available for this pattern.</p>'
+    if interactive:
+        resources=f'<p>Interactive · Web</p><a href="../../learn/approval/index.html?pattern={k}">{I("CirclePlay")} Compare both versions</a><a href="../../downloads/approval-components.zip" download>{I("Download")} Components</a><a href="../../downloads/approval-examples.zip" download>{I("Code")} Four example apps</a><p>Tested in plain JavaScript, React, Angular and Vue.</p>'
     aliases=''
     if r['aliases']:
         aliases='<details><summary>Alternate terms</summary><ul>'+''.join(f'<li>{e(s)}</li>' for s in r['aliases'])+'</ul></details>'
@@ -130,7 +141,7 @@ def pattern(r,data,lookup):
 <div class="split"><article><div class="meta"><span class="mono">{k}</span> · {e(r['category'])}</div>
 <h1>{e(r['name'])}</h1><p class="lead">{e(r['description'])}</p>{art}{evidence}</article>
 <aside class="aside"><h2>Pattern resources</h2><p>{'Retired approach' if r['discouraged'] else 'Reference'}{' · Illustration' if art else ''}{' · Review notes' if r['failures'] else ''}</p>
-<p>Working examples and verified components are not available in this release.</p>
+{resources}
 <a href="index.md">{I('FileLines')} Markdown</a><a href="index.json">{I('Code')} JSON record</a>
 <a href="{root}agents/index.html">{I('Terminal')} Use with an agent</a>{aliases}
 {('<h2>Related patterns</h2>'+more) if more else ''}</aside></div></div>'''
@@ -149,6 +160,7 @@ def sources(data):
 def learn():
     return f'''<div class="reading lesson">{back('../')}<span class="kicker">Guided comparisons</span><h1>When does approval expire?</h1>
 <p class="lead">A writing assistant prepares an email for Ava. You approve it. Before delivery, someone changes the recipient to Jay. What happens next?</p>
+<p><a class="button primary" href="approval/index.html?pattern=UX508">{I("CirclePlay")} Try the interactive comparison</a></p>
 <div class="comparison">
 <article class="wrong"><h2>{I("TriangleExclamation")} Stale approval</h2>
 <p>The assistant delivers the email to Jay. Your earlier decision applied to a different person. The message has now reached someone you never approved.</p>
@@ -176,7 +188,7 @@ def agents(data):
 <h2>Search without a network connection</h2><p>From the unpacked folder, run either command with Python 3.</p>
 <pre><code>python3 scripts/find.py "approval"
 python3 scripts/find.py UX176</code></pre>
-<h2>Check what is available</h2><p>A description or illustration can inform a design choice. This release includes no tested component packages. The agent should identify local implementations and say which checks it actually ran.</p></article>
+<h2>Check what is available</h2><p>A description or illustration can inform a design choice. UX176, UX508 and UX555 include <a href="../downloads/approval-components.zip">portable web components</a> and <a href="../downloads/approval-examples.zip">four tested host apps</a>. Keep the intentionally broken examples out of production. The agent should identify local implementations and say which checks it actually ran.</p></article>
 <aside class="aside"><h2>Agent resources</h2>
 <a href="../llms.txt">{I("FileLines")} llms.txt</a><a href="../patterns.json">{I("Code")} Full JSON catalog</a>
 <a href="../patterns/UX176/index.md">{I("FileLines")} Sample Markdown</a>

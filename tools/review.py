@@ -16,7 +16,7 @@ def bundle(dest):
     data=compile_data(records())
     release=snapshot(ROOT/'candidate')
     preview=snapshot(ROOT/'dist')
-    assets=snapshot(ROOT/'integrations')
+    assets={k:v for k,v in snapshot(ROOT/'integrations').items() if k in ('metadata.json','guide.md')}
     intake={f'submissions/ai-ux/{name}':content for name,content in skill_files(data).items()}
     intake['submissions/ai-ux/metadata.json']=assets.pop('metadata.json')
     intake['submissions/ai-ux/README.md']=assets.pop('guide.md')

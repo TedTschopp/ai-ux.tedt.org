@@ -1,0 +1,34 @@
+<div class="approval-lab">
+  <div class="lab-intro">
+    <div><div class="lab-crumb"><a data-catalog href="../index.html">← Learn</a><span>Interactive comparison</span></div>
+    <h1>Approve an agent action<span class="period">.</span></h1>
+    <p>Choose an action on either side to see both outcomes. All messages stay in this simulation.</p></div>
+    <label class="run-label">Run with
+      <select id="framework"><option value="javascript">Plain JavaScript</option><option value="react">React</option><option value="angular">Angular</option><option value="vue">Vue</option></select>
+    </label>
+  </div>
+  <nav aria-label="Approval examples" class="lab-tabs">
+    <a data-lesson="UX176" href="?pattern=UX176"><span>UX176</span> Approval gate</a>
+    <a data-lesson="UX508" href="?pattern=UX508"><span>UX508</span> Changed recipient</a>
+    <a data-lesson="UX555" href="?pattern=UX555"><span>UX555</span> Keyboard focus</a>
+  </nav>
+  <section aria-labelledby="case-title" class="scenario">
+    <h2 class="visually" id="case-title">Compare approval decisions</h2>
+    <div id="runtime"></div>
+    <noscript><p>Enable JavaScript for the simulation. The written guidance below also describes the failure and the fix.</p></noscript>
+    <details class="event-log"><summary>Action history <span id="step-count">0</span></summary>
+      <ol id="events"></ol></details>
+    <div class="lab-foot"><span>In memory only</span><span id="host-version"></span></div>
+  </section>
+  @@notes@@
+  <section class="code-area" id="reuse" aria-label="Reusable web components">
+    <div class="code-head"><div><h2>Use these components</h2>
+      <p>Keep the draft and its saved result in your app. Pass the current draft to the gate and check each decision against the version the person reviewed.</p></div>
+      <div class="lab-downloads"><a data-catalog class="button primary" href="../../downloads/approval-components.zip" download>↓ Components</a>
+      <a data-catalog class="button" href="../../downloads/approval-examples.zip" download>↓ Example apps</a></div>
+    </div>
+    @@examples@@
+    <p class="fine">The demo never contacts a mail service. A real service must recheck the approved revision, permissions and duplicate requests before it sends anything.</p>
+    <a href="@@assets@@notices.txt">Third-party notices</a>
+  </section>
+</div>

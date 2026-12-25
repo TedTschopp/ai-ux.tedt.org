@@ -1,0 +1,30 @@
+{
+  "name": "ai-ux-web-examples",
+  "version": "0.2.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node build.mjs",
+    "test": "node --test tests/*.test.mjs",
+    "test:hosts": "node tests/hosts.cjs",
+    "preview": "python3 -m http.server 8658 --bind 127.0.0.1 --directory build"
+  },
+  "dependencies": {
+    "@angular/core": "21.2.28",
+    "@angular/platform-browser": "21.2.28",
+    "react": "19.2.9",
+    "react-dom": "19.2.9",
+    "rxjs": "7.8.2",
+    "tslib": "2.8.1",
+    "vue": "3.5.48"
+  },
+  "devDependencies": {
+    "@angular/compiler": "21.2.28",
+    "@angular/compiler-cli": "21.2.28",
+    "@babel/core": "7.29.7",
+    "axe-core": "4.10.3",
+    "esbuild": "0.27.4",
+    "playwright": "1.62.1",
+    "typescript": "5.9.3"
+  }
+}

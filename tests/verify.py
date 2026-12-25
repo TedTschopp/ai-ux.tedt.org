@@ -27,7 +27,7 @@ def verify(folder):
     assert data==c.compile_data(c.records())
     rows=data['patterns']
     html=list(folder.rglob('*.html'))
-    assert len(html)==len(rows)+4
+    assert len(html)==len(rows)+5
     links={};ids={};external={}
     for f in html:
         text=f.read_text(encoding='utf8')
@@ -60,7 +60,21 @@ def verify(folder):
         assert all(url in md for url in original_links)
         assert row['name'] in __import__('html').unescape((leaf/'index.html').read_text())
         assert len(row['failures'])==len(set(f['name'] for f in row['failures']))
-        assert row['status']['verifiedComponents']==[] and row['status']['interactive']==False
+        assert row['status']['interactive']==(row['id'] in c.WEB_IDS)
+        if row['status']['interactive']:
+            assert row['status']['verifiedComponents']==[row['web']['component']]
+            assert row['web']['hosts']==list(c.HOSTS)
+            assert row['web']['comparison'] in md and row['web']['components'] in md
+            assert all((ROOT/path).is_file() for path in row['status']['verifiedTests'])
+            assert 'data-try=' in (leaf/'index.html').read_text()
+        else:
+            assert not row['status']['verifiedComponents'] and not row['status']['verifiedTests']
+    with ZipFile(folder/'downloads/approval-components.zip') as z:
+        assert set(z.namelist())=={p.name for p in (ROOT/'web/components').glob('*') if p.is_file() and not p.name.startswith('.')}
+        assert all(z.read(f)==(ROOT/'web/components'/f).read_bytes() for f in z.namelist())
+    with ZipFile(folder/'downloads/approval-examples.zip') as z:
+        for host in ('javascript','react','angular','vue'):
+            assert z.read('build/'+host+'.js')==(folder/'assets/approval'/(host+'.js')).read_bytes()
     with (folder/'downloads/patterns.csv').open(encoding='utf-8-sig',newline='') as stream:
         table=list(csv.DictReader(stream))
     assert [x['Pattern ID'] for x in table]==[x['id'] for x in rows]
@@ -85,7 +99,7 @@ def verify(folder):
                 assert res.returncode==0
                 r=result['pattern'] if 'pattern' in result else result['matches'][0]
                 assert r['id']==top,(q,r['id'])
-    return dict(pages=len(html),records=len(rows),localLinks=sum(map(len,links.values())),originalReferences=len(refs),
+    return dict(interactive=sum(r['status']['interactive'] for r in rows),pages=len(html),records=len(rows),localLinks=sum(map(len,links.values())),originalReferences=len(refs),
         exampleMappings=len(examples),productPages=481,illustrated=sum(bool(r['status']['illustration'])for r in rows),
         reviewNotes=sum(bool(r['failures']) for r in rows),failureCases=sum(len(r['failures']) for r in rows),version=data['version'])
 

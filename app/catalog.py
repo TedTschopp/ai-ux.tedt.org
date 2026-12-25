@@ -12,6 +12,8 @@ BASE="https://ai-ux.tedt.org/"
 ORIGINAL=json.loads((ROOT/'content/original.json').read_text(encoding='utf8'))
 FEATURED="UX044 UX176 UX230 UX100 UX270 UX277 UX257 UX555 UX508 UX166 UX178 UX232 UX334 UX341 UX283 UX319 UX448 UX521 UX029 UX198 UX061 UX053 UX183 UX285".split()
 SOURCES={r['id']:r for r in ORIGINAL['sources']}
+WEB_IDS=('UX176','UX508','UX555')
+HOSTS=('Plain JavaScript','React','Angular','Vue')
 def dump(x):
     return json.dumps(x,ensure_ascii=False,sort_keys=True,separators=(',',':'))
 
@@ -50,12 +52,20 @@ def records(folder=ROOT/'content/patterns'):
         check(all(isinstance(a,str) and a.strip() for a in aliases),k+' alternate terms')
         path='patterns/'+k+'/'
         status={'reference':True,'illustration':k in FEATURED,'reviewNotes':bool(x.get('failures')),'interactive':False,'verifiedComponents':[],'verifiedTests':[]}
+        web={}
+        if k in WEB_IDS:
+            spec=x['web']
+            check(all(spec[f] for f in ('purpose','keyboard','exceptions','states','lesson','steps','component')),k+' incomplete web example')
+            check(all(f.get('exception') and f.get('areas') for f in x['failures']),k+' incomplete review checks')
+            web={'web':dict(**spec,hosts=list(HOSTS),comparison=BASE+'learn/approval/?pattern='+k,
+                            components=BASE+'downloads/approval-components.zip',examples=BASE+'downloads/approval-examples.zip')}
+            status.update(interactive=True,verifiedComponents=[spec['component']],verifiedTests=['web/tests/approval.test.mjs','web/tests/hosts.cjs'],comparison=True)
         rows.append(dict(id=k,category=x['cat'],name=x['name'],description=x['desc'],aliases=aliases,original=k in base,
             url=BASE+path,markdown=BASE+path+'index.md',json=BASE+path+'index.json',path='/'+path,
             references=[dict(r,source=SOURCES[r['src']]['short']) for r in refs],
             examples=[dict(r,source=SOURCES[r['src']]['short']) for r in cases],
             related=x.get('related',[]),guidance=x.get('guidance',''),discouraged=x.get('discouraged',False),
-            failures=x.get('failures',[]),status=status))
+            failures=x.get('failures',[]),status=status,**web))
     check(set(base)<=ids,'Missing original records')
     check(set(FEATURED)<=ids,'Missing featured record')
     for r in rows:
@@ -65,9 +75,9 @@ def records(folder=ROOT/'content/patterns'):
     return rows
 
 def compile_data(rows):
-    data=dict(schemaVersion=1,base=BASE,sources=list(SOURCES.values()),patterns=rows)
+    data=dict(schemaVersion=2,base=BASE,sources=list(SOURCES.values()),patterns=rows)
     key=hashlib.sha256(dump(data).encode()).hexdigest()[:12]
-    data['version']='0.1.0+'+key
+    data['version']='0.2.0+'+key
     return data
 
 def pack(path,files):
@@ -90,10 +100,19 @@ def markdown(r,data):
       f"[Canonical page]({r['url']}) · [JSON]({r['json']}) · Release {data['version']}",
       'Reference with illustration.' if r['status']['illustration'] else 'Reference.',
       'No interactive demo, verified tests or verified component package in this release.']
+    if r['status']['interactive']:
+        web=r['web']
+        listing=listing[:-1]+[f"[Try the comparison]({web['comparison']})",web['purpose'],
+             ' → '.join(web['states']),web['keyboard'],web['exceptions'],
+             '## Portable code',f"[{web['component']}]({web['components']}) · [Host examples]({web['examples']})",
+             'Web integrations tested with '+', '.join(web['hosts'])+'.',
+             'Browser simulation only. Check the current approved revision again in the service before acting.']
     if r['discouraged']:listing.append('**Discouraged. Do not implement as a recommended pattern.**')
     if r['guidance']: listing+=['## Guidance',clean(r['guidance'])]
     for fail in r['failures']:
-        listing += ['## '+clean(fail['name'])]+['**'+label+'.** '+clean(fail[key]) for key,label in [('impact','Impact'),('detect','How to check'),('repair','Correction'),('test','Proposed regression test')]]
+        listing += ['## '+clean(fail['name'])]+['**'+label+'.** '+clean(fail[key]) for key,label in [('impact','Impact'),('detect','How to check'),('repair','Correction'),('test','Regression test' if r['status']['interactive'] else 'Proposed regression test')]]
+        if 'exception' in fail:
+            listing+=['**Check for false alarms.** '+clean(fail['exception']),' · '.join(fail['areas'])]
     if r['related']: listing+=['## Related patterns',' · '.join(f'[{k}](../{k}/index.md)' for k in r['related'])]
     if r['aliases']: listing+=['## Alternate terms',' · '.join(map(clean,r['aliases']))]
     for field,title in [('references','Sources'),('examples','Product examples')]:

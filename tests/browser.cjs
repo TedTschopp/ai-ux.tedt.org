@@ -49,6 +49,7 @@ async function run(){
  await loc('#query').fill('not-a-real-entry-999');assert(await loc('#empty').isVisible());await loc('#reset').click();
  await loc('#type').selectOption('cases');assert.match(await loc('#resultTitle').innerText(),/85/);
  await loc('#type').selectOption('notes');assert.match(await loc('#resultTitle').innerText(),/10/);
+ await loc('#type').selectOption('interactive');assert.equal(await loc('.card').count(),3);
  await loc('#type').selectOption('art');assert.match(await loc('#resultTitle').innerText(),/24/);
  await loc('#type').selectOption('');await loc('[data-view=list]').click();await loc('#sort').selectOption('id');
  assert.equal(await loc('.card').first().getAttribute('data-id'),'UX001');await loc('#pagination button').last().click();

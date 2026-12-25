@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Approval gate · AI-UX</title>
+<style>body{font:16px/1.5 system-ui;color:#142834;margin:5vh auto;max-width:42rem;padding:1rem}button{padding:.6rem .9rem;font:inherit}ux-approval-gate{margin:1rem auto;--ux-action:#00446f;--ux-focus:#00749b}main{container-type:inline-size}</style></head>
+<body><main><h1>Review a simulated email</h1><p>Approve the draft, then change the recipient. You can decline or approve the new version. Nothing leaves your browser.</p>
+<ux-focus-group><button id="change">Change recipient</button><button id="reset">Reset</button></ux-focus-group>
+<ux-approval-gate></ux-approval-gate><output>Outbox empty</output></main>
+<script type="module">
+import {createApproval} from './approval.js';
+import './approval-gate.js';
+const gate=document.querySelector('ux-approval-gate');
+const recipient=document.getElementById('change');
+const reset=document.getElementById('reset');
+const approval=createApproval({id:'example',recipient:'Ava Chen',address:'ava@example.test',subject:'Review notes',body:'Here are the draft notes.'});
+gate.returnFocus=reset;
+function render(){
+  gate.model=approval.state;
+  recipient.disabled=['sent','declined'].includes(gate.model.phase);
+  const receipt=gate.model.receipt;
+  document.querySelector('output').textContent=receipt?'One message for '+receipt.draft.recipient:'Outbox empty';
+}
+gate.addEventListener('ux-choice',event=>{if(approval.decide(event.detail))render()});
+recipient.onclick=()=>{
+  const draft=approval.state.draft;
+  const next=draft.recipient==='Ava Chen'?{recipient:'Jay Park',address:'jay@example.test'}:{recipient:'Ava Chen',address:'ava@example.test'};
+  approval.replace({...draft,...next});
+  render();
+};
+reset.onclick=()=>{approval.reset();render()};
+render();
+</script></body></html>

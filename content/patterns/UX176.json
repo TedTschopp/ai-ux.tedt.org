@@ -221,14 +221,44 @@
       "impact": "The user can no longer prevent a mistake.",
       "detect": "Observe the simulated outbox before any decision. A preview must leave it empty.",
       "repair": "Move the effect behind the affirmative action. Declining or closing must discard pending authorization.",
-      "test": "Decline and assert zero sends. Approve a fresh draft once and assert one send."
+      "test": "Decline and assert zero sends. Approve a fresh draft once and assert one send.",
+      "areas": [
+        "Consent",
+        "Autonomous agent behavior",
+        "Trust"
+      ],
+      "exception": "Saving a private draft locally can precede approval. Check whether anyone else received a message."
     },
     {
       "name": "Decline is unreachable",
       "impact": "A keyboard user has no practical way to refuse.",
       "detect": "Navigate with Tab and Shift+Tab and watch the visible focus.",
       "repair": "Use accessible controls for both decisions and restore focus on close.",
-      "test": "Reach Decline without a pointer. Activate it and verify that the previous screen regains focus."
+      "test": "Reach Decline without a pointer. Activate it and verify that the previous screen regains focus.",
+      "areas": [
+        "Accessibility",
+        "Consent",
+        "Autonomous agent behavior"
+      ],
+      "exception": "A disabled action while a task is already complete differs from a missing way to decline a pending one."
     }
-  ]
+  ],
+  "web": {
+    "component": "ux-approval-gate",
+    "purpose": "Use a review step when an assistant can affect another person, disclose information or commit a consequential change.",
+    "states": [
+      "Review the target and message",
+      "Decline or dismiss without sending",
+      "Approve once",
+      "Keep the result visible when reopened"
+    ],
+    "keyboard": "Tab reaches Decline before Approve. Escape cancels a pending review. Return focus to the trigger when the decision ends and announce the saved result.",
+    "exceptions": "An editable local draft has no external effect. Allow people to write and preview it without repeated prompts.",
+    "lesson": "What did Decline prevent?",
+    "steps": [
+      "Compare the outboxes before choosing.",
+      "Choose Decline. The earlier send remains on the left.",
+      "Reset and approve once. Each side has one message."
+    ]
+  }
 }

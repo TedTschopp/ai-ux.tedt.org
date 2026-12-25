@@ -33,7 +33,42 @@
       "impact": "People who navigate by keyboard lose their position.",
       "detect": "Tab across each interactive element at normal size and zoom. Check clipping and sticky overlays.",
       "repair": "Restore a visible focus indicator using the host design tokens. Scroll the control into view when needed.",
-      "test": "Verify the full path in both themes and ensure focus is visible in a narrow window."
+      "test": "Verify the full path in both themes and ensure focus is visible in a narrow window.",
+      "areas": [
+        "Accessibility",
+        "Autonomous agent behavior"
+      ],
+      "exception": "A border or other clear focus treatment can work. An outline property alone does not prove that a keyboard user lost their place."
+    },
+    {
+      "name": "Focus is clipped",
+      "areas": [
+        "Accessibility"
+      ],
+      "impact": "A person may mistake a partly hidden control for an inactive one and accept the wrong action.",
+      "detect": "Tab to the first and last buttons in a narrow panel. Inspect all four edges and any fixed header.",
+      "exception": "A clipped outer shadow is harmless when a separate, clear inner indicator remains visible.",
+      "repair": "Reserve space for the ring and move the focused control into view without changing the tab order.",
+      "test": "At a narrow width and in both themes, confirm the outline and its gap fit inside the visible viewport and outside the sticky header."
     }
-  ]
+  ],
+  "web": {
+    "component": "ux-focus-group",
+    "purpose": "Give keyboard users a visible, unambiguous location before they decide whether to allow an action.",
+    "states": [
+      "Enter by keyboard",
+      "Focus Decline",
+      "Advance to Approve",
+      "Reverse direction",
+      "Exit or restore the trigger"
+    ],
+    "keyboard": "Use Tab and Shift+Tab in both directions. Keep an outline clear of clipping and fixed headers. Preserve the platform highlight in forced colors.",
+    "exceptions": "Pointer focus can legitimately omit a keyboard outline. Test real keyboard input and verify an equivalent indicator before reporting a failure.",
+    "lesson": "Where will Enter land?",
+    "steps": [
+      "Use Tab to reach Decline. The labels below the panels report the active control.",
+      "Move forward and backward. Compare the missing outline on the left with the ring on the right.",
+      "Try a narrow window. Press Escape to decline without sending."
+    ]
+  }
 }

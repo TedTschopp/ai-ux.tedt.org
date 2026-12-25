@@ -33,7 +33,46 @@
       "impact": "A revised plan can affect someone the user never approved.",
       "detect": "Approve a draft, change the recipient before execution and try to proceed.",
       "repair": "Tie approval to the reviewed action. Invalidate it on material change and show the difference.",
-      "test": "Assert zero sends until the new recipient is explicitly approved. A declined revision must stay unsent."
+      "test": "Assert zero sends until the new recipient is explicitly approved. A declined revision must stay unsent.",
+      "areas": [
+        "Privacy",
+        "Security",
+        "Consent",
+        "Autonomous agent behavior"
+      ],
+      "exception": "A layout change alone is harmless. Compare the resolved recipient and action data, including changes made outside the panel."
+    },
+    {
+      "name": "An old decision fires twice",
+      "areas": [
+        "Security",
+        "Trust",
+        "Autonomous agent behavior"
+      ],
+      "impact": "The same draft can create two deliveries after a double click or a delayed event.",
+      "detect": "Replay an earlier approval after a host edit, after sending and after resetting. Compare the number of new outbox entries.",
+      "exception": "Two separate drafts with independent decisions can legitimately have identical text.",
+      "repair": "Check the event revision against current state and consume a successful decision before issuing a receipt. Enforce idempotency in the service.",
+      "test": "A stale revision must create zero receipts. Two identical approvals of the latest changed draft must create exactly one."
     }
-  ]
+  ],
+  "web": {
+    "component": "ux-plan-change",
+    "purpose": "Bind consent to the exact action under review. Invalidate it before a changed recipient, attachment or scope can take effect.",
+    "states": [
+      "Draft for Ava",
+      "Approved and held",
+      "Recipient changes to Jay",
+      "Previous decision expires",
+      "Declined or sent once after fresh approval"
+    ],
+    "keyboard": "Announce the change and name both recipients. Keep the decision controls reachable. Never move focus to the newly enabled send action.",
+    "exceptions": "A cosmetic reflow with the same draft data needs no new decision. A different address under the same name is a material change.",
+    "lesson": "Whose email did you approve?",
+    "steps": [
+      "Choose Approve on either side, then Change to Jay.",
+      "Check that the right outbox is empty and the change is announced.",
+      "Decline, or approve the revised draft once. Close and reopen to check the result."
+    ]
+  }
 }
