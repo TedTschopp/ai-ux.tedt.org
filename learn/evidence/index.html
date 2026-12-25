@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Inspect a claim · AI-UX · Ted Tschopp</title>
+<meta name="description" content="Explore interaction patterns, product examples and design guidance for AI applications.">
+<meta name="color-scheme" content="light dark"><meta name="referrer" content="no-referrer">
+<link rel="canonical" href="https://ai-ux.tedt.org/learn/evidence/"><link rel="icon" href="../../assets/favicon.svg">
+<link rel="stylesheet" href="../../assets/header/embed.css"><link rel="stylesheet" href="../../assets/ui.css">
+<script defer src="https://tedt.org/assets/global-header/v1/header.js"></script><script defer src="../../assets/ui.js"></script><link rel="stylesheet" href="../../assets/evidence/approval.css"><script defer src="../../assets/evidence/load.js"></script></head>
+<body data-root="../../"><a class="skip" href="#main">Skip to content</a>
+<tedt-global-header site="ai-ux" section="tools"><nav class="tedt-header-fallback" aria-label="Primary"><a href="https://tedt.org/">Ted Tschopp</a><a href="../../index.html">Tools</a><a href="../../learn/index.html">Learn</a><a href="../../agents/index.html">AI Library</a></nav></tedt-global-header>
+<div class="local"><div class="wrap subnav"><a href="../../index.html" class="brand" aria-label="AI-UX home"><span class="mark" aria-hidden="true"><i></i><i></i><i></i></span>AI-UX</a>
+<nav aria-label="AI-UX"><a  href="../../index.html">Patterns</a><a aria-current="page" href="../../learn/index.html">Learn</a><a  href="../../sources/index.html">Sources</a><a  href="../../agents/index.html">For agents</a></nav><div class="actions"><a class="saved" href="../../index.html?saved=1" data-saved><svg class="ico" width="16" height="16" viewBox="0 0 384 512" aria-hidden="true" focusable="false"><path fill="currentColor" d="M0 64C0 28.7 28.7 0 64 0L320 0c35.3 0 64 28.7 64 64l0 417.1c0 25.6-28.5 40.8-49.8 26.6L192 412.8 49.8 507.7C28.5 521.9 0 506.6 0 481.1L0 64zM64 48c-8.8 0-16 7.2-16 16l0 387.2 117.4-78.2c16.1-10.7 37.1-10.7 53.2 0L336 451.2 336 64c0-8.8-7.2-16-16-16L64 48z"/></svg> Saved <span data-count>0</span></a>
+<a class="button primary skill" href="../../downloads/ai-ux.zip" download><svg class="ico" width="16" height="16" viewBox="0 0 448 512" aria-hidden="true" focusable="false"><path fill="currentColor" d="M256 32c0-17.7-14.3-32-32-32s-32 14.3-32 32l0 210.7-41.4-41.4c-12.5-12.5-32.8-12.5-45.3 0s-12.5 32.8 0 45.3l96 96c12.5 12.5 32.8 12.5 45.3 0l96-96c12.5-12.5 12.5-32.8 0-45.3s-32.8-12.5-45.3 0L256 242.7 256 32zM64 320c-35.3 0-64 28.7-64 64l0 32c0 35.3 28.7 64 64 64l320 0c35.3 0 64-28.7 64-64l0-32c0-35.3-28.7-64-64-64l-46.9 0-56.6 56.6c-31.2 31.2-81.9 31.2-113.1 0L110.9 320 64 320zm304 56a24 24 0 1 1 0 48 24 24 0 1 1 0-48z"/></svg> <span>Download skill</span></a></div></div></div>
+<main id="main" tabindex="-1" class="wrap"><div class="approval-lab evidence-lab">
+  <div class="lab-intro">
+    <div><div class="lab-crumb"><a data-catalog href="../index.html">← Learn</a><span>Interactive comparison</span></div>
+    <h1>Inspect a claim<span class="period">.</span></h1>
+    <p>Check a fictional ferry answer against its sources. Can you rely on the last sailing time?</p></div>
+    <label class="run-label">Run with
+      <select id="framework"><option value="javascript">Plain JavaScript</option><option value="react">React</option><option value="angular">Angular</option><option value="vue">Vue</option></select>
+    </label>
+  </div>
+  <nav aria-label="Evidence examples" class="lab-tabs">
+    <a data-lesson="UX230" href="?pattern=UX230"><span>UX230</span> Inline citations</a>
+    <a data-lesson="UX232" href="?pattern=UX232"><span>UX232</span> Evidence quality disclosure</a>
+  </nav>
+  <section aria-labelledby="case-title" class="scenario">
+    <h2 class="visually" id="case-title">Compare citations</h2>
+    <div id="runtime"></div>
+    <noscript><p>Enable JavaScript to try the examples. The written guidance is available below.</p></noscript>
+    <details class="event-log"><summary>Review history <span id="step-count">0</span></summary>
+      <ol id="events"></ol></details>
+    <div class="lab-foot"><span>Fictional sources · In memory only</span><span id="host-version"></span></div>
+  </section>
+  <section class="lab-note" data-details="UX230">
+<div><h2>Which rule applies to bicycles?</h2><p>Place a marker beside the statement it supports. Open the exact passage and let the reader return to that statement. If a source disappears, flag the gap.</p>
+<a href="../../patterns/UX230/index.html">UX230 · Inline citations <svg class="ico" width="16" height="16" viewBox="0 0 512 512" aria-hidden="true" focusable="false"><path fill="currentColor" d="M502.6 278.6c12.5-12.5 12.5-32.8 0-45.3l-160-160c-12.5-12.5-32.8-12.5-45.3 0s-12.5 32.8 0 45.3L402.7 224 32 224c-17.7 0-32 14.3-32 32s14.3 32 32 32l370.7 0-105.4 105.4c-12.5 12.5-12.5 32.8 0 45.3s32.8 12.5 45.3 0l160-160z"/></svg></a></div>
+<div><h3>Try this sequence</h3><ol><li>Open Bicycle policy. Compare the reservation rule with the list of titles on the left.</li><li>Choose Reverse claims. Open the bike citation again. The first numbered link on the left now opens the sailing time.</li><li>Choose Remove bike rule. The recommended version flags the missing passage. Reset to restore it.</li></ol></div></section><section class="lab-note" data-details="UX232" hidden>
+<div><h2>Is one sailing enough to prove the schedule?</h2><p>Show what the evidence can establish. State the source, date, relevant scope and limitations. Narrow a claim only when the available passage justifies the narrower statement.</p>
+<a href="../../patterns/UX232/index.html">UX232 · Evidence quality disclosure <svg class="ico" width="16" height="16" viewBox="0 0 512 512" aria-hidden="true" focusable="false"><path fill="currentColor" d="M502.6 278.6c12.5-12.5 12.5-32.8 0-45.3l-160-160c-12.5-12.5-32.8-12.5-45.3 0s-12.5 32.8 0 45.3L402.7 224 32 224c-17.7 0-32 14.3-32 32s14.3 32 32 32l370.7 0-105.4 105.4c-12.5 12.5-12.5 32.8 0 45.3s32.8 12.5 45.3 0l160-160z"/></svg></a></div>
+<div><h3>Try this sequence</h3><ol><li>Open Cove ferry timetable. Check the pier, month, day and time in the passage.</li><li>Try One sighting. The passenger saw a departure but could not establish that it was the final one. Compare the narrower wording.</li><li>Try Different pier, Undated copy and Missing source. Check which statements the reader can still rely on, then reset.</li></ol></div></section>
+  <section class="code-area" id="reuse" aria-label="Reusable evidence controls">
+    <div class="code-head"><div><h2>Use these components</h2>
+      <p>Connect your own controls to the controller or use the two web components. Your app supplies reviewed claims, passages and assessments.</p></div>
+      <div class="lab-downloads"><a data-catalog class="button primary" href="../../downloads/evidence-components.zip" download>↓ Components</a>
+      <a data-catalog class="button" href="../../downloads/evidence-examples.zip" download>↓ Example apps</a></div>
+    </div>
+    <details data-host-code="javascript"><summary>View the running host code</summary>
+<div class="code-top"><span>examples/javascript.js</span><button class="button" data-copy-source="src-javascript">Select code</button></div>
+<pre tabindex="0"><code id="src-javascript">import {session,start} from &#x27;../lab/ui.js&#x27;;
+const host=session(), root=document.getElementById(&#x27;runtime&#x27;);
+const controls=document.createElement(&#x27;evidence-controls&#x27;);
+root.append(controls);
+const panels=[&#x27;bad&#x27;,&#x27;good&#x27;].map(side=&gt;{
+  const panel=document.createElement(&#x27;evidence-panel&#x27;);
+  panel.dataset.side=side;root.append(panel);
+  return panel;
+});
+function render(view){
+  controls.view=view;
+  for(const panel of panels){
+    panel.view=view;
+    if(view.closed){panel.replaceChildren();continue}
+    const failure=panel.dataset.side===&#x27;bad&#x27;;
+    const name=failure?&#x27;evidence-failure&#x27;:view.quality?&#x27;ux-evidence-quality&#x27;:&#x27;ux-inline-citations&#x27;;
+    let node=panel.firstElementChild;
+    if(node?.localName!==name){
+      node=document.createElement(name);
+      panel.replaceChildren(node);
+    }
+    if(failure)node.view=view;
+    else node.model=view.model;
+  }
+}
+for(const type of [&#x27;ux-evidence&#x27;,&#x27;ux-command&#x27;])root.addEventListener(type,event=&gt;render(host.dispatch(event.detail)));
+render(host.view());
+start(&#x27;javascript&#x27;,&#x27;Browser APIs&#x27;);
+</code></pre></details><details data-host-code="react" hidden><summary>View the running host code</summary>
+<div class="code-top"><span>examples/react.jsx</span><button class="button" data-copy-source="src-react">Select code</button></div>
+<pre tabindex="0"><code id="src-react">import React,{useState} from &#x27;react&#x27;;
+import {createRoot} from &#x27;react-dom/client&#x27;;
+import {session,start} from &#x27;../lab/ui.js&#x27;;
+
+function EvidenceExample(){
+  const [host]=useState(session);
+  const [v,setView]=useState(()=&gt;host.view());
+  const act=e=&gt;setView(host.dispatch(e.detail));
+  return &lt;&gt;
+    &lt;evidence-controls view={v} onux-evidence={act}/&gt;
+    &lt;evidence-panel data-side=&quot;bad&quot; view={v} onux-command={act}&gt;
+      {!v.closed &amp;&amp; &lt;evidence-failure view={v} onux-evidence={act}/&gt;}
+    &lt;/evidence-panel&gt;
+    &lt;evidence-panel data-side=&quot;good&quot; view={v} onux-command={act}&gt;
+      {!v.closed &amp;&amp; (v.quality?
+        &lt;ux-evidence-quality model={v.model} onux-evidence={act}/&gt;:
+        &lt;ux-inline-citations model={v.model} onux-evidence={act}/&gt;)}
+    &lt;/evidence-panel&gt;
+  &lt;/&gt;;
+}
+createRoot(document.getElementById(&#x27;runtime&#x27;)).render(&lt;EvidenceExample/&gt;);
+start(&#x27;react&#x27;,&#x27;React &#x27;+React.version);
+</code></pre></details><details data-host-code="angular" hidden><summary>View the running host code</summary>
+<div class="code-top"><span>examples/angular.ts</span><button class="button" data-copy-source="src-angular">Select code</button></div>
+<pre tabindex="0"><code id="src-angular">import {Component,CUSTOM_ELEMENTS_SCHEMA,signal,VERSION,provideZonelessChangeDetection} from &#x27;@angular/core&#x27;;
+import {bootstrapApplication} from &#x27;@angular/platform-browser&#x27;;
+import {session,start} from &#x27;../lab/ui.js&#x27;;
+
+@Component({
+  standalone:true,selector:&#x27;#runtime&#x27;,schemas:[CUSTOM_ELEMENTS_SCHEMA],
+  template:`
+    &lt;evidence-controls [view]=&quot;view()&quot; (ux-evidence)=&quot;act($event)&quot;&gt;&lt;/evidence-controls&gt;
+    &lt;evidence-panel data-side=&quot;bad&quot; [view]=&quot;view()&quot; (ux-command)=&quot;act($event)&quot;&gt;
+      @if(!view().closed){
+        &lt;evidence-failure [view]=&quot;view()&quot; (ux-evidence)=&quot;act($event)&quot;&gt;&lt;/evidence-failure&gt;
+      }
+    &lt;/evidence-panel&gt;
+    &lt;evidence-panel data-side=&quot;good&quot; [view]=&quot;view()&quot; (ux-command)=&quot;act($event)&quot;&gt;
+      @if(!view().closed){
+        @if(view().quality){
+          &lt;ux-evidence-quality [model]=&quot;view().model&quot; (ux-evidence)=&quot;act($event)&quot;&gt;&lt;/ux-evidence-quality&gt;
+        }@else{
+          &lt;ux-inline-citations [model]=&quot;view().model&quot; (ux-evidence)=&quot;act($event)&quot;&gt;&lt;/ux-inline-citations&gt;
+        }
+      }
+    &lt;/evidence-panel&gt;`
+})
+class EvidenceExample {
+  private host=session();
+  readonly view=signal(this.host.view());
+  act(event:Event){this.view.set(this.host.dispatch((event as CustomEvent).detail))}
+}
+bootstrapApplication(EvidenceExample,{providers:[provideZonelessChangeDetection()]})
+  .then(()=&gt;start(&#x27;angular&#x27;,&#x27;Angular &#x27;+VERSION.full));
+</code></pre></details><details data-host-code="vue" hidden><summary>View the running host code</summary>
+<div class="code-top"><span>examples/vue.js</span><button class="button" data-copy-source="src-vue">Select code</button></div>
+<pre tabindex="0"><code id="src-vue">import {createApp,h,shallowRef,version} from &#x27;vue&#x27;;
+import {session,start} from &#x27;../lab/ui.js&#x27;;
+createApp({
+  setup(){
+    const host=session(),view=shallowRef(host.view());
+    const act=event=&gt;{view.value=host.dispatch(event.detail)};
+    return ()=&gt;{
+      const v=view.value;
+      const tag=v.quality?&#x27;ux-evidence-quality&#x27;:&#x27;ux-inline-citations&#x27;;
+      return [
+        h(&#x27;evidence-controls&#x27;,{view:v,onUxEvidence:act}),
+        h(&#x27;evidence-panel&#x27;,{&#x27;data-side&#x27;:&#x27;bad&#x27;,view:v,onUxCommand:act},v.closed?[]:[h(&#x27;evidence-failure&#x27;,{view:v,onUxEvidence:act})]),
+        h(&#x27;evidence-panel&#x27;,{&#x27;data-side&#x27;:&#x27;good&#x27;,view:v,onUxCommand:act},v.closed?[]:[
+          h(tag,{model:v.model,onUxEvidence:act})
+        ])
+      ];
+    };
+  }
+}).mount(&#x27;#runtime&#x27;);
+start(&#x27;vue&#x27;,&#x27;Vue &#x27;+version);
+</code></pre></details>
+    <p class="fine">This simulation uses local passages. The controls display an assessment supplied by the host. A person still needs to check the original evidence.</p>
+    <a href="../../assets/evidence/notices.txt">Third-party notices</a>
+  </section>
+</div>
+</main>
+<footer><div class="wrap foot"><span>AI-UX &nbsp; / &nbsp; <a href="https://tedt.org/">Ted Tschopp</a></span>
+<a href="../../sources/index.html">Sources</a><a href="../../patterns.json" download>JSON index</a><a href="../../llms.txt">llms.txt</a>
+<span class="version">v0.5.0+ac19a0995714</span></div></footer>
+<div class="toast" role="status" aria-live="polite"></div></body></html>

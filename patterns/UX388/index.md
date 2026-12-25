@@ -4,7 +4,7 @@ Operations and diagnostics
 
 List prior runs with status, start time and outcome, linking each to its step-by-step record.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX388/) · [JSON](https://ai-ux.tedt.org/patterns/UX388/index.json) · Release 0.4.0+f63cf60f713f
+[Canonical page](https://ai-ux.tedt.org/patterns/UX388/) · [JSON](https://ai-ux.tedt.org/patterns/UX388/index.json) · Release 0.5.0+ac19a0995714
 
 Reference.
 

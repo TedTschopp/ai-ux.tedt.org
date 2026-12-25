@@ -4,7 +4,7 @@ Data visualization
 
 Display one important number with units, comparison and a small trend when it aids interpretation.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX469/) · [JSON](https://ai-ux.tedt.org/patterns/UX469/index.json) · Release 0.4.0+f63cf60f713f
+[Canonical page](https://ai-ux.tedt.org/patterns/UX469/) · [JSON](https://ai-ux.tedt.org/patterns/UX469/index.json) · Release 0.5.0+ac19a0995714
 
 Reference.
 

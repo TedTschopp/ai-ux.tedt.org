@@ -4,7 +4,7 @@ Sign-in and security
 
 Check for changes in behavior after sign-in and request confirmation when a session needs revalidation.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX296/) · [JSON](https://ai-ux.tedt.org/patterns/UX296/index.json) · Release 0.4.0+f63cf60f713f
+[Canonical page](https://ai-ux.tedt.org/patterns/UX296/) · [JSON](https://ai-ux.tedt.org/patterns/UX296/index.json) · Release 0.5.0+ac19a0995714
 
 Reference.
 

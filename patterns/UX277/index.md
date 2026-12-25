@@ -4,7 +4,7 @@ Data and consent
 
 Conceal private values in a preview, conversation or shared screen and control when they can be revealed.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX277/) · [JSON](https://ai-ux.tedt.org/patterns/UX277/index.json) · Release 0.4.0+f63cf60f713f
+[Canonical page](https://ai-ux.tedt.org/patterns/UX277/) · [JSON](https://ai-ux.tedt.org/patterns/UX277/index.json) · Release 0.5.0+ac19a0995714
 
 Reference with illustration.
 

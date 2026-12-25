@@ -4,7 +4,7 @@ Voice and multimodal interaction
 
 Handle a silent turn differently from an unrecognized answer so the prompt addresses the actual failure.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX325/) · [JSON](https://ai-ux.tedt.org/patterns/UX325/index.json) · Release 0.4.0+f63cf60f713f
+[Canonical page](https://ai-ux.tedt.org/patterns/UX325/) · [JSON](https://ai-ux.tedt.org/patterns/UX325/index.json) · Release 0.5.0+ac19a0995714
 
 Reference.
 

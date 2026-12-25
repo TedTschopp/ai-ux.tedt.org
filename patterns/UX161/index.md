@@ -4,7 +4,7 @@ Delegation and permissions
 
 List agents by role, capabilities and current availability so a person can choose a suitable delegate.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX161/) · [JSON](https://ai-ux.tedt.org/patterns/UX161/index.json) · Release 0.4.0+f63cf60f713f
+[Canonical page](https://ai-ux.tedt.org/patterns/UX161/) · [JSON](https://ai-ux.tedt.org/patterns/UX161/index.json) · Release 0.5.0+ac19a0995714
 
 Reference.
 

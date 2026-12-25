@@ -4,7 +4,7 @@ Feedback and recovery
 
 Give readers a way to flag a mismatched source at the affected claim and preserve enough context to correct it.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX505/) · [JSON](https://ai-ux.tedt.org/patterns/UX505/index.json) · Release 0.4.0+f63cf60f713f
+[Canonical page](https://ai-ux.tedt.org/patterns/UX505/) · [JSON](https://ai-ux.tedt.org/patterns/UX505/index.json) · Release 0.5.0+ac19a0995714
 
 Reference.
 

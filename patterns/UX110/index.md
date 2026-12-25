@@ -4,7 +4,7 @@ Results and editing
 
 Display the working result of code, markup or a generated design next to the material that produced it.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX110/) · [JSON](https://ai-ux.tedt.org/patterns/UX110/index.json) · Release 0.4.0+f63cf60f713f
+[Canonical page](https://ai-ux.tedt.org/patterns/UX110/) · [JSON](https://ai-ux.tedt.org/patterns/UX110/index.json) · Release 0.5.0+ac19a0995714
 
 Reference.
 

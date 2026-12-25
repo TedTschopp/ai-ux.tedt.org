@@ -4,7 +4,7 @@ Context and personalization
 
 Transfer a compact task state to another session or agent when a working context runs out or changes hands.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX087/) · [JSON](https://ai-ux.tedt.org/patterns/UX087/index.json) · Release 0.4.0+f63cf60f713f
+[Canonical page](https://ai-ux.tedt.org/patterns/UX087/) · [JSON](https://ai-ux.tedt.org/patterns/UX087/index.json) · Release 0.5.0+ac19a0995714
 
 Reference.
 

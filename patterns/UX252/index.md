@@ -4,7 +4,7 @@ Feedback and recovery
 
 Flag an unsafe or misleading item for review without having to discard the whole conversation.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX252/) · [JSON](https://ai-ux.tedt.org/patterns/UX252/index.json) · Release 0.4.0+f63cf60f713f
+[Canonical page](https://ai-ux.tedt.org/patterns/UX252/) · [JSON](https://ai-ux.tedt.org/patterns/UX252/index.json) · Release 0.5.0+ac19a0995714
 
 Reference.
 

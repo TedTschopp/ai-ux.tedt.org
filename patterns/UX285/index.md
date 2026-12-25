@@ -4,7 +4,7 @@ Sign-in and security
 
 Establish the current identity before opening personal records or privileged actions.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX285/) · [JSON](https://ai-ux.tedt.org/patterns/UX285/index.json) · Release 0.4.0+f63cf60f713f
+[Canonical page](https://ai-ux.tedt.org/patterns/UX285/) · [JSON](https://ai-ux.tedt.org/patterns/UX285/index.json) · Release 0.5.0+ac19a0995714
 
 Reference with illustration.
 

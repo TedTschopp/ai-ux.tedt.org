@@ -4,7 +4,7 @@ Prompts and inputs
 
 After an upload, suggest actions that fit the file type and let the user refine them in place.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX052/) · [JSON](https://ai-ux.tedt.org/patterns/UX052/index.json) · Release 0.4.0+f63cf60f713f
+[Canonical page](https://ai-ux.tedt.org/patterns/UX052/) · [JSON](https://ai-ux.tedt.org/patterns/UX052/index.json) · Release 0.5.0+ac19a0995714
 
 Reference.
 

@@ -4,7 +4,7 @@ Operations and diagnostics
 
 Visualize a sequence of decisions as branches and highlight the path followed for a specific input.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX406/) · [JSON](https://ai-ux.tedt.org/patterns/UX406/index.json) · Release 0.4.0+f63cf60f713f
+[Canonical page](https://ai-ux.tedt.org/patterns/UX406/) · [JSON](https://ai-ux.tedt.org/patterns/UX406/index.json) · Release 0.5.0+ac19a0995714
 
 Reference.
 

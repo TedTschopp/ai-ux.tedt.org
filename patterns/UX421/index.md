@@ -4,7 +4,7 @@ Collaboration and knowledge
 
 Allow a note to trigger a prompt, repeat a routine or invoke a small automated workflow.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX421/) · [JSON](https://ai-ux.tedt.org/patterns/UX421/index.json) · Release 0.4.0+f63cf60f713f
+[Canonical page](https://ai-ux.tedt.org/patterns/UX421/) · [JSON](https://ai-ux.tedt.org/patterns/UX421/index.json) · Release 0.5.0+ac19a0995714
 
 Reference.
 

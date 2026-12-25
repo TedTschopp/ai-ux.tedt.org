@@ -4,7 +4,7 @@ Results and editing
 
 Separate a finished output from the surrounding conversation and offer a portable format appropriate to the next task.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX512/) · [JSON](https://ai-ux.tedt.org/patterns/UX512/index.json) · Release 0.4.0+f63cf60f713f
+[Canonical page](https://ai-ux.tedt.org/patterns/UX512/) · [JSON](https://ai-ux.tedt.org/patterns/UX512/index.json) · Release 0.5.0+ac19a0995714
 
 Reference.
 

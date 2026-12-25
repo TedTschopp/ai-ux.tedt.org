@@ -4,7 +4,7 @@ Collaboration and knowledge
 
 Preserve the path a user followed through related material so they can return to a prior branch of inquiry.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX415/) · [JSON](https://ai-ux.tedt.org/patterns/UX415/index.json) · Release 0.4.0+f63cf60f713f
+[Canonical page](https://ai-ux.tedt.org/patterns/UX415/) · [JSON](https://ai-ux.tedt.org/patterns/UX415/index.json) · Release 0.5.0+ac19a0995714
 
 Reference.
 

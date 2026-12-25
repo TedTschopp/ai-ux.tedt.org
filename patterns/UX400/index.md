@@ -4,7 +4,7 @@ Operations and diagnostics
 
 Highlight the chain of dependent steps that determines how soon the overall task can finish.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX400/) · [JSON](https://ai-ux.tedt.org/patterns/UX400/index.json) · Release 0.4.0+f63cf60f713f
+[Canonical page](https://ai-ux.tedt.org/patterns/UX400/) · [JSON](https://ai-ux.tedt.org/patterns/UX400/index.json) · Release 0.5.0+ac19a0995714
 
 Reference.
 

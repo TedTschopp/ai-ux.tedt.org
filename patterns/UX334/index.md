@@ -4,7 +4,7 @@ Voice and multimodal interaction
 
 Provide transcripts, navigation and playback controls so listening is optional and content can be revisited.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX334/) · [JSON](https://ai-ux.tedt.org/patterns/UX334/index.json) · Release 0.4.0+f63cf60f713f
+[Canonical page](https://ai-ux.tedt.org/patterns/UX334/) · [JSON](https://ai-ux.tedt.org/patterns/UX334/index.json) · Release 0.5.0+ac19a0995714
 
 Reference with illustration.
 

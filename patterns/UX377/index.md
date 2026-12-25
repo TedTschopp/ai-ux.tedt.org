@@ -4,7 +4,7 @@ Agent coordination
 
 Pass output from one stage to the next, showing the order and which intermediate results each stage uses.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX377/) · [JSON](https://ai-ux.tedt.org/patterns/UX377/index.json) · Release 0.4.0+f63cf60f713f
+[Canonical page](https://ai-ux.tedt.org/patterns/UX377/) · [JSON](https://ai-ux.tedt.org/patterns/UX377/index.json) · Release 0.5.0+ac19a0995714
 
 Reference.
 

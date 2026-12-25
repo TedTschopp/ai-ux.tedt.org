@@ -4,7 +4,7 @@ Visual feedback
 
 Let people adjust surface opacity and see the result immediately so they can choose a readable setting.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX539/) · [JSON](https://ai-ux.tedt.org/patterns/UX539/index.json) · Release 0.4.0+f63cf60f713f
+[Canonical page](https://ai-ux.tedt.org/patterns/UX539/) · [JSON](https://ai-ux.tedt.org/patterns/UX539/index.json) · Release 0.5.0+ac19a0995714
 
 Reference.
 

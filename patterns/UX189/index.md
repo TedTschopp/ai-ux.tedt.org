@@ -4,7 +4,7 @@ Delegation and permissions
 
 Save safe stopping points and let users revert a run to a known state without rebuilding its inputs.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX189/) · [JSON](https://ai-ux.tedt.org/patterns/UX189/index.json) · Release 0.4.0+f63cf60f713f
+[Canonical page](https://ai-ux.tedt.org/patterns/UX189/) · [JSON](https://ai-ux.tedt.org/patterns/UX189/index.json) · Release 0.5.0+ac19a0995714
 
 Reference.
 

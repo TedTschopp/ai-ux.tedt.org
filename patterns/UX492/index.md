@@ -4,7 +4,7 @@ Design system workflows
 
 Give a prototyping tool approved components, tokens and instructions so generated screens follow existing product conventions.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX492/) · [JSON](https://ai-ux.tedt.org/patterns/UX492/index.json) · Release 0.4.0+f63cf60f713f
+[Canonical page](https://ai-ux.tedt.org/patterns/UX492/) · [JSON](https://ai-ux.tedt.org/patterns/UX492/index.json) · Release 0.5.0+ac19a0995714
 
 Reference.
 

@@ -4,7 +4,7 @@ Results and editing
 
 Present consistent fields, sections or cards instead of making people extract facts from a long paragraph.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX103/) · [JSON](https://ai-ux.tedt.org/patterns/UX103/index.json) · Release 0.4.0+f63cf60f713f
+[Canonical page](https://ai-ux.tedt.org/patterns/UX103/) · [JSON](https://ai-ux.tedt.org/patterns/UX103/index.json) · Release 0.5.0+ac19a0995714
 
 Reference.
 

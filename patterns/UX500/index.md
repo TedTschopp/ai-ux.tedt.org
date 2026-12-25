@@ -4,7 +4,7 @@ Operations and diagnostics
 
 Compare prompt versions, inspect individual test results and rerun a case to check whether a change helped.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX500/) · [JSON](https://ai-ux.tedt.org/patterns/UX500/index.json) · Release 0.4.0+f63cf60f713f
+[Canonical page](https://ai-ux.tedt.org/patterns/UX500/) · [JSON](https://ai-ux.tedt.org/patterns/UX500/index.json) · Release 0.5.0+ac19a0995714
 
 Reference.
 

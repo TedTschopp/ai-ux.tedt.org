@@ -4,7 +4,7 @@ Interface components
 
 Display a small set of choices together and make the active mode or selection clear.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX454/) · [JSON](https://ai-ux.tedt.org/patterns/UX454/index.json) · Release 0.4.0+f63cf60f713f
+[Canonical page](https://ai-ux.tedt.org/patterns/UX454/) · [JSON](https://ai-ux.tedt.org/patterns/UX454/index.json) · Release 0.5.0+ac19a0995714
 
 Reference.
 

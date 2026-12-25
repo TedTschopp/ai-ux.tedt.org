@@ -4,7 +4,7 @@ Collaboration and knowledge
 
 List workspace members, invite people and edit each person’s role and access.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX429/) · [JSON](https://ai-ux.tedt.org/patterns/UX429/index.json) · Release 0.4.0+f63cf60f713f
+[Canonical page](https://ai-ux.tedt.org/patterns/UX429/) · [JSON](https://ai-ux.tedt.org/patterns/UX429/index.json) · Release 0.5.0+ac19a0995714
 
 Reference.
 

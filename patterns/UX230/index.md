@@ -4,25 +4,63 @@ Evidence and trust
 
 Attach source markers to individual claims and make the relevant supporting passage easy to open.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX230/) · [JSON](https://ai-ux.tedt.org/patterns/UX230/index.json) · Release 0.4.0+f63cf60f713f
+[Canonical page](https://ai-ux.tedt.org/patterns/UX230/) · [JSON](https://ai-ux.tedt.org/patterns/UX230/index.json) · Release 0.5.0+ac19a0995714
 
 Reference with illustration.
 
-No interactive demo, verified tests or verified component package in this release.
+[Try the comparison](https://ai-ux.tedt.org/learn/evidence/?pattern=UX230)
+
+Use a claim-level citation when an answer combines facts that readers may want to check independently. Bind the passage to the claim and its revision so a changed reading order cannot swap sources.
+
+Read a claim and its source label → Open the relevant passage → Return to the same marker → Recheck the mapping after an edit or a missing source
+
+Tab to a marker. Its accessible name includes the claim and source. Press Enter or Space to open the passage. Escape or Return to claim restores focus. Check marker order and announced context after edits.
+
+A single passage can support several statements. Keep a shared marker when the scope is clear, the passage covers each claim and every reader can reach it.
+
+## Portable code
+
+[ux-inline-citations](https://ai-ux.tedt.org/downloads/evidence-components.zip) · [Host examples](https://ai-ux.tedt.org/downloads/evidence-examples.zip)
+
+Web integrations tested with Plain JavaScript, React, Angular, Vue.
+
+Fictional excerpts. Review claim scope and source material independently.
 
 ## Guidance
 
-Keep a citation close to the claim. Give it a meaningful label and link to the relevant passage.
+Place a marker beside the statement it supports. Open the exact passage and let the reader return to that statement. If a source disappears, flag the gap.
 
-## Misplaced citation
+## A source list without claim links
 
-**Impact.** A source beside one sentence can appear to validate the entire paragraph.
+**Impact.** Readers can mistake a list of titles for evidence of every assertion.
 
-**How to check.** Follow the citation and match the linked passage to the individual claim.
+**How to check.** Inspect a two-claim answer with two different sources. Follow each marker using the keyboard and record the passage it reaches.
 
-**Correction.** Move the link to the supported claim. Qualify or remove an unsupported assertion.
+**Correction.** Place a labeled control beside each claim. Provide the supporting excerpt, author, date and location, and restore focus on close.
 
-**Proposed regression test.** Use a fixture with two claims and one supporting source. Confirm the association visually and by keyboard.
+**Regression test.** Open each source by keyboard. Match its excerpt to one claim, press Escape and check the focused marker. Remove a source and verify the visible warning.
+
+**Example severity.** Medium
+
+**Check for false alarms.** A short answer with one clearly identified passage can already be unambiguous. Check what the passage covers.
+
+Trust · Accessibility
+
+## A citation follows its old position
+
+**Impact.** A reordered answer points to a real source that supports a different claim.
+
+**How to check.** Reverse two sentences with distinct evidence. Repeat the first lookup and replay a delayed selection from the old answer.
+
+**Correction.** Keep a stable claim-to-passage mapping, invalidate stale events on edits and regenerate the visible numbers in reading order.
+
+**Regression test.** Reverse the claims. The bike marker must still open the bike rule. A click from an obsolete revision must leave the current view unchanged.
+
+**Example severity.** High
+
+**Check for false alarms.** Numbering may legitimately change after editing. Compare the actual passage and claim IDs before reporting a defect.
+
+Trust · Security
 
 ## Related patterns
 
@@ -30,7 +68,7 @@ Keep a citation close to the claim. Give it a meaningful label and link to the r
 
 ## Alternate terms
 
-source attribution · link to evidence · Source Anchoring & Grounding · Inline citations and sources panel · Citations · Provide data sources · Show Citations · Cited Answer · AI Answer · How to Design AI Citations & Sources UX · Designing better AI chat (part 2 of 2) · The trust stack: 7 patterns that make AI feel safe to use · Citations & traceability · Context Awareness
+source attribution · link to evidence · citation moved · source marker · wrong source link · claim attribution · inline references · Source Anchoring & Grounding · Inline citations and sources panel · Citations · Provide data sources · Show Citations · Cited Answer · AI Answer · How to Design AI Citations & Sources UX · Designing better AI chat (part 2 of 2) · The trust stack: 7 patterns that make AI feel safe to use · Citations & traceability · Context Awareness
 
 ## Sources
 

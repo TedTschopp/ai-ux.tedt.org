@@ -4,7 +4,7 @@ Search and understanding
 
 Show the automatically selected region and let the user paint over inaccurate edges before applying an edit.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX481/) · [JSON](https://ai-ux.tedt.org/patterns/UX481/index.json) · Release 0.4.0+f63cf60f713f
+[Canonical page](https://ai-ux.tedt.org/patterns/UX481/) · [JSON](https://ai-ux.tedt.org/patterns/UX481/index.json) · Release 0.5.0+ac19a0995714
 
 Reference.
 

@@ -4,7 +4,7 @@ Agent coordination
 
 Pass the goal, relevant decisions, evidence and remaining work to the next agent or human recipient.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX381/) · [JSON](https://ai-ux.tedt.org/patterns/UX381/index.json) · Release 0.4.0+f63cf60f713f
+[Canonical page](https://ai-ux.tedt.org/patterns/UX381/) · [JSON](https://ai-ux.tedt.org/patterns/UX381/index.json) · Release 0.5.0+ac19a0995714
 
 Reference.
 

@@ -4,7 +4,7 @@ Progress and monitoring
 
 Show the messages waiting for an agent and let a person revise, reorder or remove them before delivery.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX509/) · [JSON](https://ai-ux.tedt.org/patterns/UX509/index.json) · Release 0.4.0+f63cf60f713f
+[Canonical page](https://ai-ux.tedt.org/patterns/UX509/) · [JSON](https://ai-ux.tedt.org/patterns/UX509/index.json) · Release 0.5.0+ac19a0995714
 
 Reference.
 

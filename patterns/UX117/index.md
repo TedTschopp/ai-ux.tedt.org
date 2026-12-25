@@ -4,7 +4,7 @@ Results and editing
 
 Place common actions such as copy, save and share beside the output they affect.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX117/) · [JSON](https://ai-ux.tedt.org/patterns/UX117/index.json) · Release 0.4.0+f63cf60f713f
+[Canonical page](https://ai-ux.tedt.org/patterns/UX117/) · [JSON](https://ai-ux.tedt.org/patterns/UX117/index.json) · Release 0.5.0+ac19a0995714
 
 Reference.
 

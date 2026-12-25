@@ -4,7 +4,7 @@ Data and consent
 
 Let a person designate someone who can access specified information under exceptional circumstances.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX278/) · [JSON](https://ai-ux.tedt.org/patterns/UX278/index.json) · Release 0.4.0+f63cf60f713f
+[Canonical page](https://ai-ux.tedt.org/patterns/UX278/) · [JSON](https://ai-ux.tedt.org/patterns/UX278/index.json) · Release 0.5.0+ac19a0995714
 
 Reference.
 

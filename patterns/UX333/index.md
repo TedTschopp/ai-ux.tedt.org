@@ -4,7 +4,7 @@ Voice and multimodal interaction
 
 Let listeners identify and correct, skip or remove an inaccurate or sensitive section of generated audio.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX333/) · [JSON](https://ai-ux.tedt.org/patterns/UX333/index.json) · Release 0.4.0+f63cf60f713f
+[Canonical page](https://ai-ux.tedt.org/patterns/UX333/) · [JSON](https://ai-ux.tedt.org/patterns/UX333/index.json) · Release 0.5.0+ac19a0995714
 
 Reference.
 

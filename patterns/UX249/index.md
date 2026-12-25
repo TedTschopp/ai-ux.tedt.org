@@ -4,7 +4,7 @@ Evidence and trust
 
 Show alternatives and outcome measures together so reviewers can tell which variant met the goal.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX249/) · [JSON](https://ai-ux.tedt.org/patterns/UX249/index.json) · Release 0.4.0+f63cf60f713f
+[Canonical page](https://ai-ux.tedt.org/patterns/UX249/) · [JSON](https://ai-ux.tedt.org/patterns/UX249/index.json) · Release 0.5.0+ac19a0995714
 
 Reference.
 

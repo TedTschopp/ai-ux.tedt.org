@@ -4,7 +4,7 @@ Conversation and navigation
 
 Tie a response to a selected earlier message and keep a preview of the original available in the conversation.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX535/) · [JSON](https://ai-ux.tedt.org/patterns/UX535/index.json) · Release 0.4.0+f63cf60f713f
+[Canonical page](https://ai-ux.tedt.org/patterns/UX535/) · [JSON](https://ai-ux.tedt.org/patterns/UX535/index.json) · Release 0.5.0+ac19a0995714
 
 Reference.
 

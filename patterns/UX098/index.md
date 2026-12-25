@@ -4,7 +4,7 @@ Context and personalization
 
 Adapt defaults, content or layout to the task and user while preserving familiar controls and a way to change the choice.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX098/) · [JSON](https://ai-ux.tedt.org/patterns/UX098/index.json) · Release 0.4.0+f63cf60f713f
+[Canonical page](https://ai-ux.tedt.org/patterns/UX098/) · [JSON](https://ai-ux.tedt.org/patterns/UX098/index.json) · Release 0.5.0+ac19a0995714
 
 Reference.
 

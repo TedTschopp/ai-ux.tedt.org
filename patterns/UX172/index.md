@@ -4,7 +4,7 @@ Delegation and permissions
 
 Identify which records, people or projects a proposed change could affect before accepting it.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX172/) · [JSON](https://ai-ux.tedt.org/patterns/UX172/index.json) · Release 0.4.0+f63cf60f713f
+[Canonical page](https://ai-ux.tedt.org/patterns/UX172/) · [JSON](https://ai-ux.tedt.org/patterns/UX172/index.json) · Release 0.5.0+ac19a0995714
 
 Reference.
 

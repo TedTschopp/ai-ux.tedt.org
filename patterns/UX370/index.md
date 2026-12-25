@@ -4,7 +4,7 @@ Agent coordination
 
 Split independent work across agents and collect the results in a common view that exposes stragglers.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX370/) · [JSON](https://ai-ux.tedt.org/patterns/UX370/index.json) · Release 0.4.0+f63cf60f713f
+[Canonical page](https://ai-ux.tedt.org/patterns/UX370/) · [JSON](https://ai-ux.tedt.org/patterns/UX370/index.json) · Release 0.5.0+ac19a0995714
 
 Reference.
 
