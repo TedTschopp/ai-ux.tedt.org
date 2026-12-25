@@ -26,6 +26,7 @@ jobs:
           node --test web/recovery/tests/recovery.test.mjs
           node --test web/sharing/tests/sharing.test.mjs
           node --test web/studio/tests/studio.test.mjs
+          node --test web/press/tests/press.test.mjs
       - name: Build and compare all records
         run: |
           python3 build.py
@@ -63,6 +64,9 @@ jobs:
           node web/studio/tests/hosts.cjs
           AIUX_BASE=http://127.0.0.1:8641/learn/studio/ node web/studio/tests/hosts.cjs
           node tests/studio.cjs
+          node web/press/tests/hosts.cjs
+          AIUX_BASE=http://127.0.0.1:8641/learn/press/ node web/press/tests/hosts.cjs
+          node tests/press.cjs
       - name: Write review summary
         run: |
           echo '### AI-UX verification' >> "$GITHUB_STEP_SUMMARY"

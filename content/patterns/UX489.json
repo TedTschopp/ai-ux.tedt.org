@@ -52,5 +52,63 @@
   ],
   "cases": [],
   "sites": 4,
-  "sources": 4
+  "sources": 4,
+  "aliases": [
+    "cancel outstanding work"
+  ],
+  "related": [
+    "UX168",
+    "UX188",
+    "UX192"
+  ],
+  "guidance": "Put stop within reach while work runs. Stop dispatch, reconcile already printed sheets, and make recovery a separate decision.",
+  "web": {
+    "lesson": "What can the stop still cancel?",
+    "purpose": "Put stop within reach while work runs.",
+    "component": "ux-emergency-stop",
+    "states": [
+      "Ready",
+      "Start press",
+      "Emergency stop",
+      "Recover drafts",
+      "Drafts recovered"
+    ],
+    "keyboard": "Use Tab to reach Start press. Activate with Enter or Space. Escape cancels where offered. Announce the change in Recover drafts and keep focus inside the active panel.",
+    "exceptions": "Closing a clearly labeled view can leave a job running when a separate stop remains visible.",
+    "steps": [
+      "Start the press, stop it and inspect what printed and what is recoverable.",
+      "On the Music job, choose Start press → Emergency stop → Recover drafts.",
+      "Recover the drafts after stopping. Count the sheets already printed."
+    ]
+  },
+  "failures": [
+    {
+      "name": "Stop only closes the monitor",
+      "impact": "The remaining queue continues printing.",
+      "detect": "Stop after one sheet and inspect the worker log.",
+      "exception": "Closing a clearly labeled view can leave a job running when a separate stop remains visible.",
+      "repair": "Expose an immediate stop and confirm cancellation at the worker.",
+      "test": "Stop after the first sheet. Two queued sheets should be canceled.",
+      "areas": [
+        "Autonomous agent behavior",
+        "Accessibility",
+        "Trust"
+      ],
+      "severity": "high"
+    },
+    {
+      "name": "Stopping promises a full rollback",
+      "impact": "Someone may reprint completed work.",
+      "detect": "Compare the final receipt with completed physical effects.",
+      "exception": "A purely local transaction may be fully reversible.",
+      "repair": "Separate completed, canceled and recoverable work.",
+      "test": "Recover the two drafts without printing the first sheet again.",
+      "areas": [
+        "Autonomous agent behavior",
+        "Accessibility",
+        "Trust"
+      ],
+      "severity": "high"
+    }
+  ]
 }

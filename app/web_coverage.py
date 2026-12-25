@@ -1,6 +1,6 @@
 """Inventory from canonical records. The release tests check the declared coverage."""
 from html import escape as e
-from catalog import BASE,HOSTS,STUDIO_IDS
+from catalog import BASE,HOSTS,PRESS_IDS
 from collections import Counter
 import csv,io
 CHECKS={'specification':'Specifications','interactive':'Interactive examples','comparison':'Comparisons',
@@ -22,7 +22,7 @@ def inventory(data):
         areas={a if a!='Autonomous actions' else 'Autonomous agent behavior' for f in p['failures'] for a in f.get('areas',[])}
         patterns.append(dict(id=p['id'],name=p['name'],category=p['category'],path=p['path'],status=stage,checks=checks,
            areas=sorted(areas),group=w.get('group',''),components=ids,tests=s['verifiedTests'],comparison=w.get('comparison'),
-           correctionOnly=bool(p['discouraged']),failures=len(p['failures']),current=p['id'] in STUDIO_IDS))
+           correctionOnly=bool(p['discouraged']),failures=len(p['failures']),current=p['id'] in PRESS_IDS))
     return dict(version=data['version'],platform='web',total=len(patterns),counts={k:sum(p['checks'][k] for p in patterns) for k in CHECKS},patterns=patterns)
 def csv_data(report):
     buf=io.StringIO()
@@ -39,7 +39,7 @@ def page(report):
     complete=sum(p['status']=='complete' for p in patterns)
     pending=sum(p['status']=='reference' for p in patterns)
     counts=Counter(p['category'] for p in patterns)
-    tasks={'studio':'Organize a photo library','sharing':'Share a trip plan','recovery':'Recover an order','evidence':'Inspect a claim','permissions':'Limit permissions','privacy':'Make a privacy choice','approval':'Approve an action'}
+    tasks={'press':'Run a print desk','studio':'Organize a photo library','sharing':'Share a trip plan','recovery':'Recover an order','evidence':'Inspect a claim','permissions':'Limit permissions','privacy':'Make a privacy choice','approval':'Approve an action'}
     links=''.join(f'<a href="../learn/{key}/index.html">{name} <b>{sum(p["group"]==key for p in patterns)}</b></a>' for key,name in tasks.items())
     metrics=''.join(f'<div><dt>{e(label)}</dt><dd>{report["counts"][k]} <small>/ {total}</small></dd></div>' for k,label in CHECKS.items())
     options=''.join(f'<option value="{e(name)}">{e(name)} ({count})</option>' for name,count in sorted(counts.items()))
@@ -67,7 +67,7 @@ def page(report):
 <h2>Working examples</h2><div class="task-links">{links}</div>
 <h2>Pattern inventory</h2><div class="cov-inputs">
 <label>Pattern<input type="search" id="lookup" placeholder="Search a name or ID"></label>
-<label>Coverage<select id="stage"><option value="">All entries</option><option value="studio">Photo library</option><option value="sharing">Trip sharing</option><option value="recovery">Order recovery</option><option value="complete">Interactive</option><option value="reference">Reference</option><option value="partial">Partial</option></select></label>
+<label>Coverage<select id="stage"><option value="">All entries</option><option value="press">Print desk</option><option value="studio">Photo library</option><option value="sharing">Trip sharing</option><option value="recovery">Order recovery</option><option value="complete">Interactive</option><option value="reference">Reference</option><option value="partial">Partial</option></select></label>
 <label>Category<select id="topic"><option value="">All categories</option>{options}</select></label>
 <label>Documented failure area<select id="area"><option value="">All areas</option>{area_opts}</select></label>
 <button id="clear-cov" class="button" type="button">Clear</button></div>

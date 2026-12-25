@@ -52,5 +52,63 @@
   ],
   "cases": [],
   "sites": 3,
-  "sources": 3
+  "sources": 3,
+  "aliases": [
+    "mixed risk approval queue"
+  ],
+  "related": [
+    "UX164",
+    "UX176",
+    "UX186"
+  ],
+  "guidance": "Show the effect and urgency of each pending request. Record the selected request and revision, then leave unrelated items waiting.",
+  "web": {
+    "lesson": "What does each decision allow?",
+    "purpose": "Show the effect and urgency of each pending request.",
+    "component": "ux-decision-queue",
+    "states": [
+      "Ready",
+      "Review queue",
+      "Approve check",
+      "Decline print",
+      "Check approved, print declined"
+    ],
+    "keyboard": "Use Tab to reach Review queue. Activate with Enter or Space. Escape cancels where offered. Announce the change in Decline print and keep focus inside the active panel.",
+    "exceptions": "A reviewed batch can combine equivalent items with a disclosed scope.",
+    "steps": [
+      "Review the proof request without approving the separate print request.",
+      "On the Music job, choose Review queue → Approve check → Decline print.",
+      "Decline printing first. Check that the proof request is still waiting."
+    ]
+  },
+  "failures": [
+    {
+      "name": "One approval clears different risks",
+      "impact": "Checking margins also starts a print run.",
+      "detect": "Approve the read request and inspect the print status.",
+      "exception": "A reviewed batch can combine equivalent items with a disclosed scope.",
+      "repair": "Keep actions with different consequences separate.",
+      "test": "Approve the check. No sheet should print.",
+      "areas": [
+        "Consent",
+        "Trust",
+        "Autonomous agent behavior"
+      ],
+      "severity": "high"
+    },
+    {
+      "name": "A stale row settles a new request",
+      "impact": "A reviewer answers an item they never saw.",
+      "detect": "Reorder the queue or revise a request before submitting.",
+      "exception": "Sorting can preserve stable IDs and versions.",
+      "repair": "Address one pending ID and revision, then consume the decision once.",
+      "test": "Replay the same answer. The second submission must have no effect.",
+      "areas": [
+        "Consent",
+        "Trust",
+        "Autonomous agent behavior"
+      ],
+      "severity": "high"
+    }
+  ]
 }

@@ -25,5 +25,62 @@
   ],
   "cases": [],
   "sites": 1,
-  "sources": 2
+  "sources": 2,
+  "aliases": [
+    "missing measurement units"
+  ],
+  "related": [
+    "UX158",
+    "UX171",
+    "UX176"
+  ],
+  "guidance": "Show the unit, allowed values and required stock before quoting. Preserve valid fields while correcting the missing ones.",
+  "web": {
+    "lesson": "What does a width of 30 mean?",
+    "purpose": "Show the unit, allowed values and required stock before quoting.",
+    "component": "ux-action-inputs",
+    "states": [
+      "Ready",
+      "Try quote",
+      "30 cm · Matte",
+      "Quote ready"
+    ],
+    "keyboard": "Use Tab to reach Try quote. Activate with Enter or Space. Escape cancels where offered. Announce the change in 30 cm · Matte and keep focus inside the active panel.",
+    "exceptions": "A fixed unit can be printed beside a locked field.",
+    "steps": [
+      "Try to quote with no units. Supply the size, unit and paper to continue.",
+      "On the Music job, choose Try quote → 30 cm · Matte.",
+      "Compare the two units and look at the request count."
+    ]
+  },
+  "failures": [
+    {
+      "name": "A number without a unit",
+      "impact": "The quote may describe a poster twice the intended size.",
+      "detect": "Enter a width with no unit and inspect the outgoing request.",
+      "exception": "A fixed unit can be printed beside a locked field.",
+      "repair": "Require an explicit unit or display the locked unit.",
+      "test": "Withhold the unit. A quote should wait.",
+      "areas": [
+        "Accessibility",
+        "Trust",
+        "Autonomous agent behavior"
+      ],
+      "severity": "medium"
+    },
+    {
+      "name": "Guessing required materials",
+      "impact": "The first quote may price the wrong stock.",
+      "detect": "Omit stock and compare the selected options with the request body.",
+      "exception": "A named template can specify a visible default stock.",
+      "repair": "List missing inputs where the user can correct them.",
+      "test": "Choose 30 cm and matte. Expect one complete request.",
+      "areas": [
+        "Accessibility",
+        "Trust",
+        "Autonomous agent behavior"
+      ],
+      "severity": "medium"
+    }
+  ]
 }

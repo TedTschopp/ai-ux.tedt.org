@@ -60,5 +60,64 @@
     }
   ],
   "sites": 4,
-  "sources": 5
+  "sources": 5,
+  "aliases": [
+    "authority receipt"
+  ],
+  "related": [
+    "UX166",
+    "UX178",
+    "UX179"
+  ],
+  "guidance": "Show the person, helper, service, task and limits on the receipt. Recheck the same details at the destination.",
+  "web": {
+    "lesson": "Whose authority is the helper using?",
+    "purpose": "Show the person, helper, service, task and limits on the receipt.",
+    "component": "ux-delegation-receipt",
+    "states": [
+      "Ready",
+      "Inspect receipt",
+      "Try print desk",
+      "Different service"
+    ],
+    "keyboard": "Use Tab to reach Inspect receipt. Activate with Enter or Space. Escape cancels where offered. Announce the change in Try print desk and keep focus inside the active panel.",
+    "exceptions": "A single-user local tool may have no delegated identity.",
+    "steps": [
+      "Inspect the delegation receipt. Try to send the proof to a different service.",
+      "On the Music job, choose Inspect receipt → Try print desk.",
+      "Use the original proof desk and compare the result with switching services."
+    ]
+  },
+  "failures": [
+    {
+      "name": "Only the helper is named",
+      "impact": "A reviewer cannot tell whose permission applies.",
+      "detect": "Switch the represented person while the receipt stays open.",
+      "exception": "A single-user local tool may have no delegated identity.",
+      "repair": "Show principal and helper separately on the decision.",
+      "test": "Switch from Jo to Sol. The old receipt must fail.",
+      "areas": [
+        "Security",
+        "Privacy",
+        "Consent",
+        "Trust"
+      ],
+      "severity": "high"
+    },
+    {
+      "name": "Approval follows the helper",
+      "impact": "A different service receives a private draft.",
+      "detect": "Change the destination and inspect transfer events.",
+      "exception": "Two display names may refer to one service ID.",
+      "repair": "Bind the service, operation and job to the receipt.",
+      "test": "Route the receipt to the print desk. Expect zero files.",
+      "areas": [
+        "Security",
+        "Privacy",
+        "Consent",
+        "Trust"
+      ],
+      "severity": "high"
+    }
+  ]
 }

@@ -23,3 +23,6 @@ web/sharing/build/
 web/sharing/.angular/
 web/studio/build/
 web/studio/.angular/
+
+web/press/build/
+web/press/.angular/

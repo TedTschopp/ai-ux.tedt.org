@@ -25,5 +25,62 @@
   ],
   "cases": [],
   "sites": 1,
-  "sources": 1
+  "sources": 1,
+  "aliases": [
+    "expire standing access"
+  ],
+  "related": [
+    "UX167",
+    "UX179",
+    "UX184"
+  ],
+  "guidance": "Show the expiration time. At the cutoff, return to review and offer a separate renewal with the same scope and a new end time.",
+  "web": {
+    "lesson": "What happens at the deadline?",
+    "purpose": "Show the expiration time.",
+    "component": "ux-authority-expiry",
+    "states": [
+      "Ready",
+      "Advance to 14:20",
+      "Try another check",
+      "Expired grant blocked"
+    ],
+    "keyboard": "Use Tab to reach Advance to 14:20. Activate with Enter or Space. Escape cancels where offered. Announce the change in Try another check and keep focus inside the active panel.",
+    "exceptions": "The displayed clock can lag while the worker already blocks requests.",
+    "steps": [
+      "Reach the deadline, then try the next edit or review a renewal.",
+      "On the Music job, choose Advance to 14:20 → Try another check.",
+      "Try a check at expiry. Reset and explicitly renew for ten minutes."
+    ]
+  },
+  "failures": [
+    {
+      "name": "An expired grant stays active",
+      "impact": "The helper keeps working beyond the agreed time.",
+      "detect": "Run checks just before and at the deadline using the service clock.",
+      "exception": "The displayed clock can lag while the worker already blocks requests.",
+      "repair": "Revalidate the deadline before each operation.",
+      "test": "At 14:20, pause new work until approval.",
+      "areas": [
+        "Consent",
+        "Security",
+        "Autonomous agent behavior"
+      ],
+      "severity": "high"
+    },
+    {
+      "name": "Renewal silently expands scope",
+      "impact": "The extension authorizes more than the original task.",
+      "detect": "Compare operation, helper and job across renewal.",
+      "exception": "A changed scope can be approved through a fresh request.",
+      "repair": "Renew only the reviewed scope and ask separately for additions.",
+      "test": "Renew proof checks to 14:30. Printing remains unavailable.",
+      "areas": [
+        "Consent",
+        "Security",
+        "Autonomous agent behavior"
+      ],
+      "severity": "high"
+    }
+  ]
 }

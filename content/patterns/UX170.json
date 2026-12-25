@@ -34,5 +34,63 @@
   ],
   "cases": [],
   "sites": 3,
-  "sources": 3
+  "sources": 3,
+  "aliases": [
+    "effective automation badge"
+  ],
+  "related": [
+    "UX165",
+    "UX167",
+    "UX168"
+  ],
+  "guidance": "Show the current mode in text near the next action. When status is missing or stale, say so and hold consequential work while checking.",
+  "web": {
+    "lesson": "Can the agent act right now?",
+    "purpose": "Show the current mode in text near the next action.",
+    "component": "ux-autonomy-status",
+    "states": [
+      "Ready",
+      "Start automatic",
+      "Require review",
+      "Try next poster",
+      "Waiting for review"
+    ],
+    "keyboard": "Use Tab to reach Start automatic. Activate with Enter or Space. Escape cancels where offered. Announce the change in Try next poster and keep focus inside the active panel.",
+    "exceptions": "A clearly dated history entry can show an earlier mode.",
+    "steps": [
+      "Start in automatic mode. Switch to review and inspect the next action.",
+      "On the Music job, choose Start automatic → Require review → Try next poster.",
+      "Lose a status update and check whether the old badge stays active."
+    ]
+  },
+  "failures": [
+    {
+      "name": "A static automation badge",
+      "impact": "People misjudge what the worker can do next.",
+      "detect": "Change the active mode during a run and inspect the visible label.",
+      "exception": "A clearly dated history entry can show an earlier mode.",
+      "repair": "Derive the label from the effective worker state.",
+      "test": "Switch to review. Announce the change before the next action.",
+      "areas": [
+        "Accessibility",
+        "Trust",
+        "Autonomous agent behavior"
+      ],
+      "severity": "medium"
+    },
+    {
+      "name": "Silence means automatic",
+      "impact": "A missing update looks like current authorization.",
+      "detect": "Delay the response for the latest job revision.",
+      "exception": "An offline sample may show a clearly marked last-known state.",
+      "repair": "Show unknown status until the current revision arrives.",
+      "test": "Lose the update. Show unknown and hold printing.",
+      "areas": [
+        "Accessibility",
+        "Trust",
+        "Autonomous agent behavior"
+      ],
+      "severity": "medium"
+    }
+  ]
 }

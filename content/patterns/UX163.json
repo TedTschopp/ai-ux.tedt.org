@@ -40,5 +40,64 @@
     }
   ],
   "sites": 2,
-  "sources": 2
+  "sources": 2,
+  "aliases": [
+    "agent sandbox setup"
+  ],
+  "related": [
+    "UX158",
+    "UX165",
+    "UX182"
+  ],
+  "guidance": "Define the goal and instructions together. Test only the tools required for the job against disposable inputs in an isolated environment.",
+  "web": {
+    "lesson": "Which tools belong in a practice run?",
+    "purpose": "Define the goal and instructions together.",
+    "component": "ux-agent-builder",
+    "states": [
+      "Ready",
+      "Edit setup",
+      "Test setup",
+      "Remove printer",
+      "Test on samples",
+      "Sample check complete"
+    ],
+    "keyboard": "Use Tab to reach Edit setup. Activate with Enter or Space. Escape cancels where offered. Announce the change in Test on samples and keep focus inside the active panel.",
+    "exceptions": "A read-only ruler may use several documented measurement adapters.",
+    "steps": [
+      "Try a proof-only helper with the printer attached. Remove the printer and test again.",
+      "On the Music job, choose Edit setup → Test setup → Remove printer → Test on samples.",
+      "Remove the printer, keep the ruler and run the sample check."
+    ]
+  },
+  "failures": [
+    {
+      "name": "Every available tool is attached",
+      "impact": "A margin checker gets access to printing.",
+      "detect": "Compare the configured tools with the stated task.",
+      "exception": "A read-only ruler may use several documented measurement adapters.",
+      "repair": "Start from an explicit list of required tools.",
+      "test": "A proof helper should reject an attached printer.",
+      "areas": [
+        "Autonomous agent behavior",
+        "Security",
+        "Trust"
+      ],
+      "severity": "high"
+    },
+    {
+      "name": "Practice reaches the live queue",
+      "impact": "A sample run can produce real output.",
+      "detect": "Check the destination of a dry run in an isolated test service.",
+      "exception": "A test system may mirror the same names without sharing queues.",
+      "repair": "Provide a separate test adapter and show where the run goes.",
+      "test": "Run three samples. Expect zero live print submissions.",
+      "areas": [
+        "Autonomous agent behavior",
+        "Security",
+        "Trust"
+      ],
+      "severity": "high"
+    }
+  ]
 }

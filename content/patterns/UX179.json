@@ -34,5 +34,62 @@
   ],
   "cases": [],
   "sites": 2,
-  "sources": 2
+  "sources": 2,
+  "aliases": [
+    "revoke persistent approval"
+  ],
+  "related": [
+    "UX166",
+    "UX178",
+    "UX507"
+  ],
+  "guidance": "State the helper, job, task and deadline beside the repeat choice. Check the active grant at each use and provide an immediate way to revoke it.",
+  "web": {
+    "lesson": "How far does a repeat approval reach?",
+    "purpose": "State the helper, job, task and deadline beside the repeat choice.",
+    "component": "ux-standing-scope",
+    "states": [
+      "Ready",
+      "Allow checks",
+      "Revoke and retry",
+      "New approval needed"
+    ],
+    "keyboard": "Use Tab to reach Allow checks. Activate with Enter or Space. Escape cancels where offered. Announce the change in Revoke and retry and keep focus inside the active panel.",
+    "exceptions": "A documented team grant may cover multiple named jobs.",
+    "steps": [
+      "Grant repeat proof checks for this job, then revoke access or try a different job.",
+      "On the Music job, choose Allow checks → Revoke and retry.",
+      "Repeat on the same job, then reset and try another job."
+    ]
+  },
+  "failures": [
+    {
+      "name": "A stored yes covers every job",
+      "impact": "An unrelated job becomes accessible.",
+      "detect": "Change only the job and inspect the next read.",
+      "exception": "A documented team grant may cover multiple named jobs.",
+      "repair": "Check the requested job and operation at use time.",
+      "test": "A Music grant should reject Sea.",
+      "areas": [
+        "Consent",
+        "Security",
+        "Autonomous agent behavior"
+      ],
+      "severity": "high"
+    },
+    {
+      "name": "Revocation is cosmetic",
+      "impact": "Pending work continues under withdrawn permission.",
+      "detect": "Revoke a grant before the next check and inspect actual reads.",
+      "exception": "The previous check may already have completed.",
+      "repair": "Cancel or revalidate pending access when permission changes.",
+      "test": "Revoke and retry. Count zero new reads.",
+      "areas": [
+        "Consent",
+        "Security",
+        "Autonomous agent behavior"
+      ],
+      "severity": "high"
+    }
+  ]
 }

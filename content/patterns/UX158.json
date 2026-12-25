@@ -25,5 +25,63 @@
   ],
   "cases": [],
   "sites": 1,
-  "sources": 2
+  "sources": 2,
+  "aliases": [
+    "discover agent tools"
+  ],
+  "related": [
+    "UX159",
+    "UX161",
+    "UX176"
+  ],
+  "guidance": "Offer stable action IDs with plain descriptions, required inputs and current availability. Resolve an ID again just before use.",
+  "web": {
+    "lesson": "Can this desk still check a proof?",
+    "purpose": "Offer stable action IDs with plain descriptions, required inputs and current availability.",
+    "component": "ux-action-catalog",
+    "states": [
+      "Ready",
+      "Find actions",
+      "Update catalog",
+      "Try old choice",
+      "Unavailable"
+    ],
+    "keyboard": "Use Tab to reach Find actions. Activate with Enter or Space. Escape cancels where offered. Announce the change in Try old choice and keep focus inside the active panel.",
+    "exceptions": "Copy changes may keep a stable ID.",
+    "steps": [
+      "Find the proof action. Switch to a smaller action catalog and try the old choice.",
+      "On the Music job, choose Find actions → Update catalog → Try old choice.",
+      "Compare Check proofs with the old command after the catalog changes."
+    ]
+  },
+  "failures": [
+    {
+      "name": "Guessing a command by label",
+      "impact": "A helper can invoke a different operation.",
+      "detect": "Rename a visible action and inspect its dispatched ID.",
+      "exception": "Copy changes may keep a stable ID.",
+      "repair": "Bind each choice to one unique action ID.",
+      "test": "Rename Check to Inspect. The same proof action should run.",
+      "areas": [
+        "Trust",
+        "Accessibility",
+        "Autonomous agent behavior"
+      ],
+      "severity": "medium"
+    },
+    {
+      "name": "Old menu after withdrawal",
+      "impact": "A retired action can receive a request.",
+      "detect": "Withdraw an action while its menu is open and try it again.",
+      "exception": "A short-lived offer may carry a valid reservation.",
+      "repair": "Refresh the catalog and explain unavailable actions.",
+      "test": "Withdraw proof. Expect zero calls from the old choice.",
+      "areas": [
+        "Trust",
+        "Accessibility",
+        "Autonomous agent behavior"
+      ],
+      "severity": "medium"
+    }
+  ]
 }

@@ -1,6 +1,6 @@
 # AI-UX.tedt.org
 
-AI-UX is a searchable design pattern library for people and coding agents. The catalog includes 557 reference entries, 24 illustrations and 45 entries with review notes. All 45 have interactive comparisons. UX176, UX508 and UX555 cover approvals. UX270, UX283 and UX277 cover privacy. UX166 and UX178 cover permissions. UX230 and UX232 cover citations and evidence. UX253–UX259, UX319 and UX341 cover recovery and multimodal feedback. UX265–UX269, UX271–UX276 and UX280 cover sharing and consent. UX171–UX175, UX177, UX183–UX184 and UX187–UX192 cover supervision and recovery in the photo library. Treat UX283 as a retired failure and implement the UX270 correction. The other 512 entries remain references. See the [approval guide](web/README.md), [privacy guide](web/privacy/README.md), [permissions guide](web/permissions/README.md), [evidence guide](web/evidence/README.md), [recovery guide](web/recovery/README.md), [sharing guide](web/sharing/README.md) and [photo library guide](web/studio/README.md) for integration and testing instructions.
+AI-UX is a searchable design pattern library for people and coding agents. The catalog includes 557 reference entries, 24 illustrations and 66 entries with review notes. All 66 have interactive comparisons. UX176, UX508 and UX555 cover approvals. UX270, UX283 and UX277 cover privacy. UX166 and UX178 cover permissions. UX230 and UX232 cover citations and evidence. UX253–UX259, UX319 and UX341 cover recovery and multimodal feedback. UX265–UX269, UX271–UX276 and UX280 cover sharing and consent. UX171–UX175, UX177, UX183–UX184 and UX187–UX192 cover supervision and recovery in the photo library. The [print desk](web/press/README.md) adds 21 comparisons, completing all 39 Delegation and permissions entries. Treat UX283 as a retired failure and implement the UX270 correction. The other 491 entries remain references. See the [approval guide](web/README.md), [privacy guide](web/privacy/README.md), [permissions guide](web/permissions/README.md), [evidence guide](web/evidence/README.md), [recovery guide](web/recovery/README.md), [sharing guide](web/sharing/README.md) and [photo library guide](web/studio/README.md) for integration and testing instructions.
 
 ## Local preview
 
@@ -12,7 +12,7 @@ python3 build.py
 python3 -m http.server 8641 --bind 127.0.0.1 --directory dist
 ```
 
-Visit [the local catalog](http://127.0.0.1:8641/), [try the approval comparison](http://127.0.0.1:8641/learn/approval/), [compare privacy choices](http://127.0.0.1:8641/learn/privacy/), [limit permissions](http://127.0.0.1:8641/learn/permissions/), [inspect a claim](http://127.0.0.1:8641/learn/evidence/), [recover an order](http://127.0.0.1:8641/learn/recovery/), [share a trip plan](http://127.0.0.1:8641/learn/sharing/) or [organize a photo library](http://127.0.0.1:8641/learn/studio/). [Web coverage](http://127.0.0.1:8641/coverage/) lists progress by pattern, capability and framework. The local header uses a snapshot of TedT.org’s assets. For rehearsal, Tools, Learn and AI Library menu links go to their respective local pages. The other sites and source links are external. Browser bookmarks are stored locally when storage is available.
+Visit [the local catalog](http://127.0.0.1:8641/), [try the approval comparison](http://127.0.0.1:8641/learn/approval/), [compare privacy choices](http://127.0.0.1:8641/learn/privacy/), [limit permissions](http://127.0.0.1:8641/learn/permissions/), [inspect a claim](http://127.0.0.1:8641/learn/evidence/), [recover an order](http://127.0.0.1:8641/learn/recovery/), [share a trip plan](http://127.0.0.1:8641/learn/sharing/), [organize a photo library](http://127.0.0.1:8641/learn/studio/) or [run a print desk](http://127.0.0.1:8641/learn/press/). [Web coverage](http://127.0.0.1:8641/coverage/) lists progress by pattern, capability and framework. The local header uses a snapshot of TedT.org’s assets. For rehearsal, Tools, Learn and AI Library menu links go to their respective local pages. The other sites and source links are external. Browser bookmarks are stored locally when storage is available.
 
 ## Author a pattern
 
@@ -48,6 +48,7 @@ node --test web/evidence/tests/evidence.test.mjs
 node --test web/recovery/tests/recovery.test.mjs
 node --test web/sharing/tests/sharing.test.mjs
 node --test web/studio/tests/studio.test.mjs
+node --test web/press/tests/press.test.mjs
 web/node_modules/.bin/playwright install chromium webkit
 export NODE_PATH="$PWD/web/node_modules"
 node tests/browser.cjs
@@ -73,6 +74,9 @@ node tests/sharing.cjs
 node web/studio/tests/hosts.cjs
 AIUX_BASE=http://127.0.0.1:8641/learn/studio/ node web/studio/tests/hosts.cjs
 node tests/studio.cjs
+node web/press/tests/hosts.cjs
+AIUX_BASE=http://127.0.0.1:8641/learn/press/ node web/press/tests/hosts.cjs
+node tests/press.cjs
 ```
 
 The optional host rehearsal uses a separately built TedT.org site and the downloaded AI Library archive. Set `HEADER_TEST_BUILD` and `AGENT_ARCHIVE` to those paths before running `node tests/hosts.cjs`. Browser traffic stays on test fixtures.

@@ -43,5 +43,63 @@
   ],
   "cases": [],
   "sites": 3,
-  "sources": 3
+  "sources": 3,
+  "aliases": [
+    "narrow tool access"
+  ],
+  "related": [
+    "UX159",
+    "UX179",
+    "UX181"
+  ],
+  "guidance": "Name the tool, purpose and requested files. Let the person narrow or decline the request. Pass only the accepted subset to that tool.",
+  "web": {
+    "lesson": "Which proofs can the ruler read?",
+    "purpose": "Name the tool, purpose and requested files.",
+    "component": "ux-tool-scope",
+    "states": [
+      "Ready",
+      "Review access",
+      "Only Noon",
+      "Allow selected",
+      "Margins checked"
+    ],
+    "keyboard": "Use Tab to reach Review access. Activate with Enter or Space. Escape cancels where offered. Announce the change in Allow selected and keep focus inside the active panel.",
+    "exceptions": "A local thumbnail cache can show items without disclosing them to the tool.",
+    "steps": [
+      "Review the request. Limit it to the middle proof and check the read count.",
+      "On the Music job, choose Review access → Only Noon → Allow selected.",
+      "Change the tool and try the previous grant. Then cancel a fresh request with Escape."
+    ]
+  },
+  "failures": [
+    {
+      "name": "A visual choice sends everything",
+      "impact": "The tool sees proofs the person excluded.",
+      "detect": "Compare the selected IDs with the actual read list.",
+      "exception": "A local thumbnail cache can show items without disclosing them to the tool.",
+      "repair": "Build the read request from the accepted subset.",
+      "test": "Select Noon alone. Only Noon may be read.",
+      "areas": [
+        "Privacy",
+        "Consent",
+        "Accessibility"
+      ],
+      "severity": "high"
+    },
+    {
+      "name": "A different tool inherits the grant",
+      "impact": "An unreviewed tool reads private material.",
+      "detect": "Switch the destination tool before dispatch.",
+      "exception": "A display rename can preserve the same underlying tool.",
+      "repair": "Bind each grant to a job, a tool and the selected IDs.",
+      "test": "Replace the ruler. The old grant should fail.",
+      "areas": [
+        "Privacy",
+        "Consent",
+        "Accessibility"
+      ],
+      "severity": "high"
+    }
+  ]
 }

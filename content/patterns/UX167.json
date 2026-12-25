@@ -52,5 +52,63 @@
   ],
   "cases": [],
   "sites": 4,
-  "sources": 4
+  "sources": 4,
+  "aliases": [
+    "gradual agent authority"
+  ],
+  "related": [
+    "UX165",
+    "UX168",
+    "UX507"
+  ],
+  "guidance": "Show evidence of a successful practice run, offer a single promotion and keep reduction immediately available. Never treat a good result as approval.",
+  "web": {
+    "lesson": "Who sets the next level?",
+    "purpose": "Show evidence of a successful practice run, offer a single promotion and keep reduction immediately available.",
+    "component": "ux-autonomy-level",
+    "states": [
+      "Ready",
+      "Check sample",
+      "Allow drafts",
+      "Reduce to advice",
+      "Advice only"
+    ],
+    "keyboard": "Use Tab to reach Check sample. Activate with Enter or Space. Escape cancels where offered. Announce the change in Reduce to advice and keep focus inside the active panel.",
+    "exceptions": "An introductory simulation can display hypothetical abilities.",
+    "steps": [
+      "Check a practice result, allow one step up, then lower the level.",
+      "On the Music job, choose Check sample → Allow drafts → Reduce to advice.",
+      "Test printing after allowing drafts, then lower the level."
+    ]
+  },
+  "failures": [
+    {
+      "name": "Success grants authority",
+      "impact": "A good sample unlocks operations the user never selected.",
+      "detect": "Run a successful check without choosing a higher level.",
+      "exception": "An introductory simulation can display hypothetical abilities.",
+      "repair": "Ask before advancing a single level.",
+      "test": "Practice successfully without approving. Keep advice only.",
+      "areas": [
+        "Autonomous agent behavior",
+        "Consent",
+        "Trust"
+      ],
+      "severity": "high"
+    },
+    {
+      "name": "Reduction applies only to the badge",
+      "impact": "The helper retains powers the user withdrew.",
+      "detect": "Lower the level and inspect the next worker decision.",
+      "exception": "A committed operation may need a separate undo.",
+      "repair": "Reevaluate queued work using the lower level.",
+      "test": "Reduce draft access to advice. Block the next edit.",
+      "areas": [
+        "Autonomous agent behavior",
+        "Consent",
+        "Trust"
+      ],
+      "severity": "high"
+    }
+  ]
 }

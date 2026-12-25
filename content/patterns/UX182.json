@@ -120,5 +120,63 @@
     }
   ],
   "sites": 7,
-  "sources": 7
+  "sources": 7,
+  "aliases": [
+    "enforce a new guardrail"
+  ],
+  "related": [
+    "UX169",
+    "UX184",
+    "UX185"
+  ],
+  "guidance": "Separate draft and active limits. Show the affected requests before activation, then evaluate queued work against the rule in force at dispatch.",
+  "web": {
+    "lesson": "Which rule governs queued work?",
+    "purpose": "Separate draft and active limits.",
+    "component": "ux-policy-preview",
+    "states": [
+      "Ready",
+      "Preview limit",
+      "Activate limit",
+      "Run queued job",
+      "Request blocked"
+    ],
+    "keyboard": "Use Tab to reach Preview limit. Activate with Enter or Space. Escape cancels where offered. Announce the change in Run queued job and keep focus inside the active panel.",
+    "exceptions": "A clearly labeled simulation can show the proposed value.",
+    "steps": [
+      "Test a draft limit, activate it, then try the original queued job.",
+      "On the Music job, choose Preview limit → Activate limit → Run queued job.",
+      "Keep the old limit and rerun the same request to see the difference."
+    ]
+  },
+  "failures": [
+    {
+      "name": "A draft looks active",
+      "impact": "The operator believes a limit is already enforced.",
+      "detect": "Compare the displayed limit with the effective worker configuration.",
+      "exception": "A clearly labeled simulation can show the proposed value.",
+      "repair": "Label both values and require an explicit activation step.",
+      "test": "Preview two. The live limit should remain four.",
+      "areas": [
+        "Security",
+        "Autonomous agent behavior",
+        "Trust"
+      ],
+      "severity": "high"
+    },
+    {
+      "name": "Waiting requests bypass the new limit",
+      "impact": "A queued job can exceed a newly applied rule.",
+      "detect": "Queue three copies and reduce the limit before dispatch.",
+      "exception": "A committed reservation may explicitly retain earlier terms.",
+      "repair": "Recheck active policy at the last reversible boundary.",
+      "test": "Activate two. Hold the queued three-copy request.",
+      "areas": [
+        "Security",
+        "Autonomous agent behavior",
+        "Trust"
+      ],
+      "severity": "high"
+    }
+  ]
 }

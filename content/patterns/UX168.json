@@ -52,5 +52,62 @@
   ],
   "cases": [],
   "sites": 3,
-  "sources": 3
+  "sources": 3,
+  "aliases": [
+    "supervise a worker"
+  ],
+  "related": [
+    "UX169",
+    "UX192",
+    "UX489"
+  ],
+  "guidance": "Give each pending action an observable boundary. Stop at the next boundary when the person intervenes or a required observer disconnects.",
+  "web": {
+    "lesson": "Can the supervisor still intervene?",
+    "purpose": "Give each pending action an observable boundary.",
+    "component": "ux-supervised-run",
+    "states": [
+      "Ready",
+      "Start checks",
+      "Intervene",
+      "Paused by you"
+    ],
+    "keyboard": "Use Tab to reach Start checks. Activate with Enter or Space. Escape cancels where offered. Announce the change in Intervene and keep focus inside the active panel.",
+    "exceptions": "A noninterruptible step may finish if that behavior was explained.",
+    "steps": [
+      "Watch the first proof. Intervene before the next one starts.",
+      "On the Music job, choose Start checks → Intervene.",
+      "Repeat the first check and simulate losing the supervisor."
+    ]
+  },
+  "failures": [
+    {
+      "name": "Pause freezes the display",
+      "impact": "Changes continue while the user believes the work stopped.",
+      "detect": "Compare the displayed pause with worker completion events.",
+      "exception": "A noninterruptible step may finish if that behavior was explained.",
+      "repair": "Acknowledge the stop before dispatching another step.",
+      "test": "Pause after the first check. Leave two pending.",
+      "areas": [
+        "Autonomous agent behavior",
+        "Accessibility",
+        "Trust"
+      ],
+      "severity": "high"
+    },
+    {
+      "name": "Supervision disappears silently",
+      "impact": "The helper works unattended without a decision.",
+      "detect": "Remove the observer while more work is queued.",
+      "exception": "A separate, bounded unattended grant may explicitly cover the task.",
+      "repair": "Suspend supervised work until a supervisor returns.",
+      "test": "Lose the connection. Do not start the second proof.",
+      "areas": [
+        "Autonomous agent behavior",
+        "Accessibility",
+        "Trust"
+      ],
+      "severity": "high"
+    }
+  ]
 }

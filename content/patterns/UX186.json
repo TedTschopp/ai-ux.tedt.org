@@ -34,5 +34,63 @@
   ],
   "cases": [],
   "sites": 3,
-  "sources": 3
+  "sources": 3,
+  "aliases": [
+    "cross device approval"
+  ],
+  "related": [
+    "UX176",
+    "UX185",
+    "UX508"
+  ],
+  "guidance": "Show the job, effect and revision on both surfaces. Accept only a current reply to that exact request and reflect rejection or expiry at the desk.",
+  "web": {
+    "lesson": "Which version did the phone approve?",
+    "purpose": "Show the job, effect and revision on both surfaces.",
+    "component": "ux-device-review",
+    "states": [
+      "Ready",
+      "Send to sample phone",
+      "Revise on desk",
+      "Approve on phone",
+      "Old response rejected"
+    ],
+    "keyboard": "Use Tab to reach Send to sample phone. Activate with Enter or Space. Escape cancels where offered. Announce the change in Approve on phone and keep focus inside the active panel.",
+    "exceptions": "A cosmetic view change may preserve the reviewed payload.",
+    "steps": [
+      "Send a simulated review to the phone. Change the proof before answering.",
+      "On the Music job, choose Send to sample phone → Revise on desk → Approve on phone.",
+      "Repeat without an edit and approve the original version. Also try declining."
+    ]
+  },
+  "failures": [
+    {
+      "name": "An old phone reply unlocks a changed job",
+      "impact": "Unreviewed work is released.",
+      "detect": "Revise the proof after sending the request and answer the old prompt.",
+      "exception": "A cosmetic view change may preserve the reviewed payload.",
+      "repair": "Compare request ID, device, job and revision before accepting.",
+      "test": "Approve v1 after changing to v2. Expect no print.",
+      "areas": [
+        "Security",
+        "Consent",
+        "Trust"
+      ],
+      "severity": "high"
+    },
+    {
+      "name": "A second response runs twice",
+      "impact": "A delayed or repeated reply duplicates work.",
+      "detect": "Deliver the same response again or after its deadline.",
+      "exception": "A repeated status notification need not repeat the action.",
+      "repair": "Consume the pending request once and report its final state to both views.",
+      "test": "Settle a request, then replay it. Exactly one outcome should remain.",
+      "areas": [
+        "Security",
+        "Consent",
+        "Trust"
+      ],
+      "severity": "high"
+    }
+  ]
 }

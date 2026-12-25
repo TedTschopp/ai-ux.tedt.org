@@ -43,5 +43,62 @@
   ],
   "cases": [],
   "sites": 3,
-  "sources": 3
+  "sources": 3,
+  "aliases": [
+    "away mode stop rule"
+  ],
+  "related": [
+    "UX168",
+    "UX183",
+    "UX187"
+  ],
+  "guidance": "Choose a limit before leaving. Reserve only the agreed work and show completed and pending items on return.",
+  "web": {
+    "lesson": "When should unattended work stop?",
+    "purpose": "Choose a limit before leaving.",
+    "component": "ux-unattended-run",
+    "states": [
+      "Ready",
+      "Stop after one",
+      "Leave and return",
+      "Return report"
+    ],
+    "keyboard": "Use Tab to reach Stop after one. Activate with Enter or Space. Escape cancels where offered. Announce the change in Leave and return and keep focus inside the active panel.",
+    "exceptions": "An estimate can be advisory when marked as such.",
+    "steps": [
+      "Choose a stopping rule. Leave the desk and inspect the return report.",
+      "On the Music job, choose Stop after one → Leave and return.",
+      "Compare a limit of one check with a limit of two."
+    ]
+  },
+  "failures": [
+    {
+      "name": "A note stands in for a limit",
+      "impact": "The worker can use the entire queue.",
+      "detect": "Set a limit below the queue length and inspect dispatches.",
+      "exception": "An estimate can be advisory when marked as such.",
+      "repair": "Give the worker an enforceable cap before departure.",
+      "test": "Permit one of three. Exactly one check may start.",
+      "areas": [
+        "Autonomous agent behavior",
+        "Trust",
+        "Consent"
+      ],
+      "severity": "high"
+    },
+    {
+      "name": "No return report",
+      "impact": "People repeat completed work or miss pending work.",
+      "detect": "Return after a bounded run and compare the summary to recorded completions.",
+      "exception": "An equivalent task history can supply the return report.",
+      "repair": "List successes and deferred items separately.",
+      "test": "Allow two checks. Report two finished and one waiting.",
+      "areas": [
+        "Autonomous agent behavior",
+        "Trust",
+        "Consent"
+      ],
+      "severity": "high"
+    }
+  ]
 }

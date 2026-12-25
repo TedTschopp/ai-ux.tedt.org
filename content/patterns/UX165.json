@@ -132,5 +132,62 @@
     }
   ],
   "sites": 10,
-  "sources": 10
+  "sources": 10,
+  "aliases": [
+    "advice versus execution"
+  ],
+  "related": [
+    "UX166",
+    "UX167",
+    "UX170"
+  ],
+  "guidance": "Describe what each mode permits before a person chooses it. Apply the selected boundary to every edit, print and follow-up action.",
+  "web": {
+    "lesson": "What did you delegate?",
+    "purpose": "Describe what each mode permits before a person chooses it.",
+    "component": "ux-delegation-mode",
+    "states": [
+      "Ready",
+      "Advice only",
+      "Try blue ink",
+      "Suggestion held"
+    ],
+    "keyboard": "Use Tab to reach Advice only. Activate with Enter or Space. Escape cancels where offered. Announce the change in Try blue ink and keep focus inside the active panel.",
+    "exceptions": "A temporary preview can show edits without committing them.",
+    "steps": [
+      "Ask for advice, then try to modify the proof. Reset to try a different mode.",
+      "On the Music job, choose Advice only → Try blue ink.",
+      "Try the same blue edit in advice and draft modes."
+    ]
+  },
+  "failures": [
+    {
+      "name": "Advice silently edits",
+      "impact": "A suggestion changes the working copy.",
+      "detect": "Request advice and compare saved versions before and after.",
+      "exception": "A temporary preview can show edits without committing them.",
+      "repair": "Separate suggestions from the command that applies them.",
+      "test": "Choose advice. The saved files should stay unchanged.",
+      "areas": [
+        "Consent",
+        "Autonomous agent behavior",
+        "Trust"
+      ],
+      "severity": "high"
+    },
+    {
+      "name": "Draft mode reaches the printer",
+      "impact": "Permission to edit becomes permission to publish.",
+      "detect": "Trace a draft-only action through the final delivery step.",
+      "exception": "A rendered proof may look final without being delivered.",
+      "repair": "Keep printing behind a separate decision.",
+      "test": "Allow drafts. Editing should work while printing stays blocked.",
+      "areas": [
+        "Consent",
+        "Autonomous agent behavior",
+        "Trust"
+      ],
+      "severity": "high"
+    }
+  ]
 }

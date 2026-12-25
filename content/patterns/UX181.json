@@ -52,5 +52,62 @@
   ],
   "cases": [],
   "sites": 4,
-  "sources": 4
+  "sources": 4,
+  "aliases": [
+    "inherited agent role"
+  ],
+  "related": [
+    "UX179",
+    "UX180",
+    "UX182"
+  ],
+  "guidance": "Show both direct and inherited access. Explain what remains after a change and check the effective result before saying access is gone.",
+  "web": {
+    "lesson": "Which role still permits editing?",
+    "purpose": "Show both direct and inherited access.",
+    "component": "ux-agent-grants",
+    "states": [
+      "Ready",
+      "Remove direct grant",
+      "Remove team role",
+      "Both grants removed"
+    ],
+    "keyboard": "Use Tab to reach Remove direct grant. Activate with Enter or Space. Escape cancels where offered. Announce the change in Remove team role and keep focus inside the active panel.",
+    "exceptions": "A control explicitly labeled direct access can be off beside a visible team grant.",
+    "steps": [
+      "Remove a direct grant. Check the team role before deciding what to change next.",
+      "On the Music job, choose Remove direct grant → Remove team role.",
+      "Compare testing a team edit with removing the team role."
+    ]
+  },
+  "failures": [
+    {
+      "name": "The off switch means no access",
+      "impact": "A team grant still permits edits.",
+      "detect": "Remove direct access and test the same action through a role.",
+      "exception": "A control explicitly labeled direct access can be off beside a visible team grant.",
+      "repair": "Display all sources of effective permission.",
+      "test": "Turn off direct editing. Show the remaining team role.",
+      "areas": [
+        "Security",
+        "Privacy",
+        "Trust"
+      ],
+      "severity": "high"
+    },
+    {
+      "name": "Revocation reaches every team member",
+      "impact": "One helper’s removal disrupts unrelated users.",
+      "detect": "Compare other members’ rights before and after changing one helper.",
+      "exception": "An administrator may explicitly approve changing the whole role.",
+      "repair": "Preview the affected identities and target the intended assignment.",
+      "test": "Remove Finch from this job. Other team members retain their access.",
+      "areas": [
+        "Security",
+        "Privacy",
+        "Trust"
+      ],
+      "severity": "high"
+    }
+  ]
 }

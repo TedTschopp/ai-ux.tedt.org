@@ -43,5 +43,63 @@
   ],
   "cases": [],
   "sites": 2,
-  "sources": 2
+  "sources": 2,
+  "aliases": [
+    "available specialist"
+  ],
+  "related": [
+    "UX158",
+    "UX162",
+    "UX164"
+  ],
+  "guidance": "Show each helper’s role and availability. Confirm both again when assigning work and leave an alternative if the choice is away.",
+  "web": {
+    "lesson": "Who can take this assignment now?",
+    "purpose": "Show each helper’s role and availability.",
+    "component": "ux-agent-directory",
+    "states": [
+      "Ready",
+      "Show directory",
+      "Choose Ivy",
+      "Choose Sol",
+      "Sol accepted"
+    ],
+    "keyboard": "Use Tab to reach Show directory. Activate with Enter or Space. Escape cancels where offered. Announce the change in Choose Sol and keep focus inside the active panel.",
+    "exceptions": "A team queue may route to a qualified member later.",
+    "steps": [
+      "Choose someone to check color. Compare availability before assigning the job.",
+      "On the Music job, choose Show directory → Choose Ivy → Choose Sol.",
+      "Try the away checker first, then select the available specialist."
+    ]
+  },
+  "failures": [
+    {
+      "name": "Name match without a skill check",
+      "impact": "A proof lands with a helper who cannot perform the task.",
+      "detect": "Compare skill requirements with the accepted assignment.",
+      "exception": "A team queue may route to a qualified member later.",
+      "repair": "Match capabilities before offering a direct assignment.",
+      "test": "Ask a layout-only helper for color work. Keep it unassigned.",
+      "areas": [
+        "Trust",
+        "Accessibility",
+        "Autonomous agent behavior"
+      ],
+      "severity": "medium"
+    },
+    {
+      "name": "Availability checked only on load",
+      "impact": "The owner waits for a checker who is away.",
+      "detect": "Take a checker offline between selection and assignment.",
+      "exception": "An explicitly scheduled handoff can wait for a later shift.",
+      "repair": "Refresh the status and offer a qualified replacement.",
+      "test": "Choose Ivy while away. Sol should remain selectable.",
+      "areas": [
+        "Trust",
+        "Accessibility",
+        "Autonomous agent behavior"
+      ],
+      "severity": "medium"
+    }
+  ]
 }

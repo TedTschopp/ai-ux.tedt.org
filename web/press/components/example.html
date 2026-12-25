@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Check one chapter</title>
+<style>
+body{font:1rem/1.55 system-ui;margin:3rem auto;max-width:34rem;padding:0 1rem;color:#15212b}
+button{padding:.75rem 1rem;font:inherit;border:1px solid;border-radius:6px;margin-top:1rem;background:white;color:inherit}
+ux-tool-scope{--ux-action:#593689;--ux-focus:#593689}
+</style>
+<h1>Check one chapter</h1>
+<p>Check a proofreader’s request against the chapters you allow. This sample reads no files.</p>
+<ux-tool-scope></ux-tool-scope><button type="button" id="reset">Reset</button>
+<script type="module">
+ import './controls.js';
+ import {createPress,scope,permitted} from './state.js';
+ const flow=createPress('UX180'),el=document.querySelector('ux-tool-scope');
+ const allowed=scope('Draft','Proofreader',['A']);
+ const cancel={key:'cancel',label:'Cancel'};
+ function show(title,detail,actions,focus=true){
+   el.model=flow.present('Draft',{title,detail,actions,focus});
+ }
+ function reset(){
+  show('Proofreader requests chapter A','Check spelling in one chapter.',[{key:'review',label:'Review access'},cancel],false);
+ }
+ el.addEventListener('ux-press',event=>{
+  const decision=flow.accept(event.detail);if(!decision)return;
+  if(decision.action==='cancel')return show('Canceled','Nothing was opened.',[]);
+  if(decision.action==='review')return show('Chapter A only','Try a single chapter or a wider request.',
+     [{key:'apply',label:'Check A'},{key:'edit',label:'Try A and B'},cancel]);
+  const ask=decision.action==='edit'?scope('Draft','Proofreader',['A','B']):allowed;
+  const ok=permitted(allowed,ask);
+  show(ok?'Scope matches':'Review required',ok?'Chapter A is in scope.':'Chapter B needs your permission.',[]);
+ });
+ document.getElementById('reset').onclick=reset;reset();
+</script>
+</html>

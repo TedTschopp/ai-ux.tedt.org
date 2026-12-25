@@ -61,5 +61,62 @@
   ],
   "cases": [],
   "sites": 6,
-  "sources": 6
+  "sources": 6,
+  "aliases": [
+    "pending owner transfer"
+  ],
+  "related": [
+    "UX161",
+    "UX185",
+    "UX191"
+  ],
+  "guidance": "Keep one accountable owner until the intended recipient accepts the current task revision. Show a decline without dropping the work.",
+  "web": {
+    "lesson": "Who owns a pending handoff?",
+    "purpose": "Keep one accountable owner until the intended recipient accepts the current task revision.",
+    "component": "ux-task-owner",
+    "states": [
+      "Ready",
+      "Offer to Sol",
+      "Sol declines",
+      "Jo owns the job"
+    ],
+    "keyboard": "Use Tab to reach Offer to Sol. Activate with Enter or Space. Escape cancels where offered. Announce the change in Sol declines and keep focus inside the active panel.",
+    "exceptions": "A public pool may intentionally have no individual owner.",
+    "steps": [
+      "Hand the proof to another helper. Check who owns it while the handoff is pending.",
+      "On the Music job, choose Offer to Sol → Sol declines.",
+      "Try a declined handoff and compare it with an accepted one."
+    ]
+  },
+  "failures": [
+    {
+      "name": "Ownership gap",
+      "impact": "Neither participant sees work awaiting a reply.",
+      "detect": "Inspect routing and reminders before the recipient accepts.",
+      "exception": "A public pool may intentionally have no individual owner.",
+      "repair": "Keep the previous owner on pending and declined offers.",
+      "test": "Offer the task to Sol and decline. Jo remains responsible.",
+      "areas": [
+        "Autonomous agent behavior",
+        "Trust",
+        "Accessibility"
+      ],
+      "severity": "high"
+    },
+    {
+      "name": "Old acceptance moves a new task",
+      "impact": "An outdated response can replace the current owner.",
+      "detect": "Revise the assignment before accepting the original offer.",
+      "exception": "A cosmetic title edit may leave the assignment revision intact.",
+      "repair": "Match the job, proposed owner and assignment revision on acceptance.",
+      "test": "Replay an earlier acceptance. No owner should change.",
+      "areas": [
+        "Autonomous agent behavior",
+        "Trust",
+        "Accessibility"
+      ],
+      "severity": "high"
+    }
+  ]
 }

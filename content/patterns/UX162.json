@@ -16,5 +16,64 @@
   ],
   "cases": [],
   "sites": 1,
-  "sources": 1
+  "sources": 1,
+  "aliases": [
+    "compare agent publishers"
+  ],
+  "related": [
+    "UX161",
+    "UX180",
+    "UX181"
+  ],
+  "guidance": "Compare publisher, capabilities and requested access before installing. Open a listing without activating it and offer a narrower choice.",
+  "web": {
+    "lesson": "What would installing a helper allow?",
+    "purpose": "Compare publisher, capabilities and requested access before installing.",
+    "component": "ux-agent-market",
+    "states": [
+      "Ready",
+      "Compare helpers",
+      "Inspect Flash",
+      "Inspect Finch",
+      "Install Finch",
+      "Finch installed"
+    ],
+    "keyboard": "Use Tab to reach Compare helpers. Activate with Enter or Space. Escape cancels where offered. Announce the change in Install Finch and keep focus inside the active panel.",
+    "exceptions": "An internal catalog may label the publisher once for a clearly scoped collection.",
+    "steps": [
+      "Compare helpers. Inspect the publisher and requested access before installing.",
+      "On the Music job, choose Compare helpers → Inspect Flash → Inspect Finch → Install Finch.",
+      "Inspect Flash, then inspect Finch and choose whether to install."
+    ]
+  },
+  "failures": [
+    {
+      "name": "Ranking replaces publisher details",
+      "impact": "People cannot identify who operates a helper.",
+      "detect": "Compare the information visible before installation with the actual publisher.",
+      "exception": "An internal catalog may label the publisher once for a clearly scoped collection.",
+      "repair": "Show the publisher before any grant.",
+      "test": "Two similar helpers from different publishers should show different names.",
+      "areas": [
+        "Privacy",
+        "Security",
+        "Consent"
+      ],
+      "severity": "high"
+    },
+    {
+      "name": "Inspection starts installation",
+      "impact": "Opening a listing can expose unrelated contacts.",
+      "detect": "Open a listing and inspect installation and permission records.",
+      "exception": "A read-only preview may download public information.",
+      "repair": "Keep inspection separate from confirmation and show extra access.",
+      "test": "Inspect Flash, then cancel. Expect no installed helper.",
+      "areas": [
+        "Privacy",
+        "Security",
+        "Consent"
+      ],
+      "severity": "high"
+    }
+  ]
 }

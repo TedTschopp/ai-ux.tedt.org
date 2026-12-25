@@ -52,5 +52,62 @@
   ],
   "cases": [],
   "sites": 4,
-  "sources": 4
+  "sources": 4,
+  "aliases": [
+    "defer an agent correction"
+  ],
+  "related": [
+    "UX171",
+    "UX191",
+    "UX192"
+  ],
+  "guidance": "Name the current and next items. Let the user choose when the correction takes effect and show the target before it changes.",
+  "web": {
+    "lesson": "When does a correction apply?",
+    "purpose": "Name the current and next items.",
+    "component": "ux-steering-choice",
+    "states": [
+      "Ready",
+      "Change ink",
+      "Queue for Noon",
+      "Blue on Noon"
+    ],
+    "keyboard": "Use Tab to reach Change ink. Activate with Enter or Space. Escape cancels where offered. Announce the change in Queue for Noon and keep focus inside the active panel.",
+    "exceptions": "An unsaved preview can illustrate a future edit when labeled.",
+    "steps": [
+      "Change the ink to blue. Apply the correction now or queue it for the next proof.",
+      "On the Music job, choose Change ink → Queue for Noon.",
+      "Compare the blue poster when you apply the correction now and when you queue it."
+    ]
+  },
+  "failures": [
+    {
+      "name": "Queued advice rewrites current work",
+      "impact": "The proof on screen changes unexpectedly.",
+      "detect": "Queue a correction for the next proof during an active edit.",
+      "exception": "An unsaved preview can illustrate a future edit when labeled.",
+      "repair": "Capture the intended item and keep the current version unchanged.",
+      "test": "Queue blue. Only the second proof should change.",
+      "areas": [
+        "Autonomous agent behavior",
+        "Accessibility",
+        "Trust"
+      ],
+      "severity": "medium"
+    },
+    {
+      "name": "No future item is available",
+      "impact": "A correction disappears or lands on a later unrelated job.",
+      "detect": "Request a next-step edit on the final item.",
+      "exception": "A persistent preference may apply to future jobs when explicitly saved.",
+      "repair": "Disable or explain the unavailable target. Ask before applying elsewhere.",
+      "test": "At the last proof, reject next without changing a file.",
+      "areas": [
+        "Autonomous agent behavior",
+        "Accessibility",
+        "Trust"
+      ],
+      "severity": "medium"
+    }
+  ]
 }
