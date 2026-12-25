@@ -78,11 +78,13 @@ async function test(b,engine,host){
  const key=async(reverse=false)=>p.keyboard.press((option?'Alt+':'')+(reverse?'Shift+':'')+'Tab');
  const focused=async el=>{
   await el.waitFor();
+  // Check where keyboard focus actually settles after the controls resize.
+  await p.evaluate(()=>new Promise(done=>requestAnimationFrame(()=>requestAnimationFrame(()=>done()))));
   const info=await el.evaluate(n=>{
    const b=n.getBoundingClientRect(),s=getComputedStyle(n);
    return [n.matches(':focus-visible'),s.outlineStyle,parseFloat(s.outlineWidth),b.top,b.bottom,innerHeight];
   });
-  assert.ok(info[0]&&info[1]==='solid'&&info[2]>=3&&info[3]>6&&info[4]<info[5]-6,'Focus missing or clipped '+JSON.stringify(info));
+  assert.ok(info[0]&&info[1]==='solid'&&info[2]>=3&&info[3]>(catalog?76:6)&&info[4]<info[5]-6,'Focus missing or clipped '+JSON.stringify(info));
  };
  const act=a=>good.locator('[data-action='+a+']');
  const cmd=a=>good.locator('[data-command='+a+']');

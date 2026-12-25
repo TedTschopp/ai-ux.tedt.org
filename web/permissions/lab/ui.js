@@ -161,8 +161,21 @@ class PermissionPanel extends HTMLElement{
    if(bad||!last||v.closed||v.accepted<=last.accepted)return;
    queueMicrotask(()=>{
      if(this.pending!==v)return;
-     if(v.model.phase==='pending')this.firstElementChild?.focusFirst();
-     else $('[data-command='+next+']').focus();
+     const prompt=v.model.phase==='pending';
+     const target=prompt?this.firstElementChild:$('[data-command='+next+']');
+     if(!target)return;
+     if(prompt)target.focusFirst();
+     else target.focus();
+     // The prompt and toolbar resize together. WebKit can anchor the scroll
+     // position to content below them when a code sample was just collapsed.
+     const keepVisible=()=>{
+       if(this.pending!==v||!target.matches(':focus-within'))return;
+       const rect=target.getBoundingClientRect();
+       if(rect.top<96||rect.bottom>innerHeight-12)
+         target.scrollIntoView({block:'center',inline:'nearest',behavior:'instant'});
+     };
+     keepVisible();
+     requestAnimationFrame(keepVisible);
    });
  }
 }
