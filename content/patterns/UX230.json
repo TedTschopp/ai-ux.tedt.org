@@ -359,10 +359,15 @@
   ],
   "sites": 10,
   "sources": 10,
-  "guidance": "Keep a citation close to the claim. Give it a meaningful label and link to the relevant passage.",
+  "guidance": "Place a marker beside the statement it supports. Open the exact passage and let the reader return to that statement. If a source disappears, flag the gap.",
   "aliases": [
     "source attribution",
-    "link to evidence"
+    "link to evidence",
+    "citation moved",
+    "source marker",
+    "wrong source link",
+    "claim attribution",
+    "inline references"
   ],
   "related": [
     "UX232",
@@ -370,11 +375,48 @@
   ],
   "failures": [
     {
-      "name": "Misplaced citation",
-      "impact": "A source beside one sentence can appear to validate the entire paragraph.",
-      "detect": "Follow the citation and match the linked passage to the individual claim.",
-      "repair": "Move the link to the supported claim. Qualify or remove an unsupported assertion.",
-      "test": "Use a fixture with two claims and one supporting source. Confirm the association visually and by keyboard."
+      "name": "A source list without claim links",
+      "impact": "Readers can mistake a list of titles for evidence of every assertion.",
+      "detect": "Inspect a two-claim answer with two different sources. Follow each marker using the keyboard and record the passage it reaches.",
+      "exception": "A short answer with one clearly identified passage can already be unambiguous. Check what the passage covers.",
+      "repair": "Place a labeled control beside each claim. Provide the supporting excerpt, author, date and location, and restore focus on close.",
+      "test": "Open each source by keyboard. Match its excerpt to one claim, press Escape and check the focused marker. Remove a source and verify the visible warning.",
+      "areas": [
+        "Trust",
+        "Accessibility"
+      ],
+      "severity": "medium"
+    },
+    {
+      "name": "A citation follows its old position",
+      "impact": "A reordered answer points to a real source that supports a different claim.",
+      "detect": "Reverse two sentences with distinct evidence. Repeat the first lookup and replay a delayed selection from the old answer.",
+      "exception": "Numbering may legitimately change after editing. Compare the actual passage and claim IDs before reporting a defect.",
+      "repair": "Keep a stable claim-to-passage mapping, invalidate stale events on edits and regenerate the visible numbers in reading order.",
+      "test": "Reverse the claims. The bike marker must still open the bike rule. A click from an obsolete revision must leave the current view unchanged.",
+      "areas": [
+        "Trust",
+        "Security"
+      ],
+      "severity": "high"
     }
-  ]
+  ],
+  "web": {
+    "component": "ux-inline-citations",
+    "lesson": "Which rule applies to bicycles?",
+    "purpose": "Use a claim-level citation when an answer combines facts that readers may want to check independently. Bind the passage to the claim and its revision so a changed reading order cannot swap sources.",
+    "states": [
+      "Read a claim and its source label",
+      "Open the relevant passage",
+      "Return to the same marker",
+      "Recheck the mapping after an edit or a missing source"
+    ],
+    "keyboard": "Tab to a marker. Its accessible name includes the claim and source. Press Enter or Space to open the passage. Escape or Return to claim restores focus. Check marker order and announced context after edits.",
+    "exceptions": "A single passage can support several statements. Keep a shared marker when the scope is clear, the passage covers each claim and every reader can reach it.",
+    "steps": [
+      "Open Bicycle policy. Compare the reservation rule with the list of titles on the left.",
+      "Choose Reverse claims. Open the bike citation again. The first numbered link on the left now opens the sailing time.",
+      "Choose Remove bike rule. The recommended version flags the missing passage. Reset to restore it."
+    ]
+  }
 }

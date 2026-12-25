@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Check a quotation</title>
+<style>
+body{max-width:38rem;margin:3rem auto;padding:0 1rem;color:#132f35;font:16px/1.5 system-ui;--ux-action:#005649;--ux-focus:#006880;--ux-radius:6px}
+button{padding:.65rem;background:white;border:1px solid;border-radius:6px;color:#005649;font:inherit}
+button:focus-visible{outline:3px solid var(--ux-focus);outline-offset:3px}
+</style>
+<main><h1>Check a quotation</h1>
+<p>Open the passage, then try changing the claim. This example uses a fictional gallery guide.</p>
+<ux-inline-citations></ux-inline-citations>
+<h2>Evidence review</h2>
+<ux-evidence-quality></ux-evidence-quality>
+<p><button id="edit" type="button">Change claim</button> <button id="reset" type="button">Reset</button></p>
+<output></output></main>
+<script type="module">
+import './controls.js';
+import {createEvidence,grades} from './state.js';
+const claim='The gallery closes at 17:00 on Fridays.';
+const source={id:'hours',version:'r4',title:'Gallery hours',author:'River Gallery',date:'May 2026',
+ location:'Visitor guide · Page 2',passage:'Friday opening hours are 10:00 to 17:00.'};
+const review={claimId:'friday',sourceId:'hours',version:'r4',claim,passage:source.passage,
+ grade:'supported',reason:'The guide specifies Friday closing time.'};
+const data=text=>({claims:[{id:'friday',claim:text,sourceId:'hours',review}],sources:[source]});
+const views=[document.querySelector('ux-inline-citations'),document.querySelector('ux-evidence-quality')];
+const flows=views.map(()=>createEvidence(data(claim)));
+function render(){
+ views.forEach((view,i)=>view.model=flows[i].state);
+ document.querySelector('output').textContent=grades[flows[0].state.claims[0].grade];
+}
+views.forEach((view,i)=>view.addEventListener('ux-evidence',event=>{
+ if(flows[i].dispatch(event.detail))render();
+}));
+function change(text){flows.forEach(flow=>flow.replace(data(text)));render()}
+document.querySelector('#edit').onclick=()=>change('The gallery closes at 17:00 every day.');
+document.querySelector('#reset').onclick=()=>change(claim);
+render();
+</script></html>
