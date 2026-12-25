@@ -51,7 +51,7 @@ def card(r):
     links=plural(count,'reference')
     if r['status']['interactive']:links='Interactive · '+links
     if examples: links+=' · '+plural(examples,'product example')
-    if r['discouraged']:links='Retired approach · See UX270'
+    if r['discouraged']:links='Interactive · Retired approach · See UX270' if r['status']['interactive'] else 'Retired approach · See UX270'
     return f'''<article class="card{' illustrated' if summary else ''}" data-id="{k}">
 {summary}<div class="info"><div class="meta"><span class="mono">{k}</span><span class="sep"></span>{e(r['category'])}</div>
 <h3><a href="{link(r)}">{e(r['name'])}</a></h3><p>{e(r['description'])}</p>
@@ -125,7 +125,7 @@ def pattern(r,data,lookup):
             if v.get('exception'):
                 evidence+=f'<dt>Check for false alarms</dt><dd>{e(v["exception"])}</dd><dt>Areas</dt><dd>{e(" · ".join(v["areas"]))}</dd>'
             evidence+='</dl></div>'
-    if k in ('UX270','UX283'):
+    if k in ('UX270','UX283') and not interactive:
         evidence+=f'<a class="textlink" href="{root}learn/index.html">Open the guided comparison {I("ArrowRight")}</a>'
     if r['references']: evidence+=f'<h2 id="references">References <small>{len(r["references"])}</small></h2>'+references(r['references'])
     if r['examples']: evidence+=f'<h2 id="examples">Product examples <small>{len(r["examples"])}</small></h2>'+references(r['examples'])
@@ -133,7 +133,9 @@ def pattern(r,data,lookup):
     more=''.join(f'<a class="rel" href="{link(lookup[a],root)}"><span class="mono">{a}</span> {e(lookup[a]["name"])}</a>' for a in related)
     resources='<p>Working examples and verified components are not available for this pattern.</p>'
     if interactive:
-        resources=f'<p>Interactive · Web</p><a href="../../learn/approval/index.html?pattern={k}">{I("CirclePlay")} Compare both versions</a><a href="../../downloads/approval-components.zip" download>{I("Download")} Components</a><a href="../../downloads/approval-examples.zip" download>{I("Code")} Four example apps</a><p>Tested in plain JavaScript, React, Angular and Vue.</p>'
+        group=r['web']['group']
+        resource_title='Correction components' if r['discouraged'] else 'Components'
+        resources=f'<p>Interactive · Web</p><a href="../../learn/{group}/index.html?pattern={k}">{I("CirclePlay")} Compare both versions</a><a href="../../downloads/{group}-components.zip" download>{I("Download")} {resource_title}</a><a href="../../downloads/{group}-examples.zip" download>{I("Code")} Four example apps</a><p>Tested in plain JavaScript, React, Angular and Vue.</p>'
     aliases=''
     if r['aliases']:
         aliases='<details><summary>Alternate terms</summary><ul>'+''.join(f'<li>{e(s)}</li>' for s in r['aliases'])+'</ul></details>'
@@ -160,7 +162,7 @@ def sources(data):
 def learn():
     return f'''<div class="reading lesson">{back('../')}<span class="kicker">Guided comparisons</span><h1>When does approval expire?</h1>
 <p class="lead">A writing assistant prepares an email for Ava. You approve it. Before delivery, someone changes the recipient to Jay. What happens next?</p>
-<p><a class="button primary" href="approval/index.html?pattern=UX508">{I("CirclePlay")} Try the interactive comparison</a></p>
+<p><a class="button primary" href="approval/index.html?pattern=UX508">{I("CirclePlay")} Compare approval decisions</a> <a class="button" href="privacy/index.html">Try privacy choices</a></p>
 <div class="comparison">
 <article class="wrong"><h2>{I("TriangleExclamation")} Stale approval</h2>
 <p>The assistant delivers the email to Jay. Your earlier decision applied to a different person. The message has now reached someone you never approved.</p>
@@ -174,6 +176,7 @@ def learn():
 <p>Imagine a setup screen with optional usage sharing. Continuing setup should let you finish the task either way.</p>
 <div class="comparison"><article class="wrong"><h3>Implied consent</h3><p>The service turns sharing on when you select Continue. Someone finishing a required task may never have agreed to share.</p><a href="../patterns/UX283/index.html">UX283 · Implied consent</a></article>
 <article class="right"><h3>Explicit opt-in</h3><p>Sharing starts off for a new account. Selecting Continue preserves the choice. A returning user who already opted in keeps that preference.</p><a href="../patterns/UX270/index.html">UX270 · Explicit opt-in</a></article></div>
+<div class="lesslinks"><a href="privacy/index.html?pattern=UX270">Try explicit opt-in</a><a href="privacy/index.html?pattern=UX283">Compare implied consent</a><a href="privacy/index.html?pattern=UX277">Test a masked copy</a></div>
 <p>Test with two accounts and compare their saved choices. A screenshot showing an enabled switch cannot establish how it was set.</p>
 <p><a class="button primary" href="../agents/index.html">Review an app with a coding agent {I("ArrowRight")}</a></p></div>'''
 
@@ -188,7 +191,7 @@ def agents(data):
 <h2>Search without a network connection</h2><p>From the unpacked folder, run either command with Python 3.</p>
 <pre><code>python3 scripts/find.py "approval"
 python3 scripts/find.py UX176</code></pre>
-<h2>Check what is available</h2><p>A description or illustration can inform a design choice. UX176, UX508 and UX555 include <a href="../downloads/approval-components.zip">portable web components</a> and <a href="../downloads/approval-examples.zip">four tested host apps</a>. Keep the intentionally broken examples out of production. The agent should identify local implementations and say which checks it actually ran.</p></article>
+<h2>Check what is available</h2><p>A description or illustration can inform a design choice. UX176, UX508 and UX555 include <a href="../downloads/approval-components.zip">portable web components</a> and <a href="../downloads/approval-examples.zip">four tested host apps</a>. <a href="../learn/privacy/index.html">Privacy choices</a> adds UX270 and UX277 with a safe replacement for UX283. Download the <a href="../downloads/privacy-components.zip">privacy controls</a> or the <a href="../downloads/privacy-examples.zip">four privacy examples</a>. Keep the intentionally broken examples out of production. The agent should identify local implementations and say which checks it actually ran.</p></article>
 <aside class="aside"><h2>Agent resources</h2>
 <a href="../llms.txt">{I("FileLines")} llms.txt</a><a href="../patterns.json">{I("Code")} Full JSON catalog</a>
 <a href="../patterns/UX176/index.md">{I("FileLines")} Sample Markdown</a>

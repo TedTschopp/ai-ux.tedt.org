@@ -33,8 +33,47 @@
       "impact": "Continuing a required task appears to authorize an unrelated use.",
       "detect": "Check consent history before judging a selected option. Reproduce with a fresh profile.",
       "repair": "Remove the implicit grant. Offer an independent, initially off option as described in UX270.",
-      "test": "Continue without choosing to share. Confirm that sharing stays off."
+      "test": "Continue without choosing to share. Confirm that sharing stays off.",
+      "exception": "An enabled setting or an existing authorization can look similar. Check the moment permission was granted and its scope.",
+      "areas": [
+        "Consent",
+        "Autonomous agent behavior",
+        "Trust"
+      ]
+    },
+    {
+      "name": "Withdrawal silently undone",
+      "impact": "A person who withdrew permission may start sharing again simply by finishing setup.",
+      "detect": "Choose a previously declined profile. Continue a required task and compare the sharing value before and after saving.",
+      "exception": "A later, separately recorded choice to share is valid for the purpose the person agreed to.",
+      "repair": "Keep the saved refusal until a new affirmative action. Let the user change the preference without repeating setup.",
+      "test": "Continue after a saved refusal. Reopen and confirm that sharing remains off. A cancelled edit must leave it off.",
+      "areas": [
+        "Consent",
+        "Privacy",
+        "Trust"
+      ]
     }
   ],
-  "discouraged": true
+  "discouraged": true,
+  "web": {
+    "component": "ux-consent-receipt",
+    "lesson": "What did Continue authorize?",
+    "purpose": "Recognize this retired practice when a required step grants an optional permission. Replace it with UX270 and show a receipt that distinguishes no opt-in from an explicit choice.",
+    "states": [
+      "A required task is ready to finish",
+      "No optional choice has been made",
+      "Continue completes the required task only",
+      "The receipt shows what was saved and offers an independent edit"
+    ],
+    "keyboard": "Continue can be reached without selecting the checkbox. Announce the saved result. Move to Edit choice and support keyboard cancellation without changing the saved state.",
+    "exceptions": "Do not revoke a confirmed earlier opt-in just because a screenshot shows sharing on. If history is unavailable, propose a verification test before editing.",
+    "steps": [
+      "Continue without selecting sharing. The retired example records a grant.",
+      "Read the recommended receipt. No opt-in means sharing stays off.",
+      "Open Edit choice. Select sharing, cancel, and confirm the previous decision survives."
+    ],
+    "replacement": "UX270",
+    "role": "correction-only"
+  }
 }

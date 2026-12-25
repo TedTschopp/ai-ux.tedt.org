@@ -10,3 +10,5 @@ candidate/
 
 web/build/
 web/.angular/
+web/privacy/build/
+web/privacy/.angular/

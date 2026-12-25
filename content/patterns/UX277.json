@@ -42,7 +42,44 @@
       "impact": "A covered value can still appear in copied text or an accessible label.",
       "detect": "Use synthetic data and inspect the masked control, its accessible name and its copy action.",
       "repair": "Keep the full value out of the masked presentation. Reveal it only on deliberate request.",
-      "test": "Confirm masked copy and accessible text omit the fixture value before reveal and after hiding again."
+      "test": "Confirm masked copy and accessible text omit the fixture value before reveal and after hiding again.",
+      "exception": "A deliberately authorized private view can display a full value. Check the masked state and the shared surface separately.",
+      "areas": [
+        "Privacy",
+        "Security",
+        "Accessibility"
+      ]
+    },
+    {
+      "name": "Reveal persists across records",
+      "impact": "A private reference may appear to the next person or on a newly shared screen.",
+      "detect": "Reveal a fictional value, then close, switch tabs or switch records. Inspect both the accessible text and the shared preview.",
+      "exception": "An explicit reveal can remain visible during the current private interaction. It cannot authorize a different record.",
+      "repair": "Clear temporary disclosure on exit or record changes. Clear old content and reject events for outdated revisions.",
+      "test": "Reveal, conceal with Escape, then switch to a second reference. Check that neither full value appears in the hidden control, accessibility text or simulated paste.",
+      "areas": [
+        "Privacy",
+        "Security",
+        "Trust"
+      ]
     }
-  ]
+  ],
+  "web": {
+    "component": "ux-masked-value",
+    "lesson": "What reaches the paste area?",
+    "purpose": "Conceal personal data in a shared preview. Reveal only the requested reference in a private view and use a redacted value for the shared preview and copy action.",
+    "states": [
+      "Render only a masked reference",
+      "Test the text shared with another surface",
+      "Reveal deliberately in the private view",
+      "Conceal on Hide, Escape, closing the panel, a hidden tab or a profile change"
+    ],
+    "keyboard": "Show and Hide share one focus position. Escape conceals a visible value. Announce visibility and copy status without reading the private value into the status message.",
+    "exceptions": "A short hint can itself be sensitive. Omit the ending if the context requires complete concealment. Masking a view does not authorize access to the underlying record.",
+    "steps": [
+      "Choose Test copy before revealing anything. Compare the simulated paste results.",
+      "Show the reference. The shared preview stays masked. Test copy again.",
+      "Press Escape, or close and reopen the panel. Switch references and confirm that a reveal never carries over."
+    ]
+  }
 }

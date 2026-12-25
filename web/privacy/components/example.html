@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Privacy controls · AI-UX</title>
+<style>
+body{font:16px/1.5 system-ui;max-width:42rem;margin:4vh auto;padding:1rem;color:#132632;--ux-action:#00537c;--ux-focus:#00769a}
+main{container-type:inline-size}output{display:block;margin:10px 0}button{padding:10px 14px;font:inherit}
+</style></head><body><main>
+<h1>Privacy settings</h1><p>This sample keeps choices in memory. All data is fictional.</p>
+<section aria-label="Optional usage sharing"><div id="form"></div><output id="decision"></output></section>
+<section aria-label="Account preview"><ux-masked-value><span slot="copy">Test copy</span></ux-masked-value><output id="paste"></output></section>
+<button type="button" id="reset">Reset</button></main>
+<script type="module">
+import {createConsent,createMask} from './state.js';
+import './controls.js';
+const consent=createConsent(),source={readValue:()=>'DEMO-KITE-4829',ending:'4829'},mask=createMask(source);
+const form=document.getElementById('form'),preview=document.querySelector('ux-masked-value');
+function render(focus=false){
+ const m=consent.state,tag=m.phase==='receipt'?'ux-consent-receipt':'ux-sharing-choice';
+ if(form.firstElementChild?.localName!==tag)form.replaceChildren(document.createElement(tag));
+ form.firstElementChild.model=m;
+ if(focus)form.firstElementChild.focusFirst();
+ preview.model=mask.state;
+ document.getElementById('decision').textContent=m.complete?'Saved sharing · '+(m.allowed?'On':'Off'):'Setup pending';
+ document.getElementById('paste').textContent=(mask.state.copied?'Simulated paste · ':'Shared preview · ')+mask.state.masked;
+}
+form.addEventListener('ux-privacy',e=>{
+ const phase=consent.state.phase;
+ if(consent.decide(e.detail))render(phase!==consent.state.phase);
+});
+preview.addEventListener('ux-privacy',e=>{if(mask.decide(e.detail))render()});
+document.getElementById('reset').onclick=()=>{consent.restore();mask.restore(source);render()};
+render();
+</script></body></html>

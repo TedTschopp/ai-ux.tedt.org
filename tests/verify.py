@@ -27,7 +27,7 @@ def verify(folder):
     assert data==c.compile_data(c.records())
     rows=data['patterns']
     html=list(folder.rglob('*.html'))
-    assert len(html)==len(rows)+5
+    assert len(html)==len(rows)+6
     links={};ids={};external={}
     for f in html:
         text=f.read_text(encoding='utf8')
@@ -62,7 +62,12 @@ def verify(folder):
         assert len(row['failures'])==len(set(f['name'] for f in row['failures']))
         assert row['status']['interactive']==(row['id'] in c.WEB_IDS)
         if row['status']['interactive']:
-            assert row['status']['verifiedComponents']==[row['web']['component']]
+            if row['discouraged']:
+                assert row['web']['role']=='correction-only' and row['web']['replacement']=='UX270'
+                assert not row['status']['verifiedComponents']
+                assert row['status']['verifiedCorrections']==['ux-consent-receipt']
+            else:
+                assert row['status']['verifiedComponents']==[row['web']['component']]
             assert row['web']['hosts']==list(c.HOSTS)
             assert row['web']['comparison'] in md and row['web']['components'] in md
             assert all((ROOT/path).is_file() for path in row['status']['verifiedTests'])
@@ -75,6 +80,14 @@ def verify(folder):
     with ZipFile(folder/'downloads/approval-examples.zip') as z:
         for host in ('javascript','react','angular','vue'):
             assert z.read('build/'+host+'.js')==(folder/'assets/approval'/(host+'.js')).read_bytes()
+    with ZipFile(folder/'downloads/privacy-components.zip') as z:
+        assert set(z.namelist())=={'README.md','example.html','state.js','controls.js'}
+        for name in z.namelist():
+            assert z.read(name)==(ROOT/'web/privacy/components'/name).read_bytes()
+            assert b'privacy-failure' not in z.read(name)
+    with ZipFile(folder/'downloads/privacy-examples.zip') as z:
+        for host in ('javascript','react','angular','vue'):
+            assert z.read('build/'+host+'.js')==(folder/'assets/privacy'/(host+'.js')).read_bytes()
     with (folder/'downloads/patterns.csv').open(encoding='utf-8-sig',newline='') as stream:
         table=list(csv.DictReader(stream))
     assert [x['Pattern ID'] for x in table]==[x['id'] for x in rows]
@@ -89,7 +102,7 @@ def verify(folder):
         assert set(z.namelist())==set(c.skill_files(data))
         assert z.read('references/patterns.json')==(folder/'patterns.json').read_bytes()
         z.extractall(temp)
-        for q,top in [('UX176','UX176'),('ask before sending','UX176'),('review before sending','UX124'),('recipient changed','UX508'),('implied consent','UX283'),('focus ring','UX555'),('UX999999',None)]:
+        for q,top in [('UX176','UX176'),('ask before sending','UX176'),('review before sending','UX124'),('recipient changed','UX508'),('implied consent','UX283'),('focus ring','UX555'),('UX270','UX270'),('UX277','UX277'),('UX283','UX283'),('UX999999',None)]:
             res=subprocess.run([sys.executable,str(Path(temp)/'scripts/find.py'),q],capture_output=True,text=True)
             result=json.loads(res.stdout)
             assert result['release']==data['version']
