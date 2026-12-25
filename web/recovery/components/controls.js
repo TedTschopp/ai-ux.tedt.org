@@ -140,7 +140,9 @@ class RecoveryView extends HTMLElement{
       const btn=add(actions,'button',i===0?'main':'',action.label);
       btn.type='button';btn.dataset.action=action.key;btn.disabled=!!action.disabled;
       if(action.pressed!==undefined)btn.setAttribute('aria-pressed',String(action.pressed));
-      btn.addEventListener('click',e=>{if(e.detail<=1)this.emit(action.key,v)});
+      // Touch browsers can count taps on two different buttons as a double click.
+      // The host consumes each version once, even for concurrent events.
+      btn.addEventListener('click',()=>{if(v===this.value&&!btn.disabled)this.emit(action.key,v)});
       buttons.set(action.key,btn);
     }
   }

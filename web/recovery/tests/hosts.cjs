@@ -153,7 +153,9 @@ async function test(b,engine,host){
    await go('UX341');await act('tap','pending');
    assert.equal(await bad.locator('.pulse .on').count(),9);assert.equal(await good.locator('.pulse .on').count(),0);
    await act('reject','failed');assert.deepEqual(await metrics(good),['0','0']);await scan('UX341','failed');
-   await reset();await act('tap','pending');await act('accept','confirmed');
+   await reset();await act('tap','pending');
+   // A rapid second tap can have detail 2 even when the control changed.
+   await button('accept').dispatchEvent('click',{detail:2,bubbles:true,composed:true});await wait({phase:'confirmed'});
    assert.deepEqual(await metrics(good),['1','1']);assert.match(await good.locator('.box').textContent(),/45 ms pulse at confirmation/);
    await p.emulateMedia({colorScheme:'dark',reducedMotion:'reduce'});
    for(const w of widths){await p.setViewportSize({width:w,height:780});await width()}

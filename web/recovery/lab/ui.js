@@ -42,7 +42,7 @@ class Toolbar extends HTMLElement{
    select.onchange=()=>emit(this,{type:'host',version:this.value.version,action:'switch',index:Number(select.value)});
    this.onclick=e=>{
      const b=e.target.closest('button');
-     if(b&&e.detail<=1)emit(this,{type:'host',action:b.dataset.do,version:this.value.version});
+     if(b)emit(this,{type:'host',action:b.dataset.do,version:this.value.version});
    };
    if(this.value)this.render();
  }
