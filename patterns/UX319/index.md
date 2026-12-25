@@ -4,7 +4,7 @@ Voice and multimodal interaction
 
 Stop or soften speech when the user starts talking and keep enough context to continue the task.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX319/) · [JSON](https://ai-ux.tedt.org/patterns/UX319/index.json) · Release 0.6.0+e0b971098376
+[Canonical page](https://ai-ux.tedt.org/patterns/UX319/) · [JSON](https://ai-ux.tedt.org/patterns/UX319/index.json) · Release 0.7.0+b1b7b7429d76
 
 Reference with illustration.
 

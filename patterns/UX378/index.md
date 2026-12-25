@@ -4,7 +4,7 @@ Agent coordination
 
 Let multiple specialists advise, but designate one actor to apply changes to a shared record.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX378/) · [JSON](https://ai-ux.tedt.org/patterns/UX378/index.json) · Release 0.6.0+e0b971098376
+[Canonical page](https://ai-ux.tedt.org/patterns/UX378/) · [JSON](https://ai-ux.tedt.org/patterns/UX378/index.json) · Release 0.7.0+b1b7b7429d76
 
 Reference.
 

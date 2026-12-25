@@ -4,7 +4,7 @@ Agent coordination
 
 Choose which worker or execution environment handles part of a task and expose its assigned role.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX366/) · [JSON](https://ai-ux.tedt.org/patterns/UX366/index.json) · Release 0.6.0+e0b971098376
+[Canonical page](https://ai-ux.tedt.org/patterns/UX366/) · [JSON](https://ai-ux.tedt.org/patterns/UX366/index.json) · Release 0.7.0+b1b7b7429d76
 
 Reference.
 

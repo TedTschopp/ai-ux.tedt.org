@@ -4,7 +4,7 @@ Operations and diagnostics
 
 Map where information travels across systems, showing sensitive paths and which steps consumed potentially unsafe input.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX410/) · [JSON](https://ai-ux.tedt.org/patterns/UX410/index.json) · Release 0.6.0+e0b971098376
+[Canonical page](https://ai-ux.tedt.org/patterns/UX410/) · [JSON](https://ai-ux.tedt.org/patterns/UX410/index.json) · Release 0.7.0+b1b7b7429d76
 
 Reference.
 

@@ -4,7 +4,7 @@ Interface components
 
 Present an app event in a banner or on the lock screen so a person can notice it outside the app.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX531/) · [JSON](https://ai-ux.tedt.org/patterns/UX531/index.json) · Release 0.6.0+e0b971098376
+[Canonical page](https://ai-ux.tedt.org/patterns/UX531/) · [JSON](https://ai-ux.tedt.org/patterns/UX531/index.json) · Release 0.7.0+b1b7b7429d76
 
 Reference.
 

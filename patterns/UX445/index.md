@@ -4,7 +4,7 @@ Interface components
 
 Explain why a view has no items and supply a next step, such as creating one or clearing a filter.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX445/) · [JSON](https://ai-ux.tedt.org/patterns/UX445/index.json) · Release 0.6.0+e0b971098376
+[Canonical page](https://ai-ux.tedt.org/patterns/UX445/) · [JSON](https://ai-ux.tedt.org/patterns/UX445/index.json) · Release 0.7.0+b1b7b7429d76
 
 Reference.
 

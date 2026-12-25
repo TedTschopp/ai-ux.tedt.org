@@ -4,7 +4,7 @@ Sign-in and security
 
 Present the connection’s protection status near the destination and explain any warning in plain language.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX301/) · [JSON](https://ai-ux.tedt.org/patterns/UX301/index.json) · Release 0.6.0+e0b971098376
+[Canonical page](https://ai-ux.tedt.org/patterns/UX301/) · [JSON](https://ai-ux.tedt.org/patterns/UX301/index.json) · Release 0.7.0+b1b7b7429d76
 
 Reference.
 

@@ -4,7 +4,7 @@ Voice and multimodal interaction
 
 Keep replies relevant, clear and proportionate to the request. Ask about one unresolved detail at a time.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX322/) · [JSON](https://ai-ux.tedt.org/patterns/UX322/index.json) · Release 0.6.0+e0b971098376
+[Canonical page](https://ai-ux.tedt.org/patterns/UX322/) · [JSON](https://ai-ux.tedt.org/patterns/UX322/index.json) · Release 0.7.0+b1b7b7429d76
 
 Reference.
 

@@ -4,7 +4,7 @@ Operations and diagnostics
 
 Size file regions by volume and overlay active changes to reveal where people or agents are working.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX411/) · [JSON](https://ai-ux.tedt.org/patterns/UX411/index.json) · Release 0.6.0+e0b971098376
+[Canonical page](https://ai-ux.tedt.org/patterns/UX411/) · [JSON](https://ai-ux.tedt.org/patterns/UX411/index.json) · Release 0.7.0+b1b7b7429d76
 
 Reference.
 

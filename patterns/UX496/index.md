@@ -4,7 +4,7 @@ Design system workflows
 
 Develop alternative prototypes from a common starting point to compare approaches before committing to a design.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX496/) · [JSON](https://ai-ux.tedt.org/patterns/UX496/index.json) · Release 0.6.0+e0b971098376
+[Canonical page](https://ai-ux.tedt.org/patterns/UX496/) · [JSON](https://ai-ux.tedt.org/patterns/UX496/index.json) · Release 0.7.0+b1b7b7429d76
 
 Reference.
 

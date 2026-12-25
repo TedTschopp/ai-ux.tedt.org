@@ -4,7 +4,7 @@ Progress and monitoring
 
 Indicate that work is still happening when a meaningful completion percentage is unavailable.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX201/) · [JSON](https://ai-ux.tedt.org/patterns/UX201/index.json) · Release 0.6.0+e0b971098376
+[Canonical page](https://ai-ux.tedt.org/patterns/UX201/) · [JSON](https://ai-ux.tedt.org/patterns/UX201/index.json) · Release 0.7.0+b1b7b7429d76
 
 Reference.
 

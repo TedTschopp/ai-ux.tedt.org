@@ -4,7 +4,7 @@ Design system workflows
 
 Run a critique or audit on a local model when design material must stay on the designer’s device.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX497/) · [JSON](https://ai-ux.tedt.org/patterns/UX497/index.json) · Release 0.6.0+e0b971098376
+[Canonical page](https://ai-ux.tedt.org/patterns/UX497/) · [JSON](https://ai-ux.tedt.org/patterns/UX497/index.json) · Release 0.7.0+b1b7b7429d76
 
 Reference.
 

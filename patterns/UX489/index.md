@@ -4,7 +4,7 @@ Delegation and permissions
 
 Immediately halt an agent’s actions and identify what has already changed, what was canceled and what can still be recovered.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX489/) · [JSON](https://ai-ux.tedt.org/patterns/UX489/index.json) · Release 0.6.0+e0b971098376
+[Canonical page](https://ai-ux.tedt.org/patterns/UX489/) · [JSON](https://ai-ux.tedt.org/patterns/UX489/index.json) · Release 0.7.0+b1b7b7429d76
 
 Reference.
 

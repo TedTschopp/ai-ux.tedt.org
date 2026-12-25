@@ -4,7 +4,7 @@ Collaboration and knowledge
 
 Interleave narrative, editable code and the results of running it in one shareable document.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX417/) · [JSON](https://ai-ux.tedt.org/patterns/UX417/index.json) · Release 0.6.0+e0b971098376
+[Canonical page](https://ai-ux.tedt.org/patterns/UX417/) · [JSON](https://ai-ux.tedt.org/patterns/UX417/index.json) · Release 0.7.0+b1b7b7429d76
 
 Reference.
 

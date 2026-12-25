@@ -4,7 +4,7 @@ Progress and monitoring
 
 Explain charges by model, step or tool and distinguish a single request from cumulative spend.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX217/) · [JSON](https://ai-ux.tedt.org/patterns/UX217/index.json) · Release 0.6.0+e0b971098376
+[Canonical page](https://ai-ux.tedt.org/patterns/UX217/) · [JSON](https://ai-ux.tedt.org/patterns/UX217/index.json) · Release 0.7.0+b1b7b7429d76
 
 Reference.
 

@@ -4,7 +4,7 @@ Results and editing
 
 Let the user and assistant work on the same draft while keeping human edits and machine suggestions distinguishable.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX123/) · [JSON](https://ai-ux.tedt.org/patterns/UX123/index.json) · Release 0.6.0+e0b971098376
+[Canonical page](https://ai-ux.tedt.org/patterns/UX123/) · [JSON](https://ai-ux.tedt.org/patterns/UX123/index.json) · Release 0.7.0+b1b7b7429d76
 
 Reference.
 

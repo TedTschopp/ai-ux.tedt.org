@@ -4,7 +4,7 @@ Interface components
 
 Place supporting content beneath a heading and let a user open or close the section within the list.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX529/) · [JSON](https://ai-ux.tedt.org/patterns/UX529/index.json) · Release 0.6.0+e0b971098376
+[Canonical page](https://ai-ux.tedt.org/patterns/UX529/) · [JSON](https://ai-ux.tedt.org/patterns/UX529/index.json) · Release 0.7.0+b1b7b7429d76
 
 Reference.
 

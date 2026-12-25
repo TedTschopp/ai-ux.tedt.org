@@ -4,7 +4,7 @@ Context and personalization
 
 Keep personal preferences in a visible profile so users can update the defaults applied to later work.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX094/) · [JSON](https://ai-ux.tedt.org/patterns/UX094/index.json) · Release 0.6.0+e0b971098376
+[Canonical page](https://ai-ux.tedt.org/patterns/UX094/) · [JSON](https://ai-ux.tedt.org/patterns/UX094/index.json) · Release 0.7.0+b1b7b7429d76
 
 Reference.
 

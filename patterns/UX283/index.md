@@ -4,7 +4,7 @@ Data and consent
 
 An archived example treats behavior as agreement without a separate affirmative choice. IF documents why it retired the approach.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX283/) · [JSON](https://ai-ux.tedt.org/patterns/UX283/index.json) · Release 0.6.0+e0b971098376
+[Canonical page](https://ai-ux.tedt.org/patterns/UX283/) · [JSON](https://ai-ux.tedt.org/patterns/UX283/index.json) · Release 0.7.0+b1b7b7429d76
 
 Reference with illustration.
 

@@ -4,7 +4,7 @@ Delegation and permissions
 
 Pause before a consequential step, explain what will change and let the user approve, edit or decline the action.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX176/) · [JSON](https://ai-ux.tedt.org/patterns/UX176/index.json) · Release 0.6.0+e0b971098376
+[Canonical page](https://ai-ux.tedt.org/patterns/UX176/) · [JSON](https://ai-ux.tedt.org/patterns/UX176/index.json) · Release 0.7.0+b1b7b7429d76
 
 Reference with illustration.
 

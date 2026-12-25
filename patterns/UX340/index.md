@@ -4,7 +4,7 @@ Voice and multimodal interaction
 
 Place directions, labels or task feedback over the object or real scene where the user needs them.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX340/) · [JSON](https://ai-ux.tedt.org/patterns/UX340/index.json) · Release 0.6.0+e0b971098376
+[Canonical page](https://ai-ux.tedt.org/patterns/UX340/) · [JSON](https://ai-ux.tedt.org/patterns/UX340/index.json) · Release 0.7.0+b1b7b7429d76
 
 Reference.
 

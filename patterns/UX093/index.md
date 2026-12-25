@@ -4,7 +4,7 @@ Context and personalization
 
 Show how feedback changes a future default and give the user a way to reverse the learning.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX093/) · [JSON](https://ai-ux.tedt.org/patterns/UX093/index.json) · Release 0.6.0+e0b971098376
+[Canonical page](https://ai-ux.tedt.org/patterns/UX093/) · [JSON](https://ai-ux.tedt.org/patterns/UX093/index.json) · Release 0.7.0+b1b7b7429d76
 
 Reference.
 

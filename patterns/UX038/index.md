@@ -4,7 +4,7 @@ Conversation and navigation
 
 Create a link to a session and make clear which messages and attachments the recipient will see.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX038/) · [JSON](https://ai-ux.tedt.org/patterns/UX038/index.json) · Release 0.6.0+e0b971098376
+[Canonical page](https://ai-ux.tedt.org/patterns/UX038/) · [JSON](https://ai-ux.tedt.org/patterns/UX038/index.json) · Release 0.7.0+b1b7b7429d76
 
 Reference.
 

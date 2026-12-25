@@ -4,7 +4,7 @@ Results and editing
 
 Request another attempt from the same input while retaining enough context to compare it with the original.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX115/) · [JSON](https://ai-ux.tedt.org/patterns/UX115/index.json) · Release 0.6.0+e0b971098376
+[Canonical page](https://ai-ux.tedt.org/patterns/UX115/) · [JSON](https://ai-ux.tedt.org/patterns/UX115/index.json) · Release 0.7.0+b1b7b7429d76
 
 Reference.
 

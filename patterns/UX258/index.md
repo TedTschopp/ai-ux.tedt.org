@@ -4,7 +4,7 @@ Feedback and recovery
 
 Show when a system retries or switches strategies, how many attempts remain and when a human must intervene.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX258/) · [JSON](https://ai-ux.tedt.org/patterns/UX258/index.json) · Release 0.6.0+e0b971098376
+[Canonical page](https://ai-ux.tedt.org/patterns/UX258/) · [JSON](https://ai-ux.tedt.org/patterns/UX258/index.json) · Release 0.7.0+b1b7b7429d76
 
 Reference.
 

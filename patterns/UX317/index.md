@@ -4,7 +4,7 @@ Voice and multimodal interaction
 
 Signal in the surrounding environment when the assistant is available, listening or performing work.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX317/) · [JSON](https://ai-ux.tedt.org/patterns/UX317/index.json) · Release 0.6.0+e0b971098376
+[Canonical page](https://ai-ux.tedt.org/patterns/UX317/) · [JSON](https://ai-ux.tedt.org/patterns/UX317/index.json) · Release 0.7.0+b1b7b7429d76
 
 Reference.
 

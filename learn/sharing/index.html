@@ -1,0 +1,194 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Share a trip plan · AI-UX · Ted Tschopp</title>
+<meta name="description" content="Explore interaction patterns, product examples and design guidance for AI applications.">
+<meta name="color-scheme" content="light dark"><meta name="referrer" content="no-referrer">
+<link rel="canonical" href="https://ai-ux.tedt.org/learn/sharing/"><link rel="icon" href="../../assets/favicon.svg">
+<link rel="stylesheet" href="../../assets/header/embed.css"><link rel="stylesheet" href="../../assets/ui.css">
+<script defer src="https://tedt.org/assets/global-header/v1/header.js"></script><script defer src="../../assets/ui.js"></script><link rel="stylesheet" href="../../assets/sharing/approval.css"><script defer src="../../assets/sharing/load.js"></script></head>
+<body data-root="../../"><a class="skip" href="#main">Skip to content</a>
+<tedt-global-header site="ai-ux" section="tools"><nav class="tedt-header-fallback" aria-label="Primary"><a href="https://tedt.org/">Ted Tschopp</a><a href="../../index.html">Tools</a><a href="../../learn/index.html">Learn</a><a href="../../agents/index.html">AI Library</a></nav></tedt-global-header>
+<div class="local"><div class="wrap subnav"><a href="../../index.html" class="brand" aria-label="AI-UX home"><span class="mark" aria-hidden="true"><i></i><i></i><i></i></span>AI-UX</a>
+<nav aria-label="AI-UX"><a  href="../../index.html">Patterns</a><a aria-current="page" href="../../learn/index.html">Learn</a><a  href="../../sources/index.html">Sources</a><a  href="../../agents/index.html">For agents</a></nav><div class="actions"><a class="saved" href="../../index.html?saved=1" data-saved><svg class="ico" width="16" height="16" viewBox="0 0 384 512" aria-hidden="true" focusable="false"><path fill="currentColor" d="M0 64C0 28.7 28.7 0 64 0L320 0c35.3 0 64 28.7 64 64l0 417.1c0 25.6-28.5 40.8-49.8 26.6L192 412.8 49.8 507.7C28.5 521.9 0 506.6 0 481.1L0 64zM64 48c-8.8 0-16 7.2-16 16l0 387.2 117.4-78.2c16.1-10.7 37.1-10.7 53.2 0L336 451.2 336 64c0-8.8-7.2-16-16-16L64 48z"/></svg> Saved <span data-count>0</span></a>
+<a class="button primary skill" href="../../downloads/ai-ux.zip" download><svg class="ico" width="16" height="16" viewBox="0 0 448 512" aria-hidden="true" focusable="false"><path fill="currentColor" d="M256 32c0-17.7-14.3-32-32-32s-32 14.3-32 32l0 210.7-41.4-41.4c-12.5-12.5-32.8-12.5-45.3 0s-12.5 32.8 0 45.3l96 96c12.5 12.5 32.8 12.5 45.3 0l96-96c12.5-12.5 12.5-32.8 0-45.3s-32.8-12.5-45.3 0L256 242.7 256 32zM64 320c-35.3 0-64 28.7-64 64l0 32c0 35.3 28.7 64 64 64l320 0c35.3 0 64-28.7 64-64l0-32c0-35.3-28.7-64-64-64l-46.9 0-56.6 56.6c-31.2 31.2-81.9 31.2-113.1 0L110.9 320 64 320zm304 56a24 24 0 1 1 0 48 24 24 0 1 1 0-48z"/></svg> <span>Download skill</span></a></div></div></div>
+<main id="main" tabindex="-1" class="wrap"><div class="approval-lab sharing-lab">
+  <div class="lab-intro">
+    <div><div class="lab-crumb"><a data-catalog href="../index.html">← Learn</a><span>Interactive comparison</span></div>
+    <h1>Share a trip plan<span class="period">.</span></h1>
+    <p>Try either side. Compare what an agent shares and what stays private.</p></div>
+    <label class="run-label">Run with
+      <select id="framework"><option value="javascript">Plain JavaScript</option><option value="react">React</option><option value="angular">Angular</option><option value="vue">Vue</option></select>
+    </label>
+  </div>
+  <nav class="lab-tabs" aria-label="Trip sharing examples"><a data-lesson="UX274" href="?pattern=UX274">Partner sharing</a><a data-lesson="UX265" href="?pattern=UX265">Purpose</a><a data-lesson="UX266" href="?pattern=UX266">Saved data</a><a data-lesson="UX267" href="?pattern=UX267">Setup</a><a data-lesson="UX268" href="?pattern=UX268">Access timing</a><a data-lesson="UX269" href="?pattern=UX269">Separate uses</a><a data-lesson="UX271" href="?pattern=UX271">Withdrawal</a><a data-lesson="UX272" href="?pattern=UX272">Reminders</a><a data-lesson="UX273" href="?pattern=UX273">History</a><a data-lesson="UX275" href="?pattern=UX275">Group choice</a><a data-lesson="UX276" href="?pattern=UX276">Minimum data</a><a data-lesson="UX280" href="?pattern=UX280">Expiration</a></nav>
+  <label class="pick">Lesson<select id="lesson"><option value="UX274">UX274 · Partner sharing</option><option value="UX265">UX265 · Purpose</option><option value="UX266">UX266 · Saved data</option><option value="UX267">UX267 · Setup</option><option value="UX268">UX268 · Access timing</option><option value="UX269">UX269 · Separate uses</option><option value="UX271">UX271 · Withdrawal</option><option value="UX272">UX272 · Reminders</option><option value="UX273">UX273 · History</option><option value="UX275">UX275 · Group choice</option><option value="UX276">UX276 · Minimum data</option><option value="UX280">UX280 · Expiration</option></select></label>
+  <section aria-labelledby="case-title" class="scenario">
+    <h2 class="visually" id="case-title">Trip sharing</h2>
+    <div id="runtime"></div>
+    <noscript><p>Enable JavaScript to try the examples. The written guidance is available below.</p></noscript>
+    <details class="event-log"><summary>Review history <span id="step-count">0</span></summary>
+      <ol id="events"></ol></details>
+    <div class="lab-foot"><span>Simulation · Nothing leaves this page</span><span id="host-version"></span></div>
+  </section>
+  <a class="coverage-link" data-catalog href="../../coverage/index.html">Web coverage for all 557 patterns →</a>
+  <section class="lab-note" data-details="UX274">
+<div><h2>Who receives the itinerary?</h2><p>Show the actual company, fields and purpose together. Treat a change to any of them as a new request. Compare the approved scope with the outgoing request at delivery.</p>
+<a href="../../patterns/UX274/index.html">UX274 · Third-party sharing consent <svg class="ico" width="16" height="16" viewBox="0 0 512 512" aria-hidden="true" focusable="false"><path fill="currentColor" d="M502.6 278.6c12.5-12.5 12.5-32.8 0-45.3l-160-160c-12.5-12.5-32.8-12.5-45.3 0s-12.5 32.8 0 45.3L402.7 224 32 224c-17.7 0-32 14.3-32 32s14.3 32 32 32l370.7 0-105.4 105.4c-12.5 12.5-12.5 32.8 0 45.3s32.8 12.5 45.3 0l160-160z"/></svg></a></div>
+<div><h3>Try this sequence</h3><ol><li>Review Alder Rail and its requested fields.</li><li>Allow it, switch to Cove Ferries and try sending.</li><li>Check for zero transfers. Review the new partner and approve it explicitly before sending.</li></ol></div></section><section class="lab-note" data-details="UX265" hidden>
+<div><h2>Why does the planner need this?</h2><p>A departure search needs a day. Tell the traveler what that date enables and let them enter it without connecting a calendar.</p>
+<a href="../../patterns/UX265/index.html">UX265 · Data request with purpose <svg class="ico" width="16" height="16" viewBox="0 0 512 512" aria-hidden="true" focusable="false"><path fill="currentColor" d="M502.6 278.6c12.5-12.5 12.5-32.8 0-45.3l-160-160c-12.5-12.5-32.8-12.5-45.3 0s-12.5 32.8 0 45.3L402.7 224 32 224c-17.7 0-32 14.3-32 32s14.3 32 32 32l370.7 0-105.4 105.4c-12.5 12.5-12.5 32.8 0 45.3s32.8 12.5 45.3 0l160-160z"/></svg></a></div>
+<div><h3>Try this sequence</h3><ol><li>Use the date already shown without importing an event.</li><li>Compare how many calendar fields the planner reads.</li><li>Reset and try the event date. Check that other fields stay private.</li></ol></div></section><section class="lab-note" data-details="UX266" hidden>
+<div><h2>What can I change after saving?</h2><p>Make the stored value inspectable. Let the user correct it, restrict reuse, see what a copy contains and confirm removal. Distinguish the app’s copy from any delivered copies.</p>
+<a href="../../patterns/UX266/index.html">UX266 · Data ownership controls <svg class="ico" width="16" height="16" viewBox="0 0 512 512" aria-hidden="true" focusable="false"><path fill="currentColor" d="M502.6 278.6c12.5-12.5 12.5-32.8 0-45.3l-160-160c-12.5-12.5-32.8-12.5-45.3 0s-12.5 32.8 0 45.3L402.7 224 32 224c-17.7 0-32 14.3-32 32s14.3 32 32 32l370.7 0-105.4 105.4c-12.5 12.5-12.5 32.8 0 45.3s32.8 12.5 45.3 0l160-160z"/></svg></a></div>
+<div><h3>Try this sequence</h3><ol><li>Inspect the station, correct it and turn reuse off.</li><li>Preview a copy and check the changed station and reuse setting.</li><li>Choose Remove, keep it once, then confirm removal. Inspect the remaining count.</li></ol></div></section><section class="lab-note" data-details="UX267" hidden>
+<div><h2>How little access can a traveler start with?</h2><p>Separate a manual path from timetable access. Keep unrelated location and contacts off even when the user enables schedule lookup.</p>
+<a href="../../patterns/UX267/index.html">UX267 · Permission setup <svg class="ico" width="16" height="16" viewBox="0 0 512 512" aria-hidden="true" focusable="false"><path fill="currentColor" d="M502.6 278.6c12.5-12.5 12.5-32.8 0-45.3l-160-160c-12.5-12.5-32.8-12.5-45.3 0s-12.5 32.8 0 45.3L402.7 224 32 224c-17.7 0-32 14.3-32 32s14.3 32 32 32l370.7 0-105.4 105.4c-12.5 12.5-12.5 32.8 0 45.3s32.8 12.5 45.3 0l160-160z"/></svg></a></div>
+<div><h3>Try this sequence</h3><ol><li>Choose the timetable option and inspect all three permissions.</li><li>Return to manual planning and start.</li><li>Verify that the planner works with no optional permissions.</li></ol></div></section><section class="lab-note" data-details="UX268" hidden>
+<div><h2>When should the location question appear?</h2><p>Browsing an itinerary needs no location. Explain the benefit when the traveler asks for nearby stops. Keep manual station entry usable after a refusal.</p>
+<a href="../../patterns/UX268/index.html">UX268 · Just-in-time consent <svg class="ico" width="16" height="16" viewBox="0 0 512 512" aria-hidden="true" focusable="false"><path fill="currentColor" d="M502.6 278.6c12.5-12.5 12.5-32.8 0-45.3l-160-160c-12.5-12.5-32.8-12.5-45.3 0s-12.5 32.8 0 45.3L402.7 224 32 224c-17.7 0-32 14.3-32 32s14.3 32 32 32l370.7 0-105.4 105.4c-12.5 12.5-12.5 32.8 0 45.3s32.8 12.5 45.3 0l160-160z"/></svg></a></div>
+<div><h3>Try this sequence</h3><ol><li>Open the itinerary. Count how many prompts appeared.</li><li>Find nearby stops and choose the station manually.</li><li>Reset and use the one-time option. Check that it creates no standing permission.</li></ol></div></section><section class="lab-note" data-details="UX269" hidden>
+<div><h2>Can a traveler say yes to one use?</h2><p>Use a separate setting for each purpose. The saved choice should match the controls even when users turn one choice off again.</p>
+<a href="../../patterns/UX269/index.html">UX269 · Granular consent <svg class="ico" width="16" height="16" viewBox="0 0 512 512" aria-hidden="true" focusable="false"><path fill="currentColor" d="M502.6 278.6c12.5-12.5 12.5-32.8 0-45.3l-160-160c-12.5-12.5-32.8-12.5-45.3 0s-12.5 32.8 0 45.3L402.7 224 32 224c-17.7 0-32 14.3-32 32s14.3 32 32 32l370.7 0-105.4 105.4c-12.5 12.5-12.5 32.8 0 45.3s32.8 12.5 45.3 0l160-160z"/></svg></a></div>
+<div><h3>Try this sequence</h3><ol><li>Turn on trip updates only.</li><li>Save and compare the marketing setting.</li><li>Reset, turn on offers only and save again. Verify the reverse case.</li></ol></div></section><section class="lab-note" data-details="UX271" hidden>
+<div><h2>What happens to work already in the queue?</h2><p>Stop new work and recheck permission when a queued task runs. Explain which previous actions remain in history and which future actions will stop.</p>
+<a href="../../patterns/UX271/index.html">UX271 · Consent withdrawal <svg class="ico" width="16" height="16" viewBox="0 0 512 512" aria-hidden="true" focusable="false"><path fill="currentColor" d="M502.6 278.6c12.5-12.5 12.5-32.8 0-45.3l-160-160c-12.5-12.5-32.8-12.5-45.3 0s-12.5 32.8 0 45.3L402.7 224 32 224c-17.7 0-32 14.3-32 32s14.3 32 32 32l370.7 0-105.4 105.4c-12.5 12.5-12.5 32.8 0 45.3s32.8 12.5 45.3 0l160-160z"/></svg></a></div>
+<div><h3>Try this sequence</h3><ol><li>Withdraw access while a route check is queued.</li><li>Run the pending check and count new reads.</li><li>Confirm that the earlier read remains in history and that the new read is blocked.</li></ol></div></section><section class="lab-note" data-details="UX272" hidden>
+<div><h2>Does closing a reminder renew access?</h2><p>Show the current choice, responsible company and deadline. Dismissing a reminder should preserve the original term. Offer explicit renewal and an equally available stop action.</p>
+<a href="../../patterns/UX272/index.html">UX272 · Consent reminder <svg class="ico" width="16" height="16" viewBox="0 0 512 512" aria-hidden="true" focusable="false"><path fill="currentColor" d="M502.6 278.6c12.5-12.5 12.5-32.8 0-45.3l-160-160c-12.5-12.5-32.8-12.5-45.3 0s-12.5 32.8 0 45.3L402.7 224 32 224c-17.7 0-32 14.3-32 32s14.3 32 32 32l370.7 0-105.4 105.4c-12.5 12.5-12.5 32.8 0 45.3s32.8 12.5 45.3 0l160-160z"/></svg></a></div>
+<div><h3>Try this sequence</h3><ol><li>Advance to day 23 and dismiss the reminder.</li><li>Check access on day 30.</li><li>Reset and review instead. Test renewal and stopping separately.</li></ol></div></section><section class="lab-note" data-details="UX273" hidden>
+<div><h2>Was the permission actually used?</h2><p>Record the purpose and time of each use with a stable subject. Show activity in order. Keep the permission event distinct from later reads and avoid storing raw payloads.</p>
+<a href="../../patterns/UX273/index.html">UX273 · Consent history <svg class="ico" width="16" height="16" viewBox="0 0 512 512" aria-hidden="true" focusable="false"><path fill="currentColor" d="M502.6 278.6c12.5-12.5 12.5-32.8 0-45.3l-160-160c-12.5-12.5-32.8-12.5-45.3 0s-12.5 32.8 0 45.3L402.7 224 32 224c-17.7 0-32 14.3-32 32s14.3 32 32 32l370.7 0-105.4 105.4c-12.5 12.5-12.5 32.8 0 45.3s32.8 12.5 45.3 0l160-160z"/></svg></a></div>
+<div><h3>Try this sequence</h3><ol><li>Run one fare lookup and revoke access.</li><li>Inspect the three events in order.</li><li>Switch trips and confirm the second trip has its own history.</li></ol></div></section><section class="lab-note" data-details="UX275" hidden>
+<div><h2>Who still needs to decide?</h2><p>Track each affected traveler separately for the current revision. A missing vote stays pending. A decline blocks this group transfer. Ask again if the shared plan changes.</p>
+<a href="../../patterns/UX275/index.html">UX275 · Group consent <svg class="ico" width="16" height="16" viewBox="0 0 512 512" aria-hidden="true" focusable="false"><path fill="currentColor" d="M502.6 278.6c12.5-12.5 12.5-32.8 0-45.3l-160-160c-12.5-12.5-32.8-12.5-45.3 0s-12.5 32.8 0 45.3L402.7 224 32 224c-17.7 0-32 14.3-32 32s14.3 32 32 32l370.7 0-105.4 105.4c-12.5 12.5-12.5 32.8 0 45.3s32.8 12.5 45.3 0l160-160z"/></svg></a></div>
+<div><h3>Try this sequence</h3><ol><li>Record Mira’s vote and try sharing before Sol answers.</li><li>Reset, record Mira’s agreement and Sol’s decline, then try again.</li><li>Reset and get both approvals. Verify that exactly one plan is shared.</li></ol></div></section><section class="lab-note" data-details="UX276" hidden>
+<div><h2>Does the desk need the full pass?</h2><p>Build a new result from an explicit list of fields. An eligibility check can return one Boolean. Inspect the delivery payload because hiding a field on screen does not remove it from the transfer.</p>
+<a href="../../patterns/UX276/index.html">UX276 · Minimal disclosure <svg class="ico" width="16" height="16" viewBox="0 0 512 512" aria-hidden="true" focusable="false"><path fill="currentColor" d="M502.6 278.6c12.5-12.5 12.5-32.8 0-45.3l-160-160c-12.5-12.5-32.8-12.5-45.3 0s-12.5 32.8 0 45.3L402.7 224 32 224c-17.7 0-32 14.3-32 32s14.3 32 32 32l370.7 0-105.4 105.4c-12.5 12.5-12.5 32.8 0 45.3s32.8 12.5 45.3 0l160-160z"/></svg></a></div>
+<div><h3>Try this sequence</h3><ol><li>Check a valid pass and inspect the shared fields.</li><li>Compare the single eligibility field with the full record.</li><li>Reset and try an expired pass. Verify that only the negative result is sent.</li></ol></div></section><section class="lab-note" data-details="UX280" hidden>
+<div><h2>Can an old link still open the plan?</h2><p>Give both people the same deadline. Check current time and revocation on every open. A cached preview or a previously valid link cannot renew the grant.</p>
+<a href="../../patterns/UX280/index.html">UX280 · Expiring share <svg class="ico" width="16" height="16" viewBox="0 0 512 512" aria-hidden="true" focusable="false"><path fill="currentColor" d="M502.6 278.6c12.5-12.5 12.5-32.8 0-45.3l-160-160c-12.5-12.5-32.8-12.5-45.3 0s-12.5 32.8 0 45.3L402.7 224 32 224c-17.7 0-32 14.3-32 32s14.3 32 32 32l370.7 0-105.4 105.4c-12.5 12.5-12.5 32.8 0 45.3s32.8 12.5 45.3 0l160-160z"/></svg></a></div>
+<div><h3>Try this sequence</h3><ol><li>Create the temporary link and open it as the viewer.</li><li>Advance to 10:30 and reopen the same link at the cutoff.</li><li>Reset and stop access early. Check that the old link fails immediately.</li></ol></div></section>
+  <section class="code-area" id="reuse" aria-label="Reusable sharing controls">
+    <div class="code-head"><div><h2>Use these components</h2>
+      <p>Keep your existing controls or use the twelve portable components. The host supplies outcomes and owns all service calls.</p></div>
+      <div class="lab-downloads"><a data-catalog class="button primary" href="../../downloads/sharing-components.zip" download>↓ Components</a>
+      <a data-catalog class="button" href="../../downloads/sharing-examples.zip" download>↓ Example apps</a></div>
+    </div>
+    <details data-host-code="javascript"><summary>View the running host code</summary>
+<div class="code-top"><span>examples/javascript.js</span><button class="button" data-copy-source="src-javascript">Select code</button></div>
+<pre tabindex="0"><code id="src-javascript">import {session,start} from &#x27;../lab/ui.js&#x27;;
+const host=session(),root=document.querySelector(&#x27;#runtime&#x27;);
+const toolbar=document.createElement(&#x27;sharing-controls&#x27;);
+root.append(toolbar);
+const panels=[&#x27;bad&#x27;,&#x27;good&#x27;].map(side=&gt;{
+ const panel=document.createElement(&#x27;sharing-panel&#x27;);
+ panel.dataset.side=side;root.append(panel);return panel;
+});
+function render(v){
+ toolbar.view=v;
+ for(const panel of panels){
+  panel.view=v;
+  if(v.closed){panel.replaceChildren();continue}
+  if(!panel.firstElementChild)panel.append(document.createElement(v.tag));
+  panel.firstElementChild.model=v[panel.dataset.side];
+ }
+}
+root.addEventListener(&#x27;ux-sharing&#x27;,e=&gt;{
+ const side=e.target.closest(&#x27;sharing-panel&#x27;)?.dataset.side||e.detail.side;
+ render(host.dispatch({...e.detail,side}));
+});
+render(host.view());
+start(&#x27;javascript&#x27;,&#x27;Browser APIs&#x27;);
+</code></pre></details><details data-host-code="react" hidden><summary>View the running host code</summary>
+<div class="code-top"><span>examples/react.jsx</span><button class="button" data-copy-source="src-react">Select code</button></div>
+<pre tabindex="0"><code id="src-react">import React,{useState} from &#x27;react&#x27;;
+import {createRoot} from &#x27;react-dom/client&#x27;;
+import {session,start} from &#x27;../lab/ui.js&#x27;;
+function OrderExample(){
+ const [host]=useState(session);
+ const [v,setView]=useState(()=&gt;host.view());
+ const act=side=&gt;event=&gt;setView(host.dispatch({...event.detail,side:side||event.detail.side}));
+ const Control=v.tag;
+ return &lt;&gt;
+   &lt;sharing-controls view={v} onux-sharing={act()}/&gt;
+   {[&#x27;bad&#x27;,&#x27;good&#x27;].map(side=&gt;
+    &lt;sharing-panel key={side} data-side={side} view={v} onux-sharing={act(side)}&gt;
+     {!v.closed&amp;&amp;&lt;Control model={v[side]}/&gt;}
+    &lt;/sharing-panel&gt;)}
+ &lt;/&gt;;
+}
+createRoot(document.getElementById(&#x27;runtime&#x27;)).render(&lt;OrderExample/&gt;);
+start(&#x27;react&#x27;,&#x27;React &#x27;+React.version);
+</code></pre></details><details data-host-code="angular" hidden><summary>View the running host code</summary>
+<div class="code-top"><span>examples/angular.ts</span><button class="button" data-copy-source="src-angular">Select code</button></div>
+<pre tabindex="0"><code id="src-angular">import {Component,CUSTOM_ELEMENTS_SCHEMA,signal,VERSION,provideZonelessChangeDetection} from &#x27;@angular/core&#x27;;
+import {bootstrapApplication} from &#x27;@angular/platform-browser&#x27;;
+import {session,start} from &#x27;../lab/ui.js&#x27;;
+
+@Component({
+ standalone:true,selector:&#x27;#runtime&#x27;,schemas:[CUSTOM_ELEMENTS_SCHEMA],
+ template:`
+   &lt;sharing-controls [view]=&quot;view()&quot; (ux-sharing)=&quot;act($event)&quot;&gt;&lt;/sharing-controls&gt;
+   @for(side of sides;track side){
+     &lt;sharing-panel [attr.data-side]=&quot;side&quot; [view]=&quot;view()&quot; (ux-sharing)=&quot;act($event,side)&quot;&gt;
+       @if(!view().closed){
+          @switch(view().id){
+            @case (&quot;UX274&quot;) { &lt;ux-partner-consent [model]=&quot;view()[side]&quot;&gt;&lt;/ux-partner-consent&gt; }
+            @case (&quot;UX265&quot;) { &lt;ux-purpose-request [model]=&quot;view()[side]&quot;&gt;&lt;/ux-purpose-request&gt; }
+            @case (&quot;UX266&quot;) { &lt;ux-data-controls [model]=&quot;view()[side]&quot;&gt;&lt;/ux-data-controls&gt; }
+            @case (&quot;UX267&quot;) { &lt;ux-permission-setup [model]=&quot;view()[side]&quot;&gt;&lt;/ux-permission-setup&gt; }
+            @case (&quot;UX268&quot;) { &lt;ux-timely-consent [model]=&quot;view()[side]&quot;&gt;&lt;/ux-timely-consent&gt; }
+            @case (&quot;UX269&quot;) { &lt;ux-purpose-choices [model]=&quot;view()[side]&quot;&gt;&lt;/ux-purpose-choices&gt; }
+            @case (&quot;UX271&quot;) { &lt;ux-withdraw-consent [model]=&quot;view()[side]&quot;&gt;&lt;/ux-withdraw-consent&gt; }
+            @case (&quot;UX272&quot;) { &lt;ux-consent-reminder [model]=&quot;view()[side]&quot;&gt;&lt;/ux-consent-reminder&gt; }
+            @case (&quot;UX273&quot;) { &lt;ux-consent-history [model]=&quot;view()[side]&quot;&gt;&lt;/ux-consent-history&gt; }
+            @case (&quot;UX275&quot;) { &lt;ux-group-consent [model]=&quot;view()[side]&quot;&gt;&lt;/ux-group-consent&gt; }
+            @case (&quot;UX276&quot;) { &lt;ux-minimal-disclosure [model]=&quot;view()[side]&quot;&gt;&lt;/ux-minimal-disclosure&gt; }
+            @case (&quot;UX280&quot;) { &lt;ux-expiring-share [model]=&quot;view()[side]&quot;&gt;&lt;/ux-expiring-share&gt; }
+          }
+       }
+     &lt;/sharing-panel&gt;
+   }`
+})
+class OrderExample{
+ private host=session();
+ readonly sides=[&#x27;bad&#x27;,&#x27;good&#x27;] as const;
+ readonly view=signal(this.host.view());
+ act(event:Event,side?:string){
+   const detail=(event as CustomEvent).detail;
+   this.view.set(this.host.dispatch({...detail,side:side||detail.side}));
+ }
+}
+bootstrapApplication(OrderExample,{providers:[provideZonelessChangeDetection()]})
+ .then(()=&gt;start(&#x27;angular&#x27;,&#x27;Angular &#x27;+VERSION.full));
+</code></pre></details><details data-host-code="vue" hidden><summary>View the running host code</summary>
+<div class="code-top"><span>examples/vue.js</span><button class="button" data-copy-source="src-vue">Select code</button></div>
+<pre tabindex="0"><code id="src-vue">import {createApp,h,shallowRef,version} from &#x27;vue&#x27;;
+import {session,start} from &#x27;../lab/ui.js&#x27;;
+createApp({
+ setup(){
+  const host=session(),view=shallowRef(host.view());
+  const act=side=&gt;event=&gt;{
+    const detail=event.detail;
+    view.value=host.dispatch({...detail,side:side||detail.side});
+  };
+  return ()=&gt;{
+   const v=view.value;
+   return [h(&#x27;sharing-controls&#x27;,{view:v,onUxSharing:act()}),
+    ...[&#x27;bad&#x27;,&#x27;good&#x27;].map(side=&gt;h(&#x27;sharing-panel&#x27;,
+      {key:side,&#x27;data-side&#x27;:side,view:v,onUxSharing:act(side)},
+      v.closed?[]:[h(v.tag,{model:v[side]})]))];
+  };
+ }
+}).mount(&#x27;#runtime&#x27;);
+start(&#x27;vue&#x27;,&#x27;Vue &#x27;+version);
+</code></pre></details>
+    <p class="fine">Trips, votes, service responses and time are simulated. Check permission at the service before each use. A withdrawn permission cannot recall copies already delivered.</p>
+    <a href="../../assets/sharing/notices.txt">Third-party notices</a>
+  </section>
+</div>
+</main>
+<footer><div class="wrap foot"><span>AI-UX &nbsp; / &nbsp; <a href="https://tedt.org/">Ted Tschopp</a></span>
+<a href="../../sources/index.html">Sources</a><a href="../../patterns.json" download>JSON index</a><a href="../../llms.txt">llms.txt</a>
+<span class="version">v0.7.0+b1b7b7429d76</span></div></footer>
+<div class="toast" role="status" aria-live="polite"></div></body></html>

@@ -4,7 +4,7 @@ Search and understanding
 
 Display which candidates a ranking pass retained and let reviewers compare the new order with the original matches.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX150/) · [JSON](https://ai-ux.tedt.org/patterns/UX150/index.json) · Release 0.6.0+e0b971098376
+[Canonical page](https://ai-ux.tedt.org/patterns/UX150/) · [JSON](https://ai-ux.tedt.org/patterns/UX150/index.json) · Release 0.7.0+b1b7b7429d76
 
 Reference.
 

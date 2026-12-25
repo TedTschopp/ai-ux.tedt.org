@@ -4,7 +4,7 @@ Voice and multimodal interaction
 
 Use an intentional movement such as a swipe or hand pose to select or manipulate an object.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX338/) · [JSON](https://ai-ux.tedt.org/patterns/UX338/index.json) · Release 0.6.0+e0b971098376
+[Canonical page](https://ai-ux.tedt.org/patterns/UX338/) · [JSON](https://ai-ux.tedt.org/patterns/UX338/index.json) · Release 0.7.0+b1b7b7429d76
 
 Reference.
 

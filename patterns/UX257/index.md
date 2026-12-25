@@ -4,7 +4,7 @@ Feedback and recovery
 
 Make repeat attempts safe and indicate when a previous request has already taken effect.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX257/) · [JSON](https://ai-ux.tedt.org/patterns/UX257/index.json) · Release 0.6.0+e0b971098376
+[Canonical page](https://ai-ux.tedt.org/patterns/UX257/) · [JSON](https://ai-ux.tedt.org/patterns/UX257/index.json) · Release 0.7.0+b1b7b7429d76
 
 Reference with illustration.
 

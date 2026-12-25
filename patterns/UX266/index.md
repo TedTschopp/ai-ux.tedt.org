@@ -4,15 +4,71 @@ Data and consent
 
 Give users a place to inspect, export, correct or remove stored information and adjust whether it can be reused.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX266/) · [JSON](https://ai-ux.tedt.org/patterns/UX266/index.json) · Release 0.6.0+e0b971098376
+[Canonical page](https://ai-ux.tedt.org/patterns/UX266/) · [JSON](https://ai-ux.tedt.org/patterns/UX266/index.json) · Release 0.7.0+b1b7b7429d76
 
 Reference.
 
-No interactive demo, verified tests or verified component package in this release.
+[Try the comparison](https://ai-ux.tedt.org/learn/sharing/?pattern=UX266)
+
+Use these controls when an application stores personal preferences for future suggestions.
+
+Saved preference → Inspect or correct → Restrict reuse → Copy preview → Keep or confirm removal
+
+Use Tab to inspect each operation. Keep the safe choice first in the removal step. Announce the remaining record count.
+
+Some records have mandatory retention periods. State which record must remain and which uses the user can still stop.
+
+## Portable code
+
+[ux-data-controls](https://ai-ux.tedt.org/downloads/sharing-components.zip) · [Host examples](https://ai-ux.tedt.org/downloads/sharing-examples.zip)
+
+Web integrations tested with Plain JavaScript, React, Angular, Vue.
+
+The browser simulates consent decisions. Inspect the actual recipient and enforce scope at delivery.
+
+## Guidance
+
+Make the stored value inspectable. Let the user correct it, restrict reuse, see what a copy contains and confirm removal. Distinguish the app’s copy from any delivered copies.
+
+## Editing only changes a label
+
+**Impact.** The stored record continues to supply incorrect suggestions.
+
+**How to check.** Correct the departure and compare a new export with the displayed value.
+
+**Correction.** Apply changes to the underlying record and regenerate the copy from current values.
+
+**Regression test.** Correct to East Bank, stop reuse and inspect the copy for both changes.
+
+**Example severity.** High
+
+**Check for false alarms.** A read-only summary may take time to reflect a completed edit. Check the authoritative copy.
+
+Privacy · Trust
+
+## Remove only hides the record
+
+**Impact.** A traveler believes a stored preference is gone while the planner keeps using it.
+
+**How to check.** Confirm removal, then inspect retained data and the next suggestion.
+
+**Correction.** Offer a clear keep option, remove the reusable record and report what remains.
+
+**Regression test.** Keep it once and confirm it survives. Then remove it and expect zero stored stations.
+
+**Example severity.** High
+
+**Check for false alarms.** A retained audit event is distinct from a reusable preference.
+
+Privacy · Consent · Accessibility
+
+## Related patterns
+
+[UX271](../UX271/index.md) · [UX273](../UX273/index.md) · [UX277](../UX277/index.md)
 
 ## Alternate terms
 
-Privacy & Data Usage Controls · Data Ownership & Control · Design for data privacy & controls · Data ownership · Settings / Privacy
+remove stored data · Privacy & Data Usage Controls · Data Ownership & Control · Design for data privacy & controls · Data ownership · Settings / Privacy
 
 ## Sources
 

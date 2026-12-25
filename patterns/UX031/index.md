@@ -4,7 +4,7 @@ Conversation and navigation
 
 Group and filter threads with one or more descriptive tags.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX031/) · [JSON](https://ai-ux.tedt.org/patterns/UX031/index.json) · Release 0.6.0+e0b971098376
+[Canonical page](https://ai-ux.tedt.org/patterns/UX031/) · [JSON](https://ai-ux.tedt.org/patterns/UX031/index.json) · Release 0.7.0+b1b7b7429d76
 
 Reference.
 

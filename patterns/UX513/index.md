@@ -4,7 +4,7 @@ Results and editing
 
 Choose the display for the object the user is working with, such as a booking, document or task, based on their current goal.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX513/) · [JSON](https://ai-ux.tedt.org/patterns/UX513/index.json) · Release 0.6.0+e0b971098376
+[Canonical page](https://ai-ux.tedt.org/patterns/UX513/) · [JSON](https://ai-ux.tedt.org/patterns/UX513/index.json) · Release 0.7.0+b1b7b7429d76
 
 Reference.
 

@@ -4,7 +4,7 @@ Feedback and recovery
 
 Name what failed and what the system already did, especially when a task involved external changes.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX254/) · [JSON](https://ai-ux.tedt.org/patterns/UX254/index.json) · Release 0.6.0+e0b971098376
+[Canonical page](https://ai-ux.tedt.org/patterns/UX254/) · [JSON](https://ai-ux.tedt.org/patterns/UX254/index.json) · Release 0.7.0+b1b7b7429d76
 
 Reference.
 

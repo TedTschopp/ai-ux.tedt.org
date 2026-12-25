@@ -4,7 +4,7 @@ Interface components
 
 Focus attention on a decision or short task and return the user to the original view on completion or dismissal.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX463/) · [JSON](https://ai-ux.tedt.org/patterns/UX463/index.json) · Release 0.6.0+e0b971098376
+[Canonical page](https://ai-ux.tedt.org/patterns/UX463/) · [JSON](https://ai-ux.tedt.org/patterns/UX463/index.json) · Release 0.7.0+b1b7b7429d76
 
 Reference.
 

@@ -4,7 +4,7 @@ Voice and multimodal interaction
 
 Conduct an interactive task through a telephone call, introducing the assistant and providing a fallback to a person.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX312/) · [JSON](https://ai-ux.tedt.org/patterns/UX312/index.json) · Release 0.6.0+e0b971098376
+[Canonical page](https://ai-ux.tedt.org/patterns/UX312/) · [JSON](https://ai-ux.tedt.org/patterns/UX312/index.json) · Release 0.7.0+b1b7b7429d76
 
 Reference.
 

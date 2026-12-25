@@ -4,7 +4,7 @@ Results and editing
 
 Replace only the marked region of a response while preserving the rest of the work.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX116/) · [JSON](https://ai-ux.tedt.org/patterns/UX116/index.json) · Release 0.6.0+e0b971098376
+[Canonical page](https://ai-ux.tedt.org/patterns/UX116/) · [JSON](https://ai-ux.tedt.org/patterns/UX116/index.json) · Release 0.7.0+b1b7b7429d76
 
 Reference.
 

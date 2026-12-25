@@ -4,7 +4,7 @@ Data visualization
 
 Divide a total into labeled parts and link the chart to values or a table for closer inspection.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX470/) · [JSON](https://ai-ux.tedt.org/patterns/UX470/index.json) · Release 0.6.0+e0b971098376
+[Canonical page](https://ai-ux.tedt.org/patterns/UX470/) · [JSON](https://ai-ux.tedt.org/patterns/UX470/index.json) · Release 0.7.0+b1b7b7429d76
 
 Reference.
 

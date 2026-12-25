@@ -4,7 +4,7 @@ Context and personalization
 
 Identify a disconnected or expired integration and offer a way to restore it without abandoning the task.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX083/) · [JSON](https://ai-ux.tedt.org/patterns/UX083/index.json) · Release 0.6.0+e0b971098376
+[Canonical page](https://ai-ux.tedt.org/patterns/UX083/) · [JSON](https://ai-ux.tedt.org/patterns/UX083/index.json) · Release 0.7.0+b1b7b7429d76
 
 Reference.
 

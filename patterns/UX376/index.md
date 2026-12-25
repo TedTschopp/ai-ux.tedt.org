@@ -4,7 +4,7 @@ Agent coordination
 
 Alternate actions with observations so an agent can adjust subsequent steps based on what happened.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX376/) · [JSON](https://ai-ux.tedt.org/patterns/UX376/index.json) · Release 0.6.0+e0b971098376
+[Canonical page](https://ai-ux.tedt.org/patterns/UX376/) · [JSON](https://ai-ux.tedt.org/patterns/UX376/index.json) · Release 0.7.0+b1b7b7429d76
 
 Reference.
 

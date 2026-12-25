@@ -4,7 +4,7 @@ Design system workflows
 
 Let the designer choose the component library a generator should follow and review updates to that library.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX490/) · [JSON](https://ai-ux.tedt.org/patterns/UX490/index.json) · Release 0.6.0+e0b971098376
+[Canonical page](https://ai-ux.tedt.org/patterns/UX490/) · [JSON](https://ai-ux.tedt.org/patterns/UX490/index.json) · Release 0.7.0+b1b7b7429d76
 
 Reference.
 

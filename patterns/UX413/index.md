@@ -4,7 +4,7 @@ Collaboration and knowledge
 
 Anchor replies to a selected passage or object so people can discuss a change where it appears.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX413/) · [JSON](https://ai-ux.tedt.org/patterns/UX413/index.json) · Release 0.6.0+e0b971098376
+[Canonical page](https://ai-ux.tedt.org/patterns/UX413/) · [JSON](https://ai-ux.tedt.org/patterns/UX413/index.json) · Release 0.7.0+b1b7b7429d76
 
 Reference.
 
