@@ -4,7 +4,7 @@ Progress and monitoring
 
 List queries and discoveries as the report takes shape, with links from findings to evidence.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX205/) · [JSON](https://ai-ux.tedt.org/patterns/UX205/index.json) · Release 0.9.0+1bf6b01d55a7
+[Canonical page](https://ai-ux.tedt.org/patterns/UX205/) · [JSON](https://ai-ux.tedt.org/patterns/UX205/index.json) · Release 0.10.0+226b202a8420
 
 Reference.
 

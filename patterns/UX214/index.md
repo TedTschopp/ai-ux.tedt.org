@@ -4,7 +4,7 @@ Progress and monitoring
 
 Plot scheduled demand against a usage limit and move work to another time to avoid overloading a service.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX214/) · [JSON](https://ai-ux.tedt.org/patterns/UX214/index.json) · Release 0.9.0+1bf6b01d55a7
+[Canonical page](https://ai-ux.tedt.org/patterns/UX214/) · [JSON](https://ai-ux.tedt.org/patterns/UX214/index.json) · Release 0.10.0+226b202a8420
 
 Reference.
 

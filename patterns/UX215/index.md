@@ -4,7 +4,7 @@ Progress and monitoring
 
 Show consumed resources and remaining allowance during a run so users can intervene before costs accumulate.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX215/) · [JSON](https://ai-ux.tedt.org/patterns/UX215/index.json) · Release 0.9.0+1bf6b01d55a7
+[Canonical page](https://ai-ux.tedt.org/patterns/UX215/) · [JSON](https://ai-ux.tedt.org/patterns/UX215/index.json) · Release 0.10.0+226b202a8420
 
 Reference.
 

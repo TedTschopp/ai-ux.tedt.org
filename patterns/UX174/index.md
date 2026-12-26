@@ -4,7 +4,7 @@ Delegation and permissions
 
 Warn that a consequential step is about to happen, with time and a clear way to intervene.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX174/) · [JSON](https://ai-ux.tedt.org/patterns/UX174/index.json) · Release 0.9.0+1bf6b01d55a7
+[Canonical page](https://ai-ux.tedt.org/patterns/UX174/) · [JSON](https://ai-ux.tedt.org/patterns/UX174/index.json) · Release 0.10.0+226b202a8420
 
 Reference.
 

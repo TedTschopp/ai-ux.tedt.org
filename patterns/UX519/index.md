@@ -4,7 +4,7 @@ Interface components
 
 Identify the current screen and group Back, Done or other screen-level actions around its title.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX519/) · [JSON](https://ai-ux.tedt.org/patterns/UX519/index.json) · Release 0.9.0+1bf6b01d55a7
+[Canonical page](https://ai-ux.tedt.org/patterns/UX519/) · [JSON](https://ai-ux.tedt.org/patterns/UX519/index.json) · Release 0.10.0+226b202a8420
 
 Reference.
 

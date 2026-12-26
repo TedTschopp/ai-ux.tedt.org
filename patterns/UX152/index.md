@@ -4,7 +4,7 @@ Search and understanding
 
 Represent concepts as connected nodes so users can explore relationships and move from one item to another.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX152/) · [JSON](https://ai-ux.tedt.org/patterns/UX152/index.json) · Release 0.9.0+1bf6b01d55a7
+[Canonical page](https://ai-ux.tedt.org/patterns/UX152/) · [JSON](https://ai-ux.tedt.org/patterns/UX152/index.json) · Release 0.10.0+226b202a8420
 
 Reference.
 

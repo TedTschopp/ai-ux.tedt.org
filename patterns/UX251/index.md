@@ -4,15 +4,71 @@ Feedback and recovery
 
 Let the user identify a problem, supply a correction and understand how their input will be used.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX251/) · [JSON](https://ai-ux.tedt.org/patterns/UX251/index.json) · Release 0.9.0+1bf6b01d55a7
+[Canonical page](https://ai-ux.tedt.org/patterns/UX251/) · [JSON](https://ai-ux.tedt.org/patterns/UX251/index.json) · Release 0.10.0+226b202a8420
 
 Reference.
 
-No interactive demo, verified tests or verified component package in this release.
+[Try the comparison](https://ai-ux.tedt.org/learn/field/?pattern=UX251)
+
+Show the old and proposed values and state where the suggestion goes.
+
+Suggest a correction → Propose a place → Review your suggestion → Suggestion queued
+
+Use Tab to reach Edit place. Choose with Enter or Space. Press Escape where Cancel is available. Announce changes and keep focus with the chosen note.
+
+An authorized editor can deliberately use a separate publish operation.
+
+## Portable code
+
+[ux-targeted-edit](https://ai-ux.tedt.org/downloads/field-components.zip) · [Host examples](https://ai-ux.tedt.org/downloads/field-examples.zip)
+
+Web integrations tested with Plain JavaScript, React, Angular, Vue.
+
+The field notes, people, devices and reports are simulated. Verify actual transfers and saved state in a test environment.
+
+## Guidance
+
+Show the old and proposed values and state where the suggestion goes. Keep the original until a reviewer accepts the change.
+
+## A suggestion overwrites the answer
+
+**Impact.** An unverified correction silently becomes a shared fact.
+
+**How to check.** Compare the published value, pending suggestion and revision after submission.
+
+**Correction.** Store a suggestion with the original value and version in a review queue.
+
+**Regression test.** Submit a replacement. Keep the shared record unchanged with one suggestion pending.
+
+**Example severity.** High
+
+**Check for false alarms.** An authorized editor can deliberately use a separate publish operation.
+
+Accessibility · Consent · Privacy · Trust
+
+## A draft enables extra data use
+
+**Impact.** A correction is reused beyond the purpose the person chose.
+
+**How to check.** Inspect secondary requests when submitting and dismissing the correction.
+
+**Correction.** Separate review from optional reuse and send only the field under review.
+
+**Regression test.** Cancel after editing. Neither a suggestion nor a secondary request should leave.
+
+**Example severity.** High
+
+**Check for false alarms.** A user might already have an independently recorded choice for the same purpose.
+
+Accessibility · Consent · Privacy · Trust
+
+## Related patterns
+
+[UX250](../UX250/index.md) · [UX260](../UX260/index.md) · [UX269](../UX269/index.md)
 
 ## Alternate terms
 
-Feedback · Design to capture user feedback · Provide Feedback · Trust and confidence
+submit a field correction · Feedback · Design to capture user feedback · Provide Feedback · Trust and confidence
 
 ## Sources
 

@@ -4,7 +4,7 @@ Results and editing
 
 Translate a prompt or sketch into a reviewable screen or prototype that can be edited further.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX142/) · [JSON](https://ai-ux.tedt.org/patterns/UX142/index.json) · Release 0.9.0+1bf6b01d55a7
+[Canonical page](https://ai-ux.tedt.org/patterns/UX142/) · [JSON](https://ai-ux.tedt.org/patterns/UX142/index.json) · Release 0.10.0+226b202a8420
 
 Reference.
 

@@ -4,7 +4,7 @@ Sign-in and security
 
 Collect a temporary code from a text message or authenticator, then make success or expiry clear.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX293/) · [JSON](https://ai-ux.tedt.org/patterns/UX293/index.json) · Release 0.9.0+1bf6b01d55a7
+[Canonical page](https://ai-ux.tedt.org/patterns/UX293/) · [JSON](https://ai-ux.tedt.org/patterns/UX293/index.json) · Release 0.10.0+226b202a8420
 
 Reference.
 

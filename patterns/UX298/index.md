@@ -4,7 +4,7 @@ Sign-in and security
 
 Ask the user to complete a short task that distinguishes human input from automated submissions.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX298/) · [JSON](https://ai-ux.tedt.org/patterns/UX298/index.json) · Release 0.9.0+1bf6b01d55a7
+[Canonical page](https://ai-ux.tedt.org/patterns/UX298/) · [JSON](https://ai-ux.tedt.org/patterns/UX298/index.json) · Release 0.10.0+226b202a8420
 
 Reference.
 

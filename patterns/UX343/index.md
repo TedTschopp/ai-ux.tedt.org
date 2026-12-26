@@ -4,7 +4,7 @@ Shopping and payments
 
 Show the item, price and purchase action inside the current experience and return a clear receipt.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX343/) · [JSON](https://ai-ux.tedt.org/patterns/UX343/index.json) · Release 0.9.0+1bf6b01d55a7
+[Canonical page](https://ai-ux.tedt.org/patterns/UX343/) · [JSON](https://ai-ux.tedt.org/patterns/UX343/index.json) · Release 0.10.0+226b202a8420
 
 Reference.
 

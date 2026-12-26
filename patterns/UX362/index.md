@@ -4,7 +4,7 @@ Agent coordination
 
 Package a successful sequence of actions for reuse and make it available from a skills library.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX362/) · [JSON](https://ai-ux.tedt.org/patterns/UX362/index.json) · Release 0.9.0+1bf6b01d55a7
+[Canonical page](https://ai-ux.tedt.org/patterns/UX362/) · [JSON](https://ai-ux.tedt.org/patterns/UX362/index.json) · Release 0.10.0+226b202a8420
 
 Reference.
 

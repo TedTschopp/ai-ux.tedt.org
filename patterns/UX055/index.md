@@ -4,7 +4,7 @@ Prompts and inputs
 
 Allow a user to change a submitted request and run it again with the relevant prior context.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX055/) · [JSON](https://ai-ux.tedt.org/patterns/UX055/index.json) · Release 0.9.0+1bf6b01d55a7
+[Canonical page](https://ai-ux.tedt.org/patterns/UX055/) · [JSON](https://ai-ux.tedt.org/patterns/UX055/index.json) · Release 0.10.0+226b202a8420
 
 Reference.
 

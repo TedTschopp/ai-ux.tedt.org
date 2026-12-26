@@ -4,7 +4,7 @@ Interface components
 
 Display all available choices together and let users select one, clearing the previously selected option.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX547/) · [JSON](https://ai-ux.tedt.org/patterns/UX547/index.json) · Release 0.9.0+1bf6b01d55a7
+[Canonical page](https://ai-ux.tedt.org/patterns/UX547/) · [JSON](https://ai-ux.tedt.org/patterns/UX547/index.json) · Release 0.10.0+226b202a8420
 
 Reference.
 

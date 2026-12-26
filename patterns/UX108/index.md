@@ -4,7 +4,7 @@ Results and editing
 
 Place multiple results in rows and columns that people can sort, compare and edit in bulk.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX108/) · [JSON](https://ai-ux.tedt.org/patterns/UX108/index.json) · Release 0.9.0+1bf6b01d55a7
+[Canonical page](https://ai-ux.tedt.org/patterns/UX108/) · [JSON](https://ai-ux.tedt.org/patterns/UX108/index.json) · Release 0.10.0+226b202a8420
 
 Reference.
 

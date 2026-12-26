@@ -4,7 +4,7 @@ Feedback and recovery
 
 Point to a missing, invalid or ambiguous input and show how to fix it while preserving other entries.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX253/) · [JSON](https://ai-ux.tedt.org/patterns/UX253/index.json) · Release 0.9.0+1bf6b01d55a7
+[Canonical page](https://ai-ux.tedt.org/patterns/UX253/) · [JSON](https://ai-ux.tedt.org/patterns/UX253/index.json) · Release 0.10.0+226b202a8420
 
 Reference.
 

@@ -4,7 +4,7 @@ Sign-in and security
 
 Provide backup codes that a user can store for times when the usual authentication method is unavailable.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX294/) · [JSON](https://ai-ux.tedt.org/patterns/UX294/index.json) · Release 0.9.0+1bf6b01d55a7
+[Canonical page](https://ai-ux.tedt.org/patterns/UX294/) · [JSON](https://ai-ux.tedt.org/patterns/UX294/index.json) · Release 0.10.0+226b202a8420
 
 Reference.
 

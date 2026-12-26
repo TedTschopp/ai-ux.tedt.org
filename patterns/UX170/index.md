@@ -4,7 +4,7 @@ Delegation and permissions
 
 Make the active level of automation visible throughout a run so users know when a system can act independently.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX170/) · [JSON](https://ai-ux.tedt.org/patterns/UX170/index.json) · Release 0.9.0+1bf6b01d55a7
+[Canonical page](https://ai-ux.tedt.org/patterns/UX170/) · [JSON](https://ai-ux.tedt.org/patterns/UX170/index.json) · Release 0.10.0+226b202a8420
 
 Reference.
 

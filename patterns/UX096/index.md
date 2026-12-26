@@ -4,7 +4,7 @@ Context and personalization
 
 Attach standing guidance to a project so collaborators and agents can inspect the rules that apply there.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX096/) · [JSON](https://ai-ux.tedt.org/patterns/UX096/index.json) · Release 0.9.0+1bf6b01d55a7
+[Canonical page](https://ai-ux.tedt.org/patterns/UX096/) · [JSON](https://ai-ux.tedt.org/patterns/UX096/index.json) · Release 0.10.0+226b202a8420
 
 Reference.
 

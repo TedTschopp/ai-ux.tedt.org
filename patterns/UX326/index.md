@@ -4,7 +4,7 @@ Voice and multimodal interaction
 
 Move dense information such as a comparison or itinerary onto a visual surface while speaking only the essentials.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX326/) · [JSON](https://ai-ux.tedt.org/patterns/UX326/index.json) · Release 0.9.0+1bf6b01d55a7
+[Canonical page](https://ai-ux.tedt.org/patterns/UX326/) · [JSON](https://ai-ux.tedt.org/patterns/UX326/index.json) · Release 0.10.0+226b202a8420
 
 Reference.
 

@@ -4,7 +4,7 @@ Progress and monitoring
 
 Bring requests for input, progress reports and finished work from several agents into one inbox.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX209/) · [JSON](https://ai-ux.tedt.org/patterns/UX209/index.json) · Release 0.9.0+1bf6b01d55a7
+[Canonical page](https://ai-ux.tedt.org/patterns/UX209/) · [JSON](https://ai-ux.tedt.org/patterns/UX209/index.json) · Release 0.10.0+226b202a8420
 
 Reference.
 

@@ -4,7 +4,7 @@ Interface components
 
 Allow several independent choices to be selected or cleared without leaving the list.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX452/) · [JSON](https://ai-ux.tedt.org/patterns/UX452/index.json) · Release 0.9.0+1bf6b01d55a7
+[Canonical page](https://ai-ux.tedt.org/patterns/UX452/) · [JSON](https://ai-ux.tedt.org/patterns/UX452/index.json) · Release 0.10.0+226b202a8420
 
 Reference.
 

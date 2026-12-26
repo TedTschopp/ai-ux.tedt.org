@@ -4,7 +4,7 @@ Operations and diagnostics
 
 Bring results from several workers into one reviewable list while showing how much of the investigation remains.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX395/) · [JSON](https://ai-ux.tedt.org/patterns/UX395/index.json) · Release 0.9.0+1bf6b01d55a7
+[Canonical page](https://ai-ux.tedt.org/patterns/UX395/) · [JSON](https://ai-ux.tedt.org/patterns/UX395/index.json) · Release 0.10.0+226b202a8420
 
 Reference.
 
