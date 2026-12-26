@@ -4,7 +4,7 @@ Delegation and permissions
 
 Remember approval only within an explicit scope. Make the duration, exceptions and revocation path easy to find.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX179/) · [JSON](https://ai-ux.tedt.org/patterns/UX179/index.json) · Release 0.10.0+226b202a8420
+[Canonical page](https://ai-ux.tedt.org/patterns/UX179/) · [JSON](https://ai-ux.tedt.org/patterns/UX179/index.json) · Release 0.11.0+a5501cef8c02
 
 Reference.
 

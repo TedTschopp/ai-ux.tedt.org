@@ -4,7 +4,7 @@ Interface components
 
 Let a person pick a time using a dedicated clock, wheel or time field with clear hour and minute values.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX460/) · [JSON](https://ai-ux.tedt.org/patterns/UX460/index.json) · Release 0.10.0+226b202a8420
+[Canonical page](https://ai-ux.tedt.org/patterns/UX460/) · [JSON](https://ai-ux.tedt.org/patterns/UX460/index.json) · Release 0.11.0+a5501cef8c02
 
 Reference.
 

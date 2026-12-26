@@ -4,7 +4,7 @@ Discovery and onboarding
 
 Give the assistant a predictable starting place, such as a persistent launcher or a prompt field in the header.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX001/) · [JSON](https://ai-ux.tedt.org/patterns/UX001/index.json) · Release 0.10.0+226b202a8420
+[Canonical page](https://ai-ux.tedt.org/patterns/UX001/) · [JSON](https://ai-ux.tedt.org/patterns/UX001/index.json) · Release 0.11.0+a5501cef8c02
 
 Reference.
 

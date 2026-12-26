@@ -4,7 +4,7 @@ Voice and multimodal interaction
 
 Let people correct how the system refers to them, including names and pronouns, and remember their choices.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX331/) · [JSON](https://ai-ux.tedt.org/patterns/UX331/index.json) · Release 0.10.0+226b202a8420
+[Canonical page](https://ai-ux.tedt.org/patterns/UX331/) · [JSON](https://ai-ux.tedt.org/patterns/UX331/index.json) · Release 0.11.0+a5501cef8c02
 
 Reference.
 

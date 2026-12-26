@@ -4,7 +4,7 @@ Progress and monitoring
 
 Allow the user to leave long work running and opt in to a completion alert that returns to the result.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX210/) · [JSON](https://ai-ux.tedt.org/patterns/UX210/index.json) · Release 0.10.0+226b202a8420
+[Canonical page](https://ai-ux.tedt.org/patterns/UX210/) · [JSON](https://ai-ux.tedt.org/patterns/UX210/index.json) · Release 0.11.0+a5501cef8c02
 
 Reference.
 

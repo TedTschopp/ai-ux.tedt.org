@@ -4,15 +4,71 @@ Evidence and trust
 
 Tell users about known limitations at the moment a mistake could influence their next decision.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX229/) · [JSON](https://ai-ux.tedt.org/patterns/UX229/index.json) · Release 0.10.0+226b202a8420
+[Canonical page](https://ai-ux.tedt.org/patterns/UX229/) · [JSON](https://ai-ux.tedt.org/patterns/UX229/index.json) · Release 0.11.0+a5501cef8c02
 
 Reference.
 
-No interactive demo, verified tests or verified component package in this release.
+[Try the comparison](https://ai-ux.tedt.org/learn/museum/?pattern=UX229)
+
+Explain a relevant blind spot before the decision and offer a route that can address it.
+
+Front scan only → Known blind spot → Scan requested
+
+Use Tab to reach Read the front. Choose with Enter or Space. Press Escape where Cancel is available. Announce changes and keep focus with the chosen exhibit.
+
+A general reference page can hold additional limitations.
+
+## Portable code
+
+[ux-capability-limit](https://ai-ux.tedt.org/downloads/museum-components.zip) · [Host examples](https://ai-ux.tedt.org/downloads/museum-examples.zip)
+
+Web integrations tested with Plain JavaScript, React, Angular, Vue.
+
+The exhibits, scores, credentials and runs are simulated. Check real records and service outcomes separately.
+
+## Guidance
+
+Explain a relevant blind spot before the decision and offer a route that can address it. Make clear which part remains unresolved.
+
+## Late caveat
+
+**Impact.** A confident date has already been copied by the time its limit appears.
+
+**How to check.** Observe the first point at which a date can be used.
+
+**Correction.** Explain missing evidence next to the affected action.
+
+**Regression test.** Open a front-only item. The reverse-side limitation should precede any dating decision.
+
+**Example severity.** High
+
+**Check for false alarms.** A general reference page can hold additional limitations.
+
+Accessibility · Trust · Autonomous agent behavior
+
+## Request mistaken for evidence
+
+**Impact.** A pending scan looks like a completed check.
+
+**How to check.** Delay the scan response after a request.
+
+**Correction.** Track the request independently from evidence received.
+
+**Regression test.** Hold the scanner response and verify the date remains pending.
+
+**Example severity.** High
+
+**Check for false alarms.** A verified scan may already be cached for the same revision.
+
+Accessibility · Trust · Autonomous agent behavior
+
+## Related patterns
+
+[UX224](../UX224/index.md) · [UX233](../UX233/index.md) · [UX242](../UX242/index.md)
 
 ## Alternate terms
 
-Caveat · Show capabilities and limitations · Disclosure and limits · Disclaimer · AI Constraints and Limitations
+point of use limitation · Caveat · Show capabilities and limitations · Disclosure and limits · Disclaimer · AI Constraints and Limitations
 
 ## Sources
 

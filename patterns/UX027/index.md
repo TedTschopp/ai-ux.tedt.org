@@ -4,7 +4,7 @@ Conversation and navigation
 
 Offer actions that apply to the selection, such as explaining a term or rewriting a passage.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX027/) · [JSON](https://ai-ux.tedt.org/patterns/UX027/index.json) · Release 0.10.0+226b202a8420
+[Canonical page](https://ai-ux.tedt.org/patterns/UX027/) · [JSON](https://ai-ux.tedt.org/patterns/UX027/index.json) · Release 0.11.0+a5501cef8c02
 
 Reference.
 

@@ -4,7 +4,7 @@ Interface components
 
 Mark the screen edge where a swipe returns to the home screen. Keep application controls clear of that area.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX518/) · [JSON](https://ai-ux.tedt.org/patterns/UX518/index.json) · Release 0.10.0+226b202a8420
+[Canonical page](https://ai-ux.tedt.org/patterns/UX518/) · [JSON](https://ai-ux.tedt.org/patterns/UX518/index.json) · Release 0.11.0+a5501cef8c02
 
 Reference.
 

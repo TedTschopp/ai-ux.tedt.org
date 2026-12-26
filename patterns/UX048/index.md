@@ -4,7 +4,7 @@ Prompts and inputs
 
 Embed editable slots in a readable sentence so a person supplies only the missing values.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX048/) · [JSON](https://ai-ux.tedt.org/patterns/UX048/index.json) · Release 0.10.0+226b202a8420
+[Canonical page](https://ai-ux.tedt.org/patterns/UX048/) · [JSON](https://ai-ux.tedt.org/patterns/UX048/index.json) · Release 0.11.0+a5501cef8c02
 
 Reference.
 

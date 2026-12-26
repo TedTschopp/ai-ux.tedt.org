@@ -4,7 +4,7 @@ Prompts and inputs
 
 Suggest the next words or edit while someone types. Let the person accept the suggestion or continue with their own text.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX045/) · [JSON](https://ai-ux.tedt.org/patterns/UX045/index.json) · Release 0.10.0+226b202a8420
+[Canonical page](https://ai-ux.tedt.org/patterns/UX045/) · [JSON](https://ai-ux.tedt.org/patterns/UX045/index.json) · Release 0.11.0+a5501cef8c02
 
 Reference.
 

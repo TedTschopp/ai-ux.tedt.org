@@ -4,7 +4,7 @@ Interface components
 
 Let a person select a single value by scrolling a wheel or opening a compact list of options.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX455/) · [JSON](https://ai-ux.tedt.org/patterns/UX455/index.json) · Release 0.10.0+226b202a8420
+[Canonical page](https://ai-ux.tedt.org/patterns/UX455/) · [JSON](https://ai-ux.tedt.org/patterns/UX455/index.json) · Release 0.11.0+a5501cef8c02
 
 Reference.
 

@@ -4,7 +4,7 @@ Delegation and permissions
 
 Let administrators define hard boundaries on what the agent may do and show when those rules take effect.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX182/) · [JSON](https://ai-ux.tedt.org/patterns/UX182/index.json) · Release 0.10.0+226b202a8420
+[Canonical page](https://ai-ux.tedt.org/patterns/UX182/) · [JSON](https://ai-ux.tedt.org/patterns/UX182/index.json) · Release 0.11.0+a5501cef8c02
 
 Reference.
 

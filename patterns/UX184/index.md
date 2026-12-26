@@ -4,7 +4,7 @@ Delegation and permissions
 
 Stop a run when its allowance is exhausted. Explain the limit and ask whether to extend it or finish.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX184/) · [JSON](https://ai-ux.tedt.org/patterns/UX184/index.json) · Release 0.10.0+226b202a8420
+[Canonical page](https://ai-ux.tedt.org/patterns/UX184/) · [JSON](https://ai-ux.tedt.org/patterns/UX184/index.json) · Release 0.11.0+a5501cef8c02
 
 Reference.
 

@@ -4,7 +4,7 @@ Progress and monitoring
 
 Show which step is active in a sequence, where the user has been and which steps remain.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX196/) · [JSON](https://ai-ux.tedt.org/patterns/UX196/index.json) · Release 0.10.0+226b202a8420
+[Canonical page](https://ai-ux.tedt.org/patterns/UX196/) · [JSON](https://ai-ux.tedt.org/patterns/UX196/index.json) · Release 0.11.0+a5501cef8c02
 
 Reference.
 

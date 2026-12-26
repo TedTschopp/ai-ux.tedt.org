@@ -4,15 +4,71 @@ Evidence and trust
 
 Collect references in a panel with previews so readers can inspect the evidence without losing their place.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX231/) · [JSON](https://ai-ux.tedt.org/patterns/UX231/index.json) · Release 0.10.0+226b202a8420
+[Canonical page](https://ai-ux.tedt.org/patterns/UX231/) · [JSON](https://ai-ux.tedt.org/patterns/UX231/index.json) · Release 0.11.0+a5501cef8c02
 
 Reference.
 
-No interactive demo, verified tests or verified component package in this release.
+[Try the comparison](https://ai-ux.tedt.org/learn/museum/?pattern=UX231)
+
+Open an accessible list beside the active claim.
+
+Reading a claim → Card preview → Ledger preview → Place restored
+
+Use Tab to reach Browse records. Choose with Enter or Space. Press Escape where Cancel is available. Announce changes and keep focus with the chosen exhibit.
+
+A reader may explicitly choose a new document.
+
+## Portable code
+
+[ux-source-shelf](https://ai-ux.tedt.org/downloads/museum-components.zip) · [Host examples](https://ai-ux.tedt.org/downloads/museum-examples.zip)
+
+Web integrations tested with Plain JavaScript, React, Angular, Vue.
+
+The exhibits, scores, credentials and runs are simulated. Check real records and service outcomes separately.
+
+## Guidance
+
+Open an accessible list beside the active claim. Keep its selection, reading position and focus target when moving between sources.
+
+## Lost reading position
+
+**Impact.** A reviewer has to search the document again.
+
+**How to check.** Open two sources deep in an article and inspect focus on return.
+
+**Correction.** Save the anchor and restore it on close.
+
+**Regression test.** Return after the second preview. The original claim must be selected.
+
+**Example severity.** High
+
+**Check for false alarms.** A reader may explicitly choose a new document.
+
+Accessibility · Privacy · Trust
+
+## Leaking adjacent files
+
+**Impact.** A source picker reveals unrelated donor records.
+
+**How to check.** Change objects while viewing a source list and compare visible IDs with allowed IDs.
+
+**Correction.** Scope the list to the current claim and access grant.
+
+**Regression test.** Switch to a second exhibit. No private record from the first should appear.
+
+**Example severity.** High
+
+**Check for false alarms.** A public finding aid can deliberately cover multiple objects.
+
+Accessibility · Privacy · Trust
+
+## Related patterns
+
+[UX230](../UX230/index.md) · [UX506](../UX506/index.md) · [UX232](../UX232/index.md)
 
 ## Alternate terms
 
-Inline citations and sources panel · Citations · Provide data sources · How to Design AI Citations & Sources UX
+preserve claim position · Inline citations and sources panel · Citations · Provide data sources · How to Design AI Citations & Sources UX
 
 ## Sources
 

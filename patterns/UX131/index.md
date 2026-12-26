@@ -4,7 +4,7 @@ Results and editing
 
 Distill key points from a document, result or collection so someone can decide what deserves closer attention.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX131/) · [JSON](https://ai-ux.tedt.org/patterns/UX131/index.json) · Release 0.10.0+226b202a8420
+[Canonical page](https://ai-ux.tedt.org/patterns/UX131/) · [JSON](https://ai-ux.tedt.org/patterns/UX131/index.json) · Release 0.11.0+a5501cef8c02
 
 Reference.
 

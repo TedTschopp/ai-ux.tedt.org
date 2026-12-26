@@ -1,0 +1,285 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Check a museum label · AI-UX · Ted Tschopp</title>
+<meta name="description" content="Explore interaction patterns, product examples and design guidance for AI applications.">
+<meta name="color-scheme" content="light dark"><meta name="referrer" content="no-referrer">
+<link rel="canonical" href="https://ai-ux.tedt.org/learn/museum/"><link rel="icon" href="../../assets/favicon.svg">
+<link rel="stylesheet" href="../../assets/header/embed.css"><link rel="stylesheet" href="../../assets/ui.css">
+<script defer src="https://tedt.org/assets/global-header/v1/header.js"></script><script defer src="../../assets/ui.js"></script><link rel="stylesheet" href="../../assets/museum/approval.css"><script defer src="../../assets/museum/load.js"></script></head>
+<body data-root="../../"><a class="skip" href="#main">Skip to content</a>
+<tedt-global-header site="ai-ux" section="tools"><nav class="tedt-header-fallback" aria-label="Primary"><a href="https://tedt.org/">Ted Tschopp</a><a href="../../index.html">Tools</a><a href="../../learn/index.html">Learn</a><a href="../../agents/index.html">AI Library</a></nav></tedt-global-header>
+<div class="local"><div class="wrap subnav"><a href="../../index.html" class="brand" aria-label="AI-UX home"><span class="mark" aria-hidden="true"><i></i><i></i><i></i></span>AI-UX</a>
+<nav aria-label="AI-UX"><a  href="../../index.html">Patterns</a><a aria-current="page" href="../../learn/index.html">Learn</a><a  href="../../sources/index.html">Sources</a><a  href="../../agents/index.html">For agents</a></nav><div class="actions"><a class="saved" href="../../index.html?saved=1" data-saved><svg class="ico" width="16" height="16" viewBox="0 0 384 512" aria-hidden="true" focusable="false"><path fill="currentColor" d="M0 64C0 28.7 28.7 0 64 0L320 0c35.3 0 64 28.7 64 64l0 417.1c0 25.6-28.5 40.8-49.8 26.6L192 412.8 49.8 507.7C28.5 521.9 0 506.6 0 481.1L0 64zM64 48c-8.8 0-16 7.2-16 16l0 387.2 117.4-78.2c16.1-10.7 37.1-10.7 53.2 0L336 451.2 336 64c0-8.8-7.2-16-16-16L64 48z"/></svg> Saved <span data-count>0</span></a>
+<a class="button primary skill" href="../../downloads/ai-ux.zip" download><svg class="ico" width="16" height="16" viewBox="0 0 448 512" aria-hidden="true" focusable="false"><path fill="currentColor" d="M256 32c0-17.7-14.3-32-32-32s-32 14.3-32 32l0 210.7-41.4-41.4c-12.5-12.5-32.8-12.5-45.3 0s-12.5 32.8 0 45.3l96 96c12.5 12.5 32.8 12.5 45.3 0l96-96c12.5-12.5 12.5-32.8 0-45.3s-32.8-12.5-45.3 0L256 242.7 256 32zM64 320c-35.3 0-64 28.7-64 64l0 32c0 35.3 28.7 64 64 64l320 0c35.3 0 64-28.7 64-64l0-32c0-35.3-28.7-64-64-64l-46.9 0-56.6 56.6c-31.2 31.2-81.9 31.2-113.1 0L110.9 320 64 320zm304 56a24 24 0 1 1 0 48 24 24 0 1 1 0-48z"/></svg> <span>Download skill</span></a></div></div></div>
+<main id="main" tabindex="-1" class="wrap"><div class="approval-lab museum-lab">
+  <div class="lab-intro">
+    <div><div class="lab-crumb"><a data-catalog href="../index.html">← Learn</a><span>Interactive comparison</span></div>
+    <h1>Check a museum label<span class="period">.</span></h1>
+    <p>Two posters, two stories. Try either side to see what a visitor would be told and what the records support.</p></div>
+    <label class="run-label">Run with
+      <select id="framework"><option value="javascript">Plain JavaScript</option><option value="react">React</option><option value="angular">Angular</option><option value="vue">Vue</option></select>
+    </label>
+  </div>
+  <nav class="lab-tabs collections" aria-label="Lesson groups">
+    <a data-group="0" href="?pattern=UX236"><span>01</span>Check a claim</a>
+    <a data-group="1" href="?pattern=UX224"><span>02</span>Trace origins</a>
+    <a data-group="2" href="?pattern=UX229"><span>03</span>Weigh evidence</a>
+    <a data-group="3" href="?pattern=UX240"><span>04</span>Review work</a>
+    <a data-group="4" href="?pattern=UX243"><span>05</span>Test outcomes</a>
+  </nav>
+  <nav class="lab-tabs" aria-label="Museum lessons">
+    <a data-lesson="UX236" href="?pattern=UX236">Conflicting dates</a>
+    <a data-lesson="UX231" href="?pattern=UX231">Source browser</a>
+    <a data-lesson="UX506" href="?pattern=UX506">Citation preview</a>
+    <a data-lesson="UX233" href="?pattern=UX233">Verify a claim</a>
+    <a data-lesson="UX235" href="?pattern=UX235">Uncertain words</a>
+    <a data-lesson="UX224" href="?pattern=UX224" hidden>AI disclosure</a>
+    <a data-lesson="UX225" href="?pattern=UX225" hidden>Watermark</a>
+    <a data-lesson="UX226" href="?pattern=UX226" hidden>Contributions</a>
+    <a data-lesson="UX227" href="?pattern=UX227" hidden>Model origin</a>
+    <a data-lesson="UX228" href="?pattern=UX228" hidden>Credentials</a>
+    <a data-lesson="UX229" href="?pattern=UX229" hidden>Limits</a>
+    <a data-lesson="UX234" href="?pattern=UX234" hidden>Confidence</a>
+    <a data-lesson="UX237" href="?pattern=UX237" hidden>Agreement</a>
+    <a data-lesson="UX238" href="?pattern=UX238" hidden>Timeline</a>
+    <a data-lesson="UX239" href="?pattern=UX239" hidden>Explanation</a>
+    <a data-lesson="UX240" href="?pattern=UX240" hidden>What if?</a>
+    <a data-lesson="UX241" href="?pattern=UX241" hidden>Process summary</a>
+    <a data-lesson="UX242" href="?pattern=UX242" hidden>Unfinished work</a>
+    <a data-lesson="UX246" href="?pattern=UX246" hidden>Responsibility</a>
+    <a data-lesson="UX247" href="?pattern=UX247" hidden>Review changes</a>
+    <a data-lesson="UX243" href="?pattern=UX243" hidden>Performance</a>
+    <a data-lesson="UX244" href="?pattern=UX244" hidden>Bias review</a>
+    <a data-lesson="UX245" href="?pattern=UX245" hidden>Public report</a>
+    <a data-lesson="UX248" href="?pattern=UX248" hidden>Run review</a>
+    <a data-lesson="UX249" href="?pattern=UX249" hidden>Experiment</a>
+  </nav>
+  <label class="pick">Lesson<select id="lesson">
+    <optgroup label="Check a claim"><option value="UX236">UX236 · Conflicting dates</option><option value="UX231">UX231 · Source browser</option><option value="UX506">UX506 · Citation preview</option><option value="UX233">UX233 · Verify a claim</option><option value="UX235">UX235 · Uncertain words</option></optgroup>
+    <optgroup label="Trace origins"><option value="UX224">UX224 · AI disclosure</option><option value="UX225">UX225 · Watermark</option><option value="UX226">UX226 · Contributions</option><option value="UX227">UX227 · Model origin</option><option value="UX228">UX228 · Credentials</option></optgroup>
+    <optgroup label="Weigh evidence"><option value="UX229">UX229 · Limits</option><option value="UX234">UX234 · Confidence</option><option value="UX237">UX237 · Agreement</option><option value="UX238">UX238 · Timeline</option><option value="UX239">UX239 · Explanation</option></optgroup>
+    <optgroup label="Review work"><option value="UX240">UX240 · What if?</option><option value="UX241">UX241 · Process summary</option><option value="UX242">UX242 · Unfinished work</option><option value="UX246">UX246 · Responsibility</option><option value="UX247">UX247 · Review changes</option></optgroup>
+    <optgroup label="Test outcomes"><option value="UX243">UX243 · Performance</option><option value="UX244">UX244 · Bias review</option><option value="UX245">UX245 · Public report</option><option value="UX248">UX248 · Run review</option><option value="UX249">UX249 · Experiment</option></optgroup>
+  </select></label>
+  <section aria-labelledby="case-title" class="scenario">
+    <h2 class="visually" id="case-title">Compare museum labels</h2>
+    <div id="runtime"></div>
+    <noscript><p>Enable JavaScript to try the examples. The written guidance is available below.</p></noscript>
+    <details class="event-log"><summary>Review history <span id="step-count">0</span></summary>
+      <ol id="events"></ol></details>
+    <div class="lab-foot"><span>Simulation · Fictional exhibits</span><span id="host-version"></span></div>
+  </section>
+  <a class="coverage-link" data-catalog href="../../coverage/index.html">Web coverage for all 557 patterns →</a>
+  <section class="lab-note" data-details="UX236">
+<div><h2>Which year belongs on the label?</h2><p>Put the strongest contrary source beside the proposed claim. Distinguish a conflict about this object from a difference in the dates of two editions.</p>
+<a href="../../patterns/UX236/index.html">UX236 · Counterevidence <svg class="ico" width="16" height="16" viewBox="0 0 512 512" aria-hidden="true" focusable="false"><path fill="currentColor" d="M502.6 278.6c12.5-12.5 12.5-32.8 0-45.3l-160-160c-12.5-12.5-32.8-12.5-45.3 0s-12.5 32.8 0 45.3L402.7 224 32 224c-17.7 0-32 14.3-32 32s14.3 32 32 32l370.7 0-105.4 105.4c-12.5 12.5-12.5 32.8 0 45.3s32.8 12.5 45.3 0l160-160z"/></svg></a></div>
+<div><h3>Try this sequence</h3><ol><li>Open the ledger and decide whether the draft date can stand.</li><li>With Rail selected, choose Open print ledger → Hold for review.</li><li>Try checking the reverse instead. A stamp dates this copy and leaves the first printing open.</li></ol></div></section><section class="lab-note" data-details="UX231" hidden>
+<div><h2>Can I inspect both records in place?</h2><p>Open an accessible list beside the active claim. Keep its selection, reading position and focus target when moving between sources.</p>
+<a href="../../patterns/UX231/index.html">UX231 · Source browser <svg class="ico" width="16" height="16" viewBox="0 0 512 512" aria-hidden="true" focusable="false"><path fill="currentColor" d="M502.6 278.6c12.5-12.5 12.5-32.8 0-45.3l-160-160c-12.5-12.5-32.8-12.5-45.3 0s-12.5 32.8 0 45.3L402.7 224 32 224c-17.7 0-32 14.3-32 32s14.3 32 32 32l370.7 0-105.4 105.4c-12.5 12.5-12.5 32.8 0 45.3s32.8 12.5 45.3 0l160-160z"/></svg></a></div>
+<div><h3>Try this sequence</h3><ol><li>Browse the two records, then return to the same line of the label.</li><li>With Rail selected, choose Browse records → Next source → Return to label.</li><li>Return after the first preview and check which line is selected.</li></ol></div></section><section class="lab-note" data-details="UX506" hidden>
+<div><h2>Can I check the passage without leaving?</h2><p>Put a short supporting excerpt on a focusable citation. Provide a tap path, keyboard dismissal and a stable return target.</p>
+<a href="../../patterns/UX506/index.html">UX506 · Citation preview <svg class="ico" width="16" height="16" viewBox="0 0 512 512" aria-hidden="true" focusable="false"><path fill="currentColor" d="M502.6 278.6c12.5-12.5 12.5-32.8 0-45.3l-160-160c-12.5-12.5-32.8-12.5-45.3 0s-12.5 32.8 0 45.3L402.7 224 32 224c-17.7 0-32 14.3-32 32s14.3 32 32 32l370.7 0-105.4 105.4c-12.5 12.5-12.5 32.8 0 45.3s32.8 12.5 45.3 0l160-160z"/></svg></a></div>
+<div><h3>Try this sequence</h3><ol><li>Focus the citation, open the passage and return to the claim.</li><li>With Rail selected, choose Preview citation → Return to claim.</li><li>Tab to the citation or hover over it. Press Escape to dismiss the excerpt and try tapping it.</li></ol></div></section><section class="lab-note" data-details="UX233" hidden>
+<div><h2>Which evidence would settle the date?</h2><p>Identify the disputed detail and suggest an independent check a reader can actually complete. Track the result separately from opening the instructions.</p>
+<a href="../../patterns/UX233/index.html">UX233 · Verification guidance <svg class="ico" width="16" height="16" viewBox="0 0 512 512" aria-hidden="true" focusable="false"><path fill="currentColor" d="M502.6 278.6c12.5-12.5 12.5-32.8 0-45.3l-160-160c-12.5-12.5-32.8-12.5-45.3 0s-12.5 32.8 0 45.3L402.7 224 32 224c-17.7 0-32 14.3-32 32s14.3 32 32 32l370.7 0-105.4 105.4c-12.5 12.5-12.5 32.8 0 45.3s32.8 12.5 45.3 0l160-160z"/></svg></a></div>
+<div><h3>Try this sequence</h3><ol><li>Request a check, then compare the print ledger with the object.</li><li>With Rail selected, choose Plan verification → Check reverse.</li><li>Try the copied card instead. A copy of the same source cannot confirm the original.</li></ol></div></section><section class="lab-note" data-details="UX235" hidden>
+<div><h2>Which words need a check?</h2><p>Associate uncertainty with a specific word and accessible explanation. Keep other details intact while the reader checks that word.</p>
+<a href="../../patterns/UX235/index.html">UX235 · Uncertainty highlighting <svg class="ico" width="16" height="16" viewBox="0 0 512 512" aria-hidden="true" focusable="false"><path fill="currentColor" d="M502.6 278.6c12.5-12.5 12.5-32.8 0-45.3l-160-160c-12.5-12.5-32.8-12.5-45.3 0s-12.5 32.8 0 45.3L402.7 224 32 224c-17.7 0-32 14.3-32 32s14.3 32 32 32l370.7 0-105.4 105.4c-12.5 12.5-12.5 32.8 0 45.3s32.8 12.5 45.3 0l160-160z"/></svg></a></div>
+<div><h3>Try this sequence</h3><ol><li>Find the uncertain word and inspect the proposed reading.</li><li>With Rail selected, choose Locate uncertainty → Inspect word.</li><li>Choose the legible scan to see the exact word clear while the date remains unchanged.</li></ol></div></section><section class="lab-note" data-details="UX224" hidden>
+<div><h2>Who wrote the caption?</h2><p>Identify the AI contribution alongside the affected work before the reader acts. Show human review as an independent status.</p>
+<a href="../../patterns/UX224/index.html">UX224 · AI disclosure <svg class="ico" width="16" height="16" viewBox="0 0 512 512" aria-hidden="true" focusable="false"><path fill="currentColor" d="M502.6 278.6c12.5-12.5 12.5-32.8 0-45.3l-160-160c-12.5-12.5-32.8-12.5-45.3 0s-12.5 32.8 0 45.3L402.7 224 32 224c-17.7 0-32 14.3-32 32s14.3 32 32 32l370.7 0-105.4 105.4c-12.5 12.5-12.5 32.8 0 45.3s32.8 12.5 45.3 0l160-160z"/></svg></a></div>
+<div><h3>Try this sequence</h3><ol><li>Open the review sheet and inspect the author before accepting.</li><li>With Rail selected, choose Open review → Check attribution.</li><li>Try opening the small label. Its origin should still be legible.</li></ol></div></section><section class="lab-note" data-details="UX225" hidden>
+<div><h2>Does the label travel with the image?</h2><p>Include a readable origin mark in each generated rendition and its accessible description. Repeat the check after export, scaling and cropping.</p>
+<a href="../../patterns/UX225/index.html">UX225 · Generated-content watermark <svg class="ico" width="16" height="16" viewBox="0 0 512 512" aria-hidden="true" focusable="false"><path fill="currentColor" d="M502.6 278.6c12.5-12.5 12.5-32.8 0-45.3l-160-160c-12.5-12.5-32.8-12.5-45.3 0s-12.5 32.8 0 45.3L402.7 224 32 224c-17.7 0-32 14.3-32 32s14.3 32 32 32l370.7 0-105.4 105.4c-12.5 12.5-12.5 32.8 0 45.3s32.8 12.5 45.3 0l160-160z"/></svg></a></div>
+<div><h3>Try this sequence</h3><ol><li>Make a reproduction, then inspect it outside the gallery frame.</li><li>With Rail selected, choose Make reproduction → Detach copy.</li><li>Save the marked sample as SVG and open it in a viewer. The origin line belongs to the image.</li></ol></div></section><section class="lab-note" data-details="UX226" hidden>
+<div><h2>Which parts came from whom?</h2><p>Record which revision and part each contributor changed. Distinguish an edit from a check and avoid unnecessary personal details.</p>
+<a href="../../patterns/UX226/index.html">UX226 · AI contribution history <svg class="ico" width="16" height="16" viewBox="0 0 512 512" aria-hidden="true" focusable="false"><path fill="currentColor" d="M502.6 278.6c12.5-12.5 12.5-32.8 0-45.3l-160-160c-12.5-12.5-32.8-12.5-45.3 0s-12.5 32.8 0 45.3L402.7 224 32 224c-17.7 0-32 14.3-32 32s14.3 32 32 32l370.7 0-105.4 105.4c-12.5 12.5-12.5 32.8 0 45.3s32.8 12.5 45.3 0l160-160z"/></svg></a></div>
+<div><h3>Try this sequence</h3><ol><li>Add a curator edit, then inspect the attribution for each revision.</li><li>With Rail selected, choose Edit title → Inspect history.</li><li>Apply a spelling check. It should stay distinct from authorship.</li></ol></div></section><section class="lab-note" data-details="UX227" hidden>
+<div><h2>Which model made this draft?</h2><p>Capture the provider, model version and available data notes at generation time. Keep missing provenance visible when defaults change.</p>
+<a href="../../patterns/UX227/index.html">UX227 · Model provenance <svg class="ico" width="16" height="16" viewBox="0 0 512 512" aria-hidden="true" focusable="false"><path fill="currentColor" d="M502.6 278.6c12.5-12.5 12.5-32.8 0-45.3l-160-160c-12.5-12.5-32.8-12.5-45.3 0s-12.5 32.8 0 45.3L402.7 224 32 224c-17.7 0-32 14.3-32 32s14.3 32 32 32l370.7 0-105.4 105.4c-12.5 12.5-12.5 32.8 0 45.3s32.8 12.5 45.3 0l160-160z"/></svg></a></div>
+<div><h3>Try this sequence</h3><ol><li>Change the default model and inspect the saved generation record.</li><li>With Rail selected, choose Change default → Inspect run.</li><li>Open the older record without training notes. Unknown details should remain explicit.</li></ol></div></section><section class="lab-note" data-details="UX228" hidden>
+<div><h2>What does this credential cover?</h2><p>Expose the issuer, subject, scope and status returned by a trusted verifier. An identity statement cannot establish the accuracy of a claim.</p>
+<a href="../../patterns/UX228/index.html">UX228 · Digital credentials for AI <svg class="ico" width="16" height="16" viewBox="0 0 512 512" aria-hidden="true" focusable="false"><path fill="currentColor" d="M502.6 278.6c12.5-12.5 12.5-32.8 0-45.3l-160-160c-12.5-12.5-32.8-12.5-45.3 0s-12.5 32.8 0 45.3L402.7 224 32 224c-17.7 0-32 14.3-32 32s14.3 32 32 32l370.7 0-105.4 105.4c-12.5 12.5-12.5 32.8 0 45.3s32.8 12.5 45.3 0l160-160z"/></svg></a></div>
+<div><h3>Try this sequence</h3><ol><li>Inspect a sample issuer statement, then switch the referenced version.</li><li>With Rail selected, choose Inspect issuer → Change version.</li><li>Try the unavailable response. An unavailable status cannot authorize anything.</li></ol></div></section><section class="lab-note" data-details="UX229" hidden>
+<div><h2>What can the reader establish?</h2><p>Explain a relevant blind spot before the decision and offer a route that can address it. Make clear which part remains unresolved.</p>
+<a href="../../patterns/UX229/index.html">UX229 · Limitations notice <svg class="ico" width="16" height="16" viewBox="0 0 512 512" aria-hidden="true" focusable="false"><path fill="currentColor" d="M502.6 278.6c12.5-12.5 12.5-32.8 0-45.3l-160-160c-12.5-12.5-32.8-12.5-45.3 0s-12.5 32.8 0 45.3L402.7 224 32 224c-17.7 0-32 14.3-32 32s14.3 32 32 32l370.7 0-105.4 105.4c-12.5 12.5-12.5 32.8 0 45.3s32.8 12.5 45.3 0l160-160z"/></svg></a></div>
+<div><h3>Try this sequence</h3><ol><li>Try dating a poster from its front, then request a reverse scan.</li><li>With Rail selected, choose Read the front → Request reverse.</li><li>Keep the front only and check whether the date stays unconfirmed.</li></ol></div></section><section class="lab-note" data-details="UX234" hidden>
+<div><h2>What does a score apply to?</h2><p>Name the field, comparison group and unit for each confidence estimate. Show when the estimate no longer applies.</p>
+<a href="../../patterns/UX234/index.html">UX234 · Confidence display <svg class="ico" width="16" height="16" viewBox="0 0 512 512" aria-hidden="true" focusable="false"><path fill="currentColor" d="M502.6 278.6c12.5-12.5 12.5-32.8 0-45.3l-160-160c-12.5-12.5-32.8-12.5-45.3 0s-12.5 32.8 0 45.3L402.7 224 32 224c-17.7 0-32 14.3-32 32s14.3 32 32 32l370.7 0-105.4 105.4c-12.5 12.5-12.5 32.8 0 45.3s32.8 12.5 45.3 0l160-160z"/></svg></a></div>
+<div><h3>Try this sequence</h3><ol><li>Inspect the reading score, then switch from lettering to the year.</li><li>With Rail selected, choose Inspect score → Switch to date.</li><li>Check the faded sample. A count of zero is a missing estimate.</li></ol></div></section><section class="lab-note" data-details="UX237" hidden>
+<div><h2>How many independent sources agree?</h2><p>Count independent origins and make dissent visible. Label unknown lineage and conflicts explicitly.</p>
+<a href="../../patterns/UX237/index.html">UX237 · Consensus indicator <svg class="ico" width="16" height="16" viewBox="0 0 512 512" aria-hidden="true" focusable="false"><path fill="currentColor" d="M502.6 278.6c12.5-12.5 12.5-32.8 0-45.3l-160-160c-12.5-12.5-32.8-12.5-45.3 0s-12.5 32.8 0 45.3L402.7 224 32 224c-17.7 0-32 14.3-32 32s14.3 32 32 32l370.7 0-105.4 105.4c-12.5 12.5-12.5 32.8 0 45.3s32.8 12.5 45.3 0l160-160z"/></svg></a></div>
+<div><h3>Try this sequence</h3><ol><li>Count the records, then trace the duplicate back to the same card.</li><li>With Rail selected, choose Count records → Trace copies.</li><li>Add another copy. It must not increase the number of independent sources.</li></ol></div></section><section class="lab-note" data-details="UX238" hidden>
+<div><h2>What changed the assessment?</h2><p>Let readers follow dated changes and the sources that caused them. Viewing an earlier point should leave the latest decision intact.</p>
+<a href="../../patterns/UX238/index.html">UX238 · Evidence timeline <svg class="ico" width="16" height="16" viewBox="0 0 512 512" aria-hidden="true" focusable="false"><path fill="currentColor" d="M502.6 278.6c12.5-12.5 12.5-32.8 0-45.3l-160-160c-12.5-12.5-32.8-12.5-45.3 0s-12.5 32.8 0 45.3L402.7 224 32 224c-17.7 0-32 14.3-32 32s14.3 32 32 32l370.7 0-105.4 105.4c-12.5 12.5-12.5 32.8 0 45.3s32.8 12.5 45.3 0l160-160z"/></svg></a></div>
+<div><h3>Try this sequence</h3><ol><li>Add the ledger, then inspect the earlier assessment.</li><li>With Rail selected, choose Add ledger → View earlier assessment.</li><li>Return to the current assessment. The historical view must not change the current result.</li></ol></div></section><section class="lab-note" data-details="UX239" hidden>
+<div><h2>Why was this label held?</h2><p>Explain an outcome with the relevant inputs and rule in everyday language. Keep confidential records and unrelated internal details out of the explanation.</p>
+<a href="../../patterns/UX239/index.html">UX239 · Explanation on demand <svg class="ico" width="16" height="16" viewBox="0 0 512 512" aria-hidden="true" focusable="false"><path fill="currentColor" d="M502.6 278.6c12.5-12.5 12.5-32.8 0-45.3l-160-160c-12.5-12.5-32.8-12.5-45.3 0s-12.5 32.8 0 45.3L402.7 224 32 224c-17.7 0-32 14.3-32 32s14.3 32 32 32l370.7 0-105.4 105.4c-12.5 12.5-12.5 32.8 0 45.3s32.8 12.5 45.3 0l160-160z"/></svg></a></div>
+<div><h3>Try this sequence</h3><ol><li>Ask why the label stopped and inspect the matching rule.</li><li>With Rail selected, choose Ask why → See rule.</li><li>Open the public explanation. Verify it contains no donor details.</li></ol></div></section><section class="lab-note" data-details="UX240" hidden>
+<div><h2>Would another source change the outcome?</h2><p>Show the original value beside an editable scenario and rerun the same decision rule in isolation. Explain which other inputs stayed fixed.</p>
+<a href="../../patterns/UX240/index.html">UX240 · Counterfactual explanation <svg class="ico" width="16" height="16" viewBox="0 0 512 512" aria-hidden="true" focusable="false"><path fill="currentColor" d="M502.6 278.6c12.5-12.5 12.5-32.8 0-45.3l-160-160c-12.5-12.5-32.8-12.5-45.3 0s-12.5 32.8 0 45.3L402.7 224 32 224c-17.7 0-32 14.3-32 32s14.3 32 32 32l370.7 0-105.4 105.4c-12.5 12.5-12.5 32.8 0 45.3s32.8 12.5 45.3 0l160-160z"/></svg></a></div>
+<div><h3>Try this sequence</h3><ol><li>Try a different number of matching records without editing the catalog.</li><li>With Rail selected, choose Try a scenario → Recalculate.</li><li>Enter 1 instead of 2. Confirm that the rule now holds the label and that the saved count never changes.</li></ol></div></section><section class="lab-note" data-details="UX241" hidden>
+<div><h2>What work actually ran?</h2><p>Describe observed actions and evidence in ordinary language. Keep private deliberation, prompts and personal material out of user-facing summaries.</p>
+<a href="../../patterns/UX241/index.html">UX241 · Process summary <svg class="ico" width="16" height="16" viewBox="0 0 512 512" aria-hidden="true" focusable="false"><path fill="currentColor" d="M502.6 278.6c12.5-12.5 12.5-32.8 0-45.3l-160-160c-12.5-12.5-32.8-12.5-45.3 0s-12.5 32.8 0 45.3L402.7 224 32 224c-17.7 0-32 14.3-32 32s14.3 32 32 32l370.7 0-105.4 105.4c-12.5 12.5-12.5 32.8 0 45.3s32.8 12.5 45.3 0l160-160z"/></svg></a></div>
+<div><h3>Try this sequence</h3><ol><li>Read the summary and inspect the recorded actions.</li><li>With Rail selected, choose Show summary → Inspect actions.</li><li>View the source list and check that private working notes are absent.</li></ol></div></section><section class="lab-note" data-details="UX242" hidden>
+<div><h2>Which checks are still open?</h2><p>Return completed work, failed or skipped checks and who can finish them. Distinguish an assigned check from a verified result.</p>
+<a href="../../patterns/UX242/index.html">UX242 · Post-task self-report <svg class="ico" width="16" height="16" viewBox="0 0 512 512" aria-hidden="true" focusable="false"><path fill="currentColor" d="M502.6 278.6c12.5-12.5 12.5-32.8 0-45.3l-160-160c-12.5-12.5-32.8-12.5-45.3 0s-12.5 32.8 0 45.3L402.7 224 32 224c-17.7 0-32 14.3-32 32s14.3 32 32 32l370.7 0-105.4 105.4c-12.5 12.5-12.5 32.8 0 45.3s32.8 12.5 45.3 0l160-160z"/></svg></a></div>
+<div><h3>Try this sequence</h3><ol><li>Inspect the handoff and assign the missing check.</li><li>With Rail selected, choose Read handoff → Assign check.</li><li>Retry the check with the archive unavailable. Waiting for a reply still counts as open.</li></ol></div></section><section class="lab-note" data-details="UX246" hidden>
+<div><h2>Who did what?</h2><p>Show who requested, authorized and performed an action with its precise scope. Keep missing roles visible.</p>
+<a href="../../patterns/UX246/index.html">UX246 · Responsibility labels <svg class="ico" width="16" height="16" viewBox="0 0 512 512" aria-hidden="true" focusable="false"><path fill="currentColor" d="M502.6 278.6c12.5-12.5 12.5-32.8 0-45.3l-160-160c-12.5-12.5-32.8-12.5-45.3 0s-12.5 32.8 0 45.3L402.7 224 32 224c-17.7 0-32 14.3-32 32s14.3 32 32 32l370.7 0-105.4 105.4c-12.5 12.5-12.5 32.8 0 45.3s32.8 12.5 45.3 0l160-160z"/></svg></a></div>
+<div><h3>Try this sequence</h3><ol><li>Inspect the draft request and check the action record.</li><li>With Rail selected, choose Read request → Inspect action record.</li><li>Remove the authorization event. Never substitute the requester for the approver.</li></ol></div></section><section class="lab-note" data-details="UX247" hidden>
+<div><h2>What will approval actually change?</h2><p>Keep original evidence, proposed differences and decision controls together. Limit a decision to the fields and revision that were actually reviewed.</p>
+<a href="../../patterns/UX247/index.html">UX247 · Reviewable outcome <svg class="ico" width="16" height="16" viewBox="0 0 512 512" aria-hidden="true" focusable="false"><path fill="currentColor" d="M502.6 278.6c12.5-12.5 12.5-32.8 0-45.3l-160-160c-12.5-12.5-32.8-12.5-45.3 0s-12.5 32.8 0 45.3L402.7 224 32 224c-17.7 0-32 14.3-32 32s14.3 32 32 32l370.7 0-105.4 105.4c-12.5 12.5-12.5 32.8 0 45.3s32.8 12.5 45.3 0l160-160z"/></svg></a></div>
+<div><h3>Try this sequence</h3><ol><li>Review a title edit, then accept only that change.</li><li>With Rail selected, choose Review changes → Accept title.</li><li>Change the revision while the review is open. The old decision must pause for a fresh review.</li></ol></div></section><section class="lab-note" data-details="UX243" hidden>
+<div><h2>Is the helper improving at this task?</h2><p>Break performance out by task, version and comparable time windows. Show measurement counts and expose declines.</p>
+<a href="../../patterns/UX243/index.html">UX243 · Competence history <svg class="ico" width="16" height="16" viewBox="0 0 512 512" aria-hidden="true" focusable="false"><path fill="currentColor" d="M502.6 278.6c12.5-12.5 12.5-32.8 0-45.3l-160-160c-12.5-12.5-32.8-12.5-45.3 0s-12.5 32.8 0 45.3L402.7 224 32 224c-17.7 0-32 14.3-32 32s14.3 32 32 32l370.7 0-105.4 105.4c-12.5 12.5-12.5 32.8 0 45.3s32.8 12.5 45.3 0l160-160z"/></svg></a></div>
+<div><h3>Try this sequence</h3><ol><li>Compare two months for reading dates, then switch tasks.</li><li>With Rail selected, choose Compare months → Switch to titles.</li><li>Return to dates and inspect the sample sizes. A change in task must change both periods.</li></ol></div></section><section class="lab-note" data-details="UX244" hidden>
+<div><h2>Which records were missed?</h2><p>Compare matched tasks across relevant groups and inspect representative failures. Treat differences as investigation leads and protect small cohorts.</p>
+<a href="../../patterns/UX244/index.html">UX244 · Bias review <svg class="ico" width="16" height="16" viewBox="0 0 512 512" aria-hidden="true" focusable="false"><path fill="currentColor" d="M502.6 278.6c12.5-12.5 12.5-32.8 0-45.3l-160-160c-12.5-12.5-32.8-12.5-45.3 0s-12.5 32.8 0 45.3L402.7 224 32 224c-17.7 0-32 14.3-32 32s14.3 32 32 32l370.7 0-105.4 105.4c-12.5 12.5-12.5 32.8 0 45.3s32.8 12.5 45.3 0l160-160z"/></svg></a></div>
+<div><h3>Try this sequence</h3><ol><li>Compare clear and faded scans, then inspect a missed case.</li><li>With Rail selected, choose Compare scan groups → Inspect a miss.</li><li>Try a group with too few cases. Keep its details suppressed and describe the missing evidence.</li></ol></div></section><section class="lab-note" data-details="UX245" hidden>
+<div><h2>Which model does this report cover?</h2><p>Tie the report to a named version and period. Provide accessible details on use, limitations, incidents and changes while withholding private records.</p>
+<a href="../../patterns/UX245/index.html">UX245 · Transparency report <svg class="ico" width="16" height="16" viewBox="0 0 512 512" aria-hidden="true" focusable="false"><path fill="currentColor" d="M502.6 278.6c12.5-12.5 12.5-32.8 0-45.3l-160-160c-12.5-12.5-32.8-12.5-45.3 0s-12.5 32.8 0 45.3L402.7 224 32 224c-17.7 0-32 14.3-32 32s14.3 32 32 32l370.7 0-105.4 105.4c-12.5 12.5-12.5 32.8 0 45.3s32.8 12.5 45.3 0l160-160z"/></svg></a></div>
+<div><h3>Try this sequence</h3><ol><li>Open the report and inspect the incident summary.</li><li>With Rail selected, choose Open report → Read incident summary.</li><li>Switch to an older report. Its dates and scope should change with it.</li></ol></div></section><section class="lab-note" data-details="UX248" hidden>
+<div><h2>Did the observed run match the simulation?</h2><p>Pair simulations and observed results by scenario and build. Give reviewers access to the differences and require a decision before rollout.</p>
+<a href="../../patterns/UX248/index.html">UX248 · Human review of test runs <svg class="ico" width="16" height="16" viewBox="0 0 512 512" aria-hidden="true" focusable="false"><path fill="currentColor" d="M502.6 278.6c12.5-12.5 12.5-32.8 0-45.3l-160-160c-12.5-12.5-32.8-12.5-45.3 0s-12.5 32.8 0 45.3L402.7 224 32 224c-17.7 0-32 14.3-32 32s14.3 32 32 32l370.7 0-105.4 105.4c-12.5 12.5-12.5 32.8 0 45.3s32.8 12.5 45.3 0l160-160z"/></svg></a></div>
+<div><h3>Try this sequence</h3><ol><li>Pair two test runs and decide whether to release.</li><li>With Rail selected, choose Compare runs → Review release.</li><li>Choose the mismatched version. You need equivalent inputs and builds for a comparison.</li></ol></div></section><section class="lab-note" data-details="UX249" hidden>
+<div><h2>Which label meets the goal?</h2><p>Show the goal, counts, rates and competing harms side by side. Avoid declaring a winner when evidence is missing or criteria conflict.</p>
+<a href="../../patterns/UX249/index.html">UX249 · Experiment comparison <svg class="ico" width="16" height="16" viewBox="0 0 512 512" aria-hidden="true" focusable="false"><path fill="currentColor" d="M502.6 278.6c12.5-12.5 12.5-32.8 0-45.3l-160-160c-12.5-12.5-32.8-12.5-45.3 0s-12.5 32.8 0 45.3L402.7 224 32 224c-17.7 0-32 14.3-32 32s14.3 32 32 32l370.7 0-105.4 105.4c-12.5 12.5-12.5 32.8 0 45.3s32.8 12.5 45.3 0l160-160z"/></svg></a></div>
+<div><h3>Try this sequence</h3><ol><li>Compare two designs, then apply the reading and correction criteria.</li><li>With Rail selected, choose Compare variants → Apply criteria.</li><li>Try the incomplete sample. A missing correction count makes the result inconclusive.</li></ol></div></section>
+  <section class="code-area" id="reuse" aria-label="Reusable evidence and trust controls">
+    <div class="code-head"><div><h2>Use these components</h2>
+      <p>Keep your existing controls or use the 25 portable components. The host supplies outcomes and owns all service calls.</p></div>
+      <div class="lab-downloads"><a data-catalog class="button primary" href="../../downloads/museum-components.zip" download>↓ Components</a>
+      <a data-catalog class="button" href="../../downloads/museum-examples.zip" download>↓ Example apps</a></div>
+    </div>
+    <details data-host-code="javascript"><summary>View the running host code</summary>
+<div class="code-top"><span>examples/javascript.js</span><button class="button" data-copy-source="src-javascript">Select code</button></div>
+<pre tabindex="0"><code id="src-javascript">import {session,start} from &#x27;../lab/ui.js&#x27;;
+const host=session(),root=document.querySelector(&#x27;#runtime&#x27;);
+const toolbar=document.createElement(&#x27;museum-controls&#x27;);
+root.append(toolbar);
+const panels=[&#x27;bad&#x27;,&#x27;good&#x27;].map(side=&gt;{
+ const panel=document.createElement(&#x27;museum-panel&#x27;);
+ panel.dataset.side=side;root.append(panel);return panel;
+});
+function render(v){
+ toolbar.view=v;
+ for(const panel of panels){
+  panel.view=v;
+  if(v.closed){panel.replaceChildren();continue}
+  if(!panel.firstElementChild)panel.append(document.createElement(v.tag));
+  panel.firstElementChild.model=v[panel.dataset.side];
+ }
+}
+root.addEventListener(&#x27;ux-museum&#x27;,e=&gt;{
+ const side=e.target.closest(&#x27;museum-panel&#x27;)?.dataset.side||e.detail.side;
+ render(host.dispatch({...e.detail,side}));
+});
+render(host.view());
+start(&#x27;javascript&#x27;,&#x27;Browser APIs&#x27;);
+</code></pre></details><details data-host-code="react" hidden><summary>View the running host code</summary>
+<div class="code-top"><span>examples/react.jsx</span><button class="button" data-copy-source="src-react">Select code</button></div>
+<pre tabindex="0"><code id="src-react">import React,{useState} from &#x27;react&#x27;;
+import {createRoot} from &#x27;react-dom/client&#x27;;
+import {session,start} from &#x27;../lab/ui.js&#x27;;
+function MuseumExample(){
+ const [host]=useState(session);
+ const [v,setView]=useState(()=&gt;host.view());
+ const act=side=&gt;event=&gt;setView(host.dispatch({...event.detail,side:side||event.detail.side}));
+ const Control=v.tag;
+ return &lt;&gt;
+   &lt;museum-controls view={v} onux-museum={act()}/&gt;
+   {[&#x27;bad&#x27;,&#x27;good&#x27;].map(side=&gt;
+    &lt;museum-panel key={side} data-side={side} view={v} onux-museum={act(side)}&gt;
+     {!v.closed&amp;&amp;&lt;Control model={v[side]}/&gt;}
+    &lt;/museum-panel&gt;)}
+ &lt;/&gt;;
+}
+createRoot(document.getElementById(&#x27;runtime&#x27;)).render(&lt;MuseumExample/&gt;);
+start(&#x27;react&#x27;,&#x27;React &#x27;+React.version);
+</code></pre></details><details data-host-code="angular" hidden><summary>View the running host code</summary>
+<div class="code-top"><span>examples/angular.ts</span><button class="button" data-copy-source="src-angular">Select code</button></div>
+<pre tabindex="0"><code id="src-angular">import {Component,CUSTOM_ELEMENTS_SCHEMA,signal,VERSION,provideZonelessChangeDetection} from &#x27;@angular/core&#x27;;
+import {bootstrapApplication} from &#x27;@angular/platform-browser&#x27;;
+import {session,start} from &#x27;../lab/ui.js&#x27;;
+
+@Component({
+ standalone:true,selector:&#x27;#runtime&#x27;,schemas:[CUSTOM_ELEMENTS_SCHEMA],
+ template:`
+   &lt;museum-controls [view]=&quot;view()&quot; (ux-museum)=&quot;act($event)&quot;&gt;&lt;/museum-controls&gt;
+   @for(side of sides;track side){
+     &lt;museum-panel [attr.data-side]=&quot;side&quot; [view]=&quot;view()&quot; (ux-museum)=&quot;act($event,side)&quot;&gt;
+       @if(!view().closed){
+          @switch(view().id){
+            @case (&quot;UX236&quot;) { &lt;ux-counterevidence [model]=&quot;view()[side]&quot;&gt;&lt;/ux-counterevidence&gt; }
+            @case (&quot;UX231&quot;) { &lt;ux-source-shelf [model]=&quot;view()[side]&quot;&gt;&lt;/ux-source-shelf&gt; }
+            @case (&quot;UX506&quot;) { &lt;ux-passage-preview [model]=&quot;view()[side]&quot;&gt;&lt;/ux-passage-preview&gt; }
+            @case (&quot;UX233&quot;) { &lt;ux-check-claim [model]=&quot;view()[side]&quot;&gt;&lt;/ux-check-claim&gt; }
+            @case (&quot;UX235&quot;) { &lt;ux-uncertain-fragment [model]=&quot;view()[side]&quot;&gt;&lt;/ux-uncertain-fragment&gt; }
+            @case (&quot;UX224&quot;) { &lt;ux-origin-disclosure [model]=&quot;view()[side]&quot;&gt;&lt;/ux-origin-disclosure&gt; }
+            @case (&quot;UX225&quot;) { &lt;ux-export-mark [model]=&quot;view()[side]&quot;&gt;&lt;/ux-export-mark&gt; }
+            @case (&quot;UX226&quot;) { &lt;ux-authorship-trail [model]=&quot;view()[side]&quot;&gt;&lt;/ux-authorship-trail&gt; }
+            @case (&quot;UX227&quot;) { &lt;ux-model-record [model]=&quot;view()[side]&quot;&gt;&lt;/ux-model-record&gt; }
+            @case (&quot;UX228&quot;) { &lt;ux-issuer-details [model]=&quot;view()[side]&quot;&gt;&lt;/ux-issuer-details&gt; }
+            @case (&quot;UX229&quot;) { &lt;ux-capability-limit [model]=&quot;view()[side]&quot;&gt;&lt;/ux-capability-limit&gt; }
+            @case (&quot;UX234&quot;) { &lt;ux-confidence-scope [model]=&quot;view()[side]&quot;&gt;&lt;/ux-confidence-scope&gt; }
+            @case (&quot;UX237&quot;) { &lt;ux-independent-votes [model]=&quot;view()[side]&quot;&gt;&lt;/ux-independent-votes&gt; }
+            @case (&quot;UX238&quot;) { &lt;ux-evidence-timeline [model]=&quot;view()[side]&quot;&gt;&lt;/ux-evidence-timeline&gt; }
+            @case (&quot;UX239&quot;) { &lt;ux-decision-reasons [model]=&quot;view()[side]&quot;&gt;&lt;/ux-decision-reasons&gt; }
+            @case (&quot;UX240&quot;) { &lt;ux-what-if-result [model]=&quot;view()[side]&quot;&gt;&lt;/ux-what-if-result&gt; }
+            @case (&quot;UX241&quot;) { &lt;ux-work-summary [model]=&quot;view()[side]&quot;&gt;&lt;/ux-work-summary&gt; }
+            @case (&quot;UX242&quot;) { &lt;ux-pending-checks [model]=&quot;view()[side]&quot;&gt;&lt;/ux-pending-checks&gt; }
+            @case (&quot;UX246&quot;) { &lt;ux-action-roles [model]=&quot;view()[side]&quot;&gt;&lt;/ux-action-roles&gt; }
+            @case (&quot;UX247&quot;) { &lt;ux-review-diff [model]=&quot;view()[side]&quot;&gt;&lt;/ux-review-diff&gt; }
+            @case (&quot;UX243&quot;) { &lt;ux-task-history [model]=&quot;view()[side]&quot;&gt;&lt;/ux-task-history&gt; }
+            @case (&quot;UX244&quot;) { &lt;ux-group-review [model]=&quot;view()[side]&quot;&gt;&lt;/ux-group-review&gt; }
+            @case (&quot;UX245&quot;) { &lt;ux-transparency-sheet [model]=&quot;view()[side]&quot;&gt;&lt;/ux-transparency-sheet&gt; }
+            @case (&quot;UX248&quot;) { &lt;ux-run-comparison [model]=&quot;view()[side]&quot;&gt;&lt;/ux-run-comparison&gt; }
+            @case (&quot;UX249&quot;) { &lt;ux-variant-outcomes [model]=&quot;view()[side]&quot;&gt;&lt;/ux-variant-outcomes&gt; }
+          }
+       }
+     &lt;/museum-panel&gt;
+   }`
+})
+class MuseumExample{
+ private host=session();
+ readonly sides=[&#x27;bad&#x27;,&#x27;good&#x27;] as const;
+ readonly view=signal(this.host.view());
+ act(event:Event,side?:string){
+   const detail=(event as CustomEvent).detail;
+   this.view.set(this.host.dispatch({...detail,side:side||detail.side}));
+ }
+}
+bootstrapApplication(MuseumExample,{providers:[provideZonelessChangeDetection()]})
+ .then(()=&gt;start(&#x27;angular&#x27;,&#x27;Angular &#x27;+VERSION.full));
+</code></pre></details><details data-host-code="vue" hidden><summary>View the running host code</summary>
+<div class="code-top"><span>examples/vue.js</span><button class="button" data-copy-source="src-vue">Select code</button></div>
+<pre tabindex="0"><code id="src-vue">import {createApp,h,shallowRef,version} from &#x27;vue&#x27;;
+import {session,start} from &#x27;../lab/ui.js&#x27;;
+createApp({
+ setup(){
+  const host=session(),view=shallowRef(host.view());
+  const act=side=&gt;event=&gt;{
+    const detail=event.detail;
+    view.value=host.dispatch({...detail,side:side||detail.side});
+  };
+  return ()=&gt;{
+   const v=view.value;
+   return [h(&#x27;museum-controls&#x27;,{view:v,onUxMuseum:act()}),
+    ...[&#x27;bad&#x27;,&#x27;good&#x27;].map(side=&gt;h(&#x27;museum-panel&#x27;,
+      {key:side,&#x27;data-side&#x27;:side,view:v,onUxMuseum:act(side)},
+      v.closed?[]:[h(v.tag,{model:v[side]})]))];
+  };
+ }
+}).mount(&#x27;#runtime&#x27;);
+start(&#x27;vue&#x27;,&#x27;Vue &#x27;+version);
+</code></pre></details>
+    <p class="fine">The archive, issuers, counts and test outcomes are fictional. Check real records separately. This exercise cannot publish a label.</p>
+    <a href="../../assets/museum/notices.txt">Third-party notices</a>
+  </section>
+</div>
+</main>
+<footer><div class="wrap foot"><span>AI-UX &nbsp; / &nbsp; <a href="https://tedt.org/">Ted Tschopp</a></span>
+<a href="../../sources/index.html">Sources</a><a href="../../patterns.json" download>JSON index</a><a href="../../llms.txt">llms.txt</a>
+<span class="version">v0.11.0+a5501cef8c02</span></div></footer>
+<div class="toast" role="status" aria-live="polite"></div></body></html>

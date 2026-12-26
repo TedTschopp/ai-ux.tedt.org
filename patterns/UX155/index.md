@@ -4,7 +4,7 @@ Search and understanding
 
 Place extracted values next to the original document so a reviewer can verify and correct them before use.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX155/) · [JSON](https://ai-ux.tedt.org/patterns/UX155/index.json) · Release 0.10.0+226b202a8420
+[Canonical page](https://ai-ux.tedt.org/patterns/UX155/) · [JSON](https://ai-ux.tedt.org/patterns/UX155/index.json) · Release 0.11.0+a5501cef8c02
 
 Reference.
 

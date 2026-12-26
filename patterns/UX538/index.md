@@ -4,7 +4,7 @@ Visual feedback
 
 Introduce a tint or divider as content moves behind a fixed bar, keeping the controls and the scrolling area distinct.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX538/) · [JSON](https://ai-ux.tedt.org/patterns/UX538/index.json) · Release 0.10.0+226b202a8420
+[Canonical page](https://ai-ux.tedt.org/patterns/UX538/) · [JSON](https://ai-ux.tedt.org/patterns/UX538/index.json) · Release 0.11.0+a5501cef8c02
 
 Reference.
 

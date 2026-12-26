@@ -4,7 +4,7 @@ Interface components
 
 Allow a long panel to scroll independently while surrounding controls stay available.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX443/) · [JSON](https://ai-ux.tedt.org/patterns/UX443/index.json) · Release 0.10.0+226b202a8420
+[Canonical page](https://ai-ux.tedt.org/patterns/UX443/) · [JSON](https://ai-ux.tedt.org/patterns/UX443/index.json) · Release 0.11.0+a5501cef8c02
 
 Reference.
 

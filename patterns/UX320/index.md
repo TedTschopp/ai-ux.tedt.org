@@ -4,7 +4,7 @@ Voice and multimodal interaction
 
 Bridge a noticeable wait with a brief cue that the request was heard, without starting a long filler monologue.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX320/) · [JSON](https://ai-ux.tedt.org/patterns/UX320/index.json) · Release 0.10.0+226b202a8420
+[Canonical page](https://ai-ux.tedt.org/patterns/UX320/) · [JSON](https://ai-ux.tedt.org/patterns/UX320/index.json) · Release 0.11.0+a5501cef8c02
 
 Reference.
 

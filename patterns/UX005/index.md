@@ -4,7 +4,7 @@ Discovery and onboarding
 
 Let people browse tasks an assistant supports, with sample inputs and a clear account of its limits.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX005/) · [JSON](https://ai-ux.tedt.org/patterns/UX005/index.json) · Release 0.10.0+226b202a8420
+[Canonical page](https://ai-ux.tedt.org/patterns/UX005/) · [JSON](https://ai-ux.tedt.org/patterns/UX005/index.json) · Release 0.11.0+a5501cef8c02
 
 Reference.
 

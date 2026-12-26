@@ -4,7 +4,7 @@ Results and editing
 
 Turn a response into the next step, such as creating a ticket or preparing a draft, without manual copying.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX118/) · [JSON](https://ai-ux.tedt.org/patterns/UX118/index.json) · Release 0.10.0+226b202a8420
+[Canonical page](https://ai-ux.tedt.org/patterns/UX118/) · [JSON](https://ai-ux.tedt.org/patterns/UX118/index.json) · Release 0.11.0+a5501cef8c02
 
 Reference.
 

@@ -4,7 +4,7 @@ Prompts and inputs
 
 Infer likely field values from supplied material and give people a chance to check and correct each value.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX065/) · [JSON](https://ai-ux.tedt.org/patterns/UX065/index.json) · Release 0.10.0+226b202a8420
+[Canonical page](https://ai-ux.tedt.org/patterns/UX065/) · [JSON](https://ai-ux.tedt.org/patterns/UX065/index.json) · Release 0.11.0+a5501cef8c02
 
 Reference.
 
