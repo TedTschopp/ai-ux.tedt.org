@@ -4,7 +4,7 @@ Conversation and navigation
 
 List earlier sessions with enough identifying context for a person to resume one.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX029/) · [JSON](https://ai-ux.tedt.org/patterns/UX029/index.json) · Release 0.12.0+3296bd4dbe20
+[Canonical page](https://ai-ux.tedt.org/patterns/UX029/) · [JSON](https://ai-ux.tedt.org/patterns/UX029/index.json) · Release 0.13.0+9d451ad4d585
 
 Reference with illustration.
 

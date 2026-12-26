@@ -4,7 +4,7 @@ Interface components
 
 Accept dropped files in a clearly marked region and offer file browsing as an alternative.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX462/) · [JSON](https://ai-ux.tedt.org/patterns/UX462/index.json) · Release 0.12.0+3296bd4dbe20
+[Canonical page](https://ai-ux.tedt.org/patterns/UX462/) · [JSON](https://ai-ux.tedt.org/patterns/UX462/index.json) · Release 0.13.0+9d451ad4d585
 
 Reference.
 

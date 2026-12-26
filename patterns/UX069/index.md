@@ -4,7 +4,7 @@ Prompts and inputs
 
 Offer modes such as research, drafting or analysis that bundle the settings appropriate to each task.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX069/) · [JSON](https://ai-ux.tedt.org/patterns/UX069/index.json) · Release 0.12.0+3296bd4dbe20
+[Canonical page](https://ai-ux.tedt.org/patterns/UX069/) · [JSON](https://ai-ux.tedt.org/patterns/UX069/index.json) · Release 0.13.0+9d451ad4d585
 
 Reference.
 

@@ -4,7 +4,7 @@ Operations and diagnostics
 
 Align operation durations on a shared timeline so reviewers can locate slow stages and nested calls.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX401/) · [JSON](https://ai-ux.tedt.org/patterns/UX401/index.json) · Release 0.12.0+3296bd4dbe20
+[Canonical page](https://ai-ux.tedt.org/patterns/UX401/) · [JSON](https://ai-ux.tedt.org/patterns/UX401/index.json) · Release 0.13.0+9d451ad4d585
 
 Reference.
 

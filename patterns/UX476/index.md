@@ -4,7 +4,7 @@ Visual feedback
 
 Use a color transition within a short heading or key phrase to draw attention to it.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX476/) · [JSON](https://ai-ux.tedt.org/patterns/UX476/index.json) · Release 0.12.0+3296bd4dbe20
+[Canonical page](https://ai-ux.tedt.org/patterns/UX476/) · [JSON](https://ai-ux.tedt.org/patterns/UX476/index.json) · Release 0.13.0+9d451ad4d585
 
 Reference.
 

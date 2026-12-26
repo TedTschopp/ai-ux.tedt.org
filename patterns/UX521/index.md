@@ -4,7 +4,7 @@ Interface components
 
 Provide a dedicated field for finding items, with a clear way to cancel the search or clear the query.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX521/) · [JSON](https://ai-ux.tedt.org/patterns/UX521/index.json) · Release 0.12.0+3296bd4dbe20
+[Canonical page](https://ai-ux.tedt.org/patterns/UX521/) · [JSON](https://ai-ux.tedt.org/patterns/UX521/index.json) · Release 0.13.0+9d451ad4d585
 
 Reference with illustration.
 

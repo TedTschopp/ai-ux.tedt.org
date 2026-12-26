@@ -4,7 +4,7 @@ Data and consent
 
 Give users a place to inspect, export, correct or remove stored information and adjust whether it can be reused.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX266/) · [JSON](https://ai-ux.tedt.org/patterns/UX266/index.json) · Release 0.12.0+3296bd4dbe20
+[Canonical page](https://ai-ux.tedt.org/patterns/UX266/) · [JSON](https://ai-ux.tedt.org/patterns/UX266/index.json) · Release 0.13.0+9d451ad4d585
 
 Reference.
 

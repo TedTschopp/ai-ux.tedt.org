@@ -4,7 +4,7 @@ Voice and multimodal interaction
 
 Collect meeting notes and decisions alongside a transcript and let participants check the summary before sharing.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX308/) · [JSON](https://ai-ux.tedt.org/patterns/UX308/index.json) · Release 0.12.0+3296bd4dbe20
+[Canonical page](https://ai-ux.tedt.org/patterns/UX308/) · [JSON](https://ai-ux.tedt.org/patterns/UX308/index.json) · Release 0.13.0+9d451ad4d585
 
 Reference.
 

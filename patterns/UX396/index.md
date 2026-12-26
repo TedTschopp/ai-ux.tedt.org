@@ -4,7 +4,7 @@ Operations and diagnostics
 
 Present one unresolved issue at a time with its urgency, impact and a route to take action or move on.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX396/) · [JSON](https://ai-ux.tedt.org/patterns/UX396/index.json) · Release 0.12.0+3296bd4dbe20
+[Canonical page](https://ai-ux.tedt.org/patterns/UX396/) · [JSON](https://ai-ux.tedt.org/patterns/UX396/index.json) · Release 0.13.0+9d451ad4d585
 
 Reference.
 

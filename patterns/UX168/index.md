@@ -4,7 +4,7 @@ Delegation and permissions
 
 Allow an agent to proceed while a person monitors progress and retains a visible way to intervene.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX168/) · [JSON](https://ai-ux.tedt.org/patterns/UX168/index.json) · Release 0.12.0+3296bd4dbe20
+[Canonical page](https://ai-ux.tedt.org/patterns/UX168/) · [JSON](https://ai-ux.tedt.org/patterns/UX168/index.json) · Release 0.13.0+9d451ad4d585
 
 Reference.
 

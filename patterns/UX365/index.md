@@ -4,7 +4,7 @@ Agent coordination
 
 Show which agent manages each specialist and the boundaries of the work delegated down the tree.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX365/) · [JSON](https://ai-ux.tedt.org/patterns/UX365/index.json) · Release 0.12.0+3296bd4dbe20
+[Canonical page](https://ai-ux.tedt.org/patterns/UX365/) · [JSON](https://ai-ux.tedt.org/patterns/UX365/index.json) · Release 0.13.0+9d451ad4d585
 
 Reference.
 

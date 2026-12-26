@@ -4,7 +4,7 @@ Delegation and permissions
 
 Set a limit on cost, time or tool calls for autonomous work before the agent has to ask again.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX183/) · [JSON](https://ai-ux.tedt.org/patterns/UX183/index.json) · Release 0.12.0+3296bd4dbe20
+[Canonical page](https://ai-ux.tedt.org/patterns/UX183/) · [JSON](https://ai-ux.tedt.org/patterns/UX183/index.json) · Release 0.13.0+9d451ad4d585
 
 Reference with illustration.
 

@@ -4,7 +4,7 @@ Results and editing
 
 Translate a question about data into a chart with units, labels and a way to refine what is being shown.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX107/) · [JSON](https://ai-ux.tedt.org/patterns/UX107/index.json) · Release 0.12.0+3296bd4dbe20
+[Canonical page](https://ai-ux.tedt.org/patterns/UX107/) · [JSON](https://ai-ux.tedt.org/patterns/UX107/index.json) · Release 0.13.0+9d451ad4d585
 
 Reference.
 

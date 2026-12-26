@@ -4,7 +4,7 @@ Search and understanding
 
 Let users constrain how far or how long an agent can search for alternatives before it reports back.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX503/) · [JSON](https://ai-ux.tedt.org/patterns/UX503/index.json) · Release 0.12.0+3296bd4dbe20
+[Canonical page](https://ai-ux.tedt.org/patterns/UX503/) · [JSON](https://ai-ux.tedt.org/patterns/UX503/index.json) · Release 0.13.0+9d451ad4d585
 
 Reference.
 
