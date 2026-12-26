@@ -16,5 +16,59 @@
   ],
   "cases": [],
   "sites": 1,
-  "sources": 1
+  "sources": 1,
+  "aliases": [
+    "cancel a provider sign in and return safely"
+  ],
+  "related": [
+    "UX285",
+    "UX288",
+    "UX296"
+  ],
+  "guidance": "Name the chosen provider and distinguish leaving the app from completing sign-in. Preserve the pending booking when the member returns without a result.",
+  "failures": [
+    {
+      "name": "Redirect shown as success",
+      "impact": "A member sees the wrong workspace before the provider responds.",
+      "detect": "Return with a pending or mismatched provider result.",
+      "exception": "A provider chooser can close before the final result arrives.",
+      "repair": "Wait for the host’s completed result for the selected provider.",
+      "test": "Simulate pending, cancelled and wrong-provider responses. No private view should open.",
+      "areas": [
+        "Security",
+        "Trust"
+      ],
+      "severity": "high"
+    },
+    {
+      "name": "Cancellation starts a redirect loop",
+      "impact": "Members cannot switch to another method.",
+      "detect": "Cancel and track whether the chooser reopens by itself.",
+      "exception": "A user can explicitly request another attempt.",
+      "repair": "Return to the method picker with the draft intact.",
+      "test": "Cancel once and verify zero automatic redirects.",
+      "areas": [
+        "Accessibility",
+        "Autonomous agent behavior"
+      ],
+      "severity": "medium"
+    }
+  ],
+  "web": {
+    "lesson": "Did the provider finish?",
+    "purpose": "Name the chosen provider and distinguish leaving the app from completing sign-in.",
+    "component": "ux-provider-return",
+    "states": [
+      "Choose how to continue",
+      "Waiting for the provider",
+      "Member confirmed"
+    ],
+    "keyboard": "Use Tab to reach Choose provider. Choose with Enter or Space. Press Escape where Cancel is available. Announce changes and keep focus with the selected workshop.",
+    "exceptions": "A provider chooser can close before the final result arrives.",
+    "steps": [
+      "Return from the club provider without losing your place.",
+      "With Clay selected, choose Choose provider → Return with confirmation.",
+      "Try returning without a decision. The draft stays available and no account opens."
+    ]
+  }
 }

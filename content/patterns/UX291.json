@@ -43,5 +43,59 @@
   ],
   "cases": [],
   "sites": 2,
-  "sources": 2
+  "sources": 2,
+  "aliases": [
+    "cancel a biometric prompt and choose another method"
+  ],
+  "related": [
+    "UX290",
+    "UX292",
+    "UX294"
+  ],
+  "guidance": "Use the platform’s supported verification interface. Show only its result in the application and keep another permitted method available if the member declines.",
+  "failures": [
+    {
+      "name": "App asks for a face upload",
+      "impact": "People disclose a sensitive image to complete a device check.",
+      "detect": "Inspect whether the application requests a file or camera input.",
+      "exception": "An independent identity proofing flow may have a separate purpose and policy.",
+      "repair": "Use the platform prompt and retain only the minimum outcome needed.",
+      "test": "Confirm no photo field, preview or upload appears during sign-in.",
+      "areas": [
+        "Privacy",
+        "Security"
+      ],
+      "severity": "high"
+    },
+    {
+      "name": "Decline opens the same prompt again",
+      "impact": "The member cannot exercise a choice.",
+      "detect": "Decline the device prompt and watch for automatic retries.",
+      "exception": "A new user action may request a fresh prompt.",
+      "repair": "Return to the method chooser after a decline.",
+      "test": "Decline once. Confirm another method is available and no retry occurs.",
+      "areas": [
+        "Accessibility",
+        "Consent"
+      ],
+      "severity": "medium"
+    }
+  ],
+  "web": {
+    "lesson": "Where does the biometric check happen?",
+    "purpose": "Use the platform’s supported verification interface.",
+    "component": "ux-platform-check",
+    "states": [
+      "Unlock a booking",
+      "Device handles the check",
+      "Device result received"
+    ],
+    "keyboard": "Use Tab to reach Review device prompt. Choose with Enter or Space. Press Escape where Cancel is available. Announce changes and keep focus with the selected workshop.",
+    "exceptions": "An independent identity proofing flow may have a separate purpose and policy.",
+    "steps": [
+      "Review what the app receives from the device.",
+      "With Clay selected, choose Review device prompt → Simulate device success.",
+      "Decline the prompt and inspect the alternative. The example never activates a camera or reads biometric data."
+    ]
+  }
 }

@@ -25,5 +25,61 @@
   ],
   "cases": [],
   "sites": 2,
-  "sources": 2
+  "sources": 2,
+  "aliases": [
+    "confirm the current account before opening a booking"
+  ],
+  "related": [
+    "UX287",
+    "UX297",
+    "UX304"
+  ],
+  "guidance": "Show the selected workshop before opening a personal booking. Keep the record covered until the host confirms the current member and request. Check again after a switch.",
+  "failures": [
+    {
+      "name": "Booking visible before sign-in",
+      "impact": "A shared screen reveals another member’s reservation.",
+      "detect": "Inspect the view and accessible names before confirmation.",
+      "exception": "A public event schedule may be visible to anyone.",
+      "repair": "Render a neutral placeholder until the current request succeeds.",
+      "test": "Start with a remembered member and no active confirmation. Check that the booking stays covered.",
+      "areas": [
+        "Privacy",
+        "Security",
+        "Trust"
+      ],
+      "severity": "high"
+    },
+    {
+      "name": "Late result opens another account",
+      "impact": "A response from the old account appears after a switch.",
+      "detect": "Change the selected member while confirmation is pending.",
+      "exception": "Switching the visual theme does not change the member.",
+      "repair": "Bind the response to the active member, workshop and request.",
+      "test": "Deliver the old result after a switch and verify that no details appear.",
+      "areas": [
+        "Privacy",
+        "Security",
+        "Autonomous agent behavior"
+      ],
+      "severity": "high"
+    }
+  ],
+  "web": {
+    "lesson": "Whose booking will open?",
+    "purpose": "Show the selected workshop before opening a personal booking.",
+    "component": "ux-account-boundary",
+    "states": [
+      "A private booking",
+      "Check the member",
+      "Booking opened"
+    ],
+    "keyboard": "Use Tab to reach Review account. Choose with Enter or Space. Press Escape where Cancel is available. Announce changes and keep focus with the selected workshop.",
+    "exceptions": "A public event schedule may be visible to anyone.",
+    "steps": [
+      "Review the member before opening a private booking.",
+      "With Clay selected, choose Review account → Confirm member.",
+      "Show the limits, then switch the member during review. The old reply should open no bookings."
+    ]
+  }
 }

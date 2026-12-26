@@ -25,5 +25,58 @@
   ],
   "cases": [],
   "sites": 1,
-  "sources": 1
+  "sources": 1,
+  "aliases": [
+    "accessible route around a visual challenge"
+  ],
+  "related": [
+    "UX299",
+    "UX292",
+    "UX285"
+  ],
+  "guidance": "Offer an accessible route with the same service-side review. Preserve the draft and do not treat selecting an alternative as a successful check.",
+  "failures": [
+    {
+      "name": "Image puzzle blocks access",
+      "impact": "A person who cannot see the puzzle has no usable path.",
+      "detect": "Navigate the challenge with a keyboard and inspect accessible labels.",
+      "exception": "A purely decorative image need not be a challenge.",
+      "repair": "Offer an approved alternative that does not require recognizing the picture.",
+      "test": "Complete the fixture through the named alternative using only the keyboard.",
+      "areas": [
+        "Accessibility"
+      ],
+      "severity": "medium"
+    },
+    {
+      "name": "Changing methods clears the form",
+      "impact": "The member must start the booking over.",
+      "detect": "Switch methods and compare the draft before and after.",
+      "exception": "A service may clear one-time credentials when the request changes.",
+      "repair": "Retain non-sensitive draft state and request a new result for the selected method.",
+      "test": "Cancel a method, return and check that the draft survives without granting access.",
+      "areas": [
+        "Accessibility",
+        "Trust"
+      ],
+      "severity": "medium"
+    }
+  ],
+  "web": {
+    "lesson": "Is a visual task the only way forward?",
+    "purpose": "Offer an accessible route with the same service-side review.",
+    "component": "ux-challenge-choice",
+    "states": [
+      "Check requested",
+      "Choose a method",
+      "Alternative reviewed"
+    ],
+    "keyboard": "Use Tab to reach See check options. Choose with Enter or Space. Press Escape where Cancel is available. Announce changes and keep focus with the selected workshop.",
+    "exceptions": "A purely decorative image need not be a challenge.",
+    "steps": [
+      "Complete the sample check without solving an image puzzle.",
+      "With Clay selected, choose See check options → Use accessible method.",
+      "Cancel the review. The booking should stay pending and the available methods should remain reachable."
+    ]
+  }
 }

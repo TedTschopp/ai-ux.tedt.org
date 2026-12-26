@@ -16,5 +16,58 @@
   ],
   "cases": [],
   "sites": 1,
-  "sources": 1
+  "sources": 1,
+  "aliases": [
+    "alternative to a remembered unlock gesture"
+  ],
+  "related": [
+    "UX291",
+    "UX290",
+    "UX298"
+  ],
+  "guidance": "Let the operating system handle the unlock gesture. Keep a keyboard-accessible alternative visible and avoid recreating the secret on a web canvas.",
+  "failures": [
+    {
+      "name": "Gesture-only unlock",
+      "impact": "A person who cannot draw precisely is locked out.",
+      "detect": "Reach the prompt using only the keyboard.",
+      "exception": "A drawing editor may require tracing for its core task.",
+      "repair": "Expose another approved sign-in method next to the gesture route.",
+      "test": "Complete the alternate flow without dragging or tracing.",
+      "areas": [
+        "Accessibility"
+      ],
+      "severity": "medium"
+    },
+    {
+      "name": "App records the unlock path",
+      "impact": "The interface retains more personal information than the decision requires.",
+      "detect": "Inspect what the application receives from the device step.",
+      "exception": "A generic gesture tutorial can use a fictional path unrelated to identity.",
+      "repair": "Use a result supplied by the platform and omit movement data.",
+      "test": "Run both options and check that no path is recorded or redisplayed.",
+      "areas": [
+        "Privacy",
+        "Security"
+      ],
+      "severity": "high"
+    }
+  ],
+  "web": {
+    "lesson": "Can someone use a different input method?",
+    "purpose": "Let the operating system handle the unlock gesture.",
+    "component": "ux-unlock-method",
+    "states": [
+      "Device locked",
+      "Two input methods",
+      "Alternative completed"
+    ],
+    "keyboard": "Use Tab to reach See unlock choices. Choose with Enter or Space. Press Escape where Cancel is available. Announce changes and keep focus with the selected workshop.",
+    "exceptions": "A drawing editor may require tracing for its core task.",
+    "steps": [
+      "Complete the device step without drawing a gesture.",
+      "With Clay selected, choose See unlock choices → Use keyboard alternative.",
+      "Compare the simulated system gesture. The app should receive the same kind of result without collecting a path."
+    ]
+  }
 }

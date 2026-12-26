@@ -16,5 +16,60 @@
   ],
   "cases": [],
   "sites": 1,
-  "sources": 1
+  "sources": 1,
+  "aliases": [
+    "missing automation signal with human review"
+  ],
+  "related": [
+    "UX298",
+    "UX296",
+    "UX300"
+  ],
+  "guidance": "Represent an unavailable signal honestly. Offer an accessible review path and wait for a separate decision. Do not expose a diagnostic score as proof of identity.",
+  "failures": [
+    {
+      "name": "Missing signal becomes a refusal",
+      "impact": "Members using different input methods may be excluded.",
+      "detect": "Simulate an unavailable assessment and inspect the decision.",
+      "exception": "An explicit refusal from the responsible service is a different state.",
+      "repair": "Show an unresolved state and offer a permitted alternative.",
+      "test": "Return an unavailable signal. Check that no final judgment appears.",
+      "areas": [
+        "Accessibility",
+        "Trust"
+      ],
+      "severity": "medium"
+    },
+    {
+      "name": "Unknown result starts extra monitoring",
+      "impact": "A member’s activity is collected without a clear explanation.",
+      "detect": "Inspect which additional observations the UI asks for after a failed check.",
+      "exception": "An explicitly disclosed and separately reviewed diagnostic may be appropriate.",
+      "repair": "Avoid silent expansion of collection and route the member to a review option.",
+      "test": "Withhold the result and verify no new tracking is initiated.",
+      "areas": [
+        "Privacy",
+        "Consent",
+        "Autonomous agent behavior"
+      ],
+      "severity": "medium"
+    }
+  ],
+  "web": {
+    "lesson": "What if an assessment is unavailable?",
+    "purpose": "Represent an unavailable signal honestly.",
+    "component": "ux-signal-review",
+    "states": [
+      "Checking the request",
+      "No result available",
+      "Review requested"
+    ],
+    "keyboard": "Use Tab to reach Inspect assessment. Choose with Enter or Space. Press Escape where Cancel is available. Announce changes and keep focus with the selected workshop.",
+    "exceptions": "An explicit refusal from the responsible service is a different state.",
+    "steps": [
+      "Review an unavailable assessment without collecting behavior.",
+      "With Clay selected, choose Inspect assessment → Request another check.",
+      "Try a service outage. The result should remain unresolved without collecting new behavior or promising a review."
+    ]
+  }
 }

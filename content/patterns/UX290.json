@@ -16,5 +16,59 @@
   ],
   "cases": [],
   "sites": 1,
-  "sources": 1
+  "sources": 1,
+  "aliases": [
+    "registered device prompt and missing key alternative"
+  ],
+  "related": [
+    "UX291",
+    "UX294",
+    "UX296"
+  ],
+  "guidance": "Name the workshop and intended operation before the device prompt. Show a distinct result for cancellation or a missing device and offer another approved route.",
+  "failures": [
+    {
+      "name": "Prompt counts as a completed check",
+      "impact": "A pending system dialog is mistaken for approval.",
+      "detect": "Compare the page with a device request that has no result.",
+      "exception": "A pending animation can say that a request was sent.",
+      "repair": "Show confirmation only for a completed matching host result.",
+      "test": "Leave the prompt open. Verify that the change is still pending.",
+      "areas": [
+        "Security",
+        "Trust"
+      ],
+      "severity": "high"
+    },
+    {
+      "name": "Missing device causes a dead end",
+      "impact": "A member without the device cannot find a supported alternative.",
+      "detect": "Cancel the prompt and inspect available routes.",
+      "exception": "Some operations may require a specific device by policy.",
+      "repair": "Explain the requirement and provide the approved recovery path.",
+      "test": "Choose device unavailable. Check for help and zero changes.",
+      "areas": [
+        "Accessibility",
+        "Security"
+      ],
+      "severity": "high"
+    }
+  ],
+  "web": {
+    "lesson": "Was the device check completed?",
+    "purpose": "Name the workshop and intended operation before the device prompt.",
+    "component": "ux-device-prompt",
+    "states": [
+      "Pass management",
+      "Waiting for the device",
+      "Device step confirmed"
+    ],
+    "keyboard": "Use Tab to reach Request device check. Choose with Enter or Space. Press Escape where Cancel is available. Announce changes and keep focus with the selected workshop.",
+    "exceptions": "A pending animation can say that a request was sent.",
+    "steps": [
+      "Check a registered device before managing workshop passes.",
+      "With Clay selected, choose Request device check → Simulate device confirmation.",
+      "Choose the missing-device route. The protected change must stay pending while you review alternatives."
+    ]
+  }
 }

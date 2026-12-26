@@ -16,5 +16,62 @@
   ],
   "cases": [],
   "sites": 1,
-  "sources": 1
+  "sources": 1,
+  "aliases": [
+    "replace secret questions with supported recovery"
+  ],
+  "related": [
+    "UX294",
+    "UX290",
+    "UX285"
+  ],
+  "guidance": "Treat personal trivia as a detection target only. Offer the host’s supported recovery methods such as UX294. Never solicit an answer in the replacement.",
+  "failures": [
+    {
+      "name": "Personal fact treated as proof",
+      "impact": "A fact other people may know becomes the basis for access.",
+      "detect": "Check whether knowing one personal detail alone opens an account.",
+      "exception": "A profile questionnaire can collect preferences outside authentication.",
+      "repair": "Remove personal questions from authentication and offer supported recovery.",
+      "test": "Open the replacement. No trivia field or automatic access should appear.",
+      "areas": [
+        "Security",
+        "Privacy"
+      ],
+      "severity": "high"
+    },
+    {
+      "name": "Fallback still demands the answer",
+      "impact": "A member unable to recall the answer cannot reach help.",
+      "detect": "Follow every alternative from the retired question.",
+      "exception": "An informational help article may describe the old method.",
+      "repair": "Offer a separate recovery route that does not depend on the answer.",
+      "test": "Choose no backup passes and confirm that help is reachable without personal trivia.",
+      "areas": [
+        "Accessibility",
+        "Security"
+      ],
+      "severity": "high"
+    }
+  ],
+  "web": {
+    "lesson": "Why retire personal questions?",
+    "purpose": "Treat personal trivia as a detection target only.",
+    "component": "ux-recovery-choice",
+    "states": [
+      "A retired question",
+      "Recovery choices",
+      "Backup route selected"
+    ],
+    "keyboard": "Use Tab to reach Review old prompt. Choose with Enter or Space. Press Escape where Cancel is available. Announce changes and keep focus with the selected workshop.",
+    "exceptions": "A profile questionnaire can collect preferences outside authentication.",
+    "steps": [
+      "Replace a personal question with a recovery choice.",
+      "With Clay selected, choose Review old prompt → Choose backup recovery.",
+      "Try the help route when no passes remain. Neither route should collect a personal answer or directly unlock access."
+    ],
+    "role": "correction-only",
+    "replacement": "UX294"
+  },
+  "discouraged": true
 }

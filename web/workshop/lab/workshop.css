@@ -1,0 +1,51 @@
+.workshop-lab .lab-tabs{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:0 6px;padding:6px 0;border-top:1px solid var(--line)}
+.workshop-lab .lab-tabs a{justify-content:center;border-radius:5px}
+.workshop-lab .lab-tabs a:hover,.workshop-lab .lab-tabs a[aria-current]{background:var(--tint)}
+.workshop-lab .lab-tabs a[aria-current]::after{left:14px;right:14px;bottom:0;height:3px}
+.workshop-lab .lab-tabs a{font-size:14px;min-height:34px;white-space:nowrap}
+.workshop-lab .pick{display:none}
+.workshop-lab workshop-controls,.workshop-lab .instruction,.workshop-lab .controls label{display:flex;align-items:center}
+.workshop-lab workshop-controls{gap:12px;grid-column:1/-1;justify-content:space-between;padding:17px 0}
+.workshop-lab .instruction{gap:13px;font-size:15px;line-height:1.5}
+.workshop-lab .instruction span{flex:none;white-space:nowrap;font:650 13px ui-monospace,monospace;color:var(--blue);border-radius:5px;background:var(--tint);padding:6px 8px}
+.workshop-lab .instruction strong{font-weight:570}
+.workshop-lab .controls label,.workshop-lab .pick{gap:8px;color:var(--dim);font-weight:590;font-size:14px}
+.workshop-lab .controls select,.workshop-lab .pick select{font:inherit;font-weight:540;min-height:40px;color:var(--ink);background:var(--box);border:1px solid var(--border);border-radius:7px;padding:6px 10px}
+.workshop-lab .controls{flex-shrink:0}
+.workshop-lab .controls .button{font-size:14px;min-height:40px}
+.workshop-lab select:focus-visible{outline:3px solid var(--focus);outline-offset:3px}
+.workshop-lab .coverage-link{display:inline-block;font-weight:570;font-size:14px;margin-top:16px}
+.workshop-inline{--ux-subtle:var(--subtle);--ux-error:var(--warn);--ux-link:var(--blue)}
+@media(max-width:1100px){
+ .workshop-lab .lab-tabs{display:none}
+ .workshop-lab .pick{display:flex;align-items:center;border-block-end:1px solid var(--line);padding:0 0 16px}
+ .workshop-lab .pick select{max-width:100%;min-width:0}
+}
+@media(max-width:900px){
+ .workshop-lab workshop-controls{flex-direction:column;align-items:start}
+}
+@media(max-width:735px){
+ .workshop-lab .instruction{align-items:baseline;gap:8px;font-size:14px}
+ .workshop-lab .instruction span{font-size:12px}
+ .workshop-lab .pick select{flex:1}
+ .workshop-lab workshop-controls{padding-bottom:0}
+ .workshop-lab .controls{width:100%}
+ .workshop-lab .controls label{margin-right:auto;gap:4px}
+ .workshop-lab .controls select{padding-inline:4px;font-size:13px}
+ .workshop-lab .controls .button{padding-inline:7px;font-size:13px}
+}
+
+@media(max-width:370px){.workshop-lab .controls{gap:6px;flex-wrap:wrap}.workshop-lab .controls label{font-size:13px}}
+
+.workshop-lab .lab-tabs[hidden],.workshop-lab [data-lesson][hidden]{display:none}
+.workshop-lab .lab-tabs.collections{border-top:0;background:var(--subtle);border-radius:8px;padding:4px}
+.workshop-lab .collections a{font-size:14px;font-weight:620;gap:8px}
+.workshop-lab .collections span{font:600 11px ui-monospace,monospace;color:var(--dim)}
+.workshop-lab .collections a[aria-current]{color:var(--ink);background:var(--box);box-shadow:0 1px 3px #0518291a}
+.workshop-lab .collections a[aria-current]::after{display:none}
+.workshop-lab .lab-tabs:not(.collections){border-top:0;display:flex}
+.workshop-lab .lab-tabs:not(.collections) a{flex:1}
+@media(max-width:1100px){.workshop-lab .lab-tabs:not(.collections){display:none}}
+.workshop-lab .lab-tabs a{min-height:42px}
+.workshop-lab .lab-intro{margin-bottom:12px}
+@media(max-width:1100px){.workshop-lab .collections{display:none}}

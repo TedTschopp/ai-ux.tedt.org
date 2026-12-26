@@ -16,5 +16,60 @@
   ],
   "cases": [],
   "sites": 1,
-  "sources": 1
+  "sources": 1,
+  "aliases": [
+    "review optional registration fields before sharing"
+  ],
+  "related": [
+    "UX287",
+    "UX304",
+    "UX285"
+  ],
+  "guidance": "Preview the exact profile fields and receiving workshop before registration. Start optional sharing off and require a new review if the destination changes.",
+  "failures": [
+    {
+      "name": "Hidden profile fields",
+      "impact": "Creating an account copies data the member never saw.",
+      "detect": "Compare the preview with the host’s prepared profile.",
+      "exception": "A required display name may be listed as mandatory.",
+      "repair": "Allow only named fields and start the optional portrait off.",
+      "test": "Create the default sample. Confirm that neither portrait nor contact list appears.",
+      "areas": [
+        "Privacy",
+        "Consent"
+      ],
+      "severity": "medium"
+    },
+    {
+      "name": "Old choice follows a different recipient",
+      "impact": "A second workshop receives information reviewed for the first.",
+      "detect": "Change the destination between preview and creation.",
+      "exception": "Renaming the same recipient need not change its identity.",
+      "repair": "Discard an old grant when the receiving workshop changes.",
+      "test": "Switch workshops while preparing the profile and verify an empty result.",
+      "areas": [
+        "Consent",
+        "Security",
+        "Autonomous agent behavior"
+      ],
+      "severity": "high"
+    }
+  ],
+  "web": {
+    "lesson": "Which details will travel?",
+    "purpose": "Preview the exact profile fields and receiving workshop before registration.",
+    "component": "ux-profile-review",
+    "states": [
+      "A new profile",
+      "Fields to share",
+      "Profile preview created"
+    ],
+    "keyboard": "Use Tab to reach Review fields. Choose with Enter or Space. Press Escape where Cancel is available. Announce changes and keep focus with the selected workshop.",
+    "exceptions": "A required display name may be listed as mandatory.",
+    "steps": [
+      "Choose what the workshop receives for a new profile.",
+      "With Clay selected, choose Review fields → Create sample profile.",
+      "Turn on the portrait option. Check that only the selected fields appear, then change the receiving workshop."
+    ]
+  }
 }

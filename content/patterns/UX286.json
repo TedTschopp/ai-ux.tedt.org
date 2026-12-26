@@ -16,5 +16,60 @@
   ],
   "cases": [],
   "sites": 1,
-  "sources": 1
+  "sources": 1,
+  "aliases": [
+    "expired email link with saved return location"
+  ],
+  "related": [
+    "UX285",
+    "UX293",
+    "UX294"
+  ],
+  "guidance": "Explain which request an email belongs to and when it expires. In this example the link resumes a draft for review. The host still verifies the member before access.",
+  "failures": [
+    {
+      "name": "Link completes a booking silently",
+      "impact": "The member misses the chance to confirm a time or workshop.",
+      "detect": "Inspect whether opening the message changes a reservation.",
+      "exception": "A receipt for an already confirmed visit has no pending action.",
+      "repair": "Restore a draft for review and wait for explicit confirmation.",
+      "test": "Open the sample twice and check that neither visit creates a booking.",
+      "areas": [
+        "Consent",
+        "Autonomous agent behavior",
+        "Trust"
+      ],
+      "severity": "medium"
+    },
+    {
+      "name": "Expired link goes nowhere",
+      "impact": "The member starts the whole request again.",
+      "detect": "Try a link after the service reports expiry.",
+      "exception": "An abandoned draft may already have reached its retention limit.",
+      "repair": "Explain expiry and offer a fresh request for the same draft.",
+      "test": "Expire the sample and check for a replacement action and zero access.",
+      "areas": [
+        "Accessibility",
+        "Trust"
+      ],
+      "severity": "medium"
+    }
+  ],
+  "web": {
+    "lesson": "Where does the member return?",
+    "purpose": "Explain which request an email belongs to and when it expires.",
+    "component": "ux-email-return",
+    "states": [
+      "Booking in progress",
+      "A link for this draft",
+      "Draft resumed"
+    ],
+    "keyboard": "Use Tab to reach Inspect message. Choose with Enter or Space. Press Escape where Cancel is available. Announce changes and keep focus with the selected workshop.",
+    "exceptions": "A receipt for an already confirmed visit has no pending action.",
+    "steps": [
+      "Resume an unfinished booking from a sample email.",
+      "With Clay selected, choose Inspect message → Open current link.",
+      "Let the link expire. The member should be able to request a replacement without losing the draft."
+    ]
+  }
 }

@@ -1,0 +1,66 @@
+<div class="approval-lab workshop-lab">
+  <div class="lab-intro">
+    <div><div class="lab-crumb"><a data-catalog href="../index.html">← Learn</a><span>Interactive comparison</span></div>
+    <h1>Visit the workshop<span class="period">.</span></h1>
+    <p>Try signing in at a shared makerspace. Use either side to compare what happens next. All accounts and device checks are fictional.</p></div>
+    <label class="run-label">Run with
+      <select id="framework"><option value="javascript">Plain JavaScript</option><option value="react">React</option><option value="angular">Angular</option><option value="vue">Vue</option></select>
+    </label>
+  </div>
+  <nav class="lab-tabs collections" aria-label="Lesson groups">
+    <a data-group="0" href="?pattern=UX285"><span>01</span>Choose an account</a>
+    <a data-group="1" href="?pattern=UX289"><span>02</span>Prove possession</a>
+    <a data-group="2" href="?pattern=UX294"><span>03</span>Recover access</a>
+    <a data-group="3" href="?pattern=UX298"><span>04</span>Review activity</a>
+    <a data-group="4" href="?pattern=UX301"><span>05</span>Check destinations</a>
+  </nav>
+  <nav class="lab-tabs" aria-label="Workshop lessons">
+    <a data-lesson="UX285" href="?pattern=UX285">Account check</a>
+    <a data-lesson="UX286" href="?pattern=UX286">Email link</a>
+    <a data-lesson="UX287" href="?pattern=UX287">Provider sign-in</a>
+    <a data-lesson="UX288" href="?pattern=UX288">Create a profile</a>
+    <a data-lesson="UX289" href="?pattern=UX289" hidden>Printed invitation</a>
+    <a data-lesson="UX290" href="?pattern=UX290" hidden>Security device</a>
+    <a data-lesson="UX291" href="?pattern=UX291" hidden>Biometric choice</a>
+    <a data-lesson="UX292" href="?pattern=UX292" hidden>Gesture alternative</a>
+    <a data-lesson="UX293" href="?pattern=UX293" hidden>Temporary code</a>
+    <a data-lesson="UX294" href="?pattern=UX294" hidden>Backup recovery</a>
+    <a data-lesson="UX295" href="?pattern=UX295" hidden>Retire secret answers</a>
+    <a data-lesson="UX296" href="?pattern=UX296" hidden>Session review</a>
+    <a data-lesson="UX297" href="?pattern=UX297" hidden>Shared terminal</a>
+    <a data-lesson="UX298" href="?pattern=UX298" hidden>Accessible check</a>
+    <a data-lesson="UX299" href="?pattern=UX299" hidden>Passive signals</a>
+    <a data-lesson="UX300" href="?pattern=UX300" hidden>Activity alert</a>
+    <a data-lesson="UX301" href="?pattern=UX301" hidden>Connection state</a>
+    <a data-lesson="UX302" href="?pattern=UX302" hidden>Destination warning</a>
+    <a data-lesson="UX303" href="?pattern=UX303" hidden>Confirm a contact</a>
+    <a data-lesson="UX304" href="?pattern=UX304" hidden>Security settings</a>
+  </nav>
+  <label class="pick">Lesson<select id="lesson">
+    <optgroup label="Choose an account"><option value="UX285">UX285 · Account check</option><option value="UX286">UX286 · Email link</option><option value="UX287">UX287 · Provider sign-in</option><option value="UX288">UX288 · Create a profile</option></optgroup>
+    <optgroup label="Prove possession"><option value="UX289">UX289 · Printed invitation</option><option value="UX290">UX290 · Security device</option><option value="UX291">UX291 · Biometric choice</option><option value="UX292">UX292 · Gesture alternative</option><option value="UX293">UX293 · Temporary code</option></optgroup>
+    <optgroup label="Recover access"><option value="UX294">UX294 · Backup recovery</option><option value="UX295">UX295 · Retire secret answers</option><option value="UX296">UX296 · Session review</option><option value="UX297">UX297 · Shared terminal</option></optgroup>
+    <optgroup label="Review activity"><option value="UX298">UX298 · Accessible check</option><option value="UX299">UX299 · Passive signals</option><option value="UX300">UX300 · Activity alert</option></optgroup>
+    <optgroup label="Check destinations"><option value="UX301">UX301 · Connection state</option><option value="UX302">UX302 · Destination warning</option><option value="UX303">UX303 · Confirm a contact</option><option value="UX304">UX304 · Security settings</option></optgroup>
+  </select></label>
+  <section aria-labelledby="case-title" class="scenario">
+    <h2 class="visually" id="case-title">Compare sign-in flows</h2>
+    <div id="runtime"></div>
+    <noscript><p>Enable JavaScript to try the examples. The written guidance is available below.</p></noscript>
+    <details class="event-log"><summary>Review history <span id="step-count">0</span></summary>
+      <ol id="events"></ol></details>
+    <div class="lab-foot"><span>Simulation · Fictional workshops</span><span id="host-version"></span></div>
+  </section>
+  <a class="coverage-link" data-catalog href="../../coverage/index.html">Web coverage for all 557 patterns →</a>
+  @@notes@@
+  <section class="code-area" id="reuse" aria-label="Reusable sign-in and security controls">
+    <div class="code-head"><div><h2>Use these components</h2>
+      <p>Reuse your design system or try the 20 portable controls. The host supplies decisions. The secret-answer lesson includes only a recovery alternative for reuse.</p></div>
+      <div class="lab-downloads"><a data-catalog class="button primary" href="../../downloads/workshop-components.zip" download>↓ Components</a>
+      <a data-catalog class="button" href="../../downloads/workshop-examples.zip" download>↓ Example apps</a></div>
+    </div>
+    @@examples@@
+    <p class="fine">These simulations never sign in, send messages or collect secrets. Real access decisions belong to your identity service.</p>
+    <a href="@@assets@@notices.txt">Third-party notices</a>
+  </section>
+</div>

@@ -1,0 +1,29 @@
+<!doctype html><html lang="en"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Review a workshop setting</title>
+<style>body{margin:2rem auto;padding:0 1rem;max-width:32rem;font:1rem/1.5 system-ui;color:#152c42}h1{font-size:1.5rem}</style>
+<main><h1>Review a workshop setting</h1><p>Try confirming the change. Reload and change the policy revision before confirming to see an outdated reply. This example uses fictional service results.</p>
+<ux-policy-review></ux-policy-review><p role="status" id="receipt"></p></main>
+<script type="module">
+import './controls.js';
+import {createWorkshop,policyView} from './state.js';
+const ui=document.querySelector('ux-policy-review'),host=createWorkshop('UX304');
+let current={workshop:'Clay',member:'Ada',revision:'1',request:'demo',policy:'Two-step',current:'Off',proposed:'On'};
+const receipt={...current,status:'confirmed',effective:'On'};
+function show(message,done=false){
+ ui.model=host.present(current.workshop,{title:message,lines:[{name:'Workshop',status:current.workshop},{name:'Current',status:current.current},{name:'Proposed',status:current.proposed}],
+ actions:done?[]:[{key:'apply',label:'Confirm sample change'},{key:'change',label:'Change revision'}]});
+}
+ui.addEventListener('ux-workshop',event=>{
+ const decision=host.accept(event.detail);
+ if(!decision)return;
+ if(decision.action==='change'){
+  current={...current,revision:'2'};show('The policy changed during review');return;
+ }
+ const result=policyView(current,receipt);
+ current={...current,current:result.value};
+ document.querySelector('#receipt').textContent=result.applied?'Setting confirmed.':'Review required. Nothing changed.';
+ show(result.applied?'Two-step check enabled':'Check the latest revision',true);
+});
+show('Enable a two-step check for Ada at Clay?');
+</script></html>

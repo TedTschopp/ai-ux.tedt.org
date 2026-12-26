@@ -16,5 +16,60 @@
   ],
   "cases": [],
   "sites": 1,
-  "sources": 1
+  "sources": 1,
+  "aliases": [
+    "review security settings changes before saving"
+  ],
+  "related": [
+    "UX290",
+    "UX294",
+    "UX300"
+  ],
+  "guidance": "Show scope, previous value and proposed change together. Distinguish pending changes from applied settings and wait for the current service receipt before updating the summary.",
+  "failures": [
+    {
+      "name": "One switch changes every workshop",
+      "impact": "Members expect a local policy but affect other groups.",
+      "detect": "Check the affected workspace list before and after saving.",
+      "exception": "A clearly labeled organization-wide policy can apply to multiple groups.",
+      "repair": "Identify the target workspace and limit changes to the reviewed scope.",
+      "test": "Change one workshop and inspect the second one for unintended changes.",
+      "areas": [
+        "Consent",
+        "Security"
+      ],
+      "severity": "high"
+    },
+    {
+      "name": "Pending request appears applied",
+      "impact": "A member relies on a setting that never took effect.",
+      "detect": "Compare the summary against a delayed or rejected receipt.",
+      "exception": "A pending preview is fine when clearly distinguished from the effective state.",
+      "repair": "Show the prior value until a matching current receipt confirms the change.",
+      "test": "Return a stale revision. Verify that the prior policy remains in effect.",
+      "areas": [
+        "Security",
+        "Trust",
+        "Autonomous agent behavior"
+      ],
+      "severity": "high"
+    }
+  ],
+  "web": {
+    "lesson": "When is the new policy active?",
+    "purpose": "Show scope, previous value and proposed change together.",
+    "component": "ux-policy-review",
+    "states": [
+      "Account settings",
+      "Proposed two-step check",
+      "Setting confirmed"
+    ],
+    "keyboard": "Use Tab to reach Review change. Choose with Enter or Space. Press Escape where Cancel is available. Announce changes and keep focus with the selected workshop.",
+    "exceptions": "A clearly labeled organization-wide policy can apply to multiple groups.",
+    "steps": [
+      "Review a two-step requirement for one workshop.",
+      "With Clay selected, choose Review change → Confirm sample change.",
+      "Try changing the policy revision before confirmation. Keep the prior value until a new review."
+    ]
+  }
 }

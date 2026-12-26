@@ -2,7 +2,7 @@ import approval
 from collections import Counter
 from html import escape as e
 from urllib.parse import urlencode
-from catalog import ORIGINAL, BASE, SOURCES, FEATURED, dump
+from catalog import reference_summary, ORIGINAL, BASE, SOURCES, FEATURED, dump
 from visuals import GROUPS, icon as I, logo, sketch, sketches
 
 def plural(n,noun):
@@ -51,10 +51,10 @@ def card(r):
     links=plural(count,'reference')
     if r['status']['interactive']:links='Interactive · '+links
     if examples: links+=' · '+plural(examples,'product example')
-    if r['discouraged']:links='Interactive · Retired approach · See UX270' if r['status']['interactive'] else 'Retired approach · See UX270'
+    if r['discouraged']:links='Interactive · Retired approach · See '+e(r['web']['replacement']) if r['status']['interactive'] else 'Retired approach'
     return f'''<article class="card{' illustrated' if summary else ''}" data-id="{k}">
 {summary}<div class="info"><div class="meta"><span class="mono">{k}</span><span class="sep"></span>{e(r['category'])}</div>
-<h3><a href="{link(r)}">{e(r['name'])}</a></h3><p>{e(r['description'])}</p>
+<h3><a href="{link(r)}">{e(r['name'])}</a></h3><p>{e(reference_summary(r))}</p>
 <div class="counts">{links}{I('ArrowRight')}</div></div>{savebutton(r)}</article>'''
 
 def catalog(data):
@@ -143,7 +143,7 @@ def pattern(r,data,lookup):
         aliases='<details><summary>Alternate terms</summary><ul>'+''.join(f'<li>{e(s)}</li>' for s in r['aliases'])+'</ul></details>'
     return f'''<div class="reading"><div class="trail">{back(root)}<div>{savebutton(r)}<button class="button copylink">{I('Link')} Copy link</button></div></div>
 <div class="split"><article><div class="meta"><span class="mono">{k}</span> · {e(r['category'])}</div>
-<h1>{e(r['name'])}</h1><p class="lead">{e(r['description'])}</p>{art}{evidence}</article>
+<h1>{e(r['name'])}</h1><p class="lead">{e(reference_summary(r))}</p>{art}{evidence}</article>
 <aside class="aside"><h2>Pattern resources</h2><p>{'Retired approach' if r['discouraged'] else 'Reference'}{' · Illustration' if art else ''}{' · Review notes' if r['failures'] else ''}</p>
 {resources}
 <a href="index.md">{I('FileLines')} Markdown</a><a href="index.json">{I('Code')} JSON record</a>
@@ -164,7 +164,7 @@ def sources(data):
 def learn():
     return f'''<div class="reading lesson">{back('../')}<span class="kicker">Guided comparisons</span><h1>When does approval expire?</h1>
 <p class="lead">A writing assistant prepares an email for Ava. You approve it. Before delivery, someone changes the recipient to Jay. What happens next?</p>
-<p><a class="button primary" href="approval/index.html?pattern=UX508">{I("CirclePlay")} Compare approval decisions</a> <a class="button" href="privacy/index.html">Try privacy choices</a> <a class="button" href="permissions/index.html">Limit permissions</a> <a class="button" href="evidence/index.html">Inspect a claim</a> <a class="button" href="recovery/index.html">Recover an order</a> <a class="button" href="sharing/index.html">Share a trip plan</a> <a class="button" href="studio/index.html">Organize a photo library</a> <a class="button" href="press/index.html">Run a print desk</a> <a class="button" href="field/index.html">Get help with a field note</a> <a class="button" href="museum/index.html">Check a museum label</a> <a class="button" href="sky/index.html">Plan a stargazing night</a></p>
+<p><a class="button primary" href="approval/index.html?pattern=UX508">{I("CirclePlay")} Compare approval decisions</a> <a class="button" href="privacy/index.html">Try privacy choices</a> <a class="button" href="permissions/index.html">Limit permissions</a> <a class="button" href="evidence/index.html">Inspect a claim</a> <a class="button" href="recovery/index.html">Recover an order</a> <a class="button" href="sharing/index.html">Share a trip plan</a> <a class="button" href="studio/index.html">Organize a photo library</a> <a class="button" href="press/index.html">Run a print desk</a> <a class="button" href="field/index.html">Get help with a field note</a> <a class="button" href="museum/index.html">Check a museum label</a> <a class="button" href="sky/index.html">Plan a stargazing night</a> <a class="button" href="workshop/index.html">Visit the workshop</a></p>
 <div class="comparison">
 <article class="wrong"><h2>{I("TriangleExclamation")} Stale approval</h2>
 <p>The assistant delivers the email to Jay. Your earlier decision applied to a different person. The message has now reached someone you never approved.</p>
@@ -210,6 +210,9 @@ def learn():
 <hr><span class="kicker">Context and personalization</span><h2>What should the assistant remember?</h2>
 <p>Plan a night under the stars. Keep a pickup note out of future chats, inspect the material used for a route, and decide which details another planner receives.</p>
 <div class="lesslinks"><a href="sky/index.html?pattern=UX089">Try a temporary chat</a><a href="sky/index.html?pattern=UX085">Inspect the context budget</a><a href="sky/index.html?pattern=UX099">Move two settings</a></div>
+<hr><span class="kicker">Sign-in and security</span><h2>Which workshop will open?</h2>
+<p>Switch between two fictional workshops. Follow a delayed sign-in, return to a saved draft, or inspect a warning without opening a destination.</p>
+<div class="lesslinks"><a href="workshop/index.html?pattern=UX285">Check the member</a><a href="workshop/index.html?pattern=UX297">Leave a shared screen</a><a href="workshop/index.html?pattern=UX302">Return from a warning</a></div>
 <p><a class="button primary" href="../agents/index.html">Review an app with a coding agent {I("ArrowRight")}</a></p></div>'''
 
 def agents(data):
@@ -232,6 +235,7 @@ python3 scripts/find.py UX176</code></pre>
 <p><a href="../learn/field/index.html">Get help with a field note</a> covers 15 patterns in feedback, recovery and consent. Try the <a href="../downloads/field-examples.zip">four field guide apps</a> or use the <a href="../downloads/field-components.zip">portable controls</a>. UX284 provides only a UX270 correction.</p>
 <p><a href="../learn/museum/index.html">Check a museum label</a> explores 25 evidence and trust patterns. Download the <a href="../downloads/museum-examples.zip">example apps</a> or <a href="../downloads/museum-components.zip">portable controls</a> to test a disputed claim, changed revision or incomplete report.</p>
 <p><a href="../learn/sky/index.html">Plan a stargazing night</a> covers all 22 context and personalization patterns. Use the <a href="../downloads/sky-examples.zip">example apps</a> and <a href="../downloads/sky-components.zip">portable controls</a> to check what survives a new chat, a change of project or a transfer.</p>
+<p><a href="../learn/workshop/index.html">Visit the workshop</a> covers all 20 sign-in and security patterns. Use the <a href="../downloads/workshop-examples.zip">example apps</a> and <a href="../downloads/workshop-components.zip">portable controls</a> to try an expired sign-in link, a shared terminal timeout or a late reply after a policy change. Treat UX295 as a detection target only. Offer a supported recovery method such as UX294.</p>
 <p>Keep the intentionally broken examples out of production. The agent should identify local implementations and say which checks it actually ran.</p></article>
 <aside class="aside"><h2>Agent resources</h2>
 <a href="../coverage/index.html">Web coverage</a><a href="../coverage.json">Coverage JSON</a>

@@ -16,5 +16,59 @@
   ],
   "cases": [],
   "sites": 1,
-  "sources": 1
+  "sources": 1,
+  "aliases": [
+    "used backup code with another recovery route"
+  ],
+  "related": [
+    "UX295",
+    "UX290",
+    "UX304"
+  ],
+  "guidance": "Describe backup access without exposing stored secrets. Show the service’s remaining count after a confirmed use and offer a supported route if a sample has already been used.",
+  "failures": [
+    {
+      "name": "Backup codes stay on the screen",
+      "impact": "Another person at the shared terminal can read the member’s remaining secrets.",
+      "detect": "Reopen the settings summary and examine visible fields.",
+      "exception": "An explicit initial save step may display codes privately.",
+      "repair": "Show a count and offer controlled recovery options.",
+      "test": "Leave setup and verify that the summary contains no secret values.",
+      "areas": [
+        "Privacy",
+        "Security"
+      ],
+      "severity": "high"
+    },
+    {
+      "name": "Rejected attempt consumes a pass",
+      "impact": "Members lose confidence in the remaining count.",
+      "detect": "Compare the displayed count with a rejected result.",
+      "exception": "The service may invalidate a set under an explicit policy.",
+      "repair": "Update the count from the service outcome and distinguish a used pass.",
+      "test": "Reject an already used sample. The available count should stay at three.",
+      "areas": [
+        "Security",
+        "Trust"
+      ],
+      "severity": "high"
+    }
+  ],
+  "web": {
+    "lesson": "Is this recovery option still available?",
+    "purpose": "Describe backup access without exposing stored secrets.",
+    "component": "ux-recovery-options",
+    "states": [
+      "Three backup passes",
+      "One pass selected",
+      "Two passes left"
+    ],
+    "keyboard": "Use Tab to reach Review backup passes. Choose with Enter or Space. Press Escape where Cancel is available. Announce changes and keep focus with the selected workshop.",
+    "exceptions": "An explicit initial save step may display codes privately.",
+    "steps": [
+      "Try one of three fictional backup passes.",
+      "With Clay selected, choose Review backup passes → Use one sample.",
+      "Choose an already used pass. The count must not decrease and another recovery route should be visible."
+    ]
+  }
 }

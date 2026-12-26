@@ -16,5 +16,59 @@
   ],
   "cases": [],
   "sites": 1,
-  "sources": 1
+  "sources": 1,
+  "aliases": [
+    "alternative to scanning a mailed invitation"
+  ],
+  "related": [
+    "UX285",
+    "UX293",
+    "UX294"
+  ],
+  "guidance": "Provide a manual alternative beside the scanner. Show the intended workshop before linking a record and keep the member check separate.",
+  "failures": [
+    {
+      "name": "Camera is compulsory",
+      "impact": "People without a camera cannot continue.",
+      "detect": "Deny camera permission and inspect the remaining actions.",
+      "exception": "A documented in-person check may require physical attendance.",
+      "repair": "Offer an equivalent manual route through the same review.",
+      "test": "Complete the sample match with keyboard controls and no camera prompt.",
+      "areas": [
+        "Accessibility",
+        "Privacy"
+      ],
+      "severity": "medium"
+    },
+    {
+      "name": "Letter automatically opens the record",
+      "impact": "A person holding the envelope can see private booking details.",
+      "detect": "Inspect what appears before a separate member decision.",
+      "exception": "Public information printed on the invitation can be repeated.",
+      "repair": "Show only a match and continue to the member check.",
+      "test": "Match the letter with no signed-in member. Expect zero private records.",
+      "areas": [
+        "Security",
+        "Privacy"
+      ],
+      "severity": "high"
+    }
+  ],
+  "web": {
+    "lesson": "Can a member continue without a camera?",
+    "purpose": "Provide a manual alternative beside the scanner.",
+    "component": "ux-letter-return",
+    "states": [
+      "A paper invitation",
+      "Choose how to check",
+      "Invitation matched"
+    ],
+    "keyboard": "Use Tab to reach Inspect invitation. Choose with Enter or Space. Press Escape where Cancel is available. Announce changes and keep focus with the selected workshop.",
+    "exceptions": "A documented in-person check may require physical attendance.",
+    "steps": [
+      "Match a mailed invitation to the workshop without using a camera.",
+      "With Clay selected, choose Inspect invitation → Use printed sample.",
+      "Try the simulated scan instead. Both routes should lead to the same member check."
+    ]
+  }
 }

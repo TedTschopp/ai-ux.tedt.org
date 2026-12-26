@@ -25,5 +25,59 @@
   ],
   "cases": [],
   "sites": 1,
-  "sources": 1
+  "sources": 1,
+  "aliases": [
+    "connection indicator is not proof of a trusted site"
+  ],
+  "related": [
+    "UX302",
+    "UX303",
+    "UX285"
+  ],
+  "guidance": "Separate connection protection from the identity and reputation of the destination. Use text alongside the symbol and report an unavailable observation honestly.",
+  "failures": [
+    {
+      "name": "Lock icon promises a safe destination",
+      "impact": "Members may treat a connection status as an endorsement.",
+      "detect": "Read the badge and its expanded explanation together.",
+      "exception": "A separate review may independently verify a listed organization.",
+      "repair": "Name the destination and describe only the reported connection property.",
+      "test": "Show a protected connection to an unreviewed destination. Keep trust unconfirmed.",
+      "areas": [
+        "Security",
+        "Trust"
+      ],
+      "severity": "high"
+    },
+    {
+      "name": "Unknown state looks protected",
+      "impact": "A green icon appears even when status cannot be read.",
+      "detect": "Remove the observation and inspect text and visual status.",
+      "exception": "A last-known result may be shown if clearly dated and separated.",
+      "repair": "Use an explicit unavailable label and a visible next step.",
+      "test": "Clear the source and verify the positive badge disappears.",
+      "areas": [
+        "Accessibility",
+        "Trust"
+      ],
+      "severity": "medium"
+    }
+  ],
+  "web": {
+    "lesson": "What does the indicator actually mean?",
+    "purpose": "Separate connection protection from the identity and reputation of the destination.",
+    "component": "ux-connection-detail",
+    "states": [
+      "A connection badge",
+      "Check the destination",
+      "Connection explained"
+    ],
+    "keyboard": "Use Tab to reach Inspect connection. Choose with Enter or Space. Press Escape where Cancel is available. Announce changes and keep focus with the selected workshop.",
+    "exceptions": "A separate review may independently verify a listed organization.",
+    "steps": [
+      "Check what a protected connection tells you about the destination.",
+      "With Clay selected, choose Inspect connection → Read status details.",
+      "Make the connection state unavailable. The badge should show uncertainty without a positive claim."
+    ]
+  }
 }

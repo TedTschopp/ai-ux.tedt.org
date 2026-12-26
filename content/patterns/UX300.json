@@ -25,5 +25,60 @@
   ],
   "cases": [],
   "sites": 2,
-  "sources": 2
+  "sources": 2,
+  "aliases": [
+    "report an unfamiliar sign in without approving it"
+  ],
+  "related": [
+    "UX296",
+    "UX297",
+    "UX304"
+  ],
+  "guidance": "Identify the event and let the member recognize or report it. Distinguish receipt of a report from the separate outcome of ending a session.",
+  "failures": [
+    {
+      "name": "Closing an alert approves the visit",
+      "impact": "A dismissal becomes an unintended security decision.",
+      "detect": "Close the review without choosing a response.",
+      "exception": "A purely informational banner can be dismissed.",
+      "repair": "Require an explicit recognize or report action for the named event.",
+      "test": "Cancel the review. Confirm the event is still unresolved.",
+      "areas": [
+        "Consent",
+        "Security"
+      ],
+      "severity": "high"
+    },
+    {
+      "name": "Report falsely promises sign-out",
+      "impact": "A member believes the session was ended without a receipt.",
+      "detect": "Compare the confirmation with the actual effect returned by the host.",
+      "exception": "A verified end-session result may be shown separately.",
+      "repair": "Show reporting and session status as two independent facts.",
+      "test": "Return a report receipt alone. Ensure session termination is unconfirmed.",
+      "areas": [
+        "Security",
+        "Trust",
+        "Autonomous agent behavior"
+      ],
+      "severity": "high"
+    }
+  ],
+  "web": {
+    "lesson": "Which visit needs attention?",
+    "purpose": "Identify the event and let the member recognize or report it.",
+    "component": "ux-activity-review",
+    "states": [
+      "A new visit",
+      "Review the session",
+      "Report received"
+    ],
+    "keyboard": "Use Tab to reach Inspect activity. Choose with Enter or Space. Press Escape where Cancel is available. Announce changes and keep focus with the selected workshop.",
+    "exceptions": "A purely informational banner can be dismissed.",
+    "steps": [
+      "Report an unfamiliar visit to your workshop account.",
+      "With Clay selected, choose Inspect activity → Report this visit.",
+      "Recognize the visit instead. Check that only this event changes and that no report is sent."
+    ]
+  }
 }

@@ -25,5 +25,59 @@
   ],
   "cases": [],
   "sites": 1,
-  "sources": 1
+  "sources": 1,
+  "aliases": [
+    "changed device resets contact verification"
+  ],
+  "related": [
+    "UX301",
+    "UX302",
+    "UX300"
+  ],
+  "guidance": "Use the messaging service’s current verification interface and a separate trusted channel. Treat IF’s archived word-matching example as historical context. The sample compares device labels only.",
+  "failures": [
+    {
+      "name": "Conversation verifies itself",
+      "impact": "A message in the same thread is treated as independent evidence.",
+      "detect": "Ask where the confirmation came from.",
+      "exception": "A conversation can display a status established separately.",
+      "repair": "Ask the member to use an independent trusted channel and the service’s verification feature.",
+      "test": "Simulate a reply from the same thread. Do not mark the contact reviewed.",
+      "areas": [
+        "Security",
+        "Trust"
+      ],
+      "severity": "high"
+    },
+    {
+      "name": "Old badge survives a device change",
+      "impact": "People rely on a confirmation for a previous device.",
+      "detect": "Change the active device during review.",
+      "exception": "A cosmetic nickname change may leave device identity intact.",
+      "repair": "Require a new check when the service identifies a changed device.",
+      "test": "Deliver the old confirmation after a switch. Expect an unreviewed state.",
+      "areas": [
+        "Security",
+        "Autonomous agent behavior"
+      ],
+      "severity": "high"
+    }
+  ],
+  "web": {
+    "lesson": "Is this still the contact you checked?",
+    "purpose": "Use the messaging service’s current verification interface and a separate trusted channel.",
+    "component": "ux-contact-review",
+    "states": [
+      "An unconfirmed contact",
+      "Two views of the device",
+      "Current device reviewed"
+    ],
+    "keyboard": "Use Tab to reach Compare device labels. Choose with Enter or Space. Press Escape where Cancel is available. Announce changes and keep focus with the selected workshop.",
+    "exceptions": "A conversation can display a status established separately.",
+    "steps": [
+      "Compare two fictional device labels, then try a changed device.",
+      "With Clay selected, choose Compare device labels → Confirm independent check.",
+      "Change the device during review. The earlier confirmation must no longer apply."
+    ]
+  }
 }

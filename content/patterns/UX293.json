@@ -43,5 +43,58 @@
   ],
   "cases": [],
   "sites": 3,
-  "sources": 3
+  "sources": 3,
+  "aliases": [
+    "expired one time code and whole value entry"
+  ],
+  "related": [
+    "UX286",
+    "UX290",
+    "UX294"
+  ],
+  "guidance": "Support a complete code in one operation. Keep the input label and expiry visible. A filled field waits for the host’s decision before showing success.",
+  "failures": [
+    {
+      "name": "Forced digit-by-digit entry",
+      "impact": "A member must retype a value they already have.",
+      "detect": "Test autofill or paste with an authorized synthetic fixture.",
+      "exception": "Visually separate boxes can still accept the whole value.",
+      "repair": "Use one labeled input or support pasting the entire value in one operation.",
+      "test": "Supply the full fixture once and confirm all positions are represented.",
+      "areas": [
+        "Accessibility"
+      ],
+      "severity": "medium"
+    },
+    {
+      "name": "Filled code means success",
+      "impact": "A complete but expired sample produces a false success message.",
+      "detect": "Delay the service response after filling the last position.",
+      "exception": "A local indicator may report completeness only.",
+      "repair": "Wait for the current verification result and explain expiry inline.",
+      "test": "Return expiry, request a new sample and verify no prior value remains.",
+      "areas": [
+        "Security",
+        "Trust"
+      ],
+      "severity": "high"
+    }
+  ],
+  "web": {
+    "lesson": "Which request is the code for?",
+    "purpose": "Support a complete code in one operation.",
+    "component": "ux-code-status",
+    "states": [
+      "Waiting for a code",
+      "Entire sample entered",
+      "Code accepted"
+    ],
+    "keyboard": "Use Tab to reach Fill sample code. Choose with Enter or Space. Press Escape where Cancel is available. Announce changes and keep focus with the selected workshop.",
+    "exceptions": "Visually separate boxes can still accept the whole value.",
+    "steps": [
+      "Use the entire sample code in one step, then check expiry.",
+      "With Clay selected, choose Fill sample code → Check current request.",
+      "Expire the current request. Ask for a replacement and check that the old sample is cleared."
+    ]
+  }
 }

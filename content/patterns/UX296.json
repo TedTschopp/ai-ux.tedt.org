@@ -16,5 +16,59 @@
   ],
   "cases": [],
   "sites": 1,
-  "sources": 1
+  "sources": 1,
+  "aliases": [
+    "review a session change without losing work"
+  ],
+  "related": [
+    "UX297",
+    "UX300",
+    "UX285"
+  ],
+  "guidance": "Explain a request for confirmation in neutral language. Protect the current draft and resume only after the host confirms the active session. A behavior signal alone cannot identify a person.",
+  "failures": [
+    {
+      "name": "Behavior change means misconduct",
+      "impact": "A different input device is mistaken for wrongdoing.",
+      "detect": "Read the explanation after a simulated change in input.",
+      "exception": "A confirmed policy violation may need a separate notice.",
+      "repair": "Explain the need for another check without assigning blame.",
+      "test": "Use a different input method and check for neutral wording and a review path.",
+      "areas": [
+        "Accessibility",
+        "Trust"
+      ],
+      "severity": "medium"
+    },
+    {
+      "name": "Background check submits the draft",
+      "impact": "A user revalidates a session and accidentally commits work.",
+      "detect": "Inspect side effects after the identity check.",
+      "exception": "A user can explicitly confirm a reviewed booking afterwards.",
+      "repair": "Restore the draft without replaying any pending submission.",
+      "test": "Confirm the session. Expect one restored draft and zero submissions.",
+      "areas": [
+        "Consent",
+        "Autonomous agent behavior"
+      ],
+      "severity": "medium"
+    }
+  ],
+  "web": {
+    "lesson": "When should work pause?",
+    "purpose": "Explain a request for confirmation in neutral language.",
+    "component": "ux-session-review",
+    "states": [
+      "Booking draft",
+      "Confirmation requested",
+      "Draft restored"
+    ],
+    "keyboard": "Use Tab to reach Simulate a change. Choose with Enter or Space. Press Escape where Cancel is available. Announce changes and keep focus with the selected workshop.",
+    "exceptions": "A confirmed policy violation may need a separate notice.",
+    "steps": [
+      "Resume a booking after the host requests another check.",
+      "With Clay selected, choose Simulate a change → Confirm current session.",
+      "Leave the check unresolved. The draft should remain held and no reservation should be sent."
+    ]
+  }
 }

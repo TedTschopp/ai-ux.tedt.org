@@ -16,5 +16,59 @@
   ],
   "cases": [],
   "sites": 1,
-  "sources": 1
+  "sources": 1,
+  "aliases": [
+    "unattended terminal with accessible timeout warning"
+  ],
+  "related": [
+    "UX296",
+    "UX285",
+    "UX300"
+  ],
+  "guidance": "Warn before timeout and provide a reachable extension when policy permits. Cover private content when the session expires and distinguish presence from an identity check.",
+  "failures": [
+    {
+      "name": "Inactive screen leaks details",
+      "impact": "A passerby can still read the reservation behind the warning.",
+      "detect": "Inspect visual and accessible text after expiry.",
+      "exception": "The public workshop schedule may remain visible.",
+      "repair": "Remove private details from the expired view and wait for a fresh check.",
+      "test": "Advance the sample clock and confirm that private rows disappear.",
+      "areas": [
+        "Privacy",
+        "Security"
+      ],
+      "severity": "high"
+    },
+    {
+      "name": "Timeout offers no usable choice",
+      "impact": "The session ends while someone is reading the notice.",
+      "detect": "Check focus, timing and keyboard access to the extension.",
+      "exception": "A hard limit can apply to a restricted session.",
+      "repair": "Announce the warning and expose the permitted extension or explain the limit.",
+      "test": "Use Stay here with the keyboard before expiry and verify the outcome.",
+      "areas": [
+        "Accessibility",
+        "Trust"
+      ],
+      "severity": "medium"
+    }
+  ],
+  "web": {
+    "lesson": "What happens when someone steps away?",
+    "purpose": "Warn before timeout and provide a reachable extension when policy permits.",
+    "component": "ux-presence-pause",
+    "states": [
+      "Shared terminal active",
+      "One minute remaining",
+      "Private view covered"
+    ],
+    "keyboard": "Use Tab to reach Show time warning. Choose with Enter or Space. Press Escape where Cancel is available. Announce changes and keep focus with the selected workshop.",
+    "exceptions": "The public workshop schedule may remain visible.",
+    "steps": [
+      "Walk away from a shared screen and advance the simulated clock.",
+      "With Clay selected, choose Show time warning → Advance to timeout.",
+      "Choose Stay here before expiry. Compare an allowed extension with a return after timeout."
+    ]
+  }
 }

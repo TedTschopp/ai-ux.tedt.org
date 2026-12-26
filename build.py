@@ -74,9 +74,12 @@ def build(dest,live=False):
 - [Plan a stargazing night](./learn/sky/)
 - [Context and personalization controls](./downloads/sky-components.zip)
 - [Stargazing examples](./downloads/sky-examples.zip)
+- [Visit the workshop](./learn/workshop/)
+- [Sign-in and security controls](./downloads/workshop-components.zip)
+- [Workshop access examples](./downloads/workshop-examples.zip)
 - [Web implementation coverage for each ID](./coverage.json)
 
-{', '.join(cat.WEB_IDS)} have interactive comparisons. For UX253–UX259 test the actual effects of validation, repair and repeated actions. UX319 and UX341 simulate transcripts and tactile timing visually. Verify native behavior separately. For UX230 and UX232 follow each claim to its passage and inspect scope, date and limitations. For UX166 and UX178 test a different action, a new request, and a retry of the same request separately. The browser simulates effects. Verify service behavior independently. UX283 and UX284 are retired. Replace implicit agreement and bundled offers with UX270 and a receipt that reports the actual choice. Never implement implied consent. Only the component archives are for reuse. The example applications contain deliberate failures.
+{', '.join(cat.WEB_IDS)} have interactive comparisons. For UX253–UX259 test the actual effects of validation, repair and repeated actions. UX319 and UX341 simulate transcripts and tactile timing visually. Verify native behavior separately. For UX230 and UX232 follow each claim to its passage and inspect scope, date and limitations. For UX166 and UX178 test a different action, a new request, and a retry of the same request separately. The browser simulates effects. Verify service behavior independently. UX283 and UX284 are retired. Replace implicit agreement and bundled offers with UX270 and a receipt that reports the actual choice. Never implement implied consent. UX295 is a detection target only. Use UX294 or another approved recovery method. Never collect personal answers. Only the component archives are for reuse. The example applications contain deliberate failures.
 
 Search patterns by id, name, description, category and aliases. Use each record's path plus index.json or index.md. Keep IDs and version together. Use status to distinguish illustrations and proposed checks from tested implementations. Respect the host design system. Do not implement a discouraged example.
 
@@ -94,6 +97,7 @@ Investigate before editing. When fixes are requested, repair and test confirmed 
     page('learn/field/','Get help with a field note',approval.lesson(directory,'field'),'Learn')
     page('learn/museum/','Check a museum label',approval.lesson(directory,'museum'),'Learn')
     page('learn/sky/','Plan a stargazing night',approval.lesson(directory,'sky'),'Learn')
+    page('learn/workshop/','Visit the workshop',approval.lesson(directory,'workshop'),'Learn')
     page('coverage/','Web coverage',web_coverage.page(inventory))
     page('learn/permissions/','Limit permissions',approval.lesson(directory,'permissions'),'Learn')
     page('agents/','For coding agents',pages.agents(data),'For agents')
@@ -103,16 +107,16 @@ Investigate before editing. When fixes are requested, repair and test confirmed 
     def safe(s): return "'"+s if s.lstrip().startswith(('=','+','-','@')) else s
     for uid,r in directory.items():
         route=r['path'].lstrip('/')
-        page(route,uid+' · '+r['name'],pages.pattern(r,data,directory),description=r['description'])
+        page(route,uid+' · '+r['name'],pages.pattern(r,data,directory),description=cat.reference_summary(r))
         put(route+'index.md',cat.markdown(r,data))
         put(route+'index.json',cat.dump(r))
         w.writerow(map(safe,[uid,r['name'],r['category'],r['description'],r['url'],' | '.join(r['aliases']),
             '\n'.join(t['source']+' · '+t['title']+' ['+t['access']+'] '+t['url'] for t in r['references']),
-            '\n'.join(t['title']+' '+t['url'] for t in r['examples']),'Discouraged · Interactive UX270 correction' if r['discouraged'] and r['status']['interactive'] else 'Discouraged' if r['discouraged'] else ('Interactive web component' if r['status']['interactive'] else 'Reference')]))
+            '\n'.join(t['title']+' '+t['url'] for t in r['examples']),'Discouraged · Interactive '+r['web']['replacement']+' correction' if r['discouraged'] and r['status']['interactive'] else 'Discouraged' if r['discouraged'] else ('Interactive web component' if r['status']['interactive'] else 'Reference')]))
     put('downloads/patterns.csv','\ufeff'+buf.getvalue())
     cat.pack(dest/'downloads/ai-ux.zip',cat.skill_files(data))
     approval.package(put,dest)
-    urls=[cat.BASE+p for p in ('','agents/','learn/','learn/approval/','learn/privacy/','learn/permissions/','learn/evidence/','learn/recovery/','learn/sharing/','learn/studio/','learn/press/','learn/field/','learn/museum/','learn/sky/','coverage/','sources/')]+[r['url'] for r in directory.values()]
+    urls=[cat.BASE+p for p in ('','agents/','learn/','learn/approval/','learn/privacy/','learn/permissions/','learn/evidence/','learn/recovery/','learn/sharing/','learn/studio/','learn/press/','learn/field/','learn/museum/','learn/sky/','learn/workshop/','coverage/','sources/')]+[r['url'] for r in directory.values()]
     put('sitemap.xml','<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'+''.join('<url><loc>'+url+'</loc></url>\n' for url in urls)+'</urlset>')
     print(version,len(directory),'records,',len(urls),'pages')
 
