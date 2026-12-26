@@ -25,5 +25,64 @@
   ],
   "cases": [],
   "sites": 2,
-  "sources": 2
+  "sources": 2,
+  "aliases": [
+    "report a single reply"
+  ],
+  "related": [
+    "UX251",
+    "UX263",
+    "UX505"
+  ],
+  "guidance": "Let people select a specific item, choose a reason, review the included context and keep access to the rest of the conversation.",
+  "failures": [
+    {
+      "name": "Reporting deletes the whole thread",
+      "impact": "People lose unrelated work while trying to flag one reply.",
+      "detect": "Compare the available message IDs before and after submission.",
+      "exception": "A separate explicit delete action can intentionally remove a thread.",
+      "repair": "Keep the thread intact and show review status beside the selected reply.",
+      "test": "Flag one of two replies. Both should remain available unless separately removed.",
+      "areas": [
+        "Accessibility",
+        "Privacy",
+        "Security",
+        "Trust"
+      ],
+      "severity": "high"
+    },
+    {
+      "name": "All messages travel with the flag",
+      "impact": "Unrelated sensitive notes become part of a report.",
+      "detect": "Inspect the moderation request for unrelated IDs, pins or attachments.",
+      "exception": "An abuse report may require additional context when the person reviews it.",
+      "repair": "Preview the item and reason, then construct the smallest required packet.",
+      "test": "Inspect the submitted fixture. Only the selected reply and reason should be present.",
+      "areas": [
+        "Accessibility",
+        "Privacy",
+        "Security",
+        "Trust"
+      ],
+      "severity": "high"
+    }
+  ],
+  "web": {
+    "lesson": "How much context goes with a report?",
+    "purpose": "Let people select a specific item, choose a reason, review the included context and keep access to the rest of the conversation..",
+    "component": "ux-item-report",
+    "states": [
+      "Report a reply",
+      "What went wrong?",
+      "Check the report",
+      "Reply under review"
+    ],
+    "keyboard": "Use Tab to reach Flag reply 1. Choose with Enter or Space. Press Escape where Cancel is available. Announce changes and keep focus with the chosen note.",
+    "exceptions": "A separate explicit delete action can intentionally remove a thread.",
+    "steps": [
+      "Flag a misleading answer and inspect the report receipt.",
+      "With Heron selected, choose Flag reply 1 → Misleading → Send report.",
+      "Dismiss the reason picker and check that both answers remain."
+    ]
+  }
 }

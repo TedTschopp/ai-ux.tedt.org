@@ -48,10 +48,10 @@ async function run(){
  await loc('#query').fill('recipient changed');assert.equal(await loc('.card').first().getAttribute('data-id'),'UX508');
  await loc('#query').fill('not-a-real-entry-999');assert(await loc('#empty').isVisible());await loc('#reset').click();
  await loc('#type').selectOption('cases');assert.match(await loc('#resultTitle').innerText(),/85/);
- await loc('#type').selectOption('notes');assert.match(await loc('#resultTitle').innerText(),/66/);
+ await loc('#type').selectOption('notes');assert.match(await loc('#resultTitle').innerText(),/81/);
  await loc('#type').selectOption('interactive');
  const expected=JSON.parse(fs.readFileSync('dist/patterns.json','utf8')).patterns.filter(r=>r.status.interactive).map(r=>r.id);
- assert.equal(expected.length,66);
+ assert.equal(expected.length,81);
  assert.equal(Number(await loc('#resultTitle span').textContent()),expected.length);
  const visible=[];
  for(let start=0;start<expected.length;start+=24){
@@ -86,7 +86,7 @@ async function run(){
  assert.match(await loc('#resultTitle').innerText(),/37/);assert.equal(await loc('#filter').getAttribute('aria-expanded'),'false');
  for(const w of [320,390,768,920,1080,1280]){
    await size(w);
-   for(const url of ['','learn/','sources/','agents/','learn/permissions/','learn/evidence/','coverage/','learn/press/','patterns/UX158/','patterns/UX159/','patterns/UX160/','patterns/UX161/','patterns/UX162/','patterns/UX163/','patterns/UX164/','patterns/UX165/','patterns/UX167/','patterns/UX168/','patterns/UX169/','patterns/UX170/','patterns/UX179/','patterns/UX180/','patterns/UX181/','patterns/UX182/','patterns/UX185/','patterns/UX186/','patterns/UX193/','patterns/UX489/','patterns/UX507/','learn/studio/','patterns/UX171/','patterns/UX172/','patterns/UX173/','patterns/UX174/','patterns/UX175/','patterns/UX177/','patterns/UX183/','patterns/UX184/','patterns/UX187/','patterns/UX188/','patterns/UX189/','patterns/UX190/','patterns/UX191/','patterns/UX192/','learn/sharing/','patterns/UX274/','patterns/UX265/','patterns/UX266/','patterns/UX267/','patterns/UX268/','patterns/UX269/','patterns/UX271/','patterns/UX272/','patterns/UX273/','patterns/UX275/','patterns/UX276/','patterns/UX280/','learn/recovery/','patterns/UX257/','patterns/UX253/','patterns/UX254/','patterns/UX255/','patterns/UX256/','patterns/UX258/','patterns/UX259/','patterns/UX319/','patterns/UX341/','patterns/UX230/','patterns/UX232/','patterns/UX166/','patterns/UX178/','learn/privacy/','patterns/UX270/','patterns/UX283/','patterns/UX277/','patterns/UX176/','patterns/UX001/']){
+   for(const url of ['','learn/','sources/','agents/','learn/permissions/','learn/evidence/','coverage/','learn/field/','patterns/UX263/','patterns/UX264/','patterns/UX262/','patterns/UX504/','patterns/UX505/','patterns/UX250/','patterns/UX251/','patterns/UX252/','patterns/UX260/','patterns/UX261/','patterns/UX278/','patterns/UX279/','patterns/UX281/','patterns/UX282/','patterns/UX284/','learn/press/','patterns/UX158/','patterns/UX159/','patterns/UX160/','patterns/UX161/','patterns/UX162/','patterns/UX163/','patterns/UX164/','patterns/UX165/','patterns/UX167/','patterns/UX168/','patterns/UX169/','patterns/UX170/','patterns/UX179/','patterns/UX180/','patterns/UX181/','patterns/UX182/','patterns/UX185/','patterns/UX186/','patterns/UX193/','patterns/UX489/','patterns/UX507/','learn/studio/','patterns/UX171/','patterns/UX172/','patterns/UX173/','patterns/UX174/','patterns/UX175/','patterns/UX177/','patterns/UX183/','patterns/UX184/','patterns/UX187/','patterns/UX188/','patterns/UX189/','patterns/UX190/','patterns/UX191/','patterns/UX192/','learn/sharing/','patterns/UX274/','patterns/UX265/','patterns/UX266/','patterns/UX267/','patterns/UX268/','patterns/UX269/','patterns/UX271/','patterns/UX272/','patterns/UX273/','patterns/UX275/','patterns/UX276/','patterns/UX280/','learn/recovery/','patterns/UX257/','patterns/UX253/','patterns/UX254/','patterns/UX255/','patterns/UX256/','patterns/UX258/','patterns/UX259/','patterns/UX319/','patterns/UX341/','patterns/UX230/','patterns/UX232/','patterns/UX166/','patterns/UX178/','learn/privacy/','patterns/UX270/','patterns/UX283/','patterns/UX277/','patterns/UX176/','patterns/UX001/']){
      await go(url);await checkWidth(url);
    }
  }

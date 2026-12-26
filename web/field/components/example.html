@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Choose a receiver</title>
+<style>
+body{font:1rem/1.55 system-ui;margin:3rem auto;max-width:34rem;padding:0 1rem;color:#15212b}
+button{padding:.75rem 1rem;font:inherit;border:1px solid;border-radius:6px;margin-top:1rem;background:white;color:inherit}
+ux-recipient-check{--ux-action:#593689;--ux-focus:#593689}
+</style>
+<h1>Choose a receiver</h1>
+<p>Compare the device you reviewed with the device available now. This demonstration sends nothing.</p>
+<ux-recipient-check></ux-recipient-check><button type="button" id="reset">Reset</button>
+<script type="module">
+ import './controls.js';
+ import {createField,transfer} from './state.js';
+ const flow=createField('UX281'),el=document.querySelector('ux-recipient-check');
+ const item={item:'tour',device:'42',revision:'8'};
+ const start=()=>el.model=flow.present(item.item,{title:'Review tablet 42',detail:'Public walking tour · version 8',
+  actions:[{key:'replace',label:'Simulate a switch to 73'},{key:'send',label:'Confirm tablet 42'},{key:'cancel',label:'Cancel'}]});
+ el.addEventListener('ux-field',event=>{
+  const cmd=flow.accept(event.detail);
+  if(!cmd)return;
+  const actual={...item,device:cmd.action==='replace'?'73':'42',available:true};
+  const request=transfer({...item,confirmed:cmd.action==='send'},actual);
+  el.model=flow.present(item.item,{title:cmd.action==='cancel'?'Canceled':request?'Receiver matches':'Review required',
+   detail:request?'The reviewed tablet is still available.':'No request was created.',focus:true,actions:[]});
+ });
+ document.querySelector('#reset').onclick=start;
+ start();
+</script></html>

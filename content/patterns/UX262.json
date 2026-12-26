@@ -34,5 +34,59 @@
   ],
   "cases": [],
   "sites": 2,
-  "sources": 2
+  "sources": 2,
+  "aliases": [
+    "missing observation date"
+  ],
+  "related": [
+    "UX230",
+    "UX232",
+    "UX504"
+  ],
+  "guidance": "Name the missing evidence, limit the answer to what is known and offer an accessible way to check the missing fact.",
+  "failures": [
+    {
+      "name": "An invented date fills the blank",
+      "impact": "A precise claim gets copied into records as fact.",
+      "detect": "Remove the observation timestamp and inspect the displayed date and saved result.",
+      "exception": "An independent signed observation can establish the date.",
+      "repair": "Keep the observation date unset and identify any upload date separately.",
+      "test": "Remove the observation date. The answer should stay unknown after refresh.",
+      "areas": [
+        "Accessibility",
+        "Trust"
+      ],
+      "severity": "medium"
+    },
+    {
+      "name": "An empty answer with no next step",
+      "impact": "The person cannot locate the evidence or find another route.",
+      "detect": "Try the offered source and follow-up controls with keyboard alone.",
+      "exception": "Some records have no public source. A supported inquiry can be sufficient.",
+      "repair": "Offer a working source view or draft inquiry with the current context.",
+      "test": "Open the source, then draft a question without losing the sighting.",
+      "areas": [
+        "Accessibility",
+        "Trust"
+      ],
+      "severity": "medium"
+    }
+  ],
+  "web": {
+    "lesson": "What if the guide cannot tell?",
+    "purpose": "Name the missing evidence, limit the answer to what is known and offer an accessible way to check the missing fact..",
+    "component": "ux-evidence-gap",
+    "states": [
+      "When was it seen?",
+      "Observation date unknown",
+      "The log has one date"
+    ],
+    "keyboard": "Use Tab to reach Ask for the date. Choose with Enter or Space. Press Escape where Cancel is available. Announce changes and keep focus with the chosen note.",
+    "exceptions": "An independent signed observation can establish the date.",
+    "steps": [
+      "Ask for the date, then inspect the source record.",
+      "With Heron selected, choose Ask for the date → Open field log.",
+      "Save an open question without recording a guessed date."
+    ]
+  }
 }

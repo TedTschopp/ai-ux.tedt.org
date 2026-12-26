@@ -25,5 +25,61 @@
   ],
   "cases": [],
   "sites": 1,
-  "sources": 1
+  "sources": 1,
+  "aliases": [
+    "wrong passage report"
+  ],
+  "related": [
+    "UX230",
+    "UX232",
+    "UX252"
+  ],
+  "guidance": "Bind the report to the selected claim, cited passage and revision. Show the mismatch and preview the minimum evidence before sending.",
+  "failures": [
+    {
+      "name": "A flag loses the passage",
+      "impact": "Editors cannot tell which of several citations needs correction.",
+      "detect": "Compare the submitted claim and source IDs with the selected citation.",
+      "exception": "A stable annotation ID can resolve both records on the service.",
+      "repair": "Record the claim, passage and document revision together. Leave the rest of the chat out.",
+      "test": "Flag the second citation and recover its exact claim and passage from the review record.",
+      "areas": [
+        "Accessibility",
+        "Trust",
+        "Privacy"
+      ],
+      "severity": "high"
+    },
+    {
+      "name": "The document changes underneath a report",
+      "impact": "A reviewer may see evidence that was never flagged.",
+      "detect": "Refresh the passage between selection and submit, then inspect the stored version.",
+      "exception": "A pinned archived snapshot can preserve the evidence safely.",
+      "repair": "Pin the reviewed revision or invalidate the draft when the citation changes.",
+      "test": "Replace the passage. A stale submission must stay unsent until reviewed.",
+      "areas": [
+        "Accessibility",
+        "Trust",
+        "Privacy"
+      ],
+      "severity": "high"
+    }
+  ],
+  "web": {
+    "lesson": "Which sentence does this report cover?",
+    "purpose": "Bind the report to the selected claim, cited passage and revision.",
+    "component": "ux-citation-report",
+    "states": [
+      "Check citation 2",
+      "These places differ",
+      "Citation flagged"
+    ],
+    "keyboard": "Use Tab to reach Inspect citation 2. Choose with Enter or Space. Press Escape where Cancel is available. Announce changes and keep focus with the chosen note.",
+    "exceptions": "A stable annotation ID can resolve both records on the service.",
+    "steps": [
+      "Inspect the conflicting passage and report that citation.",
+      "With Heron selected, choose Inspect citation 2 → Report mismatch.",
+      "Refresh the source before sending. Review the changed passage again."
+    ]
+  }
 }

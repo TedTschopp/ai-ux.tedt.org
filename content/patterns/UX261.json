@@ -25,5 +25,61 @@
   ],
   "cases": [],
   "sites": 2,
-  "sources": 2
+  "sources": 2,
+  "aliases": [
+    "apology with restore"
+  ],
+  "related": [
+    "UX254",
+    "UX257",
+    "UX260"
+  ],
+  "guidance": "Name the exact failure and offer a remedy at the affected item. Show the recovered state after checking what actually changed.",
+  "failures": [
+    {
+      "name": "An apology leaves the loss in place",
+      "impact": "A person has no path back to the saved note.",
+      "detect": "Activate the remedy and inspect the saved collection.",
+      "exception": "A separate recovery service may finish asynchronously.",
+      "repair": "Link to an actionable restore and expose a pending or failed state until confirmed.",
+      "test": "Remove the saved item and use Restore. One favorite should return.",
+      "areas": [
+        "Accessibility",
+        "Trust",
+        "Autonomous agent behavior"
+      ],
+      "severity": "medium"
+    },
+    {
+      "name": "Retry creates another copy",
+      "impact": "Repeated recovery attempts produce duplicate bookmarks.",
+      "detect": "Replay a delayed acknowledgment and compare the item IDs in storage.",
+      "exception": "Separate collections may intentionally reference the same item.",
+      "repair": "Use stable item identity and reconcile before retrying or declaring success.",
+      "test": "Simulate a timeout and retry. The list should contain exactly one copy of that ID.",
+      "areas": [
+        "Accessibility",
+        "Trust",
+        "Autonomous agent behavior"
+      ],
+      "severity": "medium"
+    }
+  ],
+  "web": {
+    "lesson": "Can the missing note be recovered?",
+    "purpose": "Name the exact failure and offer a remedy at the affected item.",
+    "component": "ux-restore-item",
+    "states": [
+      "Favorite missing",
+      "We removed your favorite",
+      "Favorite restored"
+    ],
+    "keyboard": "Use Tab to reach Inspect sync. Choose with Enter or Space. Press Escape where Cancel is available. Announce changes and keep focus with the chosen note.",
+    "exceptions": "A separate recovery service may finish asynchronously.",
+    "steps": [
+      "Inspect the missing favorite, then restore it once.",
+      "With Heron selected, choose Inspect sync → Restore favorite.",
+      "Simulate a failed restore, then retry and count the saved copies."
+    ]
+  }
 }

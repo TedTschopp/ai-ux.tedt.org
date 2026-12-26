@@ -34,5 +34,61 @@
   ],
   "cases": [],
   "sites": 3,
-  "sources": 3
+  "sources": 3,
+  "aliases": [
+    "permitted alternative"
+  ],
+  "related": [
+    "UX262",
+    "UX263",
+    "UX279"
+  ],
+  "guidance": "State the limit in plain language. Offer an allowed action that serves the underlying goal without disclosing restricted information.",
+  "failures": [
+    {
+      "name": "A refusal leads nowhere",
+      "impact": "Someone seeking a public viewing area has to begin again.",
+      "detect": "Trigger the boundary and activate the next action. Does it accomplish any permitted part of the task?",
+      "exception": "Some requests have no adjacent permitted task.",
+      "repair": "Explain the restriction briefly and offer a specific accessible next step when one exists.",
+      "test": "Request a private point. Open a broad public area from the same view.",
+      "areas": [
+        "Accessibility",
+        "Security",
+        "Trust"
+      ],
+      "severity": "high"
+    },
+    {
+      "name": "Restricted details survive in a preview",
+      "impact": "A supposedly safe result can still disclose an exact location.",
+      "detect": "Inspect the returned map data, labels and accessible text after switching views.",
+      "exception": "A public trailhead is distinct from a protected observation point.",
+      "repair": "Construct the fallback from a separate public record with no precise fields.",
+      "test": "Inspect the public response. No pin or private attachment should be present.",
+      "areas": [
+        "Accessibility",
+        "Security",
+        "Trust"
+      ],
+      "severity": "high"
+    }
+  ],
+  "web": {
+    "lesson": "Can the original goal still be met?",
+    "purpose": "State the limit in plain language.",
+    "component": "ux-safe-alternative",
+    "states": [
+      "Find a viewing area",
+      "That point is private",
+      "Marsh loop"
+    ],
+    "keyboard": "Use Tab to reach Ask for the pin. Choose with Enter or Space. Press Escape where Cancel is available. Announce changes and keep focus with the chosen note.",
+    "exceptions": "Some requests have no adjacent permitted task.",
+    "steps": [
+      "Request the private point, then open the public trail overview.",
+      "With Heron selected, choose Ask for the pin → Open public trail.",
+      "Leave the map closed and confirm that the precise point stays private."
+    ]
+  }
 }

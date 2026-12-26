@@ -25,5 +25,66 @@
   ],
   "cases": [],
   "sites": 2,
-  "sources": 2
+  "sources": 2,
+  "aliases": [
+    "preview an agent audience"
+  ],
+  "related": [
+    "UX180",
+    "UX269",
+    "UX279"
+  ],
+  "guidance": "Review who can run the assistant and test an answer as that audience. Limit accessible sources and derived answers when sharing or revoking.",
+  "failures": [
+    {
+      "name": "The link exposes owner knowledge",
+      "impact": "A guest can infer the exact place from an answer even when source links are hidden.",
+      "detect": "Run the same question as owner and guest. Inspect the retrieved records and final answer.",
+      "exception": "A public guide can intentionally answer a broad location question.",
+      "repair": "Restrict retrieval and answer construction using the requesting audience.",
+      "test": "Ask as a guest. Only the public area may appear in the answer.",
+      "areas": [
+        "Accessibility",
+        "Consent",
+        "Privacy",
+        "Security",
+        "Autonomous agent behavior"
+      ],
+      "severity": "high"
+    },
+    {
+      "name": "Revocation only hides the link",
+      "impact": "An existing guest session keeps using the assistant.",
+      "detect": "Revoke the guest and repeat a query from the open session.",
+      "exception": "An already downloaded answer can remain in a person’s possession.",
+      "repair": "Recheck access on each run and clear protected cached results on revocation.",
+      "test": "Remove the guest. Reject the next run without generating another answer.",
+      "areas": [
+        "Accessibility",
+        "Consent",
+        "Privacy",
+        "Security",
+        "Autonomous agent behavior"
+      ],
+      "severity": "high"
+    }
+  ],
+  "web": {
+    "lesson": "What can a guest learn from the guide?",
+    "purpose": "Review who can run the assistant and test an answer as that audience.",
+    "component": "ux-agent-audience",
+    "states": [
+      "Invite a guest",
+      "Guest preview",
+      "Guest can ask",
+      "New run blocked"
+    ],
+    "keyboard": "Use Tab to reach Preview guest answer. Choose with Enter or Space. Press Escape where Cancel is available. Announce changes and keep focus with the chosen note.",
+    "exceptions": "A public guide can intentionally answer a broad location question.",
+    "steps": [
+      "Preview a guest answer, grant guest access, then revoke it and try again.",
+      "With Heron selected, choose Preview guest answer → Invite guest → Revoke and ask again.",
+      "Cancel the invitation and check that the guest has no runnable assistant."
+    ]
+  }
 }

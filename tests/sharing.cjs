@@ -11,7 +11,7 @@ const records=JSON.parse(skill['references/patterns.json']).patterns;
 const ids=["UX274","UX265","UX266","UX267","UX268","UX269","UX271","UX272","UX273","UX275","UX276","UX280"];
 const report={browsers:[],scans:[],skill:[]};
 assert.equal(records.length,557);
-assert.equal(records.filter(r=>r.status.interactive).length,66);
+assert.equal(records.filter(r=>r.status.interactive).length,81);
 for(const id of ids){
  const r=records.find(r=>r.id===id);
  assert.equal(r.web.hosts.length,4);
@@ -132,8 +132,8 @@ async function exercise(engine){
    };
    await p.goto(base+'coverage/');await loc('tedt-global-header[data-ready]').waitFor();
    const length=async n=>assert.equal(await loc('[data-item]:visible').count(),n);
-   await length(557);await loc('#stage').selectOption('complete');await length(66);
-   await loc('#stage').selectOption('reference');await length(491);
+   await length(557);await loc('#stage').selectOption('complete');await length(81);
+   await loc('#stage').selectOption('reference');await length(476);
    await loc('#stage').selectOption('partial');await length(0);
    await loc('#stage').selectOption('sharing');await length(12);
    await loc('.cov-overview summary').click();await scan('coverage');

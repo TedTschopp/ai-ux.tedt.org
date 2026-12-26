@@ -16,5 +16,63 @@
   ],
   "cases": [],
   "sites": 1,
-  "sources": 1
+  "sources": 1,
+  "aliases": [
+    "confirm repair scope"
+  ],
+  "related": [
+    "UX251",
+    "UX261",
+    "UX508"
+  ],
+  "guidance": "Restate the problem and show what the proposed fix changes and preserves. Apply only the reviewed revision after agreement.",
+  "failures": [
+    {
+      "name": "Agreement expands to other fields",
+      "impact": "A small fix destroys the observer’s caption or date.",
+      "detect": "Diff all stored fields before and after a single-field repair.",
+      "exception": "A derived display name may recalculate without changing stored data.",
+      "repair": "Build an explicit patch for the reviewed key. Show preserved fields alongside it.",
+      "test": "Change only the hide. Preserve the caption and recorded date exactly.",
+      "areas": [
+        "Accessibility",
+        "Consent",
+        "Trust",
+        "Autonomous agent behavior"
+      ],
+      "severity": "medium"
+    },
+    {
+      "name": "A stale repair wins",
+      "impact": "A second editor loses recent work.",
+      "detect": "Change the version between review and application.",
+      "exception": "Nonoverlapping patches may have a verified merge policy.",
+      "repair": "Compare the saved revision at write time. Refresh the preview on a conflict.",
+      "test": "Change the revision while reviewing. No stale write should reach the note.",
+      "areas": [
+        "Accessibility",
+        "Consent",
+        "Trust",
+        "Autonomous agent behavior"
+      ],
+      "severity": "medium"
+    }
+  ],
+  "web": {
+    "lesson": "Which part of the note will change?",
+    "purpose": "Restate the problem and show what the proposed fix changes and preserves.",
+    "component": "ux-repair-agreement",
+    "states": [
+      "The hide is wrong",
+      "Change one field",
+      "Place corrected"
+    ],
+    "keyboard": "Use Tab to reach Review repair. Choose with Enter or Space. Press Escape where Cancel is available. Announce changes and keep focus with the chosen note.",
+    "exceptions": "A derived display name may recalculate without changing stored data.",
+    "steps": [
+      "Review a place correction, then approve the change to that field alone.",
+      "With Heron selected, choose Review repair → Apply place fix.",
+      "Simulate a new edit during review. Check the caption and the old approval."
+    ]
+  }
 }

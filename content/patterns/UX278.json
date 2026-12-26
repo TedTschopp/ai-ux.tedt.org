@@ -16,5 +16,64 @@
   ],
   "cases": [],
   "sites": 1,
-  "sources": 1
+  "sources": 1,
+  "aliases": [
+    "temporary trusted contact"
+  ],
+  "related": [
+    "UX269",
+    "UX274",
+    "UX279"
+  ],
+  "guidance": "Let the owner choose the contact, trigger, fields and duration. Keep access inactive until the trigger is confirmed and provide a way to end it.",
+  "failures": [
+    {
+      "name": "Naming a contact immediately opens access",
+      "impact": "A private itinerary becomes available during ordinary use.",
+      "detect": "Check access before the selected trigger using disposable accounts.",
+      "exception": "A separate standing grant can already authorize the same contact.",
+      "repair": "Save an inactive designation and evaluate the trigger, recipient and expiry at each read.",
+      "test": "Name a new contact. Before the simulated missed check-in, no route should be readable.",
+      "areas": [
+        "Accessibility",
+        "Consent",
+        "Privacy",
+        "Security"
+      ],
+      "severity": "high"
+    },
+    {
+      "name": "A temporary grant never ends",
+      "impact": "A contact can revisit notes long after the exception ends.",
+      "detect": "Check the recipient’s effective scope after expiry or revocation.",
+      "exception": "A receipt can remain visible after the underlying content is inaccessible.",
+      "repair": "Limit the released fields and expire or revoke future access explicitly.",
+      "test": "End the event. Reject new route reads and keep diary entries private throughout.",
+      "areas": [
+        "Accessibility",
+        "Consent",
+        "Privacy",
+        "Security"
+      ],
+      "severity": "high"
+    }
+  ],
+  "web": {
+    "lesson": "When can a trusted contact see the route?",
+    "purpose": "Let the owner choose the contact, trigger, fields and duration.",
+    "component": "ux-trusted-delegate",
+    "states": [
+      "Choose a trusted contact",
+      "Waiting for a missed check-in",
+      "Route available for two hours",
+      "Route access ended"
+    ],
+    "keyboard": "Use Tab to reach Designate Sol. Choose with Enter or Space. Press Escape where Cancel is available. Announce changes and keep focus with the chosen note.",
+    "exceptions": "A separate standing grant can already authorize the same contact.",
+    "steps": [
+      "Designate Sol for the route. Simulate a missed check-in, then end access.",
+      "With Heron selected, choose Designate Sol → Miss a check-in → End access.",
+      "Cancel before the missed check-in. Confirm that no contact received the route."
+    ]
+  }
 }

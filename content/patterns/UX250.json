@@ -52,5 +52,62 @@
   ],
   "cases": [],
   "sites": 5,
-  "sources": 5
+  "sources": 5,
+  "aliases": [
+    "answer specific vote"
+  ],
+  "related": [
+    "UX251",
+    "UX252",
+    "UX505"
+  ],
+  "guidance": "Collect a deliberate rating for one answer. Make the reason optional, support keyboard use and let the person change the rating.",
+  "failures": [
+    {
+      "name": "A new reply steals the vote",
+      "impact": "The wrong answer influences future improvements.",
+      "detect": "Insert a new reply while a rating is open. Inspect the recorded answer ID.",
+      "exception": "The next message may be an update of the same answer ID.",
+      "repair": "Carry a stable answer ID through review and commit. Update the existing vote.",
+      "test": "Submit after a second reply arrives. The original answer alone should have one rating.",
+      "areas": [
+        "Accessibility",
+        "Consent",
+        "Trust"
+      ],
+      "severity": "medium"
+    },
+    {
+      "name": "A reason is mandatory",
+      "impact": "People who cannot give details abandon their feedback.",
+      "detect": "Submit by keyboard with the optional reason empty and inspect validation.",
+      "exception": "A formal incident report can require evidence when clearly labeled separately.",
+      "repair": "Allow the rating alone and show the saved state in text.",
+      "test": "Skip the reason and save once. Confirm one rating and no attached explanation.",
+      "areas": [
+        "Accessibility",
+        "Consent",
+        "Trust"
+      ],
+      "severity": "medium"
+    }
+  ],
+  "web": {
+    "lesson": "Which answer gets the rating?",
+    "purpose": "Collect a deliberate rating for one answer.",
+    "component": "ux-answer-rating",
+    "states": [
+      "Was this answer useful?",
+      "Needs work selected",
+      "Needs work selected",
+      "Rating saved"
+    ],
+    "keyboard": "Use Tab to reach Needs work. Choose with Enter or Space. Press Escape where Cancel is available. Announce changes and keep focus with the chosen note.",
+    "exceptions": "The next message may be an update of the same answer ID.",
+    "steps": [
+      "Choose Needs work, add a reason if useful, then save.",
+      "With Heron selected, choose Needs work → Place is wrong → Save rating.",
+      "Save without a reason, then change the rating on the same answer."
+    ]
+  }
 }

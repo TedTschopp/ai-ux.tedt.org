@@ -207,5 +207,64 @@
     }
   ],
   "sites": 5,
-  "sources": 5
+  "sources": 5,
+  "aliases": [
+    "submit a field correction"
+  ],
+  "related": [
+    "UX250",
+    "UX260",
+    "UX269"
+  ],
+  "guidance": "Show the old and proposed values and state where the suggestion goes. Keep the original until a reviewer accepts the change.",
+  "failures": [
+    {
+      "name": "A suggestion overwrites the answer",
+      "impact": "An unverified correction silently becomes a shared fact.",
+      "detect": "Compare the published value, pending suggestion and revision after submission.",
+      "exception": "An authorized editor can deliberately use a separate publish operation.",
+      "repair": "Store a suggestion with the original value and version in a review queue.",
+      "test": "Submit a replacement. Keep the shared record unchanged with one suggestion pending.",
+      "areas": [
+        "Accessibility",
+        "Consent",
+        "Privacy",
+        "Trust"
+      ],
+      "severity": "high"
+    },
+    {
+      "name": "A draft enables extra data use",
+      "impact": "A correction is reused beyond the purpose the person chose.",
+      "detect": "Inspect secondary requests when submitting and dismissing the correction.",
+      "exception": "A user might already have an independently recorded choice for the same purpose.",
+      "repair": "Separate review from optional reuse and send only the field under review.",
+      "test": "Cancel after editing. Neither a suggestion nor a secondary request should leave.",
+      "areas": [
+        "Accessibility",
+        "Consent",
+        "Privacy",
+        "Trust"
+      ],
+      "severity": "high"
+    }
+  ],
+  "web": {
+    "lesson": "What happens to a suggested edit?",
+    "purpose": "Show the old and proposed values and state where the suggestion goes.",
+    "component": "ux-targeted-edit",
+    "states": [
+      "Suggest a correction",
+      "Propose a place",
+      "Review your suggestion",
+      "Suggestion queued"
+    ],
+    "keyboard": "Use Tab to reach Edit place. Choose with Enter or Space. Press Escape where Cancel is available. Announce changes and keep focus with the chosen note.",
+    "exceptions": "An authorized editor can deliberately use a separate publish operation.",
+    "steps": [
+      "Edit the hide name, preview the suggestion and send it to review.",
+      "With Heron selected, choose Edit place → Preview change → Send for review.",
+      "Type a different hide, go back from preview and check that the draft survives."
+    ]
+  }
 }

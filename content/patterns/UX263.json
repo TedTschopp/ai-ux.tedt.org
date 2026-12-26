@@ -97,5 +97,63 @@
   ],
   "cases": [],
   "sites": 6,
-  "sources": 6
+  "sources": 6,
+  "aliases": [
+    "review a human handoff"
+  ],
+  "related": [
+    "UX264",
+    "UX265",
+    "UX277"
+  ],
+  "guidance": "Let the person review a brief summary and choose which details go to a named human. Confirm the queue, owner and expected reply only after acceptance.",
+  "failures": [
+    {
+      "name": "Silent transcript transfer",
+      "impact": "A guide receives private places along with the question.",
+      "detect": "Compare the reviewed field names with the request delivered to the human queue.",
+      "exception": "A transcript visible in the local preview might never leave the device.",
+      "repair": "Build a new message from the approved fields and recipient at dispatch.",
+      "test": "Leave the pin off. The queue must contain only the question and the attempted fix.",
+      "areas": [
+        "Accessibility",
+        "Consent",
+        "Trust",
+        "Privacy"
+      ],
+      "severity": "high"
+    },
+    {
+      "name": "An unclaimed ticket looks assigned",
+      "impact": "The person waits for someone who has never accepted the question.",
+      "detect": "Hold the intake acknowledgment and check the status, destination and reply estimate.",
+      "exception": "A staffed queue can own a ticket before an individual is assigned.",
+      "repair": "Keep a pending state until intake confirms ownership. Preserve a draft on failure.",
+      "test": "Reject intake and retain a retry path with zero assigned tickets.",
+      "areas": [
+        "Accessibility",
+        "Consent",
+        "Trust",
+        "Privacy"
+      ],
+      "severity": "high"
+    }
+  ],
+  "web": {
+    "lesson": "What will the guide receive?",
+    "purpose": "Let the person review a brief summary and choose which details go to a named human.",
+    "component": "ux-review-handoff",
+    "states": [
+      "Ask a field guide",
+      "Review the summary",
+      "Accepted by Mina"
+    ],
+    "keyboard": "Use Tab to reach Review handoff. Choose with Enter or Space. Press Escape where Cancel is available. Announce changes and keep focus with the chosen note.",
+    "exceptions": "A transcript visible in the local preview might never leave the device.",
+    "steps": [
+      "Review the handoff and send a summary without the exact pin.",
+      "With Heron selected, choose Review handoff → Send summary.",
+      "Save a draft instead, then check whether the guide received anything."
+    ]
+  }
 }

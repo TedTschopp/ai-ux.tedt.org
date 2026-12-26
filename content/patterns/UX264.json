@@ -34,5 +34,61 @@
   ],
   "cases": [],
   "sites": 3,
-  "sources": 3
+  "sources": 3,
+  "aliases": [
+    "route a stalled request"
+  ],
+  "related": [
+    "UX263",
+    "UX258",
+    "UX259"
+  ],
+  "guidance": "Keep a concise record of attempted fixes. When a route fails, offer a qualified fallback and let the person stop before opening another case.",
+  "failures": [
+    {
+      "name": "A loop through the same desk",
+      "impact": "Repeating the failed route costs time without bringing in a specialist.",
+      "detect": "Trace the queue IDs and outcomes across two escalations.",
+      "exception": "The same display name can hide distinct specialist queues.",
+      "repair": "Track failed destinations and expose an available alternative with its scope.",
+      "test": "After a busy reply, offer a different staffed desk or a saved draft.",
+      "areas": [
+        "Accessibility",
+        "Trust",
+        "Autonomous agent behavior"
+      ],
+      "severity": "medium"
+    },
+    {
+      "name": "The next guide starts from scratch",
+      "impact": "The user has to repeat the problem or receives duplicate tickets.",
+      "detect": "Follow the case number and attempted fixes through the second request.",
+      "exception": "A receiving system may resolve the history through an opaque reference.",
+      "repair": "Pass the existing case ID and a short approved attempt history. Reuse the ticket.",
+      "test": "Switch desks twice. One case must include the original failed lookup.",
+      "areas": [
+        "Accessibility",
+        "Trust",
+        "Autonomous agent behavior"
+      ],
+      "severity": "medium"
+    }
+  ],
+  "web": {
+    "lesson": "Where does the second attempt go?",
+    "purpose": "Keep a concise record of attempted fixes.",
+    "component": "ux-fallback-route",
+    "states": [
+      "Still unresolved",
+      "The desk is busy",
+      "One case in review"
+    ],
+    "keyboard": "Use Tab to reach Try general desk. Choose with Enter or Space. Press Escape where Cancel is available. Announce changes and keep focus with the chosen note.",
+    "exceptions": "The same display name can hide distinct specialist queues.",
+    "steps": [
+      "Try the busy desk, then send the same case to the field team.",
+      "With Heron selected, choose Try general desk → Send to field team.",
+      "Save the case instead of routing it and verify no new ticket appears."
+    ]
+  }
 }

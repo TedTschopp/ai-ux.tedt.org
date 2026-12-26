@@ -1,0 +1,38 @@
+.field-lab .lab-tabs{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:0 6px;padding:6px 0;border-top:1px solid var(--line)}
+.field-lab .lab-tabs a{justify-content:center;border-radius:5px}
+.field-lab .lab-tabs a:hover,.field-lab .lab-tabs a[aria-current]{background:var(--tint)}
+.field-lab .lab-tabs a[aria-current]::after{left:14px;right:14px;bottom:0;height:3px}
+.field-lab .lab-tabs a{font-size:14px;min-height:34px;white-space:nowrap}
+.field-lab .pick{display:none}
+.field-lab field-controls,.field-lab .instruction,.field-lab .controls label{display:flex;align-items:center}
+.field-lab field-controls{gap:12px;grid-column:1/-1;justify-content:space-between;padding:17px 0}
+.field-lab .instruction{gap:13px;font-size:15px;line-height:1.5}
+.field-lab .instruction span{flex:none;white-space:nowrap;font:650 13px ui-monospace,monospace;color:var(--blue);border-radius:5px;background:var(--tint);padding:6px 8px}
+.field-lab .instruction strong{font-weight:570}
+.field-lab .controls label,.field-lab .pick{gap:8px;color:var(--dim);font-weight:590;font-size:14px}
+.field-lab .controls select,.field-lab .pick select{font:inherit;font-weight:540;min-height:40px;color:var(--ink);background:var(--box);border:1px solid var(--border);border-radius:7px;padding:6px 10px}
+.field-lab .controls{flex-shrink:0}
+.field-lab .controls .button{font-size:14px;min-height:40px}
+.field-lab select:focus-visible{outline:3px solid var(--focus);outline-offset:3px}
+.field-lab .coverage-link{display:inline-block;font-weight:570;font-size:14px;margin-top:16px}
+.field-inline{--ux-subtle:var(--subtle);--ux-error:var(--warn);--ux-link:var(--blue)}
+@media(max-width:1100px){
+ .field-lab .lab-tabs{display:none}
+ .field-lab .pick{display:flex;align-items:center;border-block-end:1px solid var(--line);padding:0 0 16px}
+ .field-lab .pick select{max-width:100%;min-width:0}
+}
+@media(max-width:900px){
+ .field-lab field-controls{flex-direction:column;align-items:start}
+}
+@media(max-width:735px){
+ .field-lab .instruction{align-items:baseline;gap:8px;font-size:14px}
+ .field-lab .instruction span{font-size:12px}
+ .field-lab .pick select{flex:1}
+ .field-lab field-controls{padding-bottom:0}
+ .field-lab .controls{width:100%}
+ .field-lab .controls label{margin-right:auto;gap:4px}
+ .field-lab .controls select{padding-inline:4px;font-size:13px}
+ .field-lab .controls .button{padding-inline:7px;font-size:13px}
+}
+
+@media(max-width:370px){.field-lab .controls{gap:6px;flex-wrap:wrap}.field-lab .controls label{font-size:13px}}
