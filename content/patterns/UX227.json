@@ -16,5 +16,59 @@
   ],
   "cases": [],
   "sites": 1,
-  "sources": 1
+  "sources": 1,
+  "aliases": [
+    "pin a model revision"
+  ],
+  "related": [
+    "UX224",
+    "UX228",
+    "UX245"
+  ],
+  "guidance": "Capture the provider, model version and available data notes at generation time. Keep missing provenance visible when defaults change.",
+  "failures": [
+    {
+      "name": "Moving attribution",
+      "impact": "An old answer is attributed to a newer system.",
+      "detect": "Switch the current default and reopen a saved answer.",
+      "exception": "A regenerated answer may legitimately have a new run ID.",
+      "repair": "Resolve the immutable run record instead of the active setting.",
+      "test": "A switch to version 4 leaves the historical version 3 visible.",
+      "areas": [
+        "Security",
+        "Trust"
+      ],
+      "severity": "high"
+    },
+    {
+      "name": "Invented training history",
+      "impact": "Unsupported data claims influence a decision to reuse the result.",
+      "detect": "Compare training statements with the provider record.",
+      "exception": "A provider may supply a documented data statement.",
+      "repair": "Link to the actual statement or mark it unavailable.",
+      "test": "Remove the data note and check that the interface does not invent a source.",
+      "areas": [
+        "Security",
+        "Trust"
+      ],
+      "severity": "high"
+    }
+  ],
+  "web": {
+    "lesson": "Which model made this draft?",
+    "purpose": "Capture the provider, model version and available data notes at generation time.",
+    "component": "ux-model-record",
+    "states": [
+      "Saved run",
+      "New default",
+      "Original version found"
+    ],
+    "keyboard": "Use Tab to reach Change default. Choose with Enter or Space. Press Escape where Cancel is available. Announce changes and keep focus with the chosen exhibit.",
+    "exceptions": "A regenerated answer may legitimately have a new run ID.",
+    "steps": [
+      "Change the default model and inspect the saved generation record.",
+      "With Rail selected, choose Change default → Inspect run.",
+      "Open the older record without training notes. Unknown details should remain explicit."
+    ]
+  }
 }

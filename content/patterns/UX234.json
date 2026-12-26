@@ -92,5 +92,59 @@
     }
   ],
   "sites": 5,
-  "sources": 5
+  "sources": 5,
+  "aliases": [
+    "explain a confidence score"
+  ],
+  "related": [
+    "UX232",
+    "UX235",
+    "UX243"
+  ],
+  "guidance": "Name the field, comparison group and unit for each confidence estimate. Show when the estimate no longer applies.",
+  "failures": [
+    {
+      "name": "Borrowed precision",
+      "impact": "A transcription score is mistaken for historical accuracy.",
+      "detect": "Switch fields and compare labels with the scoring task.",
+      "exception": "One well-defined score may cover a single whole-item task.",
+      "repair": "Tie each value to the task, population and evaluation window.",
+      "test": "Switch from title reading to date checking and remove the irrelevant score.",
+      "areas": [
+        "Accessibility",
+        "Trust"
+      ],
+      "severity": "high"
+    },
+    {
+      "name": "Missing sample shown as zero",
+      "impact": "A missing evaluation looks like certain failure.",
+      "detect": "Set the relevant evaluation count to zero.",
+      "exception": "A measured zero on a nonempty set is valid.",
+      "repair": "Show no estimate for empty or inapplicable groups and expose sample size.",
+      "test": "Test zero observations separately from zero successes in ten observations.",
+      "areas": [
+        "Accessibility",
+        "Trust"
+      ],
+      "severity": "high"
+    }
+  ],
+  "web": {
+    "lesson": "What does a score apply to?",
+    "purpose": "Name the field, comparison group and unit for each confidence estimate.",
+    "component": "ux-confidence-scope",
+    "states": [
+      "Text reading",
+      "Calibration group",
+      "Date unscored"
+    ],
+    "keyboard": "Use Tab to reach Inspect score. Choose with Enter or Space. Press Escape where Cancel is available. Announce changes and keep focus with the chosen exhibit.",
+    "exceptions": "One well-defined score may cover a single whole-item task.",
+    "steps": [
+      "Inspect the reading score, then switch from lettering to the year.",
+      "With Rail selected, choose Inspect score → Switch to date.",
+      "Check the faded sample. A count of zero is a missing estimate."
+    ]
+  }
 }

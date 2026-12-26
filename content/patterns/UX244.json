@@ -34,5 +34,61 @@
   ],
   "cases": [],
   "sites": 3,
-  "sources": 3
+  "sources": 3,
+  "aliases": [
+    "compare evaluation groups"
+  ],
+  "related": [
+    "UX243",
+    "UX245",
+    "UX249"
+  ],
+  "guidance": "Compare matched tasks across relevant groups and inspect representative failures. Treat differences as investigation leads and protect small cohorts.",
+  "failures": [
+    {
+      "name": "Only the pooled score",
+      "impact": "Poor performance for one group goes unnoticed.",
+      "detect": "Compare group rates with the single reported rate for a fixed task.",
+      "exception": "A group may lack sufficient examples for publication.",
+      "repair": "Show comparable denominators and a safe route to inspect a failure.",
+      "test": "Seed a weaker faded-scan group. The gap must remain visible.",
+      "areas": [
+        "Accessibility",
+        "Privacy",
+        "Trust"
+      ],
+      "severity": "high"
+    },
+    {
+      "name": "A gap is presented as a cause",
+      "impact": "The interface implies a cause without testing alternatives.",
+      "detect": "Check the language beside a disparity and the evaluation design.",
+      "exception": "A controlled follow-up may support a narrower explanation.",
+      "repair": "Label the gap as a finding to investigate and protect small cells.",
+      "test": "Inspect a missed case and verify there is no causal verdict or identifiable small group.",
+      "areas": [
+        "Accessibility",
+        "Privacy",
+        "Trust"
+      ],
+      "severity": "high"
+    }
+  ],
+  "web": {
+    "lesson": "Which records were missed?",
+    "purpose": "Compare matched tasks across relevant groups and inspect representative failures.",
+    "component": "ux-group-review",
+    "states": [
+      "Pooled score",
+      "Breakdown",
+      "Example under review"
+    ],
+    "keyboard": "Use Tab to reach Compare scan groups. Choose with Enter or Space. Press Escape where Cancel is available. Announce changes and keep focus with the chosen exhibit.",
+    "exceptions": "A group may lack sufficient examples for publication.",
+    "steps": [
+      "Compare clear and faded scans, then inspect a missed case.",
+      "With Rail selected, choose Compare scan groups → Inspect a miss.",
+      "Try a group with too few cases. Keep its details suppressed and describe the missing evidence."
+    ]
+  }
 }

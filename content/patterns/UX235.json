@@ -25,5 +25,59 @@
   ],
   "cases": [],
   "sites": 2,
-  "sources": 2
+  "sources": 2,
+  "aliases": [
+    "highlight a disputed phrase"
+  ],
+  "related": [
+    "UX234",
+    "UX236",
+    "UX505"
+  ],
+  "guidance": "Associate uncertainty with a specific word and accessible explanation. Keep other details intact while the reader checks that word.",
+  "failures": [
+    {
+      "name": "Color carries meaning alone",
+      "impact": "A reader who cannot see the tint misses which word is uncertain.",
+      "detect": "Inspect the accessible text with color removed.",
+      "exception": "A redundant decorative highlight can accompany an explicit annotation.",
+      "repair": "Give the fragment a text label and an explanation anchored to it.",
+      "test": "With forced colors, the uncertain word and reason must still be identifiable.",
+      "areas": [
+        "Accessibility",
+        "Trust"
+      ],
+      "severity": "high"
+    },
+    {
+      "name": "Clearing the entire draft",
+      "impact": "Resolving one word falsely clears unrelated doubts.",
+      "detect": "Compare uncertainty flags before and after accepting one reading.",
+      "exception": "A single review may cover all fields if the scope is shown and approved.",
+      "repair": "Resolve only the inspected fragment and revision.",
+      "test": "Check the word on a clearer scan. The date should remain pending.",
+      "areas": [
+        "Accessibility",
+        "Trust"
+      ],
+      "severity": "high"
+    }
+  ],
+  "web": {
+    "lesson": "Which words need a check?",
+    "purpose": "Associate uncertainty with a specific word and accessible explanation.",
+    "component": "ux-uncertain-fragment",
+    "states": [
+      "Draft text",
+      "One span marked",
+      "Reading withheld"
+    ],
+    "keyboard": "Use Tab to reach Locate uncertainty. Choose with Enter or Space. Press Escape where Cancel is available. Announce changes and keep focus with the chosen exhibit.",
+    "exceptions": "A redundant decorative highlight can accompany an explicit annotation.",
+    "steps": [
+      "Find the uncertain word and inspect the proposed reading.",
+      "With Rail selected, choose Locate uncertainty → Inspect word.",
+      "Choose the legible scan to see the exact word clear while the date remains unchanged."
+    ]
+  }
 }

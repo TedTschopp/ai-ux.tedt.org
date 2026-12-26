@@ -16,5 +16,59 @@
   ],
   "cases": [],
   "sites": 1,
-  "sources": 1
+  "sources": 1,
+  "aliases": [
+    "history of a disputed claim"
+  ],
+  "related": [
+    "UX236",
+    "UX237",
+    "UX226"
+  ],
+  "guidance": "Let readers follow dated changes and the sources that caused them. Viewing an earlier point should leave the latest decision intact.",
+  "failures": [
+    {
+      "name": "Newest answer everywhere",
+      "impact": "Past assessments silently change when new material arrives.",
+      "detect": "Compare a saved revision before and after a conflicting source is added.",
+      "exception": "A live summary can intentionally reflect the latest information.",
+      "repair": "Store immutable snapshots with dates and source references.",
+      "test": "View the first event after a correction. Only evidence available then should appear.",
+      "areas": [
+        "Accessibility",
+        "Trust"
+      ],
+      "severity": "high"
+    },
+    {
+      "name": "Viewing rewinds the task",
+      "impact": "Inspecting history replaces the working judgment.",
+      "detect": "Navigate back and forth and inspect persisted status.",
+      "exception": "An explicit restore can deliberately create a new revision.",
+      "repair": "Separate inspection state from the active decision.",
+      "test": "Open the earlier event, return to today and verify the conflict is still open.",
+      "areas": [
+        "Accessibility",
+        "Trust"
+      ],
+      "severity": "high"
+    }
+  ],
+  "web": {
+    "lesson": "What changed the assessment?",
+    "purpose": "Let readers follow dated changes and the sources that caused them.",
+    "component": "ux-evidence-timeline",
+    "states": [
+      "Initial record",
+      "Conflict arrived",
+      "Earlier snapshot"
+    ],
+    "keyboard": "Use Tab to reach Add ledger. Choose with Enter or Space. Press Escape where Cancel is available. Announce changes and keep focus with the chosen exhibit.",
+    "exceptions": "A live summary can intentionally reflect the latest information.",
+    "steps": [
+      "Add the ledger, then inspect the earlier assessment.",
+      "With Rail selected, choose Add ledger → View earlier assessment.",
+      "Return to the current assessment. The historical view must not change the current result."
+    ]
+  }
 }

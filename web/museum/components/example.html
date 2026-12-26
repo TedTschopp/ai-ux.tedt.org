@@ -1,0 +1,29 @@
+<!doctype html><html lang="en"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Review one title change</title>
+<style>body{margin:2rem auto;padding:0 1rem;max-width:32rem;font:1rem/1.5 system-ui;color:#152c42}h1{font-size:1.5rem}</style>
+<main><h1>Review one title change</h1><p>Use the original title and revision to decide whether a proposed change still fits. All changes stay on this page.</p>
+<ux-review-diff></ux-review-diff><p role="status" id="receipt"></p></main>
+<script type="module">
+import './controls.js';
+import {createMuseum,titlePatch} from './state.js';
+const ui=document.querySelector('ux-review-diff'),host=createMuseum('UX247');
+let current={item:'A12',revision:'1',title:'Morning',year:1952};
+const proposal={...current,nextTitle:'Morning sail'};
+function show(message){
+ ui.model=host.present(current.item,{title:message,lines:[{name:'Title',status:current.title},{name:'Proposed',status:proposal.nextTitle},{name:'Year',status:current.year}],
+ actions:[{key:'apply',label:'Accept title'},{key:'change',label:'Change revision'}]});
+}
+ui.addEventListener('ux-museum',event=>{
+ const decision=host.accept(event.detail);
+ if(!decision)return;
+ if(decision.action==='change'){
+  current={...current,revision:'2'};show('Another editor saved a change');return;
+ }
+ const patch=titlePatch(current,{...proposal,approved:true});
+ if(patch)current={...current,...patch.changes,revision:'2'};
+ document.querySelector('#receipt').textContent=patch?'Title changed. Year kept.':'Review required. Nothing changed.';
+ ui.model=host.present(current.item,{title:current.title,detail:'Year · '+current.year,actions:[]});
+});
+show('Review the proposed title');
+</script></html>

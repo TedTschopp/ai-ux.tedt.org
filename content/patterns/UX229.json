@@ -165,5 +165,61 @@
     }
   ],
   "sites": 5,
-  "sources": 5
+  "sources": 5,
+  "aliases": [
+    "point of use limitation"
+  ],
+  "related": [
+    "UX224",
+    "UX233",
+    "UX242"
+  ],
+  "guidance": "Explain a relevant blind spot before the decision and offer a route that can address it. Make clear which part remains unresolved.",
+  "failures": [
+    {
+      "name": "Late caveat",
+      "impact": "A confident date has already been copied by the time its limit appears.",
+      "detect": "Observe the first point at which a date can be used.",
+      "exception": "A general reference page can hold additional limitations.",
+      "repair": "Explain missing evidence next to the affected action.",
+      "test": "Open a front-only item. The reverse-side limitation should precede any dating decision.",
+      "areas": [
+        "Accessibility",
+        "Trust",
+        "Autonomous agent behavior"
+      ],
+      "severity": "high"
+    },
+    {
+      "name": "Request mistaken for evidence",
+      "impact": "A pending scan looks like a completed check.",
+      "detect": "Delay the scan response after a request.",
+      "exception": "A verified scan may already be cached for the same revision.",
+      "repair": "Track the request independently from evidence received.",
+      "test": "Hold the scanner response and verify the date remains pending.",
+      "areas": [
+        "Accessibility",
+        "Trust",
+        "Autonomous agent behavior"
+      ],
+      "severity": "high"
+    }
+  ],
+  "web": {
+    "lesson": "What can the reader establish?",
+    "purpose": "Explain a relevant blind spot before the decision and offer a route that can address it.",
+    "component": "ux-capability-limit",
+    "states": [
+      "Front scan only",
+      "Known blind spot",
+      "Scan requested"
+    ],
+    "keyboard": "Use Tab to reach Read the front. Choose with Enter or Space. Press Escape where Cancel is available. Announce changes and keep focus with the chosen exhibit.",
+    "exceptions": "A general reference page can hold additional limitations.",
+    "steps": [
+      "Try dating a poster from its front, then request a reverse scan.",
+      "With Rail selected, choose Read the front → Request reverse.",
+      "Keep the front only and check whether the date stays unconfirmed."
+    ]
+  }
 }

@@ -164,7 +164,7 @@ def sources(data):
 def learn():
     return f'''<div class="reading lesson">{back('../')}<span class="kicker">Guided comparisons</span><h1>When does approval expire?</h1>
 <p class="lead">A writing assistant prepares an email for Ava. You approve it. Before delivery, someone changes the recipient to Jay. What happens next?</p>
-<p><a class="button primary" href="approval/index.html?pattern=UX508">{I("CirclePlay")} Compare approval decisions</a> <a class="button" href="privacy/index.html">Try privacy choices</a> <a class="button" href="permissions/index.html">Limit permissions</a> <a class="button" href="evidence/index.html">Inspect a claim</a> <a class="button" href="recovery/index.html">Recover an order</a> <a class="button" href="sharing/index.html">Share a trip plan</a> <a class="button" href="studio/index.html">Organize a photo library</a> <a class="button" href="press/index.html">Run a print desk</a> <a class="button" href="field/index.html">Get help with a field note</a></p>
+<p><a class="button primary" href="approval/index.html?pattern=UX508">{I("CirclePlay")} Compare approval decisions</a> <a class="button" href="privacy/index.html">Try privacy choices</a> <a class="button" href="permissions/index.html">Limit permissions</a> <a class="button" href="evidence/index.html">Inspect a claim</a> <a class="button" href="recovery/index.html">Recover an order</a> <a class="button" href="sharing/index.html">Share a trip plan</a> <a class="button" href="studio/index.html">Organize a photo library</a> <a class="button" href="press/index.html">Run a print desk</a> <a class="button" href="field/index.html">Get help with a field note</a> <a class="button" href="museum/index.html">Check a museum label</a></p>
 <div class="comparison">
 <article class="wrong"><h2>{I("TriangleExclamation")} Stale approval</h2>
 <p>The assistant delivers the email to Jay. Your earlier decision applied to a different person. The message has now reached someone you never approved.</p>
@@ -204,6 +204,9 @@ def learn():
 <hr><span class="kicker">Feedback and consent</span><h2>What should the field guide receive?</h2>
 <p>Review a handoff without sharing a precise location. Correct a hide name, flag the passage that got it wrong or stop a transfer when the nearby device changes.</p>
 <div class="lesslinks"><a href="field/index.html?pattern=UX263">Review a handoff</a><a href="field/index.html?pattern=UX251">Suggest a correction</a><a href="field/index.html?pattern=UX281">Check the receiver</a></div>
+<hr><span class="kicker">Evidence and trust</span><h2>Which year belongs on the label?</h2>
+<p>The catalog card and print ledger disagree. Check a railway poster, inspect the source behind its caption and decide which parts of the proposed label can stand.</p>
+<div class="lesslinks"><a href="museum/index.html?pattern=UX236">Compare dates</a><a href="museum/index.html?pattern=UX506">Preview a citation</a><a href="museum/index.html?pattern=UX247">Review a change</a></div>
 <p><a class="button primary" href="../agents/index.html">Review an app with a coding agent {I("ArrowRight")}</a></p></div>'''
 
 def agents(data):
@@ -224,6 +227,7 @@ python3 scripts/find.py UX176</code></pre>
 <p><a href="../learn/studio/index.html">Organize a photo library</a> covers UX171–UX175, UX177, UX183–UX184 and UX187–UX192. Try the <a href="../downloads/studio-examples.zip">four example apps</a> or integrate the <a href="../downloads/studio-components.zip">agent controls</a>. Check the worker’s effects before diagnosing a failure.</p>
 <p><a href="../learn/press/index.html">Run a print desk</a> covers 21 delegation patterns. Try the <a href="../downloads/press-examples.zip">four print desk apps</a> or use the <a href="../downloads/press-components.zip">delegation controls</a>. All 39 entries in Delegation and permissions now have working web examples.</p>
 <p><a href="../learn/field/index.html">Get help with a field note</a> covers 15 patterns in feedback, recovery and consent. Try the <a href="../downloads/field-examples.zip">four field guide apps</a> or use the <a href="../downloads/field-components.zip">portable controls</a>. UX284 provides only a UX270 correction.</p>
+<p><a href="../learn/museum/index.html">Check a museum label</a> explores 25 evidence and trust patterns. Download the <a href="../downloads/museum-examples.zip">example apps</a> or <a href="../downloads/museum-components.zip">portable controls</a> to test a disputed claim, changed revision or incomplete report.</p>
 <p>Keep the intentionally broken examples out of production. The agent should identify local implementations and say which checks it actually ran.</p></article>
 <aside class="aside"><h2>Agent resources</h2>
 <a href="../coverage/index.html">Web coverage</a><a href="../coverage.json">Coverage JSON</a>

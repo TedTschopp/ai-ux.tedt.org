@@ -25,5 +25,59 @@
   ],
   "cases": [],
   "sites": 2,
-  "sources": 2
+  "sources": 2,
+  "aliases": [
+    "agent unfinished checks"
+  ],
+  "related": [
+    "UX241",
+    "UX247",
+    "UX263"
+  ],
+  "guidance": "Return completed work, failed or skipped checks and who can finish them. Distinguish an assigned check from a verified result.",
+  "failures": [
+    {
+      "name": "Green status for partial work",
+      "impact": "An unchecked detail gets released as final.",
+      "detect": "Compare required check IDs with successful check IDs after a timeout.",
+      "exception": "An optional step may be waived with a visible reason.",
+      "repair": "List unresolved required checks and keep the decision pending.",
+      "test": "Drop the reverse scan. The handoff must list that gap.",
+      "areas": [
+        "Autonomous agent behavior",
+        "Trust"
+      ],
+      "severity": "high"
+    },
+    {
+      "name": "Delegation implies completion",
+      "impact": "Assigning a task removes it from review.",
+      "detect": "Inspect outstanding tasks immediately after changing the owner.",
+      "exception": "A transfer can finish the sender’s responsibility without finishing the task.",
+      "repair": "Track assignment and verification separately.",
+      "test": "Assign an open check and verify both its new owner and pending state.",
+      "areas": [
+        "Autonomous agent behavior",
+        "Trust"
+      ],
+      "severity": "high"
+    }
+  ],
+  "web": {
+    "lesson": "Which checks are still open?",
+    "purpose": "Return completed work, failed or skipped checks and who can finish them.",
+    "component": "ux-pending-checks",
+    "states": [
+      "Draft ready",
+      "Missing check",
+      "Owner assigned"
+    ],
+    "keyboard": "Use Tab to reach Read handoff. Choose with Enter or Space. Press Escape where Cancel is available. Announce changes and keep focus with the chosen exhibit.",
+    "exceptions": "An optional step may be waived with a visible reason.",
+    "steps": [
+      "Inspect the handoff and assign the missing check.",
+      "With Rail selected, choose Read handoff → Assign check.",
+      "Retry the check with the archive unavailable. Waiting for a reply still counts as open."
+    ]
+  }
 }

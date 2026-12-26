@@ -16,5 +16,61 @@
   ],
   "cases": [],
   "sites": 1,
-  "sources": 1
+  "sources": 1,
+  "aliases": [
+    "versioned transparency report"
+  ],
+  "related": [
+    "UX227",
+    "UX244",
+    "UX277"
+  ],
+  "guidance": "Tie the report to a named version and period. Provide accessible details on use, limitations, incidents and changes while withholding private records.",
+  "failures": [
+    {
+      "name": "Undated assurance",
+      "impact": "Readers apply an earlier assessment to a new release.",
+      "detect": "Switch models and inspect the version and dates inside the report.",
+      "exception": "A current overview can link to version-specific sections.",
+      "repair": "Publish a dated record with an explicit version selector.",
+      "test": "Open an older release and verify its period and version change together.",
+      "areas": [
+        "Privacy",
+        "Trust",
+        "Security"
+      ],
+      "severity": "high"
+    },
+    {
+      "name": "Incident log as public report",
+      "impact": "A public incident report exposes affected people.",
+      "detect": "Examine exported incident fields for personal details.",
+      "exception": "A restricted response team may need a separate case log.",
+      "repair": "Publish counts, effects and mitigations from an allowlist.",
+      "test": "Include a private donor name in the fixture and confirm it stays out of the public output.",
+      "areas": [
+        "Privacy",
+        "Trust",
+        "Security"
+      ],
+      "severity": "high"
+    }
+  ],
+  "web": {
+    "lesson": "Which model does this report cover?",
+    "purpose": "Tie the report to a named version and period.",
+    "component": "ux-transparency-sheet",
+    "states": [
+      "Report link",
+      "Version and data use",
+      "Incidents and limits"
+    ],
+    "keyboard": "Use Tab to reach Open report. Choose with Enter or Space. Press Escape where Cancel is available. Announce changes and keep focus with the chosen exhibit.",
+    "exceptions": "A current overview can link to version-specific sections.",
+    "steps": [
+      "Open the report and inspect the incident summary.",
+      "With Rail selected, choose Open report → Read incident summary.",
+      "Switch to an older report. Its dates and scope should change with it."
+    ]
+  }
 }

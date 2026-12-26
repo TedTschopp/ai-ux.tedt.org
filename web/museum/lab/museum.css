@@ -1,0 +1,49 @@
+.museum-lab .lab-tabs{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:0 6px;padding:6px 0;border-top:1px solid var(--line)}
+.museum-lab .lab-tabs a{justify-content:center;border-radius:5px}
+.museum-lab .lab-tabs a:hover,.museum-lab .lab-tabs a[aria-current]{background:var(--tint)}
+.museum-lab .lab-tabs a[aria-current]::after{left:14px;right:14px;bottom:0;height:3px}
+.museum-lab .lab-tabs a{font-size:14px;min-height:34px;white-space:nowrap}
+.museum-lab .pick{display:none}
+.museum-lab museum-controls,.museum-lab .instruction,.museum-lab .controls label{display:flex;align-items:center}
+.museum-lab museum-controls{gap:12px;grid-column:1/-1;justify-content:space-between;padding:17px 0}
+.museum-lab .instruction{gap:13px;font-size:15px;line-height:1.5}
+.museum-lab .instruction span{flex:none;white-space:nowrap;font:650 13px ui-monospace,monospace;color:var(--blue);border-radius:5px;background:var(--tint);padding:6px 8px}
+.museum-lab .instruction strong{font-weight:570}
+.museum-lab .controls label,.museum-lab .pick{gap:8px;color:var(--dim);font-weight:590;font-size:14px}
+.museum-lab .controls select,.museum-lab .pick select{font:inherit;font-weight:540;min-height:40px;color:var(--ink);background:var(--box);border:1px solid var(--border);border-radius:7px;padding:6px 10px}
+.museum-lab .controls{flex-shrink:0}
+.museum-lab .controls .button{font-size:14px;min-height:40px}
+.museum-lab select:focus-visible{outline:3px solid var(--focus);outline-offset:3px}
+.museum-lab .coverage-link{display:inline-block;font-weight:570;font-size:14px;margin-top:16px}
+.museum-inline{--ux-subtle:var(--subtle);--ux-error:var(--warn);--ux-link:var(--blue)}
+@media(max-width:1100px){
+ .museum-lab .lab-tabs{display:none}
+ .museum-lab .pick{display:flex;align-items:center;border-block-end:1px solid var(--line);padding:0 0 16px}
+ .museum-lab .pick select{max-width:100%;min-width:0}
+}
+@media(max-width:900px){
+ .museum-lab museum-controls{flex-direction:column;align-items:start}
+}
+@media(max-width:735px){
+ .museum-lab .instruction{align-items:baseline;gap:8px;font-size:14px}
+ .museum-lab .instruction span{font-size:12px}
+ .museum-lab .pick select{flex:1}
+ .museum-lab museum-controls{padding-bottom:0}
+ .museum-lab .controls{width:100%}
+ .museum-lab .controls label{margin-right:auto;gap:4px}
+ .museum-lab .controls select{padding-inline:4px;font-size:13px}
+ .museum-lab .controls .button{padding-inline:7px;font-size:13px}
+}
+
+@media(max-width:370px){.museum-lab .controls{gap:6px;flex-wrap:wrap}.museum-lab .controls label{font-size:13px}}
+
+.museum-lab .lab-tabs[hidden],.museum-lab [data-lesson][hidden]{display:none}
+.museum-lab .lab-tabs.collections{border-top:0;background:var(--subtle);border-radius:8px;padding:4px}
+.museum-lab .collections a{font-size:14px;font-weight:620;gap:8px}
+.museum-lab .collections span{font:600 11px ui-monospace,monospace;color:var(--dim)}
+.museum-lab .collections a[aria-current]{color:var(--ink);background:var(--box);box-shadow:0 1px 3px #0518291a}
+.museum-lab .collections a[aria-current]::after{display:none}
+.museum-lab .lab-tabs:not(.collections){border-top:0}
+.museum-lab .lab-tabs a{min-height:42px}
+.museum-lab .lab-intro{margin-bottom:12px}
+@media(max-width:1100px){.museum-lab .collections{display:none}}

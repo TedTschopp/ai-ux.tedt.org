@@ -34,5 +34,59 @@
   ],
   "cases": [],
   "sites": 3,
-  "sources": 3
+  "sources": 3,
+  "aliases": [
+    "task performance trend"
+  ],
+  "related": [
+    "UX234",
+    "UX244",
+    "UX249"
+  ],
+  "guidance": "Break performance out by task, version and comparable time windows. Show measurement counts and expose declines.",
+  "failures": [
+    {
+      "name": "Improvement hides a regression",
+      "impact": "A rising aggregate obscures a weaker date reader.",
+      "detect": "Compare overall progress with results for each task.",
+      "exception": "A combined metric can be appropriate for a fixed workload mix.",
+      "repair": "Offer task filters with aligned historical windows.",
+      "test": "Improve title accuracy while date accuracy falls and verify the decline remains visible.",
+      "areas": [
+        "Accessibility",
+        "Trust"
+      ],
+      "severity": "high"
+    },
+    {
+      "name": "Missing denominators",
+      "impact": "Tiny and large samples look equally reliable.",
+      "detect": "Inspect each period for the evaluated count.",
+      "exception": "Suppressed small cohorts may require an explicit privacy note.",
+      "repair": "Display successes and totals or explain suppression.",
+      "test": "Compare periods of different sizes and verify the actual denominators are available.",
+      "areas": [
+        "Accessibility",
+        "Trust"
+      ],
+      "severity": "high"
+    }
+  ],
+  "web": {
+    "lesson": "Is the helper improving at this task?",
+    "purpose": "Break performance out by task, version and comparable time windows.",
+    "component": "ux-task-history",
+    "states": [
+      "Overall history",
+      "Dates declined",
+      "Titles improved"
+    ],
+    "keyboard": "Use Tab to reach Compare months. Choose with Enter or Space. Press Escape where Cancel is available. Announce changes and keep focus with the chosen exhibit.",
+    "exceptions": "A combined metric can be appropriate for a fixed workload mix.",
+    "steps": [
+      "Compare two months for reading dates, then switch tasks.",
+      "With Rail selected, choose Compare months → Switch to titles.",
+      "Return to dates and inspect the sample sizes. A change in task must change both periods."
+    ]
+  }
 }

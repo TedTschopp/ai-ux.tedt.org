@@ -79,5 +79,61 @@
   ],
   "cases": [],
   "sites": 8,
-  "sources": 8
+  "sources": 8,
+  "aliases": [
+    "public process overview"
+  ],
+  "related": [
+    "UX239",
+    "UX242",
+    "UX246"
+  ],
+  "guidance": "Describe observed actions and evidence in ordinary language. Keep private deliberation, prompts and personal material out of user-facing summaries.",
+  "failures": [
+    {
+      "name": "Claiming planned steps ran",
+      "impact": "People trust work the system never performed.",
+      "detect": "Match verbs in the summary to recorded task events.",
+      "exception": "A clearly marked plan can include future steps.",
+      "repair": "Use completed events for the activity summary and name skipped operations.",
+      "test": "Queue a reverse scan without completing it. It must not be reported as read.",
+      "areas": [
+        "Autonomous agent behavior",
+        "Trust",
+        "Privacy"
+      ],
+      "severity": "high"
+    },
+    {
+      "name": "Exposing private working material",
+      "impact": "The report contains private remarks unrelated to the result.",
+      "detect": "Compare rendered fields with allowed action summaries.",
+      "exception": "A separate operational log may require more detail and restricted access.",
+      "repair": "Build a concise summary from approved event fields.",
+      "test": "Place a private comment in an input event. It must be absent from the report.",
+      "areas": [
+        "Autonomous agent behavior",
+        "Trust",
+        "Privacy"
+      ],
+      "severity": "high"
+    }
+  ],
+  "web": {
+    "lesson": "What work actually ran?",
+    "purpose": "Describe observed actions and evidence in ordinary language.",
+    "component": "ux-work-summary",
+    "states": [
+      "Work complete",
+      "Public summary",
+      "Recorded operations"
+    ],
+    "keyboard": "Use Tab to reach Show summary. Choose with Enter or Space. Press Escape where Cancel is available. Announce changes and keep focus with the chosen exhibit.",
+    "exceptions": "A clearly marked plan can include future steps.",
+    "steps": [
+      "Read the summary and inspect the recorded actions.",
+      "With Rail selected, choose Show summary → Inspect actions.",
+      "View the source list and check that private working notes are absent."
+    ]
+  }
 }

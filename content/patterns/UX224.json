@@ -70,5 +70,61 @@
   ],
   "cases": [],
   "sites": 7,
-  "sources": 7
+  "sources": 7,
+  "aliases": [
+    "identify a machine draft"
+  ],
+  "related": [
+    "UX225",
+    "UX226",
+    "UX246"
+  ],
+  "guidance": "Identify the AI contribution alongside the affected work before the reader acts. Show human review as an independent status.",
+  "failures": [
+    {
+      "name": "Disclosed after use",
+      "impact": "A visitor quotes a draft believing it was checked by staff.",
+      "detect": "Compare the first attribution with the first available action.",
+      "exception": "A human-authored label may use a purely mechanical spelling correction.",
+      "repair": "Name the contribution before the first decision.",
+      "test": "Open the compact card without reading the footer. The origin should be present.",
+      "areas": [
+        "Accessibility",
+        "Consent",
+        "Trust"
+      ],
+      "severity": "high"
+    },
+    {
+      "name": "Human avatar for a model",
+      "impact": "A staff portrait implies a personal endorsement.",
+      "detect": "Compare the visible byline with the actual generation and review events.",
+      "exception": "A curator may author the text and use an AI tool for layout only.",
+      "repair": "Separate the writer, tool and reviewer roles.",
+      "test": "With no review event, the byline must not say approved.",
+      "areas": [
+        "Accessibility",
+        "Consent",
+        "Trust"
+      ],
+      "severity": "high"
+    }
+  ],
+  "web": {
+    "lesson": "Who wrote the caption?",
+    "purpose": "Identify the AI contribution alongside the affected work before the reader acts.",
+    "component": "ux-origin-disclosure",
+    "states": [
+      "Generated caption",
+      "Author visible",
+      "Review status visible"
+    ],
+    "keyboard": "Use Tab to reach Open review. Choose with Enter or Space. Press Escape where Cancel is available. Announce changes and keep focus with the chosen exhibit.",
+    "exceptions": "A human-authored label may use a purely mechanical spelling correction.",
+    "steps": [
+      "Open the review sheet and inspect the author before accepting.",
+      "With Rail selected, choose Open review → Check attribution.",
+      "Try opening the small label. Its origin should still be legible."
+    ]
+  }
 }

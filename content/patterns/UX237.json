@@ -34,5 +34,59 @@
   ],
   "cases": [],
   "sites": 3,
-  "sources": 3
+  "sources": 3,
+  "aliases": [
+    "deduplicate source votes"
+  ],
+  "related": [
+    "UX236",
+    "UX232",
+    "UX238"
+  ],
+  "guidance": "Count independent origins and make dissent visible. Label unknown lineage and conflicts explicitly.",
+  "failures": [
+    {
+      "name": "Copies count as votes",
+      "impact": "A mirrored card creates a false majority.",
+      "detect": "Compare results before and after adding a duplicate of the leading record.",
+      "exception": "Separate observations may live in the same catalog.",
+      "repair": "Group by documented lineage and show the excluded copies.",
+      "test": "Duplicate one vote twice. Independent support should be unchanged.",
+      "areas": [
+        "Trust",
+        "Autonomous agent behavior"
+      ],
+      "severity": "high"
+    },
+    {
+      "name": "A tie looks unanimous",
+      "impact": "The first result wins even when another source disagrees.",
+      "detect": "Reverse the input order of a tied set.",
+      "exception": "A documented precedence rule may resolve which source to use.",
+      "repair": "Display both positions, counts and a split status.",
+      "test": "Reverse two disagreeing records and retain the split.",
+      "areas": [
+        "Trust",
+        "Autonomous agent behavior"
+      ],
+      "severity": "high"
+    }
+  ],
+  "web": {
+    "lesson": "How many independent sources agree?",
+    "purpose": "Count independent origins and make dissent visible.",
+    "component": "ux-independent-votes",
+    "states": [
+      "Three records",
+      "Raw counts",
+      "Independent split"
+    ],
+    "keyboard": "Use Tab to reach Count records. Choose with Enter or Space. Press Escape where Cancel is available. Announce changes and keep focus with the chosen exhibit.",
+    "exceptions": "Separate observations may live in the same catalog.",
+    "steps": [
+      "Count the records, then trace the duplicate back to the same card.",
+      "With Rail selected, choose Count records → Trace copies.",
+      "Add another copy. It must not increase the number of independent sources."
+    ]
+  }
 }

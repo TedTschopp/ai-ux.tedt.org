@@ -52,5 +52,59 @@
   ],
   "cases": [],
   "sites": 5,
-  "sources": 5
+  "sources": 5,
+  "aliases": [
+    "trace a catalog decision"
+  ],
+  "related": [
+    "UX240",
+    "UX241",
+    "UX247"
+  ],
+  "guidance": "Explain an outcome with the relevant inputs and rule in everyday language. Keep confidential records and unrelated internal details out of the explanation.",
+  "failures": [
+    {
+      "name": "Restating the outcome",
+      "impact": "People cannot tell what evidence would resolve a hold.",
+      "detect": "Ask whether the explanation names an input and condition.",
+      "exception": "A short status can link to fuller reasoning.",
+      "repair": "Show the specific rule and the values that triggered it.",
+      "test": "Use unequal dates and verify both values appear with the conflict rule.",
+      "areas": [
+        "Trust",
+        "Privacy"
+      ],
+      "severity": "high"
+    },
+    {
+      "name": "Raw log disclosure",
+      "impact": "An explanation reveals a donor’s private details.",
+      "detect": "Check public details against an allowlist for the reader.",
+      "exception": "Authorized staff may have a separate restricted audit tool.",
+      "repair": "Map permitted facts to a summary and omit raw traces.",
+      "test": "Add a private test field and confirm it never reaches the public explanation.",
+      "areas": [
+        "Trust",
+        "Privacy"
+      ],
+      "severity": "high"
+    }
+  ],
+  "web": {
+    "lesson": "Why was this label held?",
+    "purpose": "Explain an outcome with the relevant inputs and rule in everyday language.",
+    "component": "ux-decision-reasons",
+    "states": [
+      "Label held",
+      "Reason shown",
+      "Inputs explained"
+    ],
+    "keyboard": "Use Tab to reach Ask why. Choose with Enter or Space. Press Escape where Cancel is available. Announce changes and keep focus with the chosen exhibit.",
+    "exceptions": "A short status can link to fuller reasoning.",
+    "steps": [
+      "Ask why the label stopped and inspect the matching rule.",
+      "With Rail selected, choose Ask why → See rule.",
+      "Open the public explanation. Verify it contains no donor details."
+    ]
+  }
 }

@@ -43,5 +43,59 @@
   ],
   "cases": [],
   "sites": 4,
-  "sources": 4
+  "sources": 4,
+  "aliases": [
+    "independent source check"
+  ],
+  "related": [
+    "UX230",
+    "UX236",
+    "UX247"
+  ],
+  "guidance": "Identify the disputed detail and suggest an independent check a reader can actually complete. Track the result separately from opening the instructions.",
+  "failures": [
+    {
+      "name": "Empty disclaimer",
+      "impact": "Reviewers know a claim could be wrong but have no next step.",
+      "detect": "Read the warning without any surrounding training material.",
+      "exception": "A purely decorative label may have no consequential claim.",
+      "repair": "Name the claim, an independent record and the detail to compare.",
+      "test": "A reviewer should be able to identify the relevant sheet and field.",
+      "areas": [
+        "Trust",
+        "Autonomous agent behavior"
+      ],
+      "severity": "high"
+    },
+    {
+      "name": "Circular confirmation",
+      "impact": "A repeat of the same note looks like validation.",
+      "detect": "Trace both references back to their original record.",
+      "exception": "Two readings may legitimately share an index but cite different originals.",
+      "repair": "Compare source lineage and retain the pending state for copies.",
+      "test": "Open a mirror of the catalog card. It must not confirm its parent.",
+      "areas": [
+        "Trust",
+        "Autonomous agent behavior"
+      ],
+      "severity": "high"
+    }
+  ],
+  "web": {
+    "lesson": "Which evidence would settle the date?",
+    "purpose": "Identify the disputed detail and suggest an independent check a reader can actually complete.",
+    "component": "ux-check-claim",
+    "states": [
+      "Unverified date",
+      "Check proposed",
+      "Object inspected"
+    ],
+    "keyboard": "Use Tab to reach Plan verification. Choose with Enter or Space. Press Escape where Cancel is available. Announce changes and keep focus with the chosen exhibit.",
+    "exceptions": "A purely decorative label may have no consequential claim.",
+    "steps": [
+      "Request a check, then compare the print ledger with the object.",
+      "With Rail selected, choose Plan verification → Check reverse.",
+      "Try the copied card instead. A copy of the same source cannot confirm the original."
+    ]
+  }
 }

@@ -25,5 +25,61 @@
   ],
   "cases": [],
   "sites": 2,
-  "sources": 2
+  "sources": 2,
+  "aliases": [
+    "compare experiment tradeoffs"
+  ],
+  "related": [
+    "UX243",
+    "UX244",
+    "UX248"
+  ],
+  "guidance": "Show the goal, counts, rates and competing harms side by side. Avoid declaring a winner when evidence is missing or criteria conflict.",
+  "failures": [
+    {
+      "name": "Raw totals decide",
+      "impact": "The larger group appears more successful because more people saw it.",
+      "detect": "Recalculate rates with the displayed denominators.",
+      "exception": "Absolute throughput may itself be the declared goal.",
+      "repair": "Compare equivalent rates and show sample sizes beside them.",
+      "test": "Use unequal group sizes. The design with fewer completions can still have the higher rate.",
+      "areas": [
+        "Accessibility",
+        "Consent",
+        "Trust"
+      ],
+      "severity": "high"
+    },
+    {
+      "name": "Ignoring the safeguard",
+      "impact": "A faster design creates more wrong readings.",
+      "detect": "Compare the chosen variant with all predefined acceptance thresholds.",
+      "exception": "A separate follow-up metric can be optional if labeled that way.",
+      "repair": "Evaluate each required criterion and retain uncertainty for missing counts.",
+      "test": "Withhold one required error count. The interface must not declare a winner.",
+      "areas": [
+        "Accessibility",
+        "Consent",
+        "Trust"
+      ],
+      "severity": "high"
+    }
+  ],
+  "web": {
+    "lesson": "Which label meets the goal?",
+    "purpose": "Show the goal, counts, rates and competing harms side by side.",
+    "component": "ux-variant-outcomes",
+    "states": [
+      "Two alternatives",
+      "Counts and rates",
+      "Criteria evaluated"
+    ],
+    "keyboard": "Use Tab to reach Compare variants. Choose with Enter or Space. Press Escape where Cancel is available. Announce changes and keep focus with the chosen exhibit.",
+    "exceptions": "Absolute throughput may itself be the declared goal.",
+    "steps": [
+      "Compare two designs, then apply the reading and correction criteria.",
+      "With Rail selected, choose Compare variants → Apply criteria.",
+      "Try the incomplete sample. A missing correction count makes the result inconclusive."
+    ]
+  }
 }

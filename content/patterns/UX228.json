@@ -16,5 +16,59 @@
   ],
   "cases": [],
   "sites": 1,
-  "sources": 1
+  "sources": 1,
+  "aliases": [
+    "inspect an issuer record"
+  ],
+  "related": [
+    "UX227",
+    "UX245",
+    "UX246"
+  ],
+  "guidance": "Expose the issuer, subject, scope and status returned by a trusted verifier. An identity statement cannot establish the accuracy of a claim.",
+  "failures": [
+    {
+      "name": "Badge implies accuracy",
+      "impact": "A publisher badge makes an unchecked date appear correct.",
+      "detect": "Compare the claim near the badge with the actual assertion scope.",
+      "exception": "A separate fact-check may have its own dated evidence.",
+      "repair": "State exactly which identity or release is covered.",
+      "test": "Inspect a valid model record. The label date remains unverified.",
+      "areas": [
+        "Security",
+        "Trust"
+      ],
+      "severity": "high"
+    },
+    {
+      "name": "Status follows a new subject",
+      "impact": "A version change inherits an earlier positive status.",
+      "detect": "Change the component version before a fresh status arrives.",
+      "exception": "A verifier may explicitly cover a documented version range.",
+      "repair": "Bind the displayed result to the requested subject and version and surface stale results.",
+      "test": "Switch versions and simulate an unavailable check. Neither should show a current match.",
+      "areas": [
+        "Security",
+        "Trust"
+      ],
+      "severity": "high"
+    }
+  ],
+  "web": {
+    "lesson": "What does this credential cover?",
+    "purpose": "Expose the issuer, subject, scope and status returned by a trusted verifier.",
+    "component": "ux-issuer-details",
+    "states": [
+      "Issuer available",
+      "Matching evidence",
+      "Version mismatch"
+    ],
+    "keyboard": "Use Tab to reach Inspect issuer. Choose with Enter or Space. Press Escape where Cancel is available. Announce changes and keep focus with the chosen exhibit.",
+    "exceptions": "A separate fact-check may have its own dated evidence.",
+    "steps": [
+      "Inspect a sample issuer statement, then switch the referenced version.",
+      "With Rail selected, choose Inspect issuer → Change version.",
+      "Try the unavailable response. An unavailable status cannot authorize anything."
+    ]
+  }
 }

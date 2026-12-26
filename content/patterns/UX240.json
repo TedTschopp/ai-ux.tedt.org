@@ -16,5 +16,59 @@
   ],
   "cases": [],
   "sites": 1,
-  "sources": 1
+  "sources": 1,
+  "aliases": [
+    "hypothetical decision change"
+  ],
+  "related": [
+    "UX239",
+    "UX247",
+    "UX508"
+  ],
+  "guidance": "Show the original value beside an editable scenario and rerun the same decision rule in isolation. Explain which other inputs stayed fixed.",
+  "failures": [
+    {
+      "name": "A preview writes data",
+      "impact": "Trying a hypothetical value changes the saved object.",
+      "detect": "Compare the saved record and write count before and after recalculation.",
+      "exception": "An explicit apply step can intentionally commit a reviewed edit.",
+      "repair": "Evaluate changes on a separate copy with no write path.",
+      "test": "Try two matches and confirm the stored value is still one.",
+      "areas": [
+        "Autonomous agent behavior",
+        "Trust"
+      ],
+      "severity": "high"
+    },
+    {
+      "name": "A promise instead of a scenario",
+      "impact": "A possible result sounds guaranteed.",
+      "detect": "Check whether conditions and other inputs are visible beside the result.",
+      "exception": "A deterministic rule can report a definite result for a fully specified scenario.",
+      "repair": "Label hypothetical results and list the fixed conditions.",
+      "test": "Try one match and two matches. The output must follow the stated rule.",
+      "areas": [
+        "Autonomous agent behavior",
+        "Trust"
+      ],
+      "severity": "high"
+    }
+  ],
+  "web": {
+    "lesson": "Would another source change the outcome?",
+    "purpose": "Show the original value beside an editable scenario and rerun the same decision rule in isolation.",
+    "component": "ux-what-if-result",
+    "states": [
+      "One matching record",
+      "Hypothetical count",
+      "Rule evaluated"
+    ],
+    "keyboard": "Use Tab to reach Try a scenario. Choose with Enter or Space. Press Escape where Cancel is available. Announce changes and keep focus with the chosen exhibit.",
+    "exceptions": "An explicit apply step can intentionally commit a reviewed edit.",
+    "steps": [
+      "Try a different number of matching records without editing the catalog.",
+      "With Rail selected, choose Try a scenario → Recalculate.",
+      "Enter 1 instead of 2. Confirm that the rule now holds the label and that the saved count never changes."
+    ]
+  }
 }

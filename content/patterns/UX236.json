@@ -25,5 +25,61 @@
   ],
   "cases": [],
   "sites": 2,
-  "sources": 2
+  "sources": 2,
+  "aliases": [
+    "contradicting archive dates"
+  ],
+  "related": [
+    "UX232",
+    "UX237",
+    "UX238"
+  ],
+  "guidance": "Put the strongest contrary source beside the proposed claim. Distinguish a conflict about this object from a difference in the dates of two editions.",
+  "failures": [
+    {
+      "name": "Supporting sources only",
+      "impact": "A reviewer approves a year without seeing the contrary ledger.",
+      "detect": "Compare the known conflicting record IDs with those visible before sign-off.",
+      "exception": "A different printing may have its own date.",
+      "repair": "Show the conflicting source, date and scope next to the draft.",
+      "test": "Seed one agreeing card and one contrary ledger. Both must appear before acceptance.",
+      "areas": [
+        "Accessibility",
+        "Trust",
+        "Autonomous agent behavior"
+      ],
+      "severity": "high"
+    },
+    {
+      "name": "Agreement after dismissal",
+      "impact": "Closing a warning makes a disputed detail look settled.",
+      "detect": "Dismiss the panel and inspect the saved review state.",
+      "exception": "A curator may have already reconciled both editions and recorded why.",
+      "repair": "Store a resolution separately from visibility and keep unresolved claims on hold.",
+      "test": "Close and reopen an unresolved disagreement. It must still need review.",
+      "areas": [
+        "Accessibility",
+        "Trust",
+        "Autonomous agent behavior"
+      ],
+      "severity": "high"
+    }
+  ],
+  "web": {
+    "lesson": "Which year belongs on the label?",
+    "purpose": "Put the strongest contrary source beside the proposed claim.",
+    "component": "ux-counterevidence",
+    "states": [
+      "A proposed date",
+      "Two sources disagree",
+      "Review requested"
+    ],
+    "keyboard": "Use Tab to reach Open print ledger. Choose with Enter or Space. Press Escape where Cancel is available. Announce changes and keep focus with the chosen exhibit.",
+    "exceptions": "A different printing may have its own date.",
+    "steps": [
+      "Open the ledger and decide whether the draft date can stand.",
+      "With Rail selected, choose Open print ledger → Hold for review.",
+      "Try checking the reverse instead. A stamp dates this copy and leaves the first printing open."
+    ]
+  }
 }

@@ -43,5 +43,59 @@
   ],
   "cases": [],
   "sites": 3,
-  "sources": 3
+  "sources": 3,
+  "aliases": [
+    "keyboard source peek"
+  ],
+  "related": [
+    "UX230",
+    "UX231",
+    "UX555"
+  ],
+  "guidance": "Put a short supporting excerpt on a focusable citation. Provide a tap path, keyboard dismissal and a stable return target.",
+  "failures": [
+    {
+      "name": "Mouse-only excerpt",
+      "impact": "Touch and keyboard readers miss the evidence.",
+      "detect": "Try hover, Tab and a touch activation from the same claim.",
+      "exception": "A permanently visible excerpt already provides equivalent access.",
+      "repair": "Support focus and tap, plus a way to close without moving the pointer.",
+      "test": "Inspect the same excerpt via focus, click and touch.",
+      "areas": [
+        "Accessibility",
+        "Trust"
+      ],
+      "severity": "high"
+    },
+    {
+      "name": "Moving excerpt target",
+      "impact": "Reviewers cannot reach or dismiss the preview reliably.",
+      "detect": "Move from the marker into the preview, then press Escape.",
+      "exception": "A static inline quote needs no popover.",
+      "repair": "Keep the preview open across the pointer path, support Escape and restore the marker.",
+      "test": "Dismiss and reopen. Check the excerpt ID still belongs to that citation.",
+      "areas": [
+        "Accessibility",
+        "Trust"
+      ],
+      "severity": "high"
+    }
+  ],
+  "web": {
+    "lesson": "Can I check the passage without leaving?",
+    "purpose": "Put a short supporting excerpt on a focusable citation.",
+    "component": "ux-passage-preview",
+    "states": [
+      "Marker",
+      "Excerpt pinned",
+      "Claim restored"
+    ],
+    "keyboard": "Use Tab to reach Preview citation. Choose with Enter or Space. Press Escape where Cancel is available. Announce changes and keep focus with the chosen exhibit.",
+    "exceptions": "A permanently visible excerpt already provides equivalent access.",
+    "steps": [
+      "Focus the citation, open the passage and return to the claim.",
+      "With Rail selected, choose Preview citation → Return to claim.",
+      "Tab to the citation or hover over it. Press Escape to dismiss the excerpt and try tapping it."
+    ]
+  }
 }

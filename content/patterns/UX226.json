@@ -43,5 +43,59 @@
   ],
   "cases": [],
   "sites": 4,
-  "sources": 4
+  "sources": 4,
+  "aliases": [
+    "preserve human edits"
+  ],
+  "related": [
+    "UX224",
+    "UX227",
+    "UX246"
+  ],
+  "guidance": "Record which revision and part each contributor changed. Distinguish an edit from a check and avoid unnecessary personal details.",
+  "failures": [
+    {
+      "name": "Erased contribution",
+      "impact": "The last person to touch a file appears to have written all of it.",
+      "detect": "Edit one field and compare authorship for untouched text.",
+      "exception": "A full rewrite may replace all earlier wording.",
+      "repair": "Preserve field-level origins alongside revision IDs.",
+      "test": "Change only the title and verify the generated caption still has its author.",
+      "areas": [
+        "Privacy",
+        "Trust"
+      ],
+      "severity": "high"
+    },
+    {
+      "name": "A check becomes authorship",
+      "impact": "A proofing pass receives creative credit for another person’s work.",
+      "detect": "Look for actions recorded as review or spelling checks.",
+      "exception": "An editor can also contribute new text.",
+      "repair": "Classify generation, editing and checking as distinct operations.",
+      "test": "Run a check with no text changes. Authorship must stay unchanged.",
+      "areas": [
+        "Privacy",
+        "Trust"
+      ],
+      "severity": "high"
+    }
+  ],
+  "web": {
+    "lesson": "Which parts came from whom?",
+    "purpose": "Record which revision and part each contributor changed.",
+    "component": "ux-authorship-trail",
+    "states": [
+      "Generated caption",
+      "Title edited",
+      "Contribution list"
+    ],
+    "keyboard": "Use Tab to reach Edit title. Choose with Enter or Space. Press Escape where Cancel is available. Announce changes and keep focus with the chosen exhibit.",
+    "exceptions": "A full rewrite may replace all earlier wording.",
+    "steps": [
+      "Add a curator edit, then inspect the attribution for each revision.",
+      "With Rail selected, choose Edit title → Inspect history.",
+      "Apply a spelling check. It should stay distinct from authorship."
+    ]
+  }
 }

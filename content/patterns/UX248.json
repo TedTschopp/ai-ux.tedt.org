@@ -43,5 +43,61 @@
   ],
   "cases": [],
   "sites": 4,
-  "sources": 4
+  "sources": 4,
+  "aliases": [
+    "match simulation and observed run"
+  ],
+  "related": [
+    "UX247",
+    "UX249",
+    "UX508"
+  ],
+  "guidance": "Pair simulations and observed results by scenario and build. Give reviewers access to the differences and require a decision before rollout.",
+  "failures": [
+    {
+      "name": "Simulated success shown as observed",
+      "impact": "Reviewers rely on a run that never reached the target environment.",
+      "detect": "Check the environment recorded for each test result.",
+      "exception": "An explicitly simulated training page may contain only mock runs.",
+      "repair": "Label both environments and display missing observations as unknown.",
+      "test": "Remove the observed run. The release check must stay open.",
+      "areas": [
+        "Autonomous agent behavior",
+        "Security",
+        "Trust"
+      ],
+      "severity": "high"
+    },
+    {
+      "name": "Incompatible runs compared",
+      "impact": "Different inputs or builds conceal a regression.",
+      "detect": "Compare scenario IDs, inputs and build tags before interpreting outcomes.",
+      "exception": "A cross-version comparison is valid when designated as an experiment.",
+      "repair": "Reject unmatched pairs and show which identifier changed.",
+      "test": "Swap the observed build. Mark the pair incomparable and retain the hold.",
+      "areas": [
+        "Autonomous agent behavior",
+        "Security",
+        "Trust"
+      ],
+      "severity": "high"
+    }
+  ],
+  "web": {
+    "lesson": "Did the observed run match the simulation?",
+    "purpose": "Pair simulations and observed results by scenario and build.",
+    "component": "ux-run-comparison",
+    "states": [
+      "Simulation passed",
+      "Observed mismatch",
+      "Rollout held"
+    ],
+    "keyboard": "Use Tab to reach Compare runs. Choose with Enter or Space. Press Escape where Cancel is available. Announce changes and keep focus with the chosen exhibit.",
+    "exceptions": "An explicitly simulated training page may contain only mock runs.",
+    "steps": [
+      "Pair two test runs and decide whether to release.",
+      "With Rail selected, choose Compare runs → Review release.",
+      "Choose the mismatched version. You need equivalent inputs and builds for a comparison."
+    ]
+  }
 }

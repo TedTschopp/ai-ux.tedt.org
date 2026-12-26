@@ -34,5 +34,61 @@
   ],
   "cases": [],
   "sites": 2,
-  "sources": 2
+  "sources": 2,
+  "aliases": [
+    "separate requester approver executor"
+  ],
+  "related": [
+    "UX176",
+    "UX226",
+    "UX241"
+  ],
+  "guidance": "Show who requested, authorized and performed an action with its precise scope. Keep missing roles visible.",
+  "failures": [
+    {
+      "name": "Initiator named as approver",
+      "impact": "A request appears to grant its own permission.",
+      "detect": "Compare actor labels with separate request and grant events.",
+      "exception": "One person can legitimately fill both roles with separate records.",
+      "repair": "Resolve each role from the relevant event and show absent grants.",
+      "test": "Remove the grant and check that the approver becomes unknown.",
+      "areas": [
+        "Consent",
+        "Autonomous agent behavior",
+        "Trust"
+      ],
+      "severity": "high"
+    },
+    {
+      "name": "Invisible automated action",
+      "impact": "The reviewer appears to have made a change performed by a tool.",
+      "detect": "Compare the activity line with the execution receipt.",
+      "exception": "A person can act directly without automation.",
+      "repair": "Show the actual executor alongside the scope of authorization.",
+      "test": "Authorize a draft only. The record should show the helper prepared it and no release occurred.",
+      "areas": [
+        "Consent",
+        "Autonomous agent behavior",
+        "Trust"
+      ],
+      "severity": "high"
+    }
+  ],
+  "web": {
+    "lesson": "Who did what?",
+    "purpose": "Show who requested, authorized and performed an action with its precise scope.",
+    "component": "ux-action-roles",
+    "states": [
+      "Request",
+      "Limited authorization",
+      "Executor identified"
+    ],
+    "keyboard": "Use Tab to reach Read request. Choose with Enter or Space. Press Escape where Cancel is available. Announce changes and keep focus with the chosen exhibit.",
+    "exceptions": "One person can legitimately fill both roles with separate records.",
+    "steps": [
+      "Inspect the draft request and check the action record.",
+      "With Rail selected, choose Read request → Inspect action record.",
+      "Remove the authorization event. Never substitute the requester for the approver."
+    ]
+  }
 }

@@ -74,5 +74,62 @@
     }
   ],
   "sites": 3,
-  "sources": 3
+  "sources": 3,
+  "aliases": [
+    "preserve claim position"
+  ],
+  "related": [
+    "UX230",
+    "UX506",
+    "UX232"
+  ],
+  "guidance": "Open an accessible list beside the active claim. Keep its selection, reading position and focus target when moving between sources.",
+  "failures": [
+    {
+      "name": "Lost reading position",
+      "impact": "A reviewer has to search the document again.",
+      "detect": "Open two sources deep in an article and inspect focus on return.",
+      "exception": "A reader may explicitly choose a new document.",
+      "repair": "Save the anchor and restore it on close.",
+      "test": "Return after the second preview. The original claim must be selected.",
+      "areas": [
+        "Accessibility",
+        "Privacy",
+        "Trust"
+      ],
+      "severity": "high"
+    },
+    {
+      "name": "Leaking adjacent files",
+      "impact": "A source picker reveals unrelated donor records.",
+      "detect": "Change objects while viewing a source list and compare visible IDs with allowed IDs.",
+      "exception": "A public finding aid can deliberately cover multiple objects.",
+      "repair": "Scope the list to the current claim and access grant.",
+      "test": "Switch to a second exhibit. No private record from the first should appear.",
+      "areas": [
+        "Accessibility",
+        "Privacy",
+        "Trust"
+      ],
+      "severity": "high"
+    }
+  ],
+  "web": {
+    "lesson": "Can I inspect both records in place?",
+    "purpose": "Open an accessible list beside the active claim.",
+    "component": "ux-source-shelf",
+    "states": [
+      "Reading a claim",
+      "Card preview",
+      "Ledger preview",
+      "Place restored"
+    ],
+    "keyboard": "Use Tab to reach Browse records. Choose with Enter or Space. Press Escape where Cancel is available. Announce changes and keep focus with the chosen exhibit.",
+    "exceptions": "A reader may explicitly choose a new document.",
+    "steps": [
+      "Browse the two records, then return to the same line of the label.",
+      "With Rail selected, choose Browse records → Next source → Return to label.",
+      "Return after the first preview and check which line is selected."
+    ]
+  }
 }

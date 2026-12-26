@@ -186,5 +186,61 @@
     }
   ],
   "sites": 2,
-  "sources": 3
+  "sources": 3,
+  "aliases": [
+    "approve only reviewed edits"
+  ],
+  "related": [
+    "UX176",
+    "UX508",
+    "UX260"
+  ],
+  "guidance": "Keep original evidence, proposed differences and decision controls together. Limit a decision to the fields and revision that were actually reviewed.",
+  "failures": [
+    {
+      "name": "An extra change slips in",
+      "impact": "A title decision also replaces the date.",
+      "detect": "Inspect the applied field list against the reviewed diff.",
+      "exception": "A clearly labeled batch may contain several reviewed edits.",
+      "repair": "Construct the patch from the selected keys and original revision.",
+      "test": "Accept the title only. The original date must remain untouched.",
+      "areas": [
+        "Autonomous agent behavior",
+        "Consent",
+        "Trust"
+      ],
+      "severity": "high"
+    },
+    {
+      "name": "Stale approval",
+      "impact": "A newer edit is overwritten without review.",
+      "detect": "Change the object revision between preview and acceptance.",
+      "exception": "A fresh comparison can explicitly reconfirm the updated scope.",
+      "repair": "Stop the pending edit on revision change and present a new comparison.",
+      "test": "Advance the revision and try the saved approval. No field may change.",
+      "areas": [
+        "Autonomous agent behavior",
+        "Consent",
+        "Trust"
+      ],
+      "severity": "high"
+    }
+  ],
+  "web": {
+    "lesson": "What will approval actually change?",
+    "purpose": "Keep original evidence, proposed differences and decision controls together.",
+    "component": "ux-review-diff",
+    "states": [
+      "Draft and original",
+      "Title diff",
+      "One field changed"
+    ],
+    "keyboard": "Use Tab to reach Review changes. Choose with Enter or Space. Press Escape where Cancel is available. Announce changes and keep focus with the chosen exhibit.",
+    "exceptions": "A clearly labeled batch may contain several reviewed edits.",
+    "steps": [
+      "Review a title edit, then accept only that change.",
+      "With Rail selected, choose Review changes → Accept title.",
+      "Change the revision while the review is open. The old decision must pause for a fresh review."
+    ]
+  }
 }
