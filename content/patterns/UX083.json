@@ -25,5 +25,59 @@
   ],
   "cases": [],
   "sites": 2,
-  "sources": 2
+  "sources": 2,
+  "aliases": [
+    "resume after connector expiry"
+  ],
+  "related": [
+    "UX081",
+    "UX087",
+    "UX096"
+  ],
+  "guidance": "Preserve the draft and identify the expired connection. After reconnection, verify the account and show the pending action before resuming it.",
+  "failures": [
+    {
+      "name": "Repair discards work",
+      "impact": "A person has to reconstruct a long observing plan after signing back in.",
+      "detect": "Compare the draft, selection and current task before and after repair.",
+      "exception": "Sensitive content may need to expire with a clear warning.",
+      "repair": "Keep permitted draft state and restore focus near the interrupted action.",
+      "test": "Reconnect with the same account and check that the draft text and step survive.",
+      "areas": [
+        "Accessibility",
+        "Trust"
+      ],
+      "severity": "medium"
+    },
+    {
+      "name": "Silent replay after repair",
+      "impact": "A pending action runs against an unintended account or runs twice.",
+      "detect": "Inspect downstream effects after reconnecting with different accounts.",
+      "exception": "A safe read can resume automatically under an explicit agreement.",
+      "repair": "Revalidate the connection and leave consequential pending work for review.",
+      "test": "Change account before resuming and verify zero sends or writes.",
+      "areas": [
+        "Security",
+        "Autonomous agent behavior"
+      ],
+      "severity": "high"
+    }
+  ],
+  "web": {
+    "lesson": "Can the plan survive a disconnect?",
+    "purpose": "Preserve the draft and identify the expired connection.",
+    "component": "ux-connection-repair",
+    "states": [
+      "Calendar disconnected",
+      "Draft on hold",
+      "Draft restored"
+    ],
+    "keyboard": "Use Tab to reach Review interruption. Choose with Enter or Space. Press Escape where Cancel is available. Announce changes and keep focus with the selected project.",
+    "exceptions": "Sensitive content may need to expire with a clear warning.",
+    "steps": [
+      "Reconnect the club calendar without losing the draft.",
+      "With Ridge selected, choose Review interruption → Reconnect calendar.",
+      "Choose a different account and check that the original draft remains on hold."
+    ]
+  }
 }

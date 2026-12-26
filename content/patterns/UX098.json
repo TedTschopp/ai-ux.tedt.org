@@ -137,5 +137,59 @@
     }
   ],
   "sites": 5,
-  "sources": 5
+  "sources": 5,
+  "aliases": [
+    "keep familiar controls after personalization"
+  ],
+  "related": [
+    "UX094",
+    "UX095",
+    "UX514"
+  ],
+  "guidance": "Offer useful shortcuts without moving established actions. Keep keyboard order predictable and let people restore the standard layout.",
+  "failures": [
+    {
+      "name": "Adaptive shuffle",
+      "impact": "A frequent action moves under a pointer or changes its keyboard position.",
+      "detect": "Compare action identities and focus order as personalization updates arrive.",
+      "exception": "An intentional reorder by the user can be appropriate.",
+      "repair": "Keep existing controls in place and offer a separate shortcut.",
+      "test": "Accept a suggestion with the keyboard and verify the original sequence is unchanged.",
+      "areas": [
+        "Accessibility",
+        "Trust"
+      ],
+      "severity": "medium"
+    },
+    {
+      "name": "No reset for adaptation",
+      "impact": "People are stuck with a layout based on an earlier task.",
+      "detect": "Look for a keyboard-operable way to restore the standard layout.",
+      "exception": "A mandatory device accommodation may have to stay active.",
+      "repair": "Offer a visible reversible layout preference separate from access settings.",
+      "test": "Restore the standard layout and check the shortcut is gone while original tools remain.",
+      "areas": [
+        "Accessibility",
+        "Consent"
+      ],
+      "severity": "high"
+    }
+  ],
+  "web": {
+    "lesson": "Can people still find the tools they know?",
+    "purpose": "Offer useful shortcuts without moving established actions.",
+    "component": "ux-adaptive-tools",
+    "states": [
+      "Standard toolbar",
+      "Proposed shortcut",
+      "Shortcut pinned"
+    ],
+    "keyboard": "Use Tab to reach Preview shortcut. Choose with Enter or Space. Press Escape where Cancel is available. Announce changes and keep focus with the selected project.",
+    "exceptions": "An intentional reorder by the user can be appropriate.",
+    "steps": [
+      "Add a shortcut for the star chart without moving the usual tools.",
+      "With Ridge selected, choose Preview shortcut → Pin star chart.",
+      "Keep the standard layout instead, or restore it after pinning. Check the original order."
+    ]
+  }
 }

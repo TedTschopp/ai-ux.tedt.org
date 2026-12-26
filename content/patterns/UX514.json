@@ -34,5 +34,59 @@
   ],
   "cases": [],
   "sites": 3,
-  "sources": 3
+  "sources": 3,
+  "aliases": [
+    "stop learning keep instructions"
+  ],
+  "related": [
+    "UX093",
+    "UX096",
+    "UX089"
+  ],
+  "guidance": "Separate a pause in future learning from a reset of learned defaults. Keep explicit instructions available and report what remains after either choice.",
+  "failures": [
+    {
+      "name": "Pause that keeps learning",
+      "impact": "New activity still changes recommendations after a person opts out.",
+      "detect": "Compare the preference store after the pause with activity recorded later.",
+      "exception": "An explicit manual edit may still be permitted.",
+      "repair": "Stop inferred writes at the point where preferences are committed.",
+      "test": "Replay a queued inference after pausing and confirm it creates no new entry.",
+      "areas": [
+        "Privacy",
+        "Consent"
+      ],
+      "severity": "high"
+    },
+    {
+      "name": "Reset clears standing rules",
+      "impact": "An assistant loses a project restriction when learned choices are cleared.",
+      "detect": "Compare rule and inference identities before and after reset.",
+      "exception": "The owner can separately remove a named instruction.",
+      "repair": "Clear the selected learned entries and preserve explicit project rules.",
+      "test": "Seed an inferred preference and a written instruction. Reset should keep the instruction.",
+      "areas": [
+        "Autonomous agent behavior",
+        "Trust"
+      ],
+      "severity": "medium"
+    }
+  ],
+  "web": {
+    "lesson": "What changes when learning stops?",
+    "purpose": "Separate a pause in future learning from a reset of learned defaults.",
+    "component": "ux-learning-switch",
+    "states": [
+      "Learning is on",
+      "Learning paused",
+      "Instructions kept"
+    ],
+    "keyboard": "Use Tab to reach Pause learning. Choose with Enter or Space. Press Escape where Cancel is available. Announce changes and keep focus with the selected project.",
+    "exceptions": "An explicit manual edit may still be permitted.",
+    "steps": [
+      "Pause new learning, then clear only the inferred preferences.",
+      "With Ridge selected, choose Pause learning → Reset learned defaults.",
+      "Try resuming learning without a reset. The previous learned preference should still be available."
+    ]
+  }
 }

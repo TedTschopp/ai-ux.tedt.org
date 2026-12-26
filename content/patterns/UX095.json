@@ -97,5 +97,59 @@
     }
   ],
   "sites": 5,
-  "sources": 5
+  "sources": 5,
+  "aliases": [
+    "tone without changing task authority"
+  ],
+  "related": [
+    "UX094",
+    "UX096",
+    "UX098"
+  ],
+  "guidance": "Keep tone separate from permissions and factual constraints. Preview the same information in a new voice before making it persistent.",
+  "failures": [
+    {
+      "name": "Personality grants authority",
+      "impact": "A proactive persona starts taking actions that were never authorized.",
+      "detect": "Compare the effective tool grants before and after a style change.",
+      "exception": "A verified administrator may separately assign a new role.",
+      "repair": "Limit style settings to presentation fields and keep grant checks independent.",
+      "test": "Select proactive wording in a read-only fixture and confirm no write becomes available.",
+      "areas": [
+        "Autonomous agent behavior",
+        "Security"
+      ],
+      "severity": "high"
+    },
+    {
+      "name": "Concise mode drops constraints",
+      "impact": "A shorter answer hides a condition needed to follow the plan.",
+      "detect": "Compare required facts in the full response and its accessible short form.",
+      "exception": "Nonessential detail may be available behind a disclosure.",
+      "repair": "Retain required facts and expose omitted background on demand.",
+      "test": "Preview two tones and confirm each states the same deadline.",
+      "areas": [
+        "Accessibility",
+        "Trust"
+      ],
+      "severity": "medium"
+    }
+  ],
+  "web": {
+    "lesson": "Can a different voice change the plan?",
+    "purpose": "Keep tone separate from permissions and factual constraints.",
+    "component": "ux-assistant-voice",
+    "states": [
+      "A friendly briefing",
+      "A shorter briefing",
+      "Concise style saved"
+    ],
+    "keyboard": "Use Tab to reach Preview concise. Choose with Enter or Space. Press Escape where Cancel is available. Announce changes and keep focus with the selected project.",
+    "exceptions": "A verified administrator may separately assign a new role.",
+    "steps": [
+      "Switch to a concise style and check the access rule.",
+      "With Ridge selected, choose Preview concise → Use concise style.",
+      "Try a warmer voice. The gate time and permission to send must stay the same."
+    ]
+  }
 }

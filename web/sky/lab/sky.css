@@ -1,0 +1,51 @@
+.sky-lab .lab-tabs{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:0 6px;padding:6px 0;border-top:1px solid var(--line)}
+.sky-lab .lab-tabs a{justify-content:center;border-radius:5px}
+.sky-lab .lab-tabs a:hover,.sky-lab .lab-tabs a[aria-current]{background:var(--tint)}
+.sky-lab .lab-tabs a[aria-current]::after{left:14px;right:14px;bottom:0;height:3px}
+.sky-lab .lab-tabs a{font-size:14px;min-height:34px;white-space:nowrap}
+.sky-lab .pick{display:none}
+.sky-lab sky-controls,.sky-lab .instruction,.sky-lab .controls label{display:flex;align-items:center}
+.sky-lab sky-controls{gap:12px;grid-column:1/-1;justify-content:space-between;padding:17px 0}
+.sky-lab .instruction{gap:13px;font-size:15px;line-height:1.5}
+.sky-lab .instruction span{flex:none;white-space:nowrap;font:650 13px ui-monospace,monospace;color:var(--blue);border-radius:5px;background:var(--tint);padding:6px 8px}
+.sky-lab .instruction strong{font-weight:570}
+.sky-lab .controls label,.sky-lab .pick{gap:8px;color:var(--dim);font-weight:590;font-size:14px}
+.sky-lab .controls select,.sky-lab .pick select{font:inherit;font-weight:540;min-height:40px;color:var(--ink);background:var(--box);border:1px solid var(--border);border-radius:7px;padding:6px 10px}
+.sky-lab .controls{flex-shrink:0}
+.sky-lab .controls .button{font-size:14px;min-height:40px}
+.sky-lab select:focus-visible{outline:3px solid var(--focus);outline-offset:3px}
+.sky-lab .coverage-link{display:inline-block;font-weight:570;font-size:14px;margin-top:16px}
+.sky-inline{--ux-subtle:var(--subtle);--ux-error:var(--warn);--ux-link:var(--blue)}
+@media(max-width:1100px){
+ .sky-lab .lab-tabs{display:none}
+ .sky-lab .pick{display:flex;align-items:center;border-block-end:1px solid var(--line);padding:0 0 16px}
+ .sky-lab .pick select{max-width:100%;min-width:0}
+}
+@media(max-width:900px){
+ .sky-lab sky-controls{flex-direction:column;align-items:start}
+}
+@media(max-width:735px){
+ .sky-lab .instruction{align-items:baseline;gap:8px;font-size:14px}
+ .sky-lab .instruction span{font-size:12px}
+ .sky-lab .pick select{flex:1}
+ .sky-lab sky-controls{padding-bottom:0}
+ .sky-lab .controls{width:100%}
+ .sky-lab .controls label{margin-right:auto;gap:4px}
+ .sky-lab .controls select{padding-inline:4px;font-size:13px}
+ .sky-lab .controls .button{padding-inline:7px;font-size:13px}
+}
+
+@media(max-width:370px){.sky-lab .controls{gap:6px;flex-wrap:wrap}.sky-lab .controls label{font-size:13px}}
+
+.sky-lab .lab-tabs[hidden],.sky-lab [data-lesson][hidden]{display:none}
+.sky-lab .lab-tabs.collections{border-top:0;background:var(--subtle);border-radius:8px;padding:4px}
+.sky-lab .collections a{font-size:14px;font-weight:620;gap:8px}
+.sky-lab .collections span{font:600 11px ui-monospace,monospace;color:var(--dim)}
+.sky-lab .collections a[aria-current]{color:var(--ink);background:var(--box);box-shadow:0 1px 3px #0518291a}
+.sky-lab .collections a[aria-current]::after{display:none}
+.sky-lab .lab-tabs:not(.collections){border-top:0;display:flex}
+.sky-lab .lab-tabs:not(.collections) a{flex:1}
+@media(max-width:1100px){.sky-lab .lab-tabs:not(.collections){display:none}}
+.sky-lab .lab-tabs a{min-height:42px}
+.sky-lab .lab-intro{margin-bottom:12px}
+@media(max-width:1100px){.sky-lab .collections{display:none}}

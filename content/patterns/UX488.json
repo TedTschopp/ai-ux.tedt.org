@@ -16,5 +16,59 @@
   ],
   "cases": [],
   "sites": 1,
-  "sources": 1
+  "sources": 1,
+  "aliases": [
+    "confirm suggested club name"
+  ],
+  "related": [
+    "UX096",
+    "UX094",
+    "UX093"
+  ],
+  "guidance": "Treat a name derived from a source as a suggestion. Identify the source, let the owner correct it and preview the resulting attribution.",
+  "failures": [
+    {
+      "name": "Unapproved brand adoption",
+      "impact": "A sponsor’s name becomes the organizer’s identity without a decision.",
+      "detect": "Compare the extracted candidate, source and owner-confirmed name.",
+      "exception": "A previously approved brand profile may already be authoritative.",
+      "repair": "Keep suggestions separate from the confirmed identity until accepted.",
+      "test": "Import a flyer with two names. The owner must choose or correct the proposed name.",
+      "areas": [
+        "Consent",
+        "Trust"
+      ],
+      "severity": "high"
+    },
+    {
+      "name": "Correction changes unrelated projects",
+      "impact": "Fixing a masthead replaces another club’s identity.",
+      "detect": "Inspect the project, field and audience of the resulting update.",
+      "exception": "An explicitly selected organization template can be shared.",
+      "repair": "Apply the reviewed field only to the current project and show the resulting preview.",
+      "test": "Correct one name and confirm a second project and its source remain untouched.",
+      "areas": [
+        "Autonomous agent behavior",
+        "Privacy"
+      ],
+      "severity": "high"
+    }
+  ],
+  "web": {
+    "lesson": "Who chose the name on the invitation?",
+    "purpose": "Treat a name derived from a source as a suggestion.",
+    "component": "ux-brand-review",
+    "states": [
+      "A name from a flyer",
+      "Check the masthead",
+      "Draft name confirmed"
+    ],
+    "keyboard": "Use Tab to reach Review suggestion. Choose with Enter or Space. Press Escape where Cancel is available. Announce changes and keep focus with the selected project.",
+    "exceptions": "A previously approved brand profile may already be authoritative.",
+    "steps": [
+      "Correct the suggested club name before using it on the draft.",
+      "With Ridge selected, choose Review suggestion → Use reviewed name.",
+      "Try declining the suggestion. The current club identity should stay intact. No invitation is sent."
+    ]
+  }
 }

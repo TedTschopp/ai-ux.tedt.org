@@ -25,5 +25,59 @@
   ],
   "cases": [],
   "sites": 2,
-  "sources": 2
+  "sources": 2,
+  "aliases": [
+    "why a memory was recalled"
+  ],
+  "related": [
+    "UX091",
+    "UX084",
+    "UX097"
+  ],
+  "guidance": "Show how the selected fact connects to a source. Offer an ordered text route alongside a relationship diagram and hide links the viewer cannot inspect.",
+  "failures": [
+    {
+      "name": "Unlabeled relationship lines",
+      "impact": "A reader cannot tell which fact supports the suggestion.",
+      "detect": "Try tracing the selected relationship by keyboard and text alone.",
+      "exception": "A decorative graph may duplicate an accessible ordered list.",
+      "repair": "Name the relation and present each step in reading order.",
+      "test": "Trace lamp to club note using only keyboard input.",
+      "areas": [
+        "Accessibility",
+        "Trust"
+      ],
+      "severity": "medium"
+    },
+    {
+      "name": "Inaccessible source exposed",
+      "impact": "An unauthorized viewer learns a private note title from an edge.",
+      "detect": "Compare graph labels and accessible names before and after access is revoked.",
+      "exception": "A separately published summary may still be visible.",
+      "repair": "Resolve access before sending titles, edges or snippets to the client.",
+      "test": "Revoke source access and ensure the private title is absent from output and accessible text.",
+      "areas": [
+        "Privacy",
+        "Security"
+      ],
+      "severity": "high"
+    }
+  ],
+  "web": {
+    "lesson": "Why did this suggestion appear?",
+    "purpose": "Show how the selected fact connects to a source.",
+    "component": "ux-memory-trace",
+    "states": [
+      "Suggested equipment",
+      "Follow the connection",
+      "Source located"
+    ],
+    "keyboard": "Use Tab to reach Trace suggestion. Choose with Enter or Space. Press Escape where Cancel is available. Announce changes and keep focus with the selected project.",
+    "exceptions": "A decorative graph may duplicate an accessible ordered list.",
+    "steps": [
+      "Trace a suggestion back to the note that supports it.",
+      "With Ridge selected, choose Trace suggestion → Open source note.",
+      "Remove source access. The route should end without exposing even the note title."
+    ]
+  }
 }

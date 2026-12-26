@@ -34,5 +34,59 @@
   ],
   "cases": [],
   "sites": 3,
-  "sources": 3
+  "sources": 3,
+  "aliases": [
+    "compact agent handover"
+  ],
+  "related": [
+    "UX084",
+    "UX086",
+    "UX097"
+  ],
+  "guidance": "Transfer the task, open questions and constraints in a small reviewed brief. Recheck the recipient and omit private background material.",
+  "failures": [
+    {
+      "name": "Transcript by default",
+      "impact": "A second assistant receives sensitive details unrelated to the next step.",
+      "detect": "Compare actual handoff fields with the preview.",
+      "exception": "A reviewed full-history transfer can be appropriate for an authorized recipient.",
+      "repair": "Build a brief from an explicit list of needed fields.",
+      "test": "Seed a private note and verify it is absent from the received brief.",
+      "areas": [
+        "Privacy",
+        "Consent"
+      ],
+      "severity": "high"
+    },
+    {
+      "name": "Approval travels with the brief",
+      "impact": "A different agent inherits permission granted to the original recipient.",
+      "detect": "Change the destination between preview and dispatch.",
+      "exception": "A renamed agent may have the same verified identity.",
+      "repair": "Check sender scope, recipient and revision when submitting the handoff.",
+      "test": "Swap recipients after approval. The receiving fixture should show zero new fields.",
+      "areas": [
+        "Security",
+        "Autonomous agent behavior"
+      ],
+      "severity": "high"
+    }
+  ],
+  "web": {
+    "lesson": "What will the next assistant receive?",
+    "purpose": "Transfer the task, open questions and constraints in a small reviewed brief.",
+    "component": "ux-context-transfer",
+    "states": [
+      "A new planning shift",
+      "Brief for the guide",
+      "Three fields delivered"
+    ],
+    "keyboard": "Use Tab to reach Preview handoff. Choose with Enter or Space. Press Escape where Cancel is available. Announce changes and keep focus with the selected project.",
+    "exceptions": "A reviewed full-history transfer can be appropriate for an authorized recipient.",
+    "steps": [
+      "Hand over the next step without sending a private pickup note.",
+      "With Ridge selected, choose Preview handoff → Pass the brief.",
+      "Change the receiving agent. A previous approval should no longer work."
+    ]
+  }
 }

@@ -126,5 +126,59 @@
     }
   ],
   "sites": 3,
-  "sources": 3
+  "sources": 3,
+  "aliases": [
+    "choose ready knowledge sources"
+  ],
+  "related": [
+    "UX081",
+    "UX084",
+    "UX097"
+  ],
+  "guidance": "Show selection, permission and readiness separately for every source. Let people see what the next answer can draw from while a document is still processing.",
+  "failures": [
+    {
+      "name": "Selected means indexed",
+      "impact": "An answer implies it considered a file that is still processing.",
+      "detect": "Compare selected source IDs with indexing state and the retrieved items.",
+      "exception": "A pending item may be listed separately as unavailable.",
+      "repair": "Show indexing progress and restrict attribution to material actually used.",
+      "test": "With one ready item and one pending item, only the first may be cited.",
+      "areas": [
+        "Autonomous agent behavior",
+        "Trust"
+      ],
+      "severity": "medium"
+    },
+    {
+      "name": "Unselected collection included",
+      "impact": "A search unexpectedly uses a personal journal.",
+      "detect": "Inspect retrieval scope after clearing the collection choice.",
+      "exception": "A required public handbook may be listed separately with its own basis.",
+      "repair": "Limit retrieval to selected, authorized sources plus disclosed mandatory sources.",
+      "test": "Deselect one collection and verify neither the request nor results include its ID.",
+      "areas": [
+        "Privacy",
+        "Security"
+      ],
+      "severity": "high"
+    }
+  ],
+  "web": {
+    "lesson": "Which sources can the assistant use now?",
+    "purpose": "Show selection, permission and readiness separately for every source.",
+    "component": "ux-source-selection",
+    "states": [
+      "Two chosen sources",
+      "One file still processing",
+      "Atlas used alone"
+    ],
+    "keyboard": "Use Tab to reach Check sources. Choose with Enter or Space. Press Escape where Cancel is available. Announce changes and keep focus with the selected project.",
+    "exceptions": "A pending item may be listed separately as unavailable.",
+    "steps": [
+      "Select two sources and see which can inform a route.",
+      "With Ridge selected, choose Check sources → Draft the route.",
+      "Finish indexing the trail notes to make both available. The unselected journal stays out."
+    ]
+  }
 }

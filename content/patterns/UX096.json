@@ -34,5 +34,59 @@
   ],
   "cases": [],
   "sites": 3,
-  "sources": 3
+  "sources": 3,
+  "aliases": [
+    "project instructions for agents"
+  ],
+  "related": [
+    "UX097",
+    "UX084",
+    "UX514"
+  ],
+  "guidance": "Show the active project, owner, rule revision and what changed since the plan was drafted. Preserve approved rules across sessions.",
+  "failures": [
+    {
+      "name": "Old rules govern a new action",
+      "impact": "An agent follows a superseded time restriction.",
+      "detect": "Compare the rule revision used in the plan with the current project revision.",
+      "exception": "A historical replay may intentionally use an archived policy.",
+      "repair": "Identify the active revision and require review after it changes.",
+      "test": "Change the closing time while the briefing is open. Prevent approval of the old version.",
+      "areas": [
+        "Autonomous agent behavior",
+        "Trust"
+      ],
+      "severity": "medium"
+    },
+    {
+      "name": "Rule leaks across workspaces",
+      "impact": "A private instruction follows a collaborator into an unrelated workspace.",
+      "detect": "Compare project IDs and the instructions supplied after switching projects.",
+      "exception": "An explicitly shared organization rule may span workspaces.",
+      "repair": "Resolve standing rules only in the authorized project context.",
+      "test": "Open two projects with the same title. Verify each gets only its own project rules.",
+      "areas": [
+        "Privacy",
+        "Security"
+      ],
+      "severity": "high"
+    }
+  ],
+  "web": {
+    "lesson": "Which standing instructions apply?",
+    "purpose": "Show the active project, owner, rule revision and what changed since the plan was drafted.",
+    "component": "ux-project-directives",
+    "states": [
+      "An older draft",
+      "A newer rule is available",
+      "Briefing refreshed"
+    ],
+    "keyboard": "Use Tab to reach Inspect project rules. Choose with Enter or Space. Press Escape where Cancel is available. Announce changes and keep focus with the selected project.",
+    "exceptions": "A historical replay may intentionally use an archived policy.",
+    "steps": [
+      "Review the current gate time before preparing the briefing.",
+      "With Ridge selected, choose Inspect project rules → Refresh briefing.",
+      "Switch revision during approval. The previous briefing needs a new review."
+    ]
+  }
 }

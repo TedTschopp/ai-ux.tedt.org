@@ -70,5 +70,59 @@
     }
   ],
   "sites": 3,
-  "sources": 3
+  "sources": 3,
+  "aliases": [
+    "project only memory visibility"
+  ],
+  "related": [
+    "UX089",
+    "UX091",
+    "UX097"
+  ],
+  "guidance": "Name the project and audience when someone saves a preference. Show the effect in a second project and keep broader use an explicit choice.",
+  "failures": [
+    {
+      "name": "Account-wide by default",
+      "impact": "A private preference surfaces in another project.",
+      "detect": "Save one local default, switch projects and inspect the records used there.",
+      "exception": "The owner may explicitly have selected account scope.",
+      "repair": "Persist the chosen scope and owner and check both at retrieval.",
+      "test": "Verify session, project and account settings against two project IDs.",
+      "areas": [
+        "Privacy",
+        "Consent"
+      ],
+      "severity": "high"
+    },
+    {
+      "name": "Matching by project title",
+      "impact": "Unrelated teams with matching project names share context.",
+      "detect": "Use two distinct project IDs with the same visible name.",
+      "exception": "Two aliases can refer to one verified workspace.",
+      "repair": "Match stable identities and verify current membership before use.",
+      "test": "Remove membership while keeping the same name. The preference should disappear.",
+      "areas": [
+        "Privacy",
+        "Security"
+      ],
+      "severity": "high"
+    }
+  ],
+  "web": {
+    "lesson": "Where should this preference apply?",
+    "purpose": "Name the project and audience when someone saves a preference.",
+    "component": "ux-memory-boundary",
+    "states": [
+      "A red light preference",
+      "Where to remember it",
+      "Project only"
+    ],
+    "keyboard": "Use Tab to reach Choose a scope. Choose with Enter or Space. Press Escape where Cancel is available. Announce changes and keep focus with the selected project.",
+    "exceptions": "The owner may explicitly have selected account scope.",
+    "steps": [
+      "Keep a lighting preference in this project and try another one.",
+      "With Ridge selected, choose Choose a scope → Save to project.",
+      "Try the session option. Reopening the project should no longer restore this preference."
+    ]
+  }
 }

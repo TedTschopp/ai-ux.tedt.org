@@ -56,5 +56,59 @@
     }
   ],
   "sites": 3,
-  "sources": 3
+  "sources": 3,
+  "aliases": [
+    "temporary chat carryover"
+  ],
+  "related": [
+    "UX088",
+    "UX090",
+    "UX514"
+  ],
+  "guidance": "Explain which records a temporary conversation can create. Keep personalization separate from operational retention and show the limits before the first message.",
+  "failures": [
+    {
+      "name": "Private in name only",
+      "impact": "A pickup note quietly changes future suggestions.",
+      "detect": "Trace a distinctive test note from a temporary session to the next retrieval and preference writes.",
+      "exception": "An explicit save outside temporary mode may create a project record.",
+      "repair": "Carry the temporary flag through write and retrieval decisions.",
+      "test": "Open a new session after a temporary note. No learned suggestion should refer to it.",
+      "areas": [
+        "Privacy",
+        "Consent"
+      ],
+      "severity": "high"
+    },
+    {
+      "name": "Unqualified deletion promise",
+      "impact": "People disclose details under the impression that every copy vanishes.",
+      "detect": "Compare the notice shown before typing with documented storage behavior and service records.",
+      "exception": "A documented local-only session may genuinely have no retained copies.",
+      "repair": "Explain each retention purpose and unknown before collecting text.",
+      "test": "With an unknown log policy, verify the notice makes no deletion guarantee and is keyboard reachable.",
+      "areas": [
+        "Accessibility",
+        "Trust"
+      ],
+      "severity": "medium"
+    }
+  ],
+  "web": {
+    "lesson": "What follows you into tomorrow’s chat?",
+    "purpose": "Explain which records a temporary conversation can create.",
+    "component": "ux-temporary-chat",
+    "states": [
+      "One night only",
+      "Temporary chat active",
+      "No pickup suggestion"
+    ],
+    "keyboard": "Use Tab to reach Use temporary chat. Choose with Enter or Space. Press Escape where Cancel is available. Announce changes and keep focus with the selected project.",
+    "exceptions": "An explicit save outside temporary mode may create a project record.",
+    "steps": [
+      "Start a temporary chat and check tomorrow’s suggestions.",
+      "With Ridge selected, choose Use temporary chat → Open tomorrow’s chat.",
+      "Toggle Show limits. Then try saving to the project deliberately and compare tomorrow’s suggestions."
+    ]
+  }
 }

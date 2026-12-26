@@ -206,5 +206,59 @@
     }
   ],
   "sites": 11,
-  "sources": 11
+  "sources": 11,
+  "aliases": [
+    "edit an individual memory"
+  ],
+  "related": [
+    "UX090",
+    "UX092",
+    "UX514"
+  ],
+  "guidance": "Let the owner review, add, edit and remove individual entries. Identify the entry and its latest revision so an older edit cannot overwrite a later correction.",
+  "failures": [
+    {
+      "name": "Whole profile replacement",
+      "impact": "Updating a meeting point silently clears a separate access preference.",
+      "detect": "Compare stored entry IDs and values before and after one edit.",
+      "exception": "An explicit reset of all entries has different scope.",
+      "repair": "Patch one identified entry against the revision the owner saw.",
+      "test": "Change a single entry in a two-entry profile and verify the sibling is unchanged.",
+      "areas": [
+        "Privacy",
+        "Autonomous agent behavior"
+      ],
+      "severity": "high"
+    },
+    {
+      "name": "Phantom removal",
+      "impact": "The screen hides a fact but the next suggestion uses it again.",
+      "detect": "Read the saved record and the next retrieval after a removal.",
+      "exception": "A deletion awaiting service confirmation can still be pending.",
+      "repair": "Label pending removal and confirm the result before reporting success.",
+      "test": "Simulate a failed delete and verify an announced error with a retry path.",
+      "areas": [
+        "Accessibility",
+        "Trust"
+      ],
+      "severity": "medium"
+    }
+  ],
+  "web": {
+    "lesson": "Can you correct a single memory?",
+    "purpose": "Let the owner review, add, edit and remove individual entries.",
+    "component": "ux-memory-editor",
+    "states": [
+      "Two saved preferences",
+      "Correct the meeting point",
+      "Place updated"
+    ],
+    "keyboard": "Use Tab to reach Edit place. Choose with Enter or Space. Press Escape where Cancel is available. Announce changes and keep focus with the selected project.",
+    "exceptions": "An explicit reset of all entries has different scope.",
+    "steps": [
+      "Edit the meeting point and check the lighting preference survives.",
+      "With Ridge selected, choose Edit place → Save place.",
+      "Try removing the place, then add it again. Entering only spaces should leave the previous entry intact."
+    ]
+  }
 }

@@ -43,5 +43,59 @@
   ],
   "cases": [],
   "sites": 3,
-  "sources": 3
+  "sources": 3,
+  "aliases": [
+    "filter integrations by connection"
+  ],
+  "related": [
+    "UX081",
+    "UX083",
+    "UX080"
+  ],
+  "guidance": "Let people filter tools by task and inspect the provider, operation and account state without starting an authorization flow.",
+  "failures": [
+    {
+      "name": "Browsing starts authorization",
+      "impact": "Opening a directory item starts an unexpected account request.",
+      "detect": "Monitor the action log when a person opens a category and reads a card.",
+      "exception": "An explicit Connect button may start a request.",
+      "repair": "Separate inspection and connection buttons and label their purposes.",
+      "test": "Browse every card with the keyboard. No authorization request should fire.",
+      "areas": [
+        "Accessibility",
+        "Consent"
+      ],
+      "severity": "high"
+    },
+    {
+      "name": "Availability mistaken for connection",
+      "impact": "A user assumes a listed tool can already read their account.",
+      "detect": "Compare the directory badge with that account’s latest connection record.",
+      "exception": "A public data source might not need a connection.",
+      "repair": "Report provider availability and account connection independently.",
+      "test": "Test connected, disconnected and unknown states with identical provider metadata.",
+      "areas": [
+        "Security",
+        "Trust"
+      ],
+      "severity": "high"
+    }
+  ],
+  "web": {
+    "lesson": "Can you find the right integration?",
+    "purpose": "Let people filter tools by task and inspect the provider, operation and account state without starting an authorization flow..",
+    "component": "ux-connector-list",
+    "states": [
+      "Available integrations",
+      "Weather tools",
+      "No access requested"
+    ],
+    "keyboard": "Use Tab to reach Filter by weather. Choose with Enter or Space. Press Escape where Cancel is available. Announce changes and keep focus with the selected project.",
+    "exceptions": "An explicit Connect button may start a request.",
+    "steps": [
+      "Find the weather tool and inspect what it can do.",
+      "With Ridge selected, choose Filter by weather → Inspect cloud cover.",
+      "Choose the connected-only filter. An available weather integration may still need consent."
+    ]
+  }
 }

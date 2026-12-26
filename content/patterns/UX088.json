@@ -34,5 +34,59 @@
   ],
   "cases": [],
   "sites": 3,
-  "sources": 3
+  "sources": 3,
+  "aliases": [
+    "start with empty thread history"
+  ],
+  "related": [
+    "UX089",
+    "UX084",
+    "UX090"
+  ],
+  "guidance": "Distinguish conversation history from project instructions and remembered defaults. Let users compare a fresh thread with a continuation.",
+  "failures": [
+    {
+      "name": "Cosmetic new thread",
+      "impact": "Old conversation data silently enters a fresh request.",
+      "detect": "Trace prior turn IDs after choosing a clean start.",
+      "exception": "A linked continuation may intentionally inherit messages.",
+      "repair": "Create a separate history selection and disclose the remaining project rules.",
+      "test": "Start fresh and verify no prior turn IDs in the new input.",
+      "areas": [
+        "Privacy",
+        "Consent"
+      ],
+      "severity": "high"
+    },
+    {
+      "name": "Fresh erases project rules",
+      "impact": "A person assumes standing obligations remain active but they disappear.",
+      "detect": "Inspect active instructions and their accessible labels in both modes.",
+      "exception": "Leaving the project may legitimately change which rules apply.",
+      "repair": "Separate the history toggle from changes of project membership.",
+      "test": "Switch between fresh and continued in the same project. The standing rule must stay visible.",
+      "areas": [
+        "Accessibility",
+        "Trust"
+      ],
+      "severity": "medium"
+    }
+  ],
+  "web": {
+    "lesson": "Does a new thread start clean?",
+    "purpose": "Distinguish conversation history from project instructions and remembered defaults.",
+    "component": "ux-thread-choice",
+    "states": [
+      "Two previous turns",
+      "Choose a starting point",
+      "History excluded"
+    ],
+    "keyboard": "Use Tab to reach Compare thread options. Choose with Enter or Space. Press Escape where Cancel is available. Announce changes and keep focus with the selected project.",
+    "exceptions": "A linked continuation may intentionally inherit messages.",
+    "steps": [
+      "Start a clean thread and inspect which rules still apply.",
+      "With Ridge selected, choose Compare thread options → Start fresh.",
+      "Choose Continue instead. The two previous messages should reappear."
+    ]
+  }
 }

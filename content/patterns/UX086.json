@@ -25,5 +25,59 @@
   ],
   "cases": [],
   "sites": 2,
-  "sources": 2
+  "sources": 2,
+  "aliases": [
+    "preserve instructions when condensing"
+  ],
+  "related": [
+    "UX085",
+    "UX087",
+    "UX096"
+  ],
+  "guidance": "Separate pinned constraints from conversation history. Preview what the summary omits and preserve a path back to allowed originals.",
+  "failures": [
+    {
+      "name": "Constraint disappears in summary",
+      "impact": "A plan omits an access restriction when history is compressed.",
+      "detect": "Compare the constraint IDs before and after replacing the old messages.",
+      "exception": "A retired rule may have an explicit replacement.",
+      "repair": "Protect active instructions outside the text summarizer.",
+      "test": "Condense a long thread with one pinned restriction and verify it remains active.",
+      "areas": [
+        "Autonomous agent behavior",
+        "Trust"
+      ],
+      "severity": "medium"
+    },
+    {
+      "name": "No way to audit omissions",
+      "impact": "A person cannot tell which qualifications were removed.",
+      "detect": "Check the text alternative and navigation from a digest to permitted source messages.",
+      "exception": "An expired source can be marked unavailable.",
+      "repair": "List omissions and expose only original records the viewer can still read.",
+      "test": "With one accessible and one revoked note, offer only the accessible original.",
+      "areas": [
+        "Accessibility",
+        "Privacy"
+      ],
+      "severity": "high"
+    }
+  ],
+  "web": {
+    "lesson": "What did the shorter history leave out?",
+    "purpose": "Separate pinned constraints from conversation history.",
+    "component": "ux-context-digest",
+    "states": [
+      "History near capacity",
+      "Compare the digest",
+      "Rule preserved"
+    ],
+    "keyboard": "Use Tab to reach Preview summary. Choose with Enter or Space. Press Escape where Cancel is available. Announce changes and keep focus with the selected project.",
+    "exceptions": "A retired rule may have an explicit replacement.",
+    "steps": [
+      "Condense two notes while keeping the access rule visible.",
+      "With Ridge selected, choose Preview summary → Use summary.",
+      "Inspect the omitted note. The earlier message should still be identifiable."
+    ]
+  }
 }

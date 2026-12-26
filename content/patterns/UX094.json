@@ -43,5 +43,59 @@
   ],
   "cases": [],
   "sites": 4,
-  "sources": 4
+  "sources": 4,
+  "aliases": [
+    "personal default versus override"
+  ],
+  "related": [
+    "UX093",
+    "UX095",
+    "UX090"
+  ],
+  "guidance": "Show the profile default and any one-time override together. Preview the consequence of changing one and provide a way to restore the other.",
+  "failures": [
+    {
+      "name": "Invisible override",
+      "impact": "Changing a setting appears ineffective because a plan keeps its own value.",
+      "detect": "Compare the stored preference, local override and displayed result.",
+      "exception": "A confirmed accessibility or project requirement may take priority.",
+      "repair": "Label the effective value and its source, with a way to clear a local choice.",
+      "test": "Set the profile to kilometers while a plan uses miles. Both sources should be named.",
+      "areas": [
+        "Accessibility",
+        "Trust"
+      ],
+      "severity": "medium"
+    },
+    {
+      "name": "Local edit becomes global",
+      "impact": "A single itinerary changes future defaults without consent.",
+      "detect": "Inspect profile writes following a task-only setting change.",
+      "exception": "Editing in the profile itself is an intentional global action.",
+      "repair": "Use separate save targets and preview which plans will change.",
+      "test": "Set a one-plan override and check that a new project still uses the profile.",
+      "areas": [
+        "Privacy",
+        "Consent"
+      ],
+      "severity": "high"
+    }
+  ],
+  "web": {
+    "lesson": "Which default wins tonight?",
+    "purpose": "Show the profile default and any one-time override together.",
+    "component": "ux-profile-defaults",
+    "states": [
+      "Distances in miles",
+      "Two different scopes",
+      "Profile saved"
+    ],
+    "keyboard": "Use Tab to reach Preview kilometers. Choose with Enter or Space. Press Escape where Cancel is available. Announce changes and keep focus with the selected project.",
+    "exceptions": "A confirmed accessibility or project requirement may take priority.",
+    "steps": [
+      "Switch distance units in your profile and keep tonight’s exception.",
+      "With Ridge selected, choose Preview kilometers → Save profile.",
+      "Use the profile setting on this plan too. Verify when kilometers take effect."
+    ]
+  }
 }

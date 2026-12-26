@@ -22,8 +22,9 @@ STUDIO_IDS=('UX171', 'UX172', 'UX173', 'UX174', 'UX175', 'UX177', 'UX183', 'UX18
 PRESS_IDS=('UX158', 'UX159', 'UX160', 'UX161', 'UX162', 'UX163', 'UX164', 'UX165', 'UX167', 'UX168', 'UX169', 'UX170', 'UX179', 'UX180', 'UX181', 'UX182', 'UX185', 'UX186', 'UX193', 'UX489', 'UX507')
 FIELD_IDS=('UX263', 'UX264', 'UX262', 'UX504', 'UX505', 'UX250', 'UX251', 'UX252', 'UX260', 'UX261', 'UX278', 'UX279', 'UX281', 'UX282', 'UX284')
 MUSEUM_IDS=('UX236', 'UX231', 'UX506', 'UX233', 'UX235', 'UX224', 'UX225', 'UX226', 'UX227', 'UX228', 'UX229', 'UX234', 'UX237', 'UX238', 'UX239', 'UX240', 'UX241', 'UX242', 'UX246', 'UX247', 'UX243', 'UX244', 'UX245', 'UX248', 'UX249')
-GROUPS={'approval':APPROVAL_IDS,'privacy':PRIVACY_IDS,'permissions':PERMISSION_IDS,'evidence':EVIDENCE_IDS,'recovery':RECOVERY_IDS,'sharing':SHARING_IDS,'studio':STUDIO_IDS,'press':PRESS_IDS,'field':FIELD_IDS,'museum':MUSEUM_IDS}
-WEB_IDS=APPROVAL_IDS+PRIVACY_IDS+PERMISSION_IDS+EVIDENCE_IDS+RECOVERY_IDS+SHARING_IDS+STUDIO_IDS+PRESS_IDS+FIELD_IDS+MUSEUM_IDS
+SKY_IDS=('UX089', 'UX090', 'UX091', 'UX092', 'UX514', 'UX080', 'UX081', 'UX082', 'UX083', 'UX084', 'UX085', 'UX086', 'UX087', 'UX088', 'UX093', 'UX094', 'UX095', 'UX098', 'UX096', 'UX097', 'UX099', 'UX488')
+GROUPS={'approval':APPROVAL_IDS,'privacy':PRIVACY_IDS,'permissions':PERMISSION_IDS,'evidence':EVIDENCE_IDS,'recovery':RECOVERY_IDS,'sharing':SHARING_IDS,'studio':STUDIO_IDS,'press':PRESS_IDS,'field':FIELD_IDS,'museum':MUSEUM_IDS,'sky':SKY_IDS}
+WEB_IDS=APPROVAL_IDS+PRIVACY_IDS+PERMISSION_IDS+EVIDENCE_IDS+RECOVERY_IDS+SHARING_IDS+STUDIO_IDS+PRESS_IDS+FIELD_IDS+MUSEUM_IDS+SKY_IDS
 HOSTS=('Plain JavaScript','React','Angular','Vue')
 def dump(x):
     return json.dumps(x,ensure_ascii=False,sort_keys=True,separators=(',',':'))
@@ -94,7 +95,7 @@ def records(folder=ROOT/'content/patterns'):
 def compile_data(rows):
     data=dict(schemaVersion=2,base=BASE,sources=list(SOURCES.values()),patterns=rows)
     key=hashlib.sha256(dump(data).encode()).hexdigest()[:12]
-    data['version']='0.11.0+'+key
+    data['version']='0.12.0+'+key
     return data
 
 def pack(path,files):
@@ -123,7 +124,7 @@ def markdown(r,data):
              ' → '.join(web['states']),web['keyboard'],web['exceptions'],
              ('## Correction only · use UX270' if r['discouraged'] else '## Portable code'),f"[{web['component']}]({web['components']}) · [Host examples]({web['examples']})",
              'Web integrations tested with '+', '.join(web['hosts'])+'.',
-             ('The exhibits, scores, credentials and runs are simulated. Check real records and service outcomes separately.' if web['group']=='museum' else 'The field notes, people, devices and reports are simulated. Verify actual transfers and saved state in a test environment.' if web['group']=='field' else 'The print desk, jobs, helper, phone and timer are simulated. Check actual worker decisions and saved effects in a test environment.' if web['group']=='press' else 'The album, worker and clock are simulated. Test the real operation log and saved state in an isolated fixture.' if web['group']=='studio' else 'The browser simulates consent decisions. Inspect the actual recipient and enforce scope at delivery.' if web['group']=='sharing' else 'The browser simulates the service, speech and haptic cues. Verify actual effects on the target platform.' if web['group']=='recovery' else 'Fictional excerpts. Review claim scope and source material independently.' if web['group']=='evidence' else 'Browser simulation only. Check each request and prevent repeat effects at the service.' if web['group']=='permissions' else 'Browser simulation only. Enforce the saved preference and access controls in the service.' if web['group']=='privacy' else 'Browser simulation only. Check the current approved revision again in the service before acting.')]
+             ('The plans, accounts and memory stores are simulated. Verify actual retention and downstream inputs separately.' if web['group']=='sky' else 'The exhibits, scores, credentials and runs are simulated. Check real records and service outcomes separately.' if web['group']=='museum' else 'The field notes, people, devices and reports are simulated. Verify actual transfers and saved state in a test environment.' if web['group']=='field' else 'The print desk, jobs, helper, phone and timer are simulated. Check actual worker decisions and saved effects in a test environment.' if web['group']=='press' else 'The album, worker and clock are simulated. Test the real operation log and saved state in an isolated fixture.' if web['group']=='studio' else 'The browser simulates consent decisions. Inspect the actual recipient and enforce scope at delivery.' if web['group']=='sharing' else 'The browser simulates the service, speech and haptic cues. Verify actual effects on the target platform.' if web['group']=='recovery' else 'Fictional excerpts. Review claim scope and source material independently.' if web['group']=='evidence' else 'Browser simulation only. Check each request and prevent repeat effects at the service.' if web['group']=='permissions' else 'Browser simulation only. Enforce the saved preference and access controls in the service.' if web['group']=='privacy' else 'Browser simulation only. Check the current approved revision again in the service before acting.')]
     if r['discouraged']:listing.append('**Discouraged. Do not implement as a recommended pattern.**')
     if r['guidance']: listing+=['## Guidance',clean(r['guidance'])]
     for fail in r['failures']:

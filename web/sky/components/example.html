@@ -1,0 +1,29 @@
+<!doctype html><html lang="en"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Correct a meeting point</title>
+<style>body{margin:2rem auto;padding:0 1rem;max-width:32rem;font:1rem/1.5 system-ui;color:#152c42}h1{font-size:1.5rem}</style>
+<main><h1>Correct a meeting point</h1><p>Check the revision before changing one saved preference. All changes stay on this page.</p>
+<ux-memory-editor></ux-memory-editor><p role="status" id="receipt"></p></main>
+<script type="module">
+import './controls.js';
+import {createSky,editMemory} from './state.js';
+const ui=document.querySelector('ux-memory-editor'),host=createSky('UX091');
+let current={owner:'me',project:'hill',revision:'1',entries:[{id:'Place',value:'South gate'},{id:'Light',value:'Red'}]};
+const proposal={owner:current.owner,project:current.project,revision:current.revision,id:'Place',action:'edit',value:'West gate'};
+function show(message,done=false){
+ ui.model=host.present(current.project,{title:message,lines:current.entries.map(e=>({name:e.id,status:e.value})),
+ actions:done?[]:[{key:'apply',label:'Use West gate'},{key:'change',label:'Change revision'}]});
+}
+ui.addEventListener('ux-sky',event=>{
+ const decision=host.accept(event.detail);
+ if(!decision)return;
+ if(decision.action==='change'){
+  current={...current,revision:'2'};show('Another editor saved a change');return;
+ }
+ const entries=editMemory(current,{...proposal,confirmed:true});
+ if(entries)current={...current,entries,revision:'2'};
+ document.querySelector('#receipt').textContent=entries?'Place changed. Light kept.':'Review required. Nothing changed.';
+ show(entries?'Place saved':'Check the latest revision',true);
+});
+show('Change the meeting point to West gate?');
+</script></html>

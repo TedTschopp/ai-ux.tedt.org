@@ -34,5 +34,59 @@
   ],
   "cases": [],
   "sites": 3,
-  "sources": 3
+  "sources": 3,
+  "aliases": [
+    "inspect active prompt inputs"
+  ],
+  "related": [
+    "UX080",
+    "UX088",
+    "UX096"
+  ],
+  "guidance": "Identify the files, previous messages and standing rules used by the request. Show excluded choices and let the user remove optional context before running it.",
+  "failures": [
+    {
+      "name": "Hidden prior messages",
+      "impact": "A previous conversation steers the next answer without notice.",
+      "detect": "Compare the final request with the displayed inputs at dispatch.",
+      "exception": "A visible session-wide setting may already describe inherited history.",
+      "repair": "List prior turns separately and let the user exclude them.",
+      "test": "Exclude the last turn and check its ID is absent from the next request.",
+      "areas": [
+        "Privacy",
+        "Autonomous agent behavior"
+      ],
+      "severity": "high"
+    },
+    {
+      "name": "Decorative remove button",
+      "impact": "The visible chip disappears while the file remains active.",
+      "detect": "Compare focus, status text and the assembled request after keyboard removal.",
+      "exception": "A mandatory instruction can remain if the control explains why.",
+      "repair": "Tie the list to request assembly and announce the changed count.",
+      "test": "Remove a file using the keyboard and inspect both the announced count and the source IDs.",
+      "areas": [
+        "Accessibility",
+        "Trust"
+      ],
+      "severity": "medium"
+    }
+  ],
+  "web": {
+    "lesson": "What is actually in this request?",
+    "purpose": "Identify the files, previous messages and standing rules used by the request.",
+    "component": "ux-context-inventory",
+    "states": [
+      "Three active inputs",
+      "Included in this request",
+      "Two inputs remain"
+    ],
+    "keyboard": "Use Tab to reach Review request. Choose with Enter or Space. Press Escape where Cancel is available. Announce changes and keep focus with the selected project.",
+    "exceptions": "A visible session-wide setting may already describe inherited history.",
+    "steps": [
+      "Review the request and remove a previous conversation.",
+      "With Ridge selected, choose Review request → Remove prior turn.",
+      "Keep the prior turn and inspect the resulting list of three inputs."
+    ]
+  }
 }

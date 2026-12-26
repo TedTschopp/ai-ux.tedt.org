@@ -52,5 +52,59 @@
   ],
   "cases": [],
   "sites": 4,
-  "sources": 4
+  "sources": 4,
+  "aliases": [
+    "measure remaining context capacity"
+  ],
+  "related": [
+    "UX084",
+    "UX086",
+    "UX087"
+  ],
+  "guidance": "State the unit and capacity. Break the total into removable and fixed parts, including the reply allowance, and recalculate before sending.",
+  "failures": [
+    {
+      "name": "Missing response allowance",
+      "impact": "The request fits the display but leaves no room for an answer.",
+      "detect": "Inspect whether the calculation accounts for the reserved reply and standing rules.",
+      "exception": "A provider may publish a separate input allowance.",
+      "repair": "Show the accounting basis and include each allocation once.",
+      "test": "Set a 1,000-unit window with 750 input units and 200 reserved. Show 50 free.",
+      "areas": [
+        "Accessibility",
+        "Trust"
+      ],
+      "severity": "medium"
+    },
+    {
+      "name": "Unknown shown as empty",
+      "impact": "An agent proceeds on a falsely reassuring meter.",
+      "detect": "Check the result with missing capacity and missing measurements.",
+      "exception": "A labeled estimate can still be useful if its uncertainty is clear.",
+      "repair": "Report unavailable capacity and keep estimates distinct from measured values.",
+      "test": "Remove the capacity. No zero-use or 100-percent-free result should appear.",
+      "areas": [
+        "Autonomous agent behavior",
+        "Trust"
+      ],
+      "severity": "medium"
+    }
+  ],
+  "web": {
+    "lesson": "How much room is left?",
+    "purpose": "State the unit and capacity.",
+    "component": "ux-context-budget",
+    "states": [
+      "A crowded request",
+      "Usage by source",
+      "Space recovered"
+    ],
+    "keyboard": "Use Tab to reach Inspect usage. Choose with Enter or Space. Press Escape where Cancel is available. Announce changes and keep focus with the selected project.",
+    "exceptions": "A provider may publish a separate input allowance.",
+    "steps": [
+      "Free room for an answer without removing the route rules.",
+      "With Ridge selected, choose Inspect usage → Remove old notes.",
+      "Show an unknown capacity. A meter must not imply the full window is available."
+    ]
+  }
 }

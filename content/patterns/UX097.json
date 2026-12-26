@@ -56,5 +56,59 @@
     }
   ],
   "sites": 3,
-  "sources": 3
+  "sources": 3,
+  "aliases": [
+    "current team records with access"
+  ],
+  "related": [
+    "UX096",
+    "UX092",
+    "UX087"
+  ],
+  "guidance": "Show the latest permitted records with contributor and revision. Recompute visibility for each viewer as membership or sharing changes.",
+  "failures": [
+    {
+      "name": "Private notes mixed into a team feed",
+      "impact": "A teammate sees background notes intended for the organizer alone.",
+      "detect": "Compare the returned records for an owner and a viewer with different access.",
+      "exception": "A specific note can be intentionally shared by its owner.",
+      "repair": "Filter records against current audience membership before rendering or sending.",
+      "test": "Include shared and personal notes, then change membership. Verify the receiving records at both steps.",
+      "areas": [
+        "Privacy",
+        "Security"
+      ],
+      "severity": "high"
+    },
+    {
+      "name": "Last arrival wins",
+      "impact": "A delayed event overwrites a newer team decision.",
+      "detect": "Deliver two edits to one record in reverse revision order.",
+      "exception": "Distinct records may both be current.",
+      "repair": "Select revisions by stable record identity and known ordering, and flag equal-revision conflicts.",
+      "test": "Deliver revision three before revision two and keep the newer author and value.",
+      "areas": [
+        "Autonomous agent behavior",
+        "Trust"
+      ],
+      "severity": "medium"
+    }
+  ],
+  "web": {
+    "lesson": "What belongs in the team view?",
+    "purpose": "Show the latest permitted records with contributor and revision.",
+    "component": "ux-shared-sources",
+    "states": [
+      "Four source records",
+      "One note superseded",
+      "Two current records"
+    ],
+    "keyboard": "Use Tab to reach Inspect team records. Choose with Enter or Space. Press Escape where Cancel is available. Announce changes and keep focus with the selected project.",
+    "exceptions": "A specific note can be intentionally shared by its owner.",
+    "steps": [
+      "Build a club briefing from current shared notes only.",
+      "With Ridge selected, choose Inspect team records → Build club view.",
+      "Remove club access and refresh. No cached private or shared text should remain."
+    ]
+  }
 }

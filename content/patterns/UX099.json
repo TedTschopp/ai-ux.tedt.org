@@ -43,5 +43,59 @@
   ],
   "cases": [],
   "sites": 3,
-  "sources": 3
+  "sources": 3,
+  "aliases": [
+    "carry selected settings to another app"
+  ],
+  "related": [
+    "UX087",
+    "UX090",
+    "UX094"
+  ],
+  "guidance": "Preview the exact fields, format and destination. Export an explicit allowlist and require a fresh choice when the receiving account changes.",
+  "failures": [
+    {
+      "name": "Export includes hidden history",
+      "impact": "A preference transfer also carries private notes or conversation text.",
+      "detect": "Inspect the actual downloaded fields, including nested records.",
+      "exception": "An explicitly requested personal archive can have wider scope.",
+      "repair": "Build the payload from an allowlist of individually selected settings.",
+      "test": "Seed the profile with a private note and assert the file contains only the chosen keys.",
+      "areas": [
+        "Privacy",
+        "Consent"
+      ],
+      "severity": "high"
+    },
+    {
+      "name": "Destination changes after approval",
+      "impact": "A prior transfer decision applies to a different account.",
+      "detect": "Change the receiving account after the preview and inspect delivery.",
+      "exception": "A service may change its display name while keeping the same verified account ID.",
+      "repair": "Bind the field set, destination and revision to the reviewed decision.",
+      "test": "Switch destination or inject another field. Return to preview with no transfer.",
+      "areas": [
+        "Security",
+        "Autonomous agent behavior"
+      ],
+      "severity": "high"
+    }
+  ],
+  "web": {
+    "lesson": "What travels to another product?",
+    "purpose": "Preview the exact fields, format and destination.",
+    "component": "ux-context-export",
+    "states": [
+      "Move to a new planner",
+      "Two approved fields",
+      "Local file ready"
+    ],
+    "keyboard": "Use Tab to reach Preview transfer. Choose with Enter or Space. Press Escape where Cancel is available. Announce changes and keep focus with the selected project.",
+    "exceptions": "An explicitly requested personal archive can have wider scope.",
+    "steps": [
+      "Make a local settings file without including private notes.",
+      "With Ridge selected, choose Preview transfer → Prepare file.",
+      "Download the JSON and inspect its two keys. Change the destination during preview to block the transfer."
+    ]
+  }
 }

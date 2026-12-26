@@ -107,5 +107,59 @@
     }
   ],
   "sites": 4,
-  "sources": 4
+  "sources": 4,
+  "aliases": [
+    "review connector account access"
+  ],
+  "related": [
+    "UX080",
+    "UX082",
+    "UX083"
+  ],
+  "guidance": "Identify the destination, account and requested operations. Make read and write choices distinct and wait for the matching grant before enabling a tool.",
+  "failures": [
+    {
+      "name": "Bundled write access",
+      "impact": "A schedule lookup also permits unintended changes.",
+      "detect": "Compare the operations described in the prompt with the granted operation list.",
+      "exception": "Editing can be appropriate for a separately requested scheduling task.",
+      "repair": "Request only the chosen calendar and operations needed now.",
+      "test": "Allow a read, then simulate an edit request. It must require a new decision.",
+      "areas": [
+        "Consent",
+        "Security"
+      ],
+      "severity": "high"
+    },
+    {
+      "name": "Wrong account attached",
+      "impact": "The assistant reads a personal account after the user switches to the club.",
+      "detect": "Switch account while a connection is pending and deliver the old result.",
+      "exception": "Two display names can identify one confirmed account.",
+      "repair": "Bind the returned grant to the request, service and account IDs.",
+      "test": "Deliver the first grant after switching accounts. Neither account should become active.",
+      "areas": [
+        "Security",
+        "Autonomous agent behavior"
+      ],
+      "severity": "high"
+    }
+  ],
+  "web": {
+    "lesson": "What does connecting the calendar permit?",
+    "purpose": "Identify the destination, account and requested operations.",
+    "component": "ux-connection-scope",
+    "states": [
+      "Check observing dates",
+      "Requested calendar access",
+      "Read access confirmed"
+    ],
+    "keyboard": "Use Tab to reach Inspect access. Choose with Enter or Space. Press Escape where Cancel is available. Announce changes and keep focus with the selected project.",
+    "exceptions": "Editing can be appropriate for a separately requested scheduling task.",
+    "steps": [
+      "Connect only the club calendar for read access.",
+      "With Ridge selected, choose Inspect access → Allow reading.",
+      "Switch the proposed account before the grant arrives. A response for the previous account must be ignored."
+    ]
+  }
 }

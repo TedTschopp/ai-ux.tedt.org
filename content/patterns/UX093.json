@@ -34,5 +34,59 @@
   ],
   "cases": [],
   "sites": 3,
-  "sources": 3
+  "sources": 3,
+  "aliases": [
+    "undo a learned correction"
+  ],
+  "related": [
+    "UX094",
+    "UX514",
+    "UX091"
+  ],
+  "guidance": "Offer a separate choice to make an edit a future default. Let the owner undo the learning without reversing the completed edit.",
+  "failures": [
+    {
+      "name": "Feedback silently trains defaults",
+      "impact": "A correction for one plan changes all future output.",
+      "detect": "Compare the next task’s preferences after an ordinary edit.",
+      "exception": "The user may have explicitly selected an ongoing learning mode.",
+      "repair": "Separate accepting an edit from remembering the choice.",
+      "test": "Use once, then open another plan and confirm the old default remains.",
+      "areas": [
+        "Privacy",
+        "Consent"
+      ],
+      "severity": "high"
+    },
+    {
+      "name": "Undo reverts a finished draft",
+      "impact": "Undoing a learned preference removes a deliberate change to this plan.",
+      "detect": "Compare the saved draft and profile before and after undo.",
+      "exception": "A separately labeled undo edit may target the draft.",
+      "repair": "Restore the previous default without changing document content.",
+      "test": "Remember a format and undo learning. The corrected plan should keep its format.",
+      "areas": [
+        "Autonomous agent behavior",
+        "Trust"
+      ],
+      "severity": "medium"
+    }
+  ],
+  "web": {
+    "lesson": "Is a correction a standing preference?",
+    "purpose": "Offer a separate choice to make an edit a future default.",
+    "component": "ux-feedback-default",
+    "states": [
+      "12-hour time",
+      "Use 24-hour time tonight",
+      "One-time edit"
+    ],
+    "keyboard": "Use Tab to reach Correct this plan. Choose with Enter or Space. Press Escape where Cancel is available. Announce changes and keep focus with the selected project.",
+    "exceptions": "The user may have explicitly selected an ongoing learning mode.",
+    "steps": [
+      "Correct tonight’s time format without training a new default.",
+      "With Ridge selected, choose Correct this plan → Use once.",
+      "Choose Remember instead, then undo learning. Tonight’s correction should remain."
+    ]
+  }
 }
