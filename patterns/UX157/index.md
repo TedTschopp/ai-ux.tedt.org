@@ -4,7 +4,7 @@ Search and understanding
 
 Change inputs in a safe preview and inspect how a proposed decision or prediction would change.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX157/) · [JSON](https://ai-ux.tedt.org/patterns/UX157/index.json) · Release 0.8.0+f53f8fe9e7dc
+[Canonical page](https://ai-ux.tedt.org/patterns/UX157/) · [JSON](https://ai-ux.tedt.org/patterns/UX157/index.json) · Release 0.9.0+1bf6b01d55a7
 
 Reference.
 

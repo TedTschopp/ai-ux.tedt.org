@@ -4,15 +4,71 @@ Delegation and permissions
 
 Assign a task to an agent alongside human teammates and show who owns the next step.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX164/) · [JSON](https://ai-ux.tedt.org/patterns/UX164/index.json) · Release 0.8.0+f53f8fe9e7dc
+[Canonical page](https://ai-ux.tedt.org/patterns/UX164/) · [JSON](https://ai-ux.tedt.org/patterns/UX164/index.json) · Release 0.9.0+1bf6b01d55a7
 
 Reference.
 
-No interactive demo, verified tests or verified component package in this release.
+[Try the comparison](https://ai-ux.tedt.org/learn/press/?pattern=UX164)
+
+Keep one accountable owner until the intended recipient accepts the current task revision.
+
+Ready → Offer to Sol → Sol declines → Jo owns the job
+
+Use Tab to reach Offer to Sol. Activate with Enter or Space. Escape cancels where offered. Announce the change in Sol declines and keep focus inside the active panel.
+
+A public pool may intentionally have no individual owner.
+
+## Portable code
+
+[ux-task-owner](https://ai-ux.tedt.org/downloads/press-components.zip) · [Host examples](https://ai-ux.tedt.org/downloads/press-examples.zip)
+
+Web integrations tested with Plain JavaScript, React, Angular, Vue.
+
+The print desk, jobs, helper, phone and timer are simulated. Check actual worker decisions and saved effects in a test environment.
+
+## Guidance
+
+Keep one accountable owner until the intended recipient accepts the current task revision. Show a decline without dropping the work.
+
+## Ownership gap
+
+**Impact.** Neither participant sees work awaiting a reply.
+
+**How to check.** Inspect routing and reminders before the recipient accepts.
+
+**Correction.** Keep the previous owner on pending and declined offers.
+
+**Regression test.** Offer the task to Sol and decline. Jo remains responsible.
+
+**Example severity.** High
+
+**Check for false alarms.** A public pool may intentionally have no individual owner.
+
+Autonomous agent behavior · Trust · Accessibility
+
+## Old acceptance moves a new task
+
+**Impact.** An outdated response can replace the current owner.
+
+**How to check.** Revise the assignment before accepting the original offer.
+
+**Correction.** Match the job, proposed owner and assignment revision on acceptance.
+
+**Regression test.** Replay an earlier acceptance. No owner should change.
+
+**Example severity.** High
+
+**Check for false alarms.** A cosmetic title edit may leave the assignment revision intact.
+
+Autonomous agent behavior · Trust · Accessibility
+
+## Related patterns
+
+[UX161](../UX161/index.md) · [UX185](../UX185/index.md) · [UX191](../UX191/index.md)
 
 ## Alternate terms
 
-Assignment Board & Work Queues · Assign work to an agent like a teammate · Delegate Board · Delegate Authority · Build a Design Team of AI Agents · Delegated task
+pending owner transfer · Assignment Board & Work Queues · Assign work to an agent like a teammate · Delegate Board · Delegate Authority · Build a Design Team of AI Agents · Delegated task
 
 ## Sources
 

@@ -4,7 +4,7 @@ Evidence and trust
 
 Identify when an interaction or contribution comes from AI. Make the distinction visible where it affects a decision.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX224/) · [JSON](https://ai-ux.tedt.org/patterns/UX224/index.json) · Release 0.8.0+f53f8fe9e7dc
+[Canonical page](https://ai-ux.tedt.org/patterns/UX224/) · [JSON](https://ai-ux.tedt.org/patterns/UX224/index.json) · Release 0.9.0+1bf6b01d55a7
 
 Reference.
 

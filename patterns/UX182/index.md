@@ -4,15 +4,71 @@ Delegation and permissions
 
 Let administrators define hard boundaries on what the agent may do and show when those rules take effect.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX182/) · [JSON](https://ai-ux.tedt.org/patterns/UX182/index.json) · Release 0.8.0+f53f8fe9e7dc
+[Canonical page](https://ai-ux.tedt.org/patterns/UX182/) · [JSON](https://ai-ux.tedt.org/patterns/UX182/index.json) · Release 0.9.0+1bf6b01d55a7
 
 Reference.
 
-No interactive demo, verified tests or verified component package in this release.
+[Try the comparison](https://ai-ux.tedt.org/learn/press/?pattern=UX182)
+
+Separate draft and active limits.
+
+Ready → Preview limit → Activate limit → Run queued job → Request blocked
+
+Use Tab to reach Preview limit. Activate with Enter or Space. Escape cancels where offered. Announce the change in Run queued job and keep focus inside the active panel.
+
+A clearly labeled simulation can show the proposed value.
+
+## Portable code
+
+[ux-policy-preview](https://ai-ux.tedt.org/downloads/press-components.zip) · [Host examples](https://ai-ux.tedt.org/downloads/press-examples.zip)
+
+Web integrations tested with Plain JavaScript, React, Angular, Vue.
+
+The print desk, jobs, helper, phone and timer are simulated. Check actual worker decisions and saved effects in a test environment.
+
+## Guidance
+
+Separate draft and active limits. Show the affected requests before activation, then evaluate queued work against the rule in force at dispatch.
+
+## A draft looks active
+
+**Impact.** The operator believes a limit is already enforced.
+
+**How to check.** Compare the displayed limit with the effective worker configuration.
+
+**Correction.** Label both values and require an explicit activation step.
+
+**Regression test.** Preview two. The live limit should remain four.
+
+**Example severity.** High
+
+**Check for false alarms.** A clearly labeled simulation can show the proposed value.
+
+Security · Autonomous agent behavior · Trust
+
+## Waiting requests bypass the new limit
+
+**Impact.** A queued job can exceed a newly applied rule.
+
+**How to check.** Queue three copies and reduce the limit before dispatch.
+
+**Correction.** Recheck active policy at the last reversible boundary.
+
+**Regression test.** Activate two. Hold the queued three-copy request.
+
+**Example severity.** High
+
+**Check for false alarms.** A committed reservation may explicitly retain earlier terms.
+
+Security · Autonomous agent behavior · Trust
+
+## Related patterns
+
+[UX169](../UX169/index.md) · [UX184](../UX184/index.md) · [UX185](../UX185/index.md)
 
 ## Alternate terms
 
-Design for safety guardrails · Agent / Guardrails · Guidelines vs. Guardrails · Designing Guardrails and Permissions · Complex products and agent UX · Encoding Governance on Agentic Design Systems · Guardrails & permissions
+enforce a new guardrail · Design for safety guardrails · Agent / Guardrails · Guidelines vs. Guardrails · Designing Guardrails and Permissions · Complex products and agent UX · Encoding Governance on Agentic Design Systems · Guardrails & permissions
 
 ## Sources
 

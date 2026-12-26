@@ -4,7 +4,7 @@ Prompts and inputs
 
 Manage which models are installed or available and choose defaults for the workspace.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX071/) · [JSON](https://ai-ux.tedt.org/patterns/UX071/index.json) · Release 0.8.0+f53f8fe9e7dc
+[Canonical page](https://ai-ux.tedt.org/patterns/UX071/) · [JSON](https://ai-ux.tedt.org/patterns/UX071/index.json) · Release 0.9.0+1bf6b01d55a7
 
 Reference.
 

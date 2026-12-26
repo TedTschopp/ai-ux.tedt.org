@@ -4,7 +4,7 @@ Sign-in and security
 
 Ask whether someone is still using an unattended device before keeping sensitive information visible.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX297/) · [JSON](https://ai-ux.tedt.org/patterns/UX297/index.json) · Release 0.8.0+f53f8fe9e7dc
+[Canonical page](https://ai-ux.tedt.org/patterns/UX297/) · [JSON](https://ai-ux.tedt.org/patterns/UX297/index.json) · Release 0.9.0+1bf6b01d55a7
 
 Reference.
 

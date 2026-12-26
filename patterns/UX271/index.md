@@ -4,7 +4,7 @@ Data and consent
 
 Provide a visible route for turning off previously permitted uses and explain what stops or remains.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX271/) · [JSON](https://ai-ux.tedt.org/patterns/UX271/index.json) · Release 0.8.0+f53f8fe9e7dc
+[Canonical page](https://ai-ux.tedt.org/patterns/UX271/) · [JSON](https://ai-ux.tedt.org/patterns/UX271/index.json) · Release 0.9.0+1bf6b01d55a7
 
 Reference.
 

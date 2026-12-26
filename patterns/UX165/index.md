@@ -4,15 +4,71 @@ Delegation and permissions
 
 Let people choose how much of a task to delegate, from asking for advice to authorizing independent action.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX165/) · [JSON](https://ai-ux.tedt.org/patterns/UX165/index.json) · Release 0.8.0+f53f8fe9e7dc
+[Canonical page](https://ai-ux.tedt.org/patterns/UX165/) · [JSON](https://ai-ux.tedt.org/patterns/UX165/index.json) · Release 0.9.0+1bf6b01d55a7
 
 Reference.
 
-No interactive demo, verified tests or verified component package in this release.
+[Try the comparison](https://ai-ux.tedt.org/learn/press/?pattern=UX165)
+
+Describe what each mode permits before a person chooses it.
+
+Ready → Advice only → Try blue ink → Suggestion held
+
+Use Tab to reach Advice only. Activate with Enter or Space. Escape cancels where offered. Announce the change in Try blue ink and keep focus inside the active panel.
+
+A temporary preview can show edits without committing them.
+
+## Portable code
+
+[ux-delegation-mode](https://ai-ux.tedt.org/downloads/press-components.zip) · [Host examples](https://ai-ux.tedt.org/downloads/press-examples.zip)
+
+Web integrations tested with Plain JavaScript, React, Angular, Vue.
+
+The print desk, jobs, helper, phone and timer are simulated. Check actual worker decisions and saved effects in a test environment.
+
+## Guidance
+
+Describe what each mode permits before a person chooses it. Apply the selected boundary to every edit, print and follow-up action.
+
+## Advice silently edits
+
+**Impact.** A suggestion changes the working copy.
+
+**How to check.** Request advice and compare saved versions before and after.
+
+**Correction.** Separate suggestions from the command that applies them.
+
+**Regression test.** Choose advice. The saved files should stay unchanged.
+
+**Example severity.** High
+
+**Check for false alarms.** A temporary preview can show edits without committing them.
+
+Consent · Autonomous agent behavior · Trust
+
+## Draft mode reaches the printer
+
+**Impact.** Permission to edit becomes permission to publish.
+
+**How to check.** Trace a draft-only action through the final delivery step.
+
+**Correction.** Keep printing behind a separate decision.
+
+**Regression test.** Allow drafts. Editing should work while printing stays blocked.
+
+**Example severity.** High
+
+**Check for false alarms.** A rendered proof may look final without being delivered.
+
+Consent · Autonomous agent behavior · Trust
+
+## Related patterns
+
+[UX166](../UX166/index.md) · [UX167](../UX167/index.md) · [UX170](../UX170/index.md)
 
 ## Alternate terms
 
-Trust Levels Playground · Autonomy modes: plan mode / accept edits / auto · Define Level of Automation · Augment vs Automate · Delegation Modes (Advisor to Co‑Pilot to Autopilot) · Control the level of automation · Autonomy dial · Autonomy Dial · Your Agent's Architecture Is a UX Decision · Agentic UX Framework · Autonomy control · AI Agents · Autonomy level
+advice versus execution · Trust Levels Playground · Autonomy modes: plan mode / accept edits / auto · Define Level of Automation · Augment vs Automate · Delegation Modes (Advisor to Co‑Pilot to Autopilot) · Control the level of automation · Autonomy dial · Autonomy Dial · Your Agent's Architecture Is a UX Decision · Agentic UX Framework · Autonomy control · AI Agents · Autonomy level
 
 ## Sources
 

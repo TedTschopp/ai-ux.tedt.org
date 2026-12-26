@@ -1,5 +1,5 @@
 # AI-UX design patterns
-> 557 patterns by ID and user task. Catalog release 0.8.0+f53f8fe9e7dc. Resolve paths against the current origin.
+> 557 patterns by ID and user task. Catalog release 0.9.0+1bf6b01d55a7. Resolve paths against the current origin.
 
 - [Catalog and original sources](./patterns.json)
 - [Instructions and installation](./agents/)
@@ -31,9 +31,12 @@
 - [Organize a photo library](./learn/studio/)
 - [Agent controls](./downloads/studio-components.zip)
 - [Photo library examples](./downloads/studio-examples.zip)
+- [Run a print desk](./learn/press/)
+- [Delegation controls](./downloads/press-components.zip)
+- [Print desk examples](./downloads/press-examples.zip)
 - [Web implementation coverage for each ID](./coverage.json)
 
-UX176, UX508, UX555, UX270, UX283, UX277, UX166, UX178, UX230, UX232, UX257, UX253, UX254, UX255, UX256, UX258, UX259, UX319, UX341, UX274, UX265, UX266, UX267, UX268, UX269, UX271, UX272, UX273, UX275, UX276, UX280, UX171, UX172, UX173, UX174, UX175, UX177, UX183, UX184, UX187, UX188, UX189, UX190, UX191, UX192 have interactive comparisons. For UX253–UX259 test the actual effects of validation, repair and repeated actions. UX319 and UX341 simulate transcripts and tactile timing visually. Verify native behavior separately. For UX230 and UX232 follow each claim to its passage and inspect scope, date and limitations. For UX166 and UX178 test a different action, a new request, and a retry of the same request separately. The browser simulates effects. Verify service behavior independently. UX283 is retired. Replace it with UX270 and a receipt that reports the actual choice. Never implement implied consent. Only the component archives are for reuse. The example applications contain deliberate failures.
+UX176, UX508, UX555, UX270, UX283, UX277, UX166, UX178, UX230, UX232, UX257, UX253, UX254, UX255, UX256, UX258, UX259, UX319, UX341, UX274, UX265, UX266, UX267, UX268, UX269, UX271, UX272, UX273, UX275, UX276, UX280, UX171, UX172, UX173, UX174, UX175, UX177, UX183, UX184, UX187, UX188, UX189, UX190, UX191, UX192, UX158, UX159, UX160, UX161, UX162, UX163, UX164, UX165, UX167, UX168, UX169, UX170, UX179, UX180, UX181, UX182, UX185, UX186, UX193, UX489, UX507 have interactive comparisons. For UX253–UX259 test the actual effects of validation, repair and repeated actions. UX319 and UX341 simulate transcripts and tactile timing visually. Verify native behavior separately. For UX230 and UX232 follow each claim to its passage and inspect scope, date and limitations. For UX166 and UX178 test a different action, a new request, and a retry of the same request separately. The browser simulates effects. Verify service behavior independently. UX283 is retired. Replace it with UX270 and a receipt that reports the actual choice. Never implement implied consent. Only the component archives are for reuse. The example applications contain deliberate failures.
 
 Search patterns by id, name, description, category and aliases. Use each record's path plus index.json or index.md. Keep IDs and version together. Use status to distinguish illustrations and proposed checks from tested implementations. Respect the host design system. Do not implement a discouraged example.
 

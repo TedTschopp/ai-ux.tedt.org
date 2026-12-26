@@ -4,7 +4,7 @@ Conversation and navigation
 
 Save a useful item with suggested labels or context that make it easier to retrieve later.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX033/) · [JSON](https://ai-ux.tedt.org/patterns/UX033/index.json) · Release 0.8.0+f53f8fe9e7dc
+[Canonical page](https://ai-ux.tedt.org/patterns/UX033/) · [JSON](https://ai-ux.tedt.org/patterns/UX033/index.json) · Release 0.9.0+1bf6b01d55a7
 
 Reference.
 

@@ -4,7 +4,7 @@ Context and personalization
 
 Browse integrations by category and inspect each tool’s purpose, permissions and connection status.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX082/) · [JSON](https://ai-ux.tedt.org/patterns/UX082/index.json) · Release 0.8.0+f53f8fe9e7dc
+[Canonical page](https://ai-ux.tedt.org/patterns/UX082/) · [JSON](https://ai-ux.tedt.org/patterns/UX082/index.json) · Release 0.9.0+1bf6b01d55a7
 
 Reference.
 

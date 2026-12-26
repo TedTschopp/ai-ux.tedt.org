@@ -4,7 +4,7 @@ Discovery and onboarding
 
 Pair a distinct symbol with a verb such as Rewrite so people can recognize an AI-powered action before trying it.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX002/) · [JSON](https://ai-ux.tedt.org/patterns/UX002/index.json) · Release 0.8.0+f53f8fe9e7dc
+[Canonical page](https://ai-ux.tedt.org/patterns/UX002/) · [JSON](https://ai-ux.tedt.org/patterns/UX002/index.json) · Release 0.9.0+1bf6b01d55a7
 
 Reference.
 

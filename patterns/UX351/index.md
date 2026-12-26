@@ -4,7 +4,7 @@ Shopping and payments
 
 Summarize recurring strengths and complaints across customer reviews and retain access to the source reviews.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX351/) · [JSON](https://ai-ux.tedt.org/patterns/UX351/index.json) · Release 0.8.0+f53f8fe9e7dc
+[Canonical page](https://ai-ux.tedt.org/patterns/UX351/) · [JSON](https://ai-ux.tedt.org/patterns/UX351/index.json) · Release 0.9.0+1bf6b01d55a7
 
 Reference.
 
