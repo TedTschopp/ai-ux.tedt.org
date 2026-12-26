@@ -4,7 +4,7 @@ Progress and monitoring
 
 Keep independent work moving while one decision waits for a person. Identify exactly what is blocked.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX510/) · [JSON](https://ai-ux.tedt.org/patterns/UX510/index.json) · Release 0.11.0+a5501cef8c02
+[Canonical page](https://ai-ux.tedt.org/patterns/UX510/) · [JSON](https://ai-ux.tedt.org/patterns/UX510/index.json) · Release 0.12.0+3296bd4dbe20
 
 Reference.
 

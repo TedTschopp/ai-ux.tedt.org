@@ -4,7 +4,7 @@ Design system workflows
 
 Expose a design system’s checks inside the authoring environment so problems appear while a component is still being built.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX498/) · [JSON](https://ai-ux.tedt.org/patterns/UX498/index.json) · Release 0.11.0+a5501cef8c02
+[Canonical page](https://ai-ux.tedt.org/patterns/UX498/) · [JSON](https://ai-ux.tedt.org/patterns/UX498/index.json) · Release 0.12.0+3296bd4dbe20
 
 Reference.
 

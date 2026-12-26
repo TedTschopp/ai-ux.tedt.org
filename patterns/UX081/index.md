@@ -4,15 +4,71 @@ Context and personalization
 
 Walk a person through linking an account and indicate exactly what data or actions the connection permits.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX081/) · [JSON](https://ai-ux.tedt.org/patterns/UX081/index.json) · Release 0.11.0+a5501cef8c02
+[Canonical page](https://ai-ux.tedt.org/patterns/UX081/) · [JSON](https://ai-ux.tedt.org/patterns/UX081/index.json) · Release 0.12.0+3296bd4dbe20
 
 Reference.
 
-No interactive demo, verified tests or verified component package in this release.
+[Try the comparison](https://ai-ux.tedt.org/learn/sky/?pattern=UX081)
+
+Identify the destination, account and requested operations.
+
+Check observing dates → Requested calendar access → Read access confirmed
+
+Use Tab to reach Inspect access. Choose with Enter or Space. Press Escape where Cancel is available. Announce changes and keep focus with the selected project.
+
+Editing can be appropriate for a separately requested scheduling task.
+
+## Portable code
+
+[ux-connection-scope](https://ai-ux.tedt.org/downloads/sky-components.zip) · [Host examples](https://ai-ux.tedt.org/downloads/sky-examples.zip)
+
+Web integrations tested with Plain JavaScript, React, Angular, Vue.
+
+The plans, accounts and memory stores are simulated. Verify actual retention and downstream inputs separately.
+
+## Guidance
+
+Identify the destination, account and requested operations. Make read and write choices distinct and wait for the matching grant before enabling a tool.
+
+## Bundled write access
+
+**Impact.** A schedule lookup also permits unintended changes.
+
+**How to check.** Compare the operations described in the prompt with the granted operation list.
+
+**Correction.** Request only the chosen calendar and operations needed now.
+
+**Regression test.** Allow a read, then simulate an edit request. It must require a new decision.
+
+**Example severity.** High
+
+**Check for false alarms.** Editing can be appropriate for a separately requested scheduling task.
+
+Consent · Security
+
+## Wrong account attached
+
+**Impact.** The assistant reads a personal account after the user switches to the club.
+
+**How to check.** Switch account while a connection is pending and deliver the old result.
+
+**Correction.** Bind the returned grant to the request, service and account IDs.
+
+**Regression test.** Deliver the first grant after switching accounts. Neither account should become active.
+
+**Example severity.** High
+
+**Check for false alarms.** Two display names can identify one confirmed account.
+
+Security · Autonomous agent behavior
+
+## Related patterns
+
+[UX080](../UX080/index.md) · [UX082](../UX082/index.md) · [UX083](../UX083/index.md)
 
 ## Alternate terms
 
-Connectors · Integration Settings · Connect Integration · MCP connectors
+review connector account access · Connectors · Integration Settings · Connect Integration · MCP connectors
 
 ## Sources
 

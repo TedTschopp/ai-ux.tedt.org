@@ -4,7 +4,7 @@ Conversation and navigation
 
 Let someone read earlier content without losing their place, then jump to new activity with a single action.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX034/) · [JSON](https://ai-ux.tedt.org/patterns/UX034/index.json) · Release 0.11.0+a5501cef8c02
+[Canonical page](https://ai-ux.tedt.org/patterns/UX034/) · [JSON](https://ai-ux.tedt.org/patterns/UX034/index.json) · Release 0.12.0+3296bd4dbe20
 
 Reference.
 

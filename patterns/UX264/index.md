@@ -4,7 +4,7 @@ Feedback and recovery
 
 Route unresolved tasks to an appropriate specialist or fallback channel with a short account of prior attempts.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX264/) · [JSON](https://ai-ux.tedt.org/patterns/UX264/index.json) · Release 0.11.0+a5501cef8c02
+[Canonical page](https://ai-ux.tedt.org/patterns/UX264/) · [JSON](https://ai-ux.tedt.org/patterns/UX264/index.json) · Release 0.12.0+3296bd4dbe20
 
 Reference.
 

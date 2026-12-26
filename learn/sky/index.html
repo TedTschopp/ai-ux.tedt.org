@@ -1,0 +1,270 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Plan a stargazing night · AI-UX · Ted Tschopp</title>
+<meta name="description" content="Explore interaction patterns, product examples and design guidance for AI applications.">
+<meta name="color-scheme" content="light dark"><meta name="referrer" content="no-referrer">
+<link rel="canonical" href="https://ai-ux.tedt.org/learn/sky/"><link rel="icon" href="../../assets/favicon.svg">
+<link rel="stylesheet" href="../../assets/header/embed.css"><link rel="stylesheet" href="../../assets/ui.css">
+<script defer src="https://tedt.org/assets/global-header/v1/header.js"></script><script defer src="../../assets/ui.js"></script><link rel="stylesheet" href="../../assets/sky/approval.css"><script defer src="../../assets/sky/load.js"></script></head>
+<body data-root="../../"><a class="skip" href="#main">Skip to content</a>
+<tedt-global-header site="ai-ux" section="tools"><nav class="tedt-header-fallback" aria-label="Primary"><a href="https://tedt.org/">Ted Tschopp</a><a href="../../index.html">Tools</a><a href="../../learn/index.html">Learn</a><a href="../../agents/index.html">AI Library</a></nav></tedt-global-header>
+<div class="local"><div class="wrap subnav"><a href="../../index.html" class="brand" aria-label="AI-UX home"><span class="mark" aria-hidden="true"><i></i><i></i><i></i></span>AI-UX</a>
+<nav aria-label="AI-UX"><a  href="../../index.html">Patterns</a><a aria-current="page" href="../../learn/index.html">Learn</a><a  href="../../sources/index.html">Sources</a><a  href="../../agents/index.html">For agents</a></nav><div class="actions"><a class="saved" href="../../index.html?saved=1" data-saved><svg class="ico" width="16" height="16" viewBox="0 0 384 512" aria-hidden="true" focusable="false"><path fill="currentColor" d="M0 64C0 28.7 28.7 0 64 0L320 0c35.3 0 64 28.7 64 64l0 417.1c0 25.6-28.5 40.8-49.8 26.6L192 412.8 49.8 507.7C28.5 521.9 0 506.6 0 481.1L0 64zM64 48c-8.8 0-16 7.2-16 16l0 387.2 117.4-78.2c16.1-10.7 37.1-10.7 53.2 0L336 451.2 336 64c0-8.8-7.2-16-16-16L64 48z"/></svg> Saved <span data-count>0</span></a>
+<a class="button primary skill" href="../../downloads/ai-ux.zip" download><svg class="ico" width="16" height="16" viewBox="0 0 448 512" aria-hidden="true" focusable="false"><path fill="currentColor" d="M256 32c0-17.7-14.3-32-32-32s-32 14.3-32 32l0 210.7-41.4-41.4c-12.5-12.5-32.8-12.5-45.3 0s-12.5 32.8 0 45.3l96 96c12.5 12.5 32.8 12.5 45.3 0l96-96c12.5-12.5 12.5-32.8 0-45.3s-32.8-12.5-45.3 0L256 242.7 256 32zM64 320c-35.3 0-64 28.7-64 64l0 32c0 35.3 28.7 64 64 64l320 0c35.3 0 64-28.7 64-64l0-32c0-35.3-28.7-64-64-64l-46.9 0-56.6 56.6c-31.2 31.2-81.9 31.2-113.1 0L110.9 320 64 320zm304 56a24 24 0 1 1 0 48 24 24 0 1 1 0-48z"/></svg> <span>Download skill</span></a></div></div></div>
+<main id="main" tabindex="-1" class="wrap"><div class="approval-lab sky-lab">
+  <div class="lab-intro">
+    <div><div class="lab-crumb"><a data-catalog href="../index.html">← Learn</a><span>Interactive comparison</span></div>
+    <h1>Plan a stargazing night<span class="period">.</span></h1>
+    <p>What should the assistant remember? Try either side to see what carries over to the next chat or project.</p></div>
+    <label class="run-label">Run with
+      <select id="framework"><option value="javascript">Plain JavaScript</option><option value="react">React</option><option value="angular">Angular</option><option value="vue">Vue</option></select>
+    </label>
+  </div>
+  <nav class="lab-tabs collections" aria-label="Lesson groups">
+    <a data-group="0" href="?pattern=UX089"><span>01</span>Manage memory</a>
+    <a data-group="1" href="?pattern=UX080"><span>02</span>Connect sources</a>
+    <a data-group="2" href="?pattern=UX084"><span>03</span>Build a request</a>
+    <a data-group="3" href="?pattern=UX093"><span>04</span>Set preferences</a>
+    <a data-group="4" href="?pattern=UX096"><span>05</span>Work together</a>
+  </nav>
+  <nav class="lab-tabs" aria-label="Stargazing lessons">
+    <a data-lesson="UX089" href="?pattern=UX089">Private chat</a>
+    <a data-lesson="UX090" href="?pattern=UX090">Memory scope</a>
+    <a data-lesson="UX091" href="?pattern=UX091">Edit memories</a>
+    <a data-lesson="UX092" href="?pattern=UX092">Trace a memory</a>
+    <a data-lesson="UX514" href="?pattern=UX514">Pause learning</a>
+    <a data-lesson="UX080" href="?pattern=UX080" hidden>Choose sources</a>
+    <a data-lesson="UX081" href="?pattern=UX081" hidden>Connect account</a>
+    <a data-lesson="UX082" href="?pattern=UX082" hidden>Find a connector</a>
+    <a data-lesson="UX083" href="?pattern=UX083" hidden>Repair access</a>
+    <a data-lesson="UX084" href="?pattern=UX084" hidden>Active context</a>
+    <a data-lesson="UX085" href="?pattern=UX085" hidden>Space meter</a>
+    <a data-lesson="UX086" href="?pattern=UX086" hidden>Summarize history</a>
+    <a data-lesson="UX087" href="?pattern=UX087" hidden>Hand off a plan</a>
+    <a data-lesson="UX088" href="?pattern=UX088" hidden>New thread</a>
+    <a data-lesson="UX093" href="?pattern=UX093" hidden>Corrections</a>
+    <a data-lesson="UX094" href="?pattern=UX094" hidden>Preference profile</a>
+    <a data-lesson="UX095" href="?pattern=UX095" hidden>Assistant style</a>
+    <a data-lesson="UX098" href="?pattern=UX098" hidden>Adapt the layout</a>
+    <a data-lesson="UX096" href="?pattern=UX096" hidden>Project rules</a>
+    <a data-lesson="UX097" href="?pattern=UX097" hidden>Shared workspace</a>
+    <a data-lesson="UX099" href="?pattern=UX099" hidden>Move preferences</a>
+    <a data-lesson="UX488" href="?pattern=UX488" hidden>Club identity</a>
+  </nav>
+  <label class="pick">Lesson<select id="lesson">
+    <optgroup label="Manage memory"><option value="UX089">UX089 · Private chat</option><option value="UX090">UX090 · Memory scope</option><option value="UX091">UX091 · Edit memories</option><option value="UX092">UX092 · Trace a memory</option><option value="UX514">UX514 · Pause learning</option></optgroup>
+    <optgroup label="Connect sources"><option value="UX080">UX080 · Choose sources</option><option value="UX081">UX081 · Connect account</option><option value="UX082">UX082 · Find a connector</option><option value="UX083">UX083 · Repair access</option></optgroup>
+    <optgroup label="Build a request"><option value="UX084">UX084 · Active context</option><option value="UX085">UX085 · Space meter</option><option value="UX086">UX086 · Summarize history</option><option value="UX087">UX087 · Hand off a plan</option><option value="UX088">UX088 · New thread</option></optgroup>
+    <optgroup label="Set preferences"><option value="UX093">UX093 · Corrections</option><option value="UX094">UX094 · Preference profile</option><option value="UX095">UX095 · Assistant style</option><option value="UX098">UX098 · Adapt the layout</option></optgroup>
+    <optgroup label="Work together"><option value="UX096">UX096 · Project rules</option><option value="UX097">UX097 · Shared workspace</option><option value="UX099">UX099 · Move preferences</option><option value="UX488">UX488 · Club identity</option></optgroup>
+  </select></label>
+  <section aria-labelledby="case-title" class="scenario">
+    <h2 class="visually" id="case-title">Compare planning assistants</h2>
+    <div id="runtime"></div>
+    <noscript><p>Enable JavaScript to try the examples. The written guidance is available below.</p></noscript>
+    <details class="event-log"><summary>Review history <span id="step-count">0</span></summary>
+      <ol id="events"></ol></details>
+    <div class="lab-foot"><span>Simulation · Fictional projects</span><span id="host-version"></span></div>
+  </section>
+  <a class="coverage-link" data-catalog href="../../coverage/index.html">Web coverage for all 557 patterns →</a>
+  <section class="lab-note" data-details="UX089">
+<div><h2>What follows you into tomorrow’s chat?</h2><p>Explain which records a temporary conversation can create. Keep personalization separate from operational retention and show the limits before the first message.</p>
+<a href="../../patterns/UX089/index.html">UX089 · Private session <svg class="ico" width="16" height="16" viewBox="0 0 512 512" aria-hidden="true" focusable="false"><path fill="currentColor" d="M502.6 278.6c12.5-12.5 12.5-32.8 0-45.3l-160-160c-12.5-12.5-32.8-12.5-45.3 0s-12.5 32.8 0 45.3L402.7 224 32 224c-17.7 0-32 14.3-32 32s14.3 32 32 32l370.7 0-105.4 105.4c-12.5 12.5-12.5 32.8 0 45.3s32.8 12.5 45.3 0l160-160z"/></svg></a></div>
+<div><h3>Try this sequence</h3><ol><li>Start a temporary chat and check tomorrow’s suggestions.</li><li>With Ridge selected, choose Use temporary chat → Open tomorrow’s chat.</li><li>Toggle Show limits. Then try saving to the project deliberately and compare tomorrow’s suggestions.</li></ol></div></section><section class="lab-note" data-details="UX090" hidden>
+<div><h2>Where should this preference apply?</h2><p>Name the project and audience when someone saves a preference. Show the effect in a second project and keep broader use an explicit choice.</p>
+<a href="../../patterns/UX090/index.html">UX090 · Memory scope <svg class="ico" width="16" height="16" viewBox="0 0 512 512" aria-hidden="true" focusable="false"><path fill="currentColor" d="M502.6 278.6c12.5-12.5 12.5-32.8 0-45.3l-160-160c-12.5-12.5-32.8-12.5-45.3 0s-12.5 32.8 0 45.3L402.7 224 32 224c-17.7 0-32 14.3-32 32s14.3 32 32 32l370.7 0-105.4 105.4c-12.5 12.5-12.5 32.8 0 45.3s32.8 12.5 45.3 0l160-160z"/></svg></a></div>
+<div><h3>Try this sequence</h3><ol><li>Keep a lighting preference in this project and try another one.</li><li>With Ridge selected, choose Choose a scope → Save to project.</li><li>Try the session option. Reopening the project should no longer restore this preference.</li></ol></div></section><section class="lab-note" data-details="UX091" hidden>
+<div><h2>Can you correct a single memory?</h2><p>Let the owner review, add, edit and remove individual entries. Identify the entry and its latest revision so an older edit cannot overwrite a later correction.</p>
+<a href="../../patterns/UX091/index.html">UX091 · Memory manager <svg class="ico" width="16" height="16" viewBox="0 0 512 512" aria-hidden="true" focusable="false"><path fill="currentColor" d="M502.6 278.6c12.5-12.5 12.5-32.8 0-45.3l-160-160c-12.5-12.5-32.8-12.5-45.3 0s-12.5 32.8 0 45.3L402.7 224 32 224c-17.7 0-32 14.3-32 32s14.3 32 32 32l370.7 0-105.4 105.4c-12.5 12.5-12.5 32.8 0 45.3s32.8 12.5 45.3 0l160-160z"/></svg></a></div>
+<div><h3>Try this sequence</h3><ol><li>Edit the meeting point and check the lighting preference survives.</li><li>With Ridge selected, choose Edit place → Save place.</li><li>Try removing the place, then add it again. Entering only spaces should leave the previous entry intact.</li></ol></div></section><section class="lab-note" data-details="UX092" hidden>
+<div><h2>Why did this suggestion appear?</h2><p>Show how the selected fact connects to a source. Offer an ordered text route alongside a relationship diagram and hide links the viewer cannot inspect.</p>
+<a href="../../patterns/UX092/index.html">UX092 · Memory relationship map <svg class="ico" width="16" height="16" viewBox="0 0 512 512" aria-hidden="true" focusable="false"><path fill="currentColor" d="M502.6 278.6c12.5-12.5 12.5-32.8 0-45.3l-160-160c-12.5-12.5-32.8-12.5-45.3 0s-12.5 32.8 0 45.3L402.7 224 32 224c-17.7 0-32 14.3-32 32s14.3 32 32 32l370.7 0-105.4 105.4c-12.5 12.5-12.5 32.8 0 45.3s32.8 12.5 45.3 0l160-160z"/></svg></a></div>
+<div><h3>Try this sequence</h3><ol><li>Trace a suggestion back to the note that supports it.</li><li>With Ridge selected, choose Trace suggestion → Open source note.</li><li>Remove source access. The route should end without exposing even the note title.</li></ol></div></section><section class="lab-note" data-details="UX514" hidden>
+<div><h2>What changes when learning stops?</h2><p>Separate a pause in future learning from a reset of learned defaults. Keep explicit instructions available and report what remains after either choice.</p>
+<a href="../../patterns/UX514/index.html">UX514 · Pause and reset learning <svg class="ico" width="16" height="16" viewBox="0 0 512 512" aria-hidden="true" focusable="false"><path fill="currentColor" d="M502.6 278.6c12.5-12.5 12.5-32.8 0-45.3l-160-160c-12.5-12.5-32.8-12.5-45.3 0s-12.5 32.8 0 45.3L402.7 224 32 224c-17.7 0-32 14.3-32 32s14.3 32 32 32l370.7 0-105.4 105.4c-12.5 12.5-12.5 32.8 0 45.3s32.8 12.5 45.3 0l160-160z"/></svg></a></div>
+<div><h3>Try this sequence</h3><ol><li>Pause new learning, then clear only the inferred preferences.</li><li>With Ridge selected, choose Pause learning → Reset learned defaults.</li><li>Try resuming learning without a reset. The previous learned preference should still be available.</li></ol></div></section><section class="lab-note" data-details="UX080" hidden>
+<div><h2>Which sources can the assistant use now?</h2><p>Show selection, permission and readiness separately for every source. Let people see what the next answer can draw from while a document is still processing.</p>
+<a href="../../patterns/UX080/index.html">UX080 · Knowledge source setup <svg class="ico" width="16" height="16" viewBox="0 0 512 512" aria-hidden="true" focusable="false"><path fill="currentColor" d="M502.6 278.6c12.5-12.5 12.5-32.8 0-45.3l-160-160c-12.5-12.5-32.8-12.5-45.3 0s-12.5 32.8 0 45.3L402.7 224 32 224c-17.7 0-32 14.3-32 32s14.3 32 32 32l370.7 0-105.4 105.4c-12.5 12.5-12.5 32.8 0 45.3s32.8 12.5 45.3 0l160-160z"/></svg></a></div>
+<div><h3>Try this sequence</h3><ol><li>Select two sources and see which can inform a route.</li><li>With Ridge selected, choose Check sources → Draft the route.</li><li>Finish indexing the trail notes to make both available. The unselected journal stays out.</li></ol></div></section><section class="lab-note" data-details="UX081" hidden>
+<div><h2>What does connecting the calendar permit?</h2><p>Identify the destination, account and requested operations. Make read and write choices distinct and wait for the matching grant before enabling a tool.</p>
+<a href="../../patterns/UX081/index.html">UX081 · Connect an external service <svg class="ico" width="16" height="16" viewBox="0 0 512 512" aria-hidden="true" focusable="false"><path fill="currentColor" d="M502.6 278.6c12.5-12.5 12.5-32.8 0-45.3l-160-160c-12.5-12.5-32.8-12.5-45.3 0s-12.5 32.8 0 45.3L402.7 224 32 224c-17.7 0-32 14.3-32 32s14.3 32 32 32l370.7 0-105.4 105.4c-12.5 12.5-12.5 32.8 0 45.3s32.8 12.5 45.3 0l160-160z"/></svg></a></div>
+<div><h3>Try this sequence</h3><ol><li>Connect only the club calendar for read access.</li><li>With Ridge selected, choose Inspect access → Allow reading.</li><li>Switch the proposed account before the grant arrives. A response for the previous account must be ignored.</li></ol></div></section><section class="lab-note" data-details="UX082" hidden>
+<div><h2>Can you find the right integration?</h2><p>Let people filter tools by task and inspect the provider, operation and account state without starting an authorization flow.</p>
+<a href="../../patterns/UX082/index.html">UX082 · Connector directory <svg class="ico" width="16" height="16" viewBox="0 0 512 512" aria-hidden="true" focusable="false"><path fill="currentColor" d="M502.6 278.6c12.5-12.5 12.5-32.8 0-45.3l-160-160c-12.5-12.5-32.8-12.5-45.3 0s-12.5 32.8 0 45.3L402.7 224 32 224c-17.7 0-32 14.3-32 32s14.3 32 32 32l370.7 0-105.4 105.4c-12.5 12.5-12.5 32.8 0 45.3s32.8 12.5 45.3 0l160-160z"/></svg></a></div>
+<div><h3>Try this sequence</h3><ol><li>Find the weather tool and inspect what it can do.</li><li>With Ridge selected, choose Filter by weather → Inspect cloud cover.</li><li>Choose the connected-only filter. An available weather integration may still need consent.</li></ol></div></section><section class="lab-note" data-details="UX083" hidden>
+<div><h2>Can the plan survive a disconnect?</h2><p>Preserve the draft and identify the expired connection. After reconnection, verify the account and show the pending action before resuming it.</p>
+<a href="../../patterns/UX083/index.html">UX083 · Connection repair <svg class="ico" width="16" height="16" viewBox="0 0 512 512" aria-hidden="true" focusable="false"><path fill="currentColor" d="M502.6 278.6c12.5-12.5 12.5-32.8 0-45.3l-160-160c-12.5-12.5-32.8-12.5-45.3 0s-12.5 32.8 0 45.3L402.7 224 32 224c-17.7 0-32 14.3-32 32s14.3 32 32 32l370.7 0-105.4 105.4c-12.5 12.5-12.5 32.8 0 45.3s32.8 12.5 45.3 0l160-160z"/></svg></a></div>
+<div><h3>Try this sequence</h3><ol><li>Reconnect the club calendar without losing the draft.</li><li>With Ridge selected, choose Review interruption → Reconnect calendar.</li><li>Choose a different account and check that the original draft remains on hold.</li></ol></div></section><section class="lab-note" data-details="UX084" hidden>
+<div><h2>What is actually in this request?</h2><p>Identify the files, previous messages and standing rules used by the request. Show excluded choices and let the user remove optional context before running it.</p>
+<a href="../../patterns/UX084/index.html">UX084 · Context overview <svg class="ico" width="16" height="16" viewBox="0 0 512 512" aria-hidden="true" focusable="false"><path fill="currentColor" d="M502.6 278.6c12.5-12.5 12.5-32.8 0-45.3l-160-160c-12.5-12.5-32.8-12.5-45.3 0s-12.5 32.8 0 45.3L402.7 224 32 224c-17.7 0-32 14.3-32 32s14.3 32 32 32l370.7 0-105.4 105.4c-12.5 12.5-12.5 32.8 0 45.3s32.8 12.5 45.3 0l160-160z"/></svg></a></div>
+<div><h3>Try this sequence</h3><ol><li>Review the request and remove a previous conversation.</li><li>With Ridge selected, choose Review request → Remove prior turn.</li><li>Keep the prior turn and inspect the resulting list of three inputs.</li></ol></div></section><section class="lab-note" data-details="UX085" hidden>
+<div><h2>How much room is left?</h2><p>State the unit and capacity. Break the total into removable and fixed parts, including the reply allowance, and recalculate before sending.</p>
+<a href="../../patterns/UX085/index.html">UX085 · Context window meter <svg class="ico" width="16" height="16" viewBox="0 0 512 512" aria-hidden="true" focusable="false"><path fill="currentColor" d="M502.6 278.6c12.5-12.5 12.5-32.8 0-45.3l-160-160c-12.5-12.5-32.8-12.5-45.3 0s-12.5 32.8 0 45.3L402.7 224 32 224c-17.7 0-32 14.3-32 32s14.3 32 32 32l370.7 0-105.4 105.4c-12.5 12.5-12.5 32.8 0 45.3s32.8 12.5 45.3 0l160-160z"/></svg></a></div>
+<div><h3>Try this sequence</h3><ol><li>Free room for an answer without removing the route rules.</li><li>With Ridge selected, choose Inspect usage → Remove old notes.</li><li>Show an unknown capacity. A meter must not imply the full window is available.</li></ol></div></section><section class="lab-note" data-details="UX086" hidden>
+<div><h2>What did the shorter history leave out?</h2><p>Separate pinned constraints from conversation history. Preview what the summary omits and preserve a path back to allowed originals.</p>
+<a href="../../patterns/UX086/index.html">UX086 · Context compression <svg class="ico" width="16" height="16" viewBox="0 0 512 512" aria-hidden="true" focusable="false"><path fill="currentColor" d="M502.6 278.6c12.5-12.5 12.5-32.8 0-45.3l-160-160c-12.5-12.5-32.8-12.5-45.3 0s-12.5 32.8 0 45.3L402.7 224 32 224c-17.7 0-32 14.3-32 32s14.3 32 32 32l370.7 0-105.4 105.4c-12.5 12.5-12.5 32.8 0 45.3s32.8 12.5 45.3 0l160-160z"/></svg></a></div>
+<div><h3>Try this sequence</h3><ol><li>Condense two notes while keeping the access rule visible.</li><li>With Ridge selected, choose Preview summary → Use summary.</li><li>Inspect the omitted note. The earlier message should still be identifiable.</li></ol></div></section><section class="lab-note" data-details="UX087" hidden>
+<div><h2>What will the next assistant receive?</h2><p>Transfer the task, open questions and constraints in a small reviewed brief. Recheck the recipient and omit private background material.</p>
+<a href="../../patterns/UX087/index.html">UX087 · Context handoff <svg class="ico" width="16" height="16" viewBox="0 0 512 512" aria-hidden="true" focusable="false"><path fill="currentColor" d="M502.6 278.6c12.5-12.5 12.5-32.8 0-45.3l-160-160c-12.5-12.5-32.8-12.5-45.3 0s-12.5 32.8 0 45.3L402.7 224 32 224c-17.7 0-32 14.3-32 32s14.3 32 32 32l370.7 0-105.4 105.4c-12.5 12.5-12.5 32.8 0 45.3s32.8 12.5 45.3 0l160-160z"/></svg></a></div>
+<div><h3>Try this sequence</h3><ol><li>Hand over the next step without sending a private pickup note.</li><li>With Ridge selected, choose Preview handoff → Pass the brief.</li><li>Change the receiving agent. A previous approval should no longer work.</li></ol></div></section><section class="lab-note" data-details="UX088" hidden>
+<div><h2>Does a new thread start clean?</h2><p>Distinguish conversation history from project instructions and remembered defaults. Let users compare a fresh thread with a continuation.</p>
+<a href="../../patterns/UX088/index.html">UX088 · Thread context options <svg class="ico" width="16" height="16" viewBox="0 0 512 512" aria-hidden="true" focusable="false"><path fill="currentColor" d="M502.6 278.6c12.5-12.5 12.5-32.8 0-45.3l-160-160c-12.5-12.5-32.8-12.5-45.3 0s-12.5 32.8 0 45.3L402.7 224 32 224c-17.7 0-32 14.3-32 32s14.3 32 32 32l370.7 0-105.4 105.4c-12.5 12.5-12.5 32.8 0 45.3s32.8 12.5 45.3 0l160-160z"/></svg></a></div>
+<div><h3>Try this sequence</h3><ol><li>Start a clean thread and inspect which rules still apply.</li><li>With Ridge selected, choose Compare thread options → Start fresh.</li><li>Choose Continue instead. The two previous messages should reappear.</li></ol></div></section><section class="lab-note" data-details="UX093" hidden>
+<div><h2>Is a correction a standing preference?</h2><p>Offer a separate choice to make an edit a future default. Let the owner undo the learning without reversing the completed edit.</p>
+<a href="../../patterns/UX093/index.html">UX093 · Learning from corrections <svg class="ico" width="16" height="16" viewBox="0 0 512 512" aria-hidden="true" focusable="false"><path fill="currentColor" d="M502.6 278.6c12.5-12.5 12.5-32.8 0-45.3l-160-160c-12.5-12.5-32.8-12.5-45.3 0s-12.5 32.8 0 45.3L402.7 224 32 224c-17.7 0-32 14.3-32 32s14.3 32 32 32l370.7 0-105.4 105.4c-12.5 12.5-12.5 32.8 0 45.3s32.8 12.5 45.3 0l160-160z"/></svg></a></div>
+<div><h3>Try this sequence</h3><ol><li>Correct tonight’s time format without training a new default.</li><li>With Ridge selected, choose Correct this plan → Use once.</li><li>Choose Remember instead, then undo learning. Tonight’s correction should remain.</li></ol></div></section><section class="lab-note" data-details="UX094" hidden>
+<div><h2>Which default wins tonight?</h2><p>Show the profile default and any one-time override together. Preview the consequence of changing one and provide a way to restore the other.</p>
+<a href="../../patterns/UX094/index.html">UX094 · Preference profile <svg class="ico" width="16" height="16" viewBox="0 0 512 512" aria-hidden="true" focusable="false"><path fill="currentColor" d="M502.6 278.6c12.5-12.5 12.5-32.8 0-45.3l-160-160c-12.5-12.5-32.8-12.5-45.3 0s-12.5 32.8 0 45.3L402.7 224 32 224c-17.7 0-32 14.3-32 32s14.3 32 32 32l370.7 0-105.4 105.4c-12.5 12.5-12.5 32.8 0 45.3s32.8 12.5 45.3 0l160-160z"/></svg></a></div>
+<div><h3>Try this sequence</h3><ol><li>Switch distance units in your profile and keep tonight’s exception.</li><li>With Ridge selected, choose Preview kilometers → Save profile.</li><li>Use the profile setting on this plan too. Verify when kilometers take effect.</li></ol></div></section><section class="lab-note" data-details="UX095" hidden>
+<div><h2>Can a different voice change the plan?</h2><p>Keep tone separate from permissions and factual constraints. Preview the same information in a new voice before making it persistent.</p>
+<a href="../../patterns/UX095/index.html">UX095 · Assistant personality settings <svg class="ico" width="16" height="16" viewBox="0 0 512 512" aria-hidden="true" focusable="false"><path fill="currentColor" d="M502.6 278.6c12.5-12.5 12.5-32.8 0-45.3l-160-160c-12.5-12.5-32.8-12.5-45.3 0s-12.5 32.8 0 45.3L402.7 224 32 224c-17.7 0-32 14.3-32 32s14.3 32 32 32l370.7 0-105.4 105.4c-12.5 12.5-12.5 32.8 0 45.3s32.8 12.5 45.3 0l160-160z"/></svg></a></div>
+<div><h3>Try this sequence</h3><ol><li>Switch to a concise style and check the access rule.</li><li>With Ridge selected, choose Preview concise → Use concise style.</li><li>Try a warmer voice. The gate time and permission to send must stay the same.</li></ol></div></section><section class="lab-note" data-details="UX098" hidden>
+<div><h2>Can people still find the tools they know?</h2><p>Offer useful shortcuts without moving established actions. Keep keyboard order predictable and let people restore the standard layout.</p>
+<a href="../../patterns/UX098/index.html">UX098 · Personalized interface <svg class="ico" width="16" height="16" viewBox="0 0 512 512" aria-hidden="true" focusable="false"><path fill="currentColor" d="M502.6 278.6c12.5-12.5 12.5-32.8 0-45.3l-160-160c-12.5-12.5-32.8-12.5-45.3 0s-12.5 32.8 0 45.3L402.7 224 32 224c-17.7 0-32 14.3-32 32s14.3 32 32 32l370.7 0-105.4 105.4c-12.5 12.5-12.5 32.8 0 45.3s32.8 12.5 45.3 0l160-160z"/></svg></a></div>
+<div><h3>Try this sequence</h3><ol><li>Add a shortcut for the star chart without moving the usual tools.</li><li>With Ridge selected, choose Preview shortcut → Pin star chart.</li><li>Keep the standard layout instead, or restore it after pinning. Check the original order.</li></ol></div></section><section class="lab-note" data-details="UX096" hidden>
+<div><h2>Which standing instructions apply?</h2><p>Show the active project, owner, rule revision and what changed since the plan was drafted. Preserve approved rules across sessions.</p>
+<a href="../../patterns/UX096/index.html">UX096 · Project instructions <svg class="ico" width="16" height="16" viewBox="0 0 512 512" aria-hidden="true" focusable="false"><path fill="currentColor" d="M502.6 278.6c12.5-12.5 12.5-32.8 0-45.3l-160-160c-12.5-12.5-32.8-12.5-45.3 0s-12.5 32.8 0 45.3L402.7 224 32 224c-17.7 0-32 14.3-32 32s14.3 32 32 32l370.7 0-105.4 105.4c-12.5 12.5-12.5 32.8 0 45.3s32.8 12.5 45.3 0l160-160z"/></svg></a></div>
+<div><h3>Try this sequence</h3><ol><li>Review the current gate time before preparing the briefing.</li><li>With Ridge selected, choose Inspect project rules → Refresh briefing.</li><li>Switch revision during approval. The previous briefing needs a new review.</li></ol></div></section><section class="lab-note" data-details="UX097" hidden>
+<div><h2>What belongs in the team view?</h2><p>Show the latest permitted records with contributor and revision. Recompute visibility for each viewer as membership or sharing changes.</p>
+<a href="../../patterns/UX097/index.html">UX097 · Shared project context <svg class="ico" width="16" height="16" viewBox="0 0 512 512" aria-hidden="true" focusable="false"><path fill="currentColor" d="M502.6 278.6c12.5-12.5 12.5-32.8 0-45.3l-160-160c-12.5-12.5-32.8-12.5-45.3 0s-12.5 32.8 0 45.3L402.7 224 32 224c-17.7 0-32 14.3-32 32s14.3 32 32 32l370.7 0-105.4 105.4c-12.5 12.5-12.5 32.8 0 45.3s32.8 12.5 45.3 0l160-160z"/></svg></a></div>
+<div><h3>Try this sequence</h3><ol><li>Build a club briefing from current shared notes only.</li><li>With Ridge selected, choose Inspect team records → Build club view.</li><li>Remove club access and refresh. No cached private or shared text should remain.</li></ol></div></section><section class="lab-note" data-details="UX099" hidden>
+<div><h2>What travels to another product?</h2><p>Preview the exact fields, format and destination. Export an explicit allowlist and require a fresh choice when the receiving account changes.</p>
+<a href="../../patterns/UX099/index.html">UX099 · Context portability <svg class="ico" width="16" height="16" viewBox="0 0 512 512" aria-hidden="true" focusable="false"><path fill="currentColor" d="M502.6 278.6c12.5-12.5 12.5-32.8 0-45.3l-160-160c-12.5-12.5-32.8-12.5-45.3 0s-12.5 32.8 0 45.3L402.7 224 32 224c-17.7 0-32 14.3-32 32s14.3 32 32 32l370.7 0-105.4 105.4c-12.5 12.5-12.5 32.8 0 45.3s32.8 12.5 45.3 0l160-160z"/></svg></a></div>
+<div><h3>Try this sequence</h3><ol><li>Make a local settings file without including private notes.</li><li>With Ridge selected, choose Preview transfer → Prepare file.</li><li>Download the JSON and inspect its two keys. Change the destination during preview to block the transfer.</li></ol></div></section><section class="lab-note" data-details="UX488" hidden>
+<div><h2>Who chose the name on the invitation?</h2><p>Treat a name derived from a source as a suggestion. Identify the source, let the owner correct it and preview the resulting attribution.</p>
+<a href="../../patterns/UX488/index.html">UX488 · Brand identity setup <svg class="ico" width="16" height="16" viewBox="0 0 512 512" aria-hidden="true" focusable="false"><path fill="currentColor" d="M502.6 278.6c12.5-12.5 12.5-32.8 0-45.3l-160-160c-12.5-12.5-32.8-12.5-45.3 0s-12.5 32.8 0 45.3L402.7 224 32 224c-17.7 0-32 14.3-32 32s14.3 32 32 32l370.7 0-105.4 105.4c-12.5 12.5-12.5 32.8 0 45.3s32.8 12.5 45.3 0l160-160z"/></svg></a></div>
+<div><h3>Try this sequence</h3><ol><li>Correct the suggested club name before using it on the draft.</li><li>With Ridge selected, choose Review suggestion → Use reviewed name.</li><li>Try declining the suggestion. The current club identity should stay intact. No invitation is sent.</li></ol></div></section>
+  <section class="code-area" id="reuse" aria-label="Reusable context and personalization controls">
+    <div class="code-head"><div><h2>Use these components</h2>
+      <p>Keep your existing controls or use the 22 portable components. The host supplies outcomes and owns all service calls.</p></div>
+      <div class="lab-downloads"><a data-catalog class="button primary" href="../../downloads/sky-components.zip" download>↓ Components</a>
+      <a data-catalog class="button" href="../../downloads/sky-examples.zip" download>↓ Example apps</a></div>
+    </div>
+    <details data-host-code="javascript"><summary>View the running host code</summary>
+<div class="code-top"><span>examples/javascript.js</span><button class="button" data-copy-source="src-javascript">Select code</button></div>
+<pre tabindex="0"><code id="src-javascript">import {session,start} from &#x27;../lab/ui.js&#x27;;
+const host=session(),root=document.querySelector(&#x27;#runtime&#x27;);
+const toolbar=document.createElement(&#x27;sky-controls&#x27;);
+root.append(toolbar);
+const panels=[&#x27;bad&#x27;,&#x27;good&#x27;].map(side=&gt;{
+ const panel=document.createElement(&#x27;sky-panel&#x27;);
+ panel.dataset.side=side;root.append(panel);return panel;
+});
+function render(v){
+ toolbar.view=v;
+ for(const panel of panels){
+  panel.view=v;
+  if(v.closed){panel.replaceChildren();continue}
+  if(!panel.firstElementChild)panel.append(document.createElement(v.tag));
+  panel.firstElementChild.model=v[panel.dataset.side];
+ }
+}
+root.addEventListener(&#x27;ux-sky&#x27;,e=&gt;{
+ const side=e.target.closest(&#x27;sky-panel&#x27;)?.dataset.side||e.detail.side;
+ render(host.dispatch({...e.detail,side}));
+});
+render(host.view());
+start(&#x27;javascript&#x27;,&#x27;Browser APIs&#x27;);
+</code></pre></details><details data-host-code="react" hidden><summary>View the running host code</summary>
+<div class="code-top"><span>examples/react.jsx</span><button class="button" data-copy-source="src-react">Select code</button></div>
+<pre tabindex="0"><code id="src-react">import React,{useState} from &#x27;react&#x27;;
+import {createRoot} from &#x27;react-dom/client&#x27;;
+import {session,start} from &#x27;../lab/ui.js&#x27;;
+function SkyExample(){
+ const [host]=useState(session);
+ const [v,setView]=useState(()=&gt;host.view());
+ const act=side=&gt;event=&gt;setView(host.dispatch({...event.detail,side:side||event.detail.side}));
+ const Control=v.tag;
+ return &lt;&gt;
+   &lt;sky-controls view={v} onux-sky={act()}/&gt;
+   {[&#x27;bad&#x27;,&#x27;good&#x27;].map(side=&gt;
+    &lt;sky-panel key={side} data-side={side} view={v} onux-sky={act(side)}&gt;
+     {!v.closed&amp;&amp;&lt;Control model={v[side]}/&gt;}
+    &lt;/sky-panel&gt;)}
+ &lt;/&gt;;
+}
+createRoot(document.getElementById(&#x27;runtime&#x27;)).render(&lt;SkyExample/&gt;);
+start(&#x27;react&#x27;,&#x27;React &#x27;+React.version);
+</code></pre></details><details data-host-code="angular" hidden><summary>View the running host code</summary>
+<div class="code-top"><span>examples/angular.ts</span><button class="button" data-copy-source="src-angular">Select code</button></div>
+<pre tabindex="0"><code id="src-angular">import {Component,CUSTOM_ELEMENTS_SCHEMA,signal,VERSION,provideZonelessChangeDetection} from &#x27;@angular/core&#x27;;
+import {bootstrapApplication} from &#x27;@angular/platform-browser&#x27;;
+import {session,start} from &#x27;../lab/ui.js&#x27;;
+
+@Component({
+ standalone:true,selector:&#x27;#runtime&#x27;,schemas:[CUSTOM_ELEMENTS_SCHEMA],
+ template:`
+   &lt;sky-controls [view]=&quot;view()&quot; (ux-sky)=&quot;act($event)&quot;&gt;&lt;/sky-controls&gt;
+   @for(side of sides;track side){
+     &lt;sky-panel [attr.data-side]=&quot;side&quot; [view]=&quot;view()&quot; (ux-sky)=&quot;act($event,side)&quot;&gt;
+       @if(!view().closed){
+          @switch(view().id){
+            @case (&quot;UX089&quot;) { &lt;ux-temporary-chat [model]=&quot;view()[side]&quot;&gt;&lt;/ux-temporary-chat&gt; }
+            @case (&quot;UX090&quot;) { &lt;ux-memory-boundary [model]=&quot;view()[side]&quot;&gt;&lt;/ux-memory-boundary&gt; }
+            @case (&quot;UX091&quot;) { &lt;ux-memory-editor [model]=&quot;view()[side]&quot;&gt;&lt;/ux-memory-editor&gt; }
+            @case (&quot;UX092&quot;) { &lt;ux-memory-trace [model]=&quot;view()[side]&quot;&gt;&lt;/ux-memory-trace&gt; }
+            @case (&quot;UX514&quot;) { &lt;ux-learning-switch [model]=&quot;view()[side]&quot;&gt;&lt;/ux-learning-switch&gt; }
+            @case (&quot;UX080&quot;) { &lt;ux-source-selection [model]=&quot;view()[side]&quot;&gt;&lt;/ux-source-selection&gt; }
+            @case (&quot;UX081&quot;) { &lt;ux-connection-scope [model]=&quot;view()[side]&quot;&gt;&lt;/ux-connection-scope&gt; }
+            @case (&quot;UX082&quot;) { &lt;ux-connector-list [model]=&quot;view()[side]&quot;&gt;&lt;/ux-connector-list&gt; }
+            @case (&quot;UX083&quot;) { &lt;ux-connection-repair [model]=&quot;view()[side]&quot;&gt;&lt;/ux-connection-repair&gt; }
+            @case (&quot;UX084&quot;) { &lt;ux-context-inventory [model]=&quot;view()[side]&quot;&gt;&lt;/ux-context-inventory&gt; }
+            @case (&quot;UX085&quot;) { &lt;ux-context-budget [model]=&quot;view()[side]&quot;&gt;&lt;/ux-context-budget&gt; }
+            @case (&quot;UX086&quot;) { &lt;ux-context-digest [model]=&quot;view()[side]&quot;&gt;&lt;/ux-context-digest&gt; }
+            @case (&quot;UX087&quot;) { &lt;ux-context-transfer [model]=&quot;view()[side]&quot;&gt;&lt;/ux-context-transfer&gt; }
+            @case (&quot;UX088&quot;) { &lt;ux-thread-choice [model]=&quot;view()[side]&quot;&gt;&lt;/ux-thread-choice&gt; }
+            @case (&quot;UX093&quot;) { &lt;ux-feedback-default [model]=&quot;view()[side]&quot;&gt;&lt;/ux-feedback-default&gt; }
+            @case (&quot;UX094&quot;) { &lt;ux-profile-defaults [model]=&quot;view()[side]&quot;&gt;&lt;/ux-profile-defaults&gt; }
+            @case (&quot;UX095&quot;) { &lt;ux-assistant-voice [model]=&quot;view()[side]&quot;&gt;&lt;/ux-assistant-voice&gt; }
+            @case (&quot;UX098&quot;) { &lt;ux-adaptive-tools [model]=&quot;view()[side]&quot;&gt;&lt;/ux-adaptive-tools&gt; }
+            @case (&quot;UX096&quot;) { &lt;ux-project-directives [model]=&quot;view()[side]&quot;&gt;&lt;/ux-project-directives&gt; }
+            @case (&quot;UX097&quot;) { &lt;ux-shared-sources [model]=&quot;view()[side]&quot;&gt;&lt;/ux-shared-sources&gt; }
+            @case (&quot;UX099&quot;) { &lt;ux-context-export [model]=&quot;view()[side]&quot;&gt;&lt;/ux-context-export&gt; }
+            @case (&quot;UX488&quot;) { &lt;ux-brand-review [model]=&quot;view()[side]&quot;&gt;&lt;/ux-brand-review&gt; }
+          }
+       }
+     &lt;/sky-panel&gt;
+   }`
+})
+class SkyExample{
+ private host=session();
+ readonly sides=[&#x27;bad&#x27;,&#x27;good&#x27;] as const;
+ readonly view=signal(this.host.view());
+ act(event:Event,side?:string){
+   const detail=(event as CustomEvent).detail;
+   this.view.set(this.host.dispatch({...detail,side:side||detail.side}));
+ }
+}
+bootstrapApplication(SkyExample,{providers:[provideZonelessChangeDetection()]})
+ .then(()=&gt;start(&#x27;angular&#x27;,&#x27;Angular &#x27;+VERSION.full));
+</code></pre></details><details data-host-code="vue" hidden><summary>View the running host code</summary>
+<div class="code-top"><span>examples/vue.js</span><button class="button" data-copy-source="src-vue">Select code</button></div>
+<pre tabindex="0"><code id="src-vue">import {createApp,h,shallowRef,version} from &#x27;vue&#x27;;
+import {session,start} from &#x27;../lab/ui.js&#x27;;
+createApp({
+ setup(){
+  const host=session(),view=shallowRef(host.view());
+  const act=side=&gt;event=&gt;{
+    const detail=event.detail;
+    view.value=host.dispatch({...detail,side:side||detail.side});
+  };
+  return ()=&gt;{
+   const v=view.value;
+   return [h(&#x27;sky-controls&#x27;,{view:v,onUxSky:act()}),
+    ...[&#x27;bad&#x27;,&#x27;good&#x27;].map(side=&gt;h(&#x27;sky-panel&#x27;,
+      {key:side,&#x27;data-side&#x27;:side,view:v,onUxSky:act(side)},
+      v.closed?[]:[h(v.tag,{model:v[side]})]))];
+  };
+ }
+}).mount(&#x27;#runtime&#x27;);
+start(&#x27;vue&#x27;,&#x27;Vue &#x27;+version);
+</code></pre></details>
+    <p class="fine">Use fictional details here. These examples keep changes in this page and simulate accounts, messages and memory. Only the settings export saves a file when you choose to download it.</p>
+    <a href="../../assets/sky/notices.txt">Third-party notices</a>
+  </section>
+</div>
+</main>
+<footer><div class="wrap foot"><span>AI-UX &nbsp; / &nbsp; <a href="https://tedt.org/">Ted Tschopp</a></span>
+<a href="../../sources/index.html">Sources</a><a href="../../patterns.json" download>JSON index</a><a href="../../llms.txt">llms.txt</a>
+<span class="version">v0.12.0+3296bd4dbe20</span></div></footer>
+<div class="toast" role="status" aria-live="polite"></div></body></html>

@@ -4,15 +4,71 @@ Context and personalization
 
 Choose whether information applies to one session, a project or the broader account.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX090/) · [JSON](https://ai-ux.tedt.org/patterns/UX090/index.json) · Release 0.11.0+a5501cef8c02
+[Canonical page](https://ai-ux.tedt.org/patterns/UX090/) · [JSON](https://ai-ux.tedt.org/patterns/UX090/index.json) · Release 0.12.0+3296bd4dbe20
 
 Reference.
 
-No interactive demo, verified tests or verified component package in this release.
+[Try the comparison](https://ai-ux.tedt.org/learn/sky/?pattern=UX090)
+
+Name the project and audience when someone saves a preference.
+
+A red light preference → Where to remember it → Project only
+
+Use Tab to reach Choose a scope. Choose with Enter or Space. Press Escape where Cancel is available. Announce changes and keep focus with the selected project.
+
+The owner may explicitly have selected account scope.
+
+## Portable code
+
+[ux-memory-boundary](https://ai-ux.tedt.org/downloads/sky-components.zip) · [Host examples](https://ai-ux.tedt.org/downloads/sky-examples.zip)
+
+Web integrations tested with Plain JavaScript, React, Angular, Vue.
+
+The plans, accounts and memory stores are simulated. Verify actual retention and downstream inputs separately.
+
+## Guidance
+
+Name the project and audience when someone saves a preference. Show the effect in a second project and keep broader use an explicit choice.
+
+## Account-wide by default
+
+**Impact.** A private preference surfaces in another project.
+
+**How to check.** Save one local default, switch projects and inspect the records used there.
+
+**Correction.** Persist the chosen scope and owner and check both at retrieval.
+
+**Regression test.** Verify session, project and account settings against two project IDs.
+
+**Example severity.** High
+
+**Check for false alarms.** The owner may explicitly have selected account scope.
+
+Privacy · Consent
+
+## Matching by project title
+
+**Impact.** Unrelated teams with matching project names share context.
+
+**How to check.** Use two distinct project IDs with the same visible name.
+
+**Correction.** Match stable identities and verify current membership before use.
+
+**Regression test.** Remove membership while keeping the same name. The preference should disappear.
+
+**Example severity.** High
+
+**Check for false alarms.** Two aliases can refer to one verified workspace.
+
+Privacy · Security
+
+## Related patterns
+
+[UX089](../UX089/index.md) · [UX091](../UX091/index.md) · [UX097](../UX097/index.md)
 
 ## Alternate terms
 
-Agent Context Repository & Workspace Profiles · Memory Scope Toggle · Context and Memory Design
+project only memory visibility · Agent Context Repository & Workspace Profiles · Memory Scope Toggle · Context and Memory Design
 
 ## Sources
 

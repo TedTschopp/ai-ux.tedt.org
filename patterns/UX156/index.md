@@ -4,7 +4,7 @@ Search and understanding
 
 Order candidates against explicit criteria and make the leading choice easy to identify.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX156/) · [JSON](https://ai-ux.tedt.org/patterns/UX156/index.json) · Release 0.11.0+a5501cef8c02
+[Canonical page](https://ai-ux.tedt.org/patterns/UX156/) · [JSON](https://ai-ux.tedt.org/patterns/UX156/index.json) · Release 0.12.0+3296bd4dbe20
 
 Reference.
 

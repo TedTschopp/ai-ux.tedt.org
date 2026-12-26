@@ -4,7 +4,7 @@ Shopping and payments
 
 Show upcoming charges and billing dates so customers can see what they will owe and when.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX433/) · [JSON](https://ai-ux.tedt.org/patterns/UX433/index.json) · Release 0.11.0+a5501cef8c02
+[Canonical page](https://ai-ux.tedt.org/patterns/UX433/) · [JSON](https://ai-ux.tedt.org/patterns/UX433/index.json) · Release 0.12.0+3296bd4dbe20
 
 Reference.
 

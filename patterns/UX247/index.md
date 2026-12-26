@@ -4,7 +4,7 @@ Evidence and trust
 
 Return a summary, original evidence and proposed changes together so a reviewer can focus on the decisions that matter.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX247/) · [JSON](https://ai-ux.tedt.org/patterns/UX247/index.json) · Release 0.11.0+a5501cef8c02
+[Canonical page](https://ai-ux.tedt.org/patterns/UX247/) · [JSON](https://ai-ux.tedt.org/patterns/UX247/index.json) · Release 0.12.0+3296bd4dbe20
 
 Reference.
 

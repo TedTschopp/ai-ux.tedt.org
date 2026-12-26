@@ -4,7 +4,7 @@ Feedback and recovery
 
 Offer recovery choices specific to the error, such as revising input, restoring access or retrying a failed step.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX256/) · [JSON](https://ai-ux.tedt.org/patterns/UX256/index.json) · Release 0.11.0+a5501cef8c02
+[Canonical page](https://ai-ux.tedt.org/patterns/UX256/) · [JSON](https://ai-ux.tedt.org/patterns/UX256/index.json) · Release 0.12.0+3296bd4dbe20
 
 Reference.
 

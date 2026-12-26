@@ -4,7 +4,7 @@ Voice and multimodal interaction
 
 Display speech as it is recognized. Distinguish tentative words from the final transcription.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX307/) · [JSON](https://ai-ux.tedt.org/patterns/UX307/index.json) · Release 0.11.0+a5501cef8c02
+[Canonical page](https://ai-ux.tedt.org/patterns/UX307/) · [JSON](https://ai-ux.tedt.org/patterns/UX307/index.json) · Release 0.12.0+3296bd4dbe20
 
 Reference.
 

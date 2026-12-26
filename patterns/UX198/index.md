@@ -4,7 +4,7 @@ Progress and monitoring
 
 Show live status in a compact pill or header. Allow people to expand it when they need details or controls.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX198/) · [JSON](https://ai-ux.tedt.org/patterns/UX198/index.json) · Release 0.11.0+a5501cef8c02
+[Canonical page](https://ai-ux.tedt.org/patterns/UX198/) · [JSON](https://ai-ux.tedt.org/patterns/UX198/index.json) · Release 0.12.0+3296bd4dbe20
 
 Reference with illustration.
 

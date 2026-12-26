@@ -4,7 +4,7 @@ Shopping and payments
 
 Suggest compatible items as a set while allowing individual items to be inspected and removed.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX350/) · [JSON](https://ai-ux.tedt.org/patterns/UX350/index.json) · Release 0.11.0+a5501cef8c02
+[Canonical page](https://ai-ux.tedt.org/patterns/UX350/) · [JSON](https://ai-ux.tedt.org/patterns/UX350/index.json) · Release 0.12.0+3296bd4dbe20
 
 Reference.
 

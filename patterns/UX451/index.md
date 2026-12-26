@@ -4,7 +4,7 @@ Interface components
 
 Expose an adjustable quantity on a visible scale with its current value and meaningful endpoints.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX451/) · [JSON](https://ai-ux.tedt.org/patterns/UX451/index.json) · Release 0.11.0+a5501cef8c02
+[Canonical page](https://ai-ux.tedt.org/patterns/UX451/) · [JSON](https://ai-ux.tedt.org/patterns/UX451/index.json) · Release 0.12.0+3296bd4dbe20
 
 Reference.
 

@@ -4,7 +4,7 @@ Evidence and trust
 
 Document which model produced a result, where it came from and what is known about the data used to develop it.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX227/) · [JSON](https://ai-ux.tedt.org/patterns/UX227/index.json) · Release 0.11.0+a5501cef8c02
+[Canonical page](https://ai-ux.tedt.org/patterns/UX227/) · [JSON](https://ai-ux.tedt.org/patterns/UX227/index.json) · Release 0.12.0+3296bd4dbe20
 
 Reference.
 

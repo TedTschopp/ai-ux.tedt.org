@@ -4,15 +4,71 @@ Context and personalization
 
 Adapt defaults, content or layout to the task and user while preserving familiar controls and a way to change the choice.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX098/) · [JSON](https://ai-ux.tedt.org/patterns/UX098/index.json) · Release 0.11.0+a5501cef8c02
+[Canonical page](https://ai-ux.tedt.org/patterns/UX098/) · [JSON](https://ai-ux.tedt.org/patterns/UX098/index.json) · Release 0.12.0+3296bd4dbe20
 
 Reference.
 
-No interactive demo, verified tests or verified component package in this release.
+[Try the comparison](https://ai-ux.tedt.org/learn/sky/?pattern=UX098)
+
+Offer useful shortcuts without moving established actions.
+
+Standard toolbar → Proposed shortcut → Shortcut pinned
+
+Use Tab to reach Preview shortcut. Choose with Enter or Space. Press Escape where Cancel is available. Announce changes and keep focus with the selected project.
+
+An intentional reorder by the user can be appropriate.
+
+## Portable code
+
+[ux-adaptive-tools](https://ai-ux.tedt.org/downloads/sky-components.zip) · [Host examples](https://ai-ux.tedt.org/downloads/sky-examples.zip)
+
+Web integrations tested with Plain JavaScript, React, Angular, Vue.
+
+The plans, accounts and memory stores are simulated. Verify actual retention and downstream inputs separately.
+
+## Guidance
+
+Offer useful shortcuts without moving established actions. Keep keyboard order predictable and let people restore the standard layout.
+
+## Adaptive shuffle
+
+**Impact.** A frequent action moves under a pointer or changes its keyboard position.
+
+**How to check.** Compare action identities and focus order as personalization updates arrive.
+
+**Correction.** Keep existing controls in place and offer a separate shortcut.
+
+**Regression test.** Accept a suggestion with the keyboard and verify the original sequence is unchanged.
+
+**Example severity.** Medium
+
+**Check for false alarms.** An intentional reorder by the user can be appropriate.
+
+Accessibility · Trust
+
+## No reset for adaptation
+
+**Impact.** People are stuck with a layout based on an earlier task.
+
+**How to check.** Look for a keyboard-operable way to restore the standard layout.
+
+**Correction.** Offer a visible reversible layout preference separate from access settings.
+
+**Regression test.** Restore the standard layout and check the shortcut is gone while original tools remain.
+
+**Example severity.** High
+
+**Check for false alarms.** A mandatory device accommodation may have to stay active.
+
+Accessibility · Consent
+
+## Related patterns
+
+[UX094](../UX094/index.md) · [UX095](../UX095/index.md) · [UX514](../UX514/index.md)
 
 ## Alternate terms
 
-Adapt to content and context · Adaptive interface · Adapt · Next generation of UX · Personalization
+keep familiar controls after personalization · Adapt to content and context · Adaptive interface · Adapt · Next generation of UX · Personalization
 
 ## Sources
 

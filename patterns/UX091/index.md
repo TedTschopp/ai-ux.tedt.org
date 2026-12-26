@@ -4,15 +4,71 @@ Context and personalization
 
 List what the assistant remembers and let people correct, remove or add entries.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX091/) · [JSON](https://ai-ux.tedt.org/patterns/UX091/index.json) · Release 0.11.0+a5501cef8c02
+[Canonical page](https://ai-ux.tedt.org/patterns/UX091/) · [JSON](https://ai-ux.tedt.org/patterns/UX091/index.json) · Release 0.12.0+3296bd4dbe20
 
 Reference.
 
-No interactive demo, verified tests or verified component package in this release.
+[Try the comparison](https://ai-ux.tedt.org/learn/sky/?pattern=UX091)
+
+Let the owner review, add, edit and remove individual entries.
+
+Two saved preferences → Correct the meeting point → Place updated
+
+Use Tab to reach Edit place. Choose with Enter or Space. Press Escape where Cancel is available. Announce changes and keep focus with the selected project.
+
+An explicit reset of all entries has different scope.
+
+## Portable code
+
+[ux-memory-editor](https://ai-ux.tedt.org/downloads/sky-components.zip) · [Host examples](https://ai-ux.tedt.org/downloads/sky-examples.zip)
+
+Web integrations tested with Plain JavaScript, React, Angular, Vue.
+
+The plans, accounts and memory stores are simulated. Verify actual retention and downstream inputs separately.
+
+## Guidance
+
+Let the owner review, add, edit and remove individual entries. Identify the entry and its latest revision so an older edit cannot overwrite a later correction.
+
+## Whole profile replacement
+
+**Impact.** Updating a meeting point silently clears a separate access preference.
+
+**How to check.** Compare stored entry IDs and values before and after one edit.
+
+**Correction.** Patch one identified entry against the revision the owner saw.
+
+**Regression test.** Change a single entry in a two-entry profile and verify the sibling is unchanged.
+
+**Example severity.** High
+
+**Check for false alarms.** An explicit reset of all entries has different scope.
+
+Privacy · Autonomous agent behavior
+
+## Phantom removal
+
+**Impact.** The screen hides a fact but the next suggestion uses it again.
+
+**How to check.** Read the saved record and the next retrieval after a removal.
+
+**Correction.** Label pending removal and confirm the result before reporting success.
+
+**Regression test.** Simulate a failed delete and verify an announced error with a retry path.
+
+**Example severity.** Medium
+
+**Check for false alarms.** A deletion awaiting service confirmation can still be pending.
+
+Accessibility · Trust
+
+## Related patterns
+
+[UX090](../UX090/index.md) · [UX092](../UX092/index.md) · [UX514](../UX514/index.md)
 
 ## Alternate terms
 
-Memory Inspector & Editor · User-visible memory manager · Memory Management · Design for memory and recall · Memory · Forget learning · Editable memory · Memory Panel · Agent / Memory · How to Design AI Memory & Personalization UX · Designing better AI chat (part 2 of 2) · The trust stack: 7 patterns that make AI feel safe to use · Foundations and prompting
+edit an individual memory · Memory Inspector & Editor · User-visible memory manager · Memory Management · Design for memory and recall · Memory · Forget learning · Editable memory · Memory Panel · Agent / Memory · How to Design AI Memory & Personalization UX · Designing better AI chat (part 2 of 2) · The trust stack: 7 patterns that make AI feel safe to use · Foundations and prompting
 
 ## Sources
 

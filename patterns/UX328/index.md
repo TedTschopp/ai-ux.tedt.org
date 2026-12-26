@@ -4,7 +4,7 @@ Voice and multimodal interaction
 
 Indicate which person an ambient device believes is speaking before exposing personal information or applying preferences.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX328/) · [JSON](https://ai-ux.tedt.org/patterns/UX328/index.json) · Release 0.11.0+a5501cef8c02
+[Canonical page](https://ai-ux.tedt.org/patterns/UX328/) · [JSON](https://ai-ux.tedt.org/patterns/UX328/index.json) · Release 0.12.0+3296bd4dbe20
 
 Reference.
 

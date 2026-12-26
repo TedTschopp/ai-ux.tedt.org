@@ -4,7 +4,7 @@ Sign-in and security
 
 Use a previously chosen gesture or pattern to unlock a device or request access.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX292/) · [JSON](https://ai-ux.tedt.org/patterns/UX292/index.json) · Release 0.11.0+a5501cef8c02
+[Canonical page](https://ai-ux.tedt.org/patterns/UX292/) · [JSON](https://ai-ux.tedt.org/patterns/UX292/index.json) · Release 0.12.0+3296bd4dbe20
 
 Reference.
 

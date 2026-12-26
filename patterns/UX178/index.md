@@ -4,7 +4,7 @@ Delegation and permissions
 
 Allow access for the current operation only, without extending it to future requests.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX178/) · [JSON](https://ai-ux.tedt.org/patterns/UX178/index.json) · Release 0.11.0+a5501cef8c02
+[Canonical page](https://ai-ux.tedt.org/patterns/UX178/) · [JSON](https://ai-ux.tedt.org/patterns/UX178/index.json) · Release 0.12.0+3296bd4dbe20
 
 Reference with illustration.
 

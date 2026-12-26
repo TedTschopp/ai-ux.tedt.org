@@ -4,7 +4,7 @@ Prompts and inputs
 
 Let a person trade speed for depth or adjust how strictly a result must follow constraints.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX074/) · [JSON](https://ai-ux.tedt.org/patterns/UX074/index.json) · Release 0.11.0+a5501cef8c02
+[Canonical page](https://ai-ux.tedt.org/patterns/UX074/) · [JSON](https://ai-ux.tedt.org/patterns/UX074/index.json) · Release 0.12.0+3296bd4dbe20
 
 Reference.
 
