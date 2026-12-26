@@ -113,6 +113,8 @@ async function run(browser,engine,host){
         return {ring,focused:b.matches(':focus'),visible:b.matches(':focus-visible'),style:getComputedStyle(b).outlineStyle,width:parseFloat(getComputedStyle(b).outlineWidth),
           top:Math.floor(rect.top),bottom:Math.ceil(rect.bottom),height:innerHeight};
       });
+      const pane=outline?good:bad;
+      assert.equal(await pane.locator('.tracker').textContent(),'Keyboard target · '+await el.textContent());
       assert.ok(indicator.focused&&indicator.visible,'Keyboard did not reach '+el+' '+JSON.stringify(indicator));
       assert.ok(indicator.top>=6&&indicator.bottom<=indicator.height-6,'Clipped control '+JSON.stringify(indicator));
       if(outline)assert.ok(indicator.style==='solid' && indicator.width>=3 && indicator.ring,'Missing or occluded indicator '+JSON.stringify(indicator));
@@ -121,7 +123,6 @@ async function run(browser,engine,host){
     await move('Tab',bad.getByRole('button',{name:'Decline'}),false);
     await move('Tab',button('approve',bad),false);
     await move('Tab',good.getByRole('button',{name:'Decline'}),true);
-    assert.match(await good.locator('.tracker').textContent(),/Decline/);
     await move('Tab',good.getByRole('button',{name:'Approve & send'}),true);
     await move('Shift+Tab',button('decline'),true);
     await p.keyboard.press('Escape');await phase('declined');await outboxes(0,0);

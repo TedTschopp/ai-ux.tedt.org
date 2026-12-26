@@ -147,18 +147,29 @@ class LabPane extends HTMLElement {
     <div class="other"></div><div class="stage"><slot></slot><div class="rest" hidden></div></div>
     <div class="tracker" role="status"></div>
     <output>${icon('inbox')} Outbox <b>0</b><span class="result"></span></output>`;
-    this.addEventListener('focusin',e=>{
+    this.trackFocus=()=>{
       if(this.pending?.pattern!=='UX555')return;
-      const control=e.composedPath()[0];
-      if(control.tagName==='BUTTON')this.trace('Keyboard target · '+control.textContent);
-    });
+      const button=this.gateRoot?.activeElement;
+      this.trace('Keyboard target · '+(button?.tagName==='BUTTON'?button.textContent:'Outside'));
+    };
     this.addEventListener('focusout',()=>{if(this.pending?.pattern==='UX555')this.trace('Keyboard target · Outside')});
     this.shadowRoot.querySelector('slot').addEventListener('slotchange',()=>this.demonstrate());
   }
-  trace(text){get(this.shadowRoot,'.tracker').textContent=text}
+  trace(text){
+    const target=get(this.shadowRoot,'.tracker');
+    if(target.textContent!==text)target.textContent=text;
+  }
   demonstrate(){
     const gate=this.querySelector('ux-approval-gate');
     if(gate)gate.returnFocus=get(runtime,'[data-do=toggle]');
+    // Moving between two buttons in the same shadow tree doesn't reach the outer pane.
+    const current=gate?.shadowRoot;
+    if(current!==this.gateRoot){
+      this.gateRoot?.removeEventListener('focusin',this.trackFocus);
+      this.gateRoot=current;
+      current?.addEventListener('focusin',this.trackFocus);
+    }
+    if(!this.pending?.closed)this.trackFocus();
     if(this.pending?.pattern!=='UX555'||this.pending?.kind!=='bad')return;
     // Only the teaching specimen can suppress its own outline. Keep the separate
     // live target label and the rest of the page accessible, including Reset.
@@ -181,8 +192,7 @@ class LabPane extends HTMLElement {
        'Anti-pattern outbox · 1 sent to '+value.other.recipient : '';
     $('.rest').hidden=!closed;
     $('.rest').textContent='Panel closed · Draft for '+value.model.draft.recipient;
-    if(!closed && pattern==='UX555')this.trace('Keyboard target · Outside');
-    else this.trace('');
+    if(closed || pattern!=='UX555')this.trace('');
     $('output b').textContent=result?'1':'0';
     $('output').classList.toggle('sent',!!result);
     $('.result').textContent=result?'Sent to '+result.recipient:'No messages sent';
