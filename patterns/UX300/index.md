@@ -4,7 +4,7 @@ Sign-in and security
 
 Show a suspicious login or transaction in context and ask the owner to confirm or report it.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX300/) · [JSON](https://ai-ux.tedt.org/patterns/UX300/index.json) · Release 0.13.0+9d451ad4d585
+[Canonical page](https://ai-ux.tedt.org/patterns/UX300/) · [JSON](https://ai-ux.tedt.org/patterns/UX300/index.json) · Release 0.14.0+66422c170f12
 
 Reference.
 

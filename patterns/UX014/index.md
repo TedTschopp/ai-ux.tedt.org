@@ -4,7 +4,7 @@ Discovery and onboarding
 
 Let users explore unfamiliar actions on sample data or in an isolated preview before they affect live work.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX014/) · [JSON](https://ai-ux.tedt.org/patterns/UX014/index.json) · Release 0.13.0+9d451ad4d585
+[Canonical page](https://ai-ux.tedt.org/patterns/UX014/) · [JSON](https://ai-ux.tedt.org/patterns/UX014/index.json) · Release 0.14.0+66422c170f12
 
 Reference.
 

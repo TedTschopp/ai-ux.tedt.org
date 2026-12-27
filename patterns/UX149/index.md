@@ -4,7 +4,7 @@ Search and understanding
 
 Combine multiple criteria, show active filters and let the user remove one constraint or clear the set.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX149/) · [JSON](https://ai-ux.tedt.org/patterns/UX149/index.json) · Release 0.13.0+9d451ad4d585
+[Canonical page](https://ai-ux.tedt.org/patterns/UX149/) · [JSON](https://ai-ux.tedt.org/patterns/UX149/index.json) · Release 0.14.0+66422c170f12
 
 Reference.
 

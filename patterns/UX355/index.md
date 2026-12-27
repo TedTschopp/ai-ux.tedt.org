@@ -4,7 +4,7 @@ Shopping and payments
 
 Show likely availability or replenishment timing and distinguish a forecast from current stock.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX355/) · [JSON](https://ai-ux.tedt.org/patterns/UX355/index.json) · Release 0.13.0+9d451ad4d585
+[Canonical page](https://ai-ux.tedt.org/patterns/UX355/) · [JSON](https://ai-ux.tedt.org/patterns/UX355/index.json) · Release 0.14.0+66422c170f12
 
 Reference.
 

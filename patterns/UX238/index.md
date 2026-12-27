@@ -4,7 +4,7 @@ Evidence and trust
 
 Show how new sources changed the system’s assessment over the course of a task.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX238/) · [JSON](https://ai-ux.tedt.org/patterns/UX238/index.json) · Release 0.13.0+9d451ad4d585
+[Canonical page](https://ai-ux.tedt.org/patterns/UX238/) · [JSON](https://ai-ux.tedt.org/patterns/UX238/index.json) · Release 0.14.0+66422c170f12
 
 Reference.
 

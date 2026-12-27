@@ -4,7 +4,7 @@ Voice and multimodal interaction
 
 Indicate the direction or location of an event through spatial sound in a headset or surrounding space.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX342/) · [JSON](https://ai-ux.tedt.org/patterns/UX342/index.json) · Release 0.13.0+9d451ad4d585
+[Canonical page](https://ai-ux.tedt.org/patterns/UX342/) · [JSON](https://ai-ux.tedt.org/patterns/UX342/index.json) · Release 0.14.0+66422c170f12
 
 Reference.
 

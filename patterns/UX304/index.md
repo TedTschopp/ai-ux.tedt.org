@@ -4,7 +4,7 @@ Sign-in and security
 
 Group sign-in policies, identity provider settings and two-step verification in a single management area.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX304/) · [JSON](https://ai-ux.tedt.org/patterns/UX304/index.json) · Release 0.13.0+9d451ad4d585
+[Canonical page](https://ai-ux.tedt.org/patterns/UX304/) · [JSON](https://ai-ux.tedt.org/patterns/UX304/index.json) · Release 0.14.0+66422c170f12
 
 Reference.
 

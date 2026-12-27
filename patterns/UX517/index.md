@@ -4,7 +4,7 @@ Interface components
 
 Keep time, connectivity and battery status visible in a consistent area, adapting the layout to the available width.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX517/) · [JSON](https://ai-ux.tedt.org/patterns/UX517/index.json) · Release 0.13.0+9d451ad4d585
+[Canonical page](https://ai-ux.tedt.org/patterns/UX517/) · [JSON](https://ai-ux.tedt.org/patterns/UX517/index.json) · Release 0.14.0+66422c170f12
 
 Reference.
 

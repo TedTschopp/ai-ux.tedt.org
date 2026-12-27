@@ -4,15 +4,71 @@ Agent coordination
 
 Arrange triggers, actions and decision points visually so a user can inspect and change the process before it runs.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX359/) · [JSON](https://ai-ux.tedt.org/patterns/UX359/index.json) · Release 0.13.0+9d451ad4d585
+[Canonical page](https://ai-ux.tedt.org/patterns/UX359/) · [JSON](https://ai-ux.tedt.org/patterns/UX359/index.json) · Release 0.14.0+66422c170f12
 
 Reference.
 
-No interactive demo, verified tests or verified component package in this release.
+[Try the comparison](https://ai-ux.tedt.org/learn/radio/?pattern=UX359)
+
+Separate editing from execution.
+
+Show plan → Arrange the steps → Plan saved
+
+Use Tab to reach Edit workflow. Choose with Enter or Space. Press Escape where Cancel is available. Announce changes and keep focus with the selected show.
+
+A side-effect-free preview may update immediately.
+
+## Portable code
+
+[ux-rundown-flow](https://ai-ux.tedt.org/downloads/radio-components.zip) · [Host examples](https://ai-ux.tedt.org/downloads/radio-examples.zip)
+
+Web integrations tested with Plain JavaScript, React, Angular, Vue.
+
+These are fictional production tasks. Verify real agent actions, authority and outcomes in a test environment.
+
+## Guidance
+
+Separate editing from execution. Offer keyboard controls for reordering and validate review dependencies before saving a runnable plan.
+
+## Editing runs the workflow
+
+**Impact.** A draft reorder can trigger effects the producer never approved.
+
+**How to check.** Move one step and inspect the action log for a start event.
+
+**Correction.** Split plan editing, validation and starting into distinct actions.
+
+**Regression test.** Reorder and cancel a step. Assert zero run requests.
+
+**Example severity.** High
+
+**Check for false alarms.** A side-effect-free preview may update immediately.
+
+Autonomous agent behavior · Consent
+
+## Review can follow export
+
+**Impact.** An unchecked script could enter the delivery queue.
+
+**How to check.** Try moving the review after export using the keyboard.
+
+**Correction.** Offer move controls, announce the new order and block invalid dependencies.
+
+**Regression test.** Place review last. Check the warning and confirm the prior plan remains intact.
+
+**Example severity.** Medium
+
+**Check for false alarms.** An export into a private review workspace may precede approval.
+
+Accessibility · Trust
+
+## Related patterns
+
+[UX361](../UX361/index.md) · [UX377](../UX377/index.md) · [UX515](../UX515/index.md)
 
 ## Alternate terms
 
-Workflow · Flow Builder · AI Chat / Workflow Builder · Designing for AI agents: 6 UX patterns · Delegation loop · Scaffolding (Part 1)
+review workflow order before a run · Workflow · Flow Builder · AI Chat / Workflow Builder · Designing for AI agents: 6 UX patterns · Delegation loop · Scaffolding (Part 1)
 
 ## Sources
 

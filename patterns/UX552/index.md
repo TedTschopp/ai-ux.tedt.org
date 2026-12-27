@@ -4,7 +4,7 @@ Interface components
 
 Use familiar symbols to identify actions or destinations. Supply text labels where the meaning could be ambiguous.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX552/) · [JSON](https://ai-ux.tedt.org/patterns/UX552/index.json) · Release 0.13.0+9d451ad4d585
+[Canonical page](https://ai-ux.tedt.org/patterns/UX552/) · [JSON](https://ai-ux.tedt.org/patterns/UX552/index.json) · Release 0.14.0+66422c170f12
 
 Reference.
 

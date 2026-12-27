@@ -4,7 +4,7 @@ Progress and monitoring
 
 Show the current step, completed work and remaining items. Update the list when the plan changes.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX195/) · [JSON](https://ai-ux.tedt.org/patterns/UX195/index.json) · Release 0.13.0+9d451ad4d585
+[Canonical page](https://ai-ux.tedt.org/patterns/UX195/) · [JSON](https://ai-ux.tedt.org/patterns/UX195/index.json) · Release 0.14.0+66422c170f12
 
 Reference.
 

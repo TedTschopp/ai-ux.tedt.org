@@ -4,7 +4,7 @@ Search and understanding
 
 Use an image or a selected region as a query to find related objects.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX147/) · [JSON](https://ai-ux.tedt.org/patterns/UX147/index.json) · Release 0.13.0+9d451ad4d585
+[Canonical page](https://ai-ux.tedt.org/patterns/UX147/) · [JSON](https://ai-ux.tedt.org/patterns/UX147/index.json) · Release 0.14.0+66422c170f12
 
 Reference.
 

@@ -1,0 +1,305 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Produce a radio show · AI-UX · Ted Tschopp</title>
+<meta name="description" content="Explore interaction patterns, product examples and design guidance for AI applications.">
+<meta name="color-scheme" content="light dark"><meta name="referrer" content="no-referrer">
+<link rel="canonical" href="https://ai-ux.tedt.org/learn/radio/"><link rel="icon" href="../../assets/favicon.svg">
+<link rel="stylesheet" href="../../assets/header/embed.css"><link rel="stylesheet" href="../../assets/ui.css">
+<script defer src="https://tedt.org/assets/global-header/v1/header.js"></script><script defer src="../../assets/ui.js"></script><link rel="stylesheet" href="../../assets/radio/approval.css"><script defer src="../../assets/radio/load.js"></script></head>
+<body data-root="../../"><a class="skip" href="#main">Skip to content</a>
+<tedt-global-header site="ai-ux" section="tools"><nav class="tedt-header-fallback" aria-label="Primary"><a href="https://tedt.org/">Ted Tschopp</a><a href="../../index.html">Tools</a><a href="../../learn/index.html">Learn</a><a href="../../agents/index.html">AI Library</a></nav></tedt-global-header>
+<div class="local"><div class="wrap subnav"><a href="../../index.html" class="brand" aria-label="AI-UX home"><span class="mark" aria-hidden="true"><i></i><i></i><i></i></span>AI-UX</a>
+<nav aria-label="AI-UX"><a  href="../../index.html">Patterns</a><a aria-current="page" href="../../learn/index.html">Learn</a><a  href="../../sources/index.html">Sources</a><a  href="../../agents/index.html">For agents</a></nav><div class="actions"><a class="saved" href="../../index.html?saved=1" data-saved><svg class="ico" width="16" height="16" viewBox="0 0 384 512" aria-hidden="true" focusable="false"><path fill="currentColor" d="M0 64C0 28.7 28.7 0 64 0L320 0c35.3 0 64 28.7 64 64l0 417.1c0 25.6-28.5 40.8-49.8 26.6L192 412.8 49.8 507.7C28.5 521.9 0 506.6 0 481.1L0 64zM64 48c-8.8 0-16 7.2-16 16l0 387.2 117.4-78.2c16.1-10.7 37.1-10.7 53.2 0L336 451.2 336 64c0-8.8-7.2-16-16-16L64 48z"/></svg> Saved <span data-count>0</span></a>
+<a class="button primary skill" href="../../downloads/ai-ux.zip" download><svg class="ico" width="16" height="16" viewBox="0 0 448 512" aria-hidden="true" focusable="false"><path fill="currentColor" d="M256 32c0-17.7-14.3-32-32-32s-32 14.3-32 32l0 210.7-41.4-41.4c-12.5-12.5-32.8-12.5-45.3 0s-12.5 32.8 0 45.3l96 96c12.5 12.5 32.8 12.5 45.3 0l96-96c12.5-12.5 12.5-32.8 0-45.3s-32.8-12.5-45.3 0L256 242.7 256 32zM64 320c-35.3 0-64 28.7-64 64l0 32c0 35.3 28.7 64 64 64l320 0c35.3 0 64-28.7 64-64l0-32c0-35.3-28.7-64-64-64l-46.9 0-56.6 56.6c-31.2 31.2-81.9 31.2-113.1 0L110.9 320 64 320zm304 56a24 24 0 1 1 0 48 24 24 0 1 1 0-48z"/></svg> <span>Download skill</span></a></div></div></div>
+<main id="main" tabindex="-1" class="wrap"><div class="approval-lab radio-lab">
+  <div class="lab-intro">
+    <div><div class="lab-crumb"><a data-catalog href="../index.html">← Learn</a><span>Interactive comparison</span></div>
+    <h1>Produce a radio show<span class="period">.</span></h1>
+    <p>Direct a team of AI agents. Use either panel to see who gets the work and what changes. Both radio shows run entirely in this browser.</p></div>
+    <label class="run-label">Run with
+      <select id="framework"><option value="javascript">Plain JavaScript</option><option value="react">React</option><option value="angular">Angular</option><option value="vue">Vue</option></select>
+    </label>
+  </div>
+  <nav class="lab-tabs collections" aria-label="Lesson groups">
+    <a data-group="0" href="?pattern=UX359"><span>01</span>Build the workflow</a>
+    <a data-group="1" href="?pattern=UX363"><span>02</span>Assign the team</a>
+    <a data-group="2" href="?pattern=UX370"><span>03</span>Review results</a>
+    <a data-group="3" href="?pattern=UX376"><span>04</span>Control changes</a>
+    <a data-group="4" href="?pattern=UX381"><span>05</span>Hand off work</a>
+  </nav>
+  <nav class="lab-tabs" aria-label="Radio lessons">
+    <a data-lesson="UX359" href="?pattern=UX359">Arrange steps</a>
+    <a data-lesson="UX360" href="?pattern=UX360">Route a clip</a>
+    <a data-lesson="UX361" href="?pattern=UX361">Policy template</a>
+    <a data-lesson="UX362" href="?pattern=UX362">Save a skill</a>
+    <a data-lesson="UX363" href="?pattern=UX363" hidden>Find a specialist</a>
+    <a data-lesson="UX364" href="?pattern=UX364" hidden>Supervisor</a>
+    <a data-lesson="UX365" href="?pattern=UX365" hidden>Reporting lines</a>
+    <a data-lesson="UX366" href="?pattern=UX366" hidden>Choose a worker</a>
+    <a data-lesson="UX367" href="?pattern=UX367" hidden>Trace the route</a>
+    <a data-lesson="UX368" href="?pattern=UX368" hidden>Team desk</a>
+    <a data-lesson="UX369" href="?pattern=UX369" hidden>Presence</a>
+    <a data-lesson="UX370" href="?pattern=UX370" hidden>Join branches</a>
+    <a data-lesson="UX371" href="?pattern=UX371" hidden>Combine slices</a>
+    <a data-lesson="UX372" href="?pattern=UX372" hidden>Compare takes</a>
+    <a data-lesson="UX373" href="?pattern=UX373" hidden>Judge a pair</a>
+    <a data-lesson="UX374" href="?pattern=UX374" hidden>Critique</a>
+    <a data-lesson="UX375" href="?pattern=UX375" hidden>Revision loop</a>
+    <a data-lesson="UX502" href="?pattern=UX502" hidden>Opposing views</a>
+    <a data-lesson="UX376" href="?pattern=UX376" hidden>Plan and act</a>
+    <a data-lesson="UX377" href="?pattern=UX377" hidden>Pipeline</a>
+    <a data-lesson="UX378" href="?pattern=UX378" hidden>One writer</a>
+    <a data-lesson="UX379" href="?pattern=UX379" hidden>Separate drafts</a>
+    <a data-lesson="UX380" href="?pattern=UX380" hidden>Overlapping edits</a>
+    <a data-lesson="UX381" href="?pattern=UX381" hidden>Brief</a>
+    <a data-lesson="UX382" href="?pattern=UX382" hidden>Timeline</a>
+    <a data-lesson="UX383" href="?pattern=UX383" hidden>Messages</a>
+    <a data-lesson="UX384" href="?pattern=UX384" hidden>Fallback</a>
+    <a data-lesson="UX385" href="?pattern=UX385" hidden>Versions</a>
+    <a data-lesson="UX515" href="?pattern=UX515" hidden>Action catalog</a>
+  </nav>
+  <label class="pick">Lesson<select id="lesson">
+    <optgroup label="Build the workflow"><option value="UX359">UX359 · Arrange steps</option><option value="UX360">UX360 · Route a clip</option><option value="UX361">UX361 · Policy template</option><option value="UX362">UX362 · Save a skill</option></optgroup>
+    <optgroup label="Assign the team"><option value="UX363">UX363 · Find a specialist</option><option value="UX364">UX364 · Supervisor</option><option value="UX365">UX365 · Reporting lines</option><option value="UX366">UX366 · Choose a worker</option><option value="UX367">UX367 · Trace the route</option><option value="UX368">UX368 · Team desk</option><option value="UX369">UX369 · Presence</option></optgroup>
+    <optgroup label="Review results"><option value="UX370">UX370 · Join branches</option><option value="UX371">UX371 · Combine slices</option><option value="UX372">UX372 · Compare takes</option><option value="UX373">UX373 · Judge a pair</option><option value="UX374">UX374 · Critique</option><option value="UX375">UX375 · Revision loop</option><option value="UX502">UX502 · Opposing views</option></optgroup>
+    <optgroup label="Control changes"><option value="UX376">UX376 · Plan and act</option><option value="UX377">UX377 · Pipeline</option><option value="UX378">UX378 · One writer</option><option value="UX379">UX379 · Separate drafts</option><option value="UX380">UX380 · Overlapping edits</option></optgroup>
+    <optgroup label="Hand off work"><option value="UX381">UX381 · Brief</option><option value="UX382">UX382 · Timeline</option><option value="UX383">UX383 · Messages</option><option value="UX384">UX384 · Fallback</option><option value="UX385">UX385 · Versions</option><option value="UX515">UX515 · Action catalog</option></optgroup>
+  </select></label>
+  <section aria-labelledby="case-title" class="scenario">
+    <h2 class="visually" id="case-title">Compare production decisions</h2>
+    <div id="runtime"></div>
+    <noscript><p>Enable JavaScript to try the examples. The written guidance is available below.</p></noscript>
+    <details class="event-log"><summary>Review history <span id="step-count">0</span></summary>
+      <ol id="events"></ol></details>
+    <div class="lab-foot"><span>Simulation · Fictional shows</span><span id="host-version"></span></div>
+  </section>
+  <a class="coverage-link" data-catalog href="../../coverage/index.html">Web coverage for all 557 patterns →</a>
+  <section class="lab-note" data-details="UX359">
+<div><h2>Arrange steps</h2><p>Separate editing from execution. Offer keyboard controls for reordering and validate review dependencies before saving a runnable plan.</p>
+<a href="../../patterns/UX359/index.html">UX359 · Workflow builder <svg class="ico" width="16" height="16" viewBox="0 0 512 512" aria-hidden="true" focusable="false"><path fill="currentColor" d="M502.6 278.6c12.5-12.5 12.5-32.8 0-45.3l-160-160c-12.5-12.5-32.8-12.5-45.3 0s-12.5 32.8 0 45.3L402.7 224 32 224c-17.7 0-32 14.3-32 32s14.3 32 32 32l370.7 0-105.4 105.4c-12.5 12.5-12.5 32.8 0 45.3s32.8 12.5 45.3 0l160-160z"/></svg></a></div>
+<div><h3>Try this sequence</h3><ol><li>Edit a three-step show plan without starting the job.</li><li>With Harbor selected, choose Edit workflow → Save plan.</li><li>Put the review after the export. The editor should flag the order and keep the last valid plan.</li></ol></div></section><section class="lab-note" data-details="UX360" hidden>
+<div><h2>Route a clip</h2><p>Show the input, the condition and the chosen branch. Route unknown values to a visible review instead of assuming they pass.</p>
+<a href="../../patterns/UX360/index.html">UX360 · Conditional routing <svg class="ico" width="16" height="16" viewBox="0 0 512 512" aria-hidden="true" focusable="false"><path fill="currentColor" d="M502.6 278.6c12.5-12.5 12.5-32.8 0-45.3l-160-160c-12.5-12.5-32.8-12.5-45.3 0s-12.5 32.8 0 45.3L402.7 224 32 224c-17.7 0-32 14.3-32 32s14.3 32 32 32l370.7 0-105.4 105.4c-12.5 12.5-12.5 32.8 0 45.3s32.8 12.5 45.3 0l160-160z"/></svg></a></div>
+<div><h3>Try this sequence</h3><ol><li>Decide where a 45-second clip belongs using a 30-second limit.</li><li>With Harbor selected, choose Inspect duration → Choose route.</li><li>Shorten the clip to 20 seconds. Then remove its duration and check that the decision waits.</li></ol></div></section><section class="lab-note" data-details="UX361" hidden>
+<div><h2>Policy template</h2><p>Show policy version, scope and inherited constraints before reuse. Ask for a current decision on any new grant.</p>
+<a href="../../patterns/UX361/index.html">UX361 · Reusable workflow policies <svg class="ico" width="16" height="16" viewBox="0 0 512 512" aria-hidden="true" focusable="false"><path fill="currentColor" d="M502.6 278.6c12.5-12.5 12.5-32.8 0-45.3l-160-160c-12.5-12.5-32.8-12.5-45.3 0s-12.5 32.8 0 45.3L402.7 224 32 224c-17.7 0-32 14.3-32 32s14.3 32 32 32l370.7 0-105.4 105.4c-12.5 12.5-12.5 32.8 0 45.3s32.8 12.5 45.3 0l160-160z"/></svg></a></div>
+<div><h3>Try this sequence</h3><ol><li>Copy the station’s review policy into a new show.</li><li>With Harbor selected, choose Inspect template → Apply rules.</li><li>Try an archived template or a different station. Neither should copy prior permission.</li></ol></div></section><section class="lab-note" data-details="UX362" hidden>
+<div><h2>Save a skill</h2><p>Keep only validated steps and named input slots. Exclude the original transcript, participant details and one-time permissions.</p>
+<a href="../../patterns/UX362/index.html">UX362 · Save a workflow as a skill <svg class="ico" width="16" height="16" viewBox="0 0 512 512" aria-hidden="true" focusable="false"><path fill="currentColor" d="M502.6 278.6c12.5-12.5 12.5-32.8 0-45.3l-160-160c-12.5-12.5-32.8-12.5-45.3 0s-12.5 32.8 0 45.3L402.7 224 32 224c-17.7 0-32 14.3-32 32s14.3 32 32 32l370.7 0-105.4 105.4c-12.5 12.5-12.5 32.8 0 45.3s32.8 12.5 45.3 0l160-160z"/></svg></a></div>
+<div><h3>Try this sequence</h3><ol><li>Turn a checked interview workflow into a reusable outline.</li><li>With Harbor selected, choose Review recipe → Save reusable skill.</li><li>Add a private note and inspect the saved fields. A failed rehearsal should stay a draft.</li></ol></div></section><section class="lab-note" data-details="UX363" hidden>
+<div><h2>Find a specialist</h2><p>Match the task to one named skill, limit the handoff to what it needs and keep an accountable owner when a specialist is unavailable.</p>
+<a href="../../patterns/UX363/index.html">UX363 · Specialist routing <svg class="ico" width="16" height="16" viewBox="0 0 512 512" aria-hidden="true" focusable="false"><path fill="currentColor" d="M502.6 278.6c12.5-12.5 12.5-32.8 0-45.3l-160-160c-12.5-12.5-32.8-12.5-45.3 0s-12.5 32.8 0 45.3L402.7 224 32 224c-17.7 0-32 14.3-32 32s14.3 32 32 32l370.7 0-105.4 105.4c-12.5 12.5-12.5 32.8 0 45.3s32.8 12.5 45.3 0l160-160z"/></svg></a></div>
+<div><h3>Try this sequence</h3><ol><li>Route a noisy recording while keeping the producer responsible.</li><li>With Harbor selected, choose Inspect request → Assign specialist.</li><li>Switch to captions, then make that worker unavailable. The producer should keep the task.</li></ol></div></section><section class="lab-note" data-details="UX364" hidden>
+<div><h2>Supervisor</h2><p>Require a returned result and its evidence before closing delegated work. Show the lead’s intervention when progress stops.</p>
+<a href="../../patterns/UX364/index.html">UX364 · Supervisor agent <svg class="ico" width="16" height="16" viewBox="0 0 512 512" aria-hidden="true" focusable="false"><path fill="currentColor" d="M502.6 278.6c12.5-12.5 12.5-32.8 0-45.3l-160-160c-12.5-12.5-32.8-12.5-45.3 0s-12.5 32.8 0 45.3L402.7 224 32 224c-17.7 0-32 14.3-32 32s14.3 32 32 32l370.7 0-105.4 105.4c-12.5 12.5-12.5 32.8 0 45.3s32.8 12.5 45.3 0l160-160z"/></svg></a></div>
+<div><h3>Try this sequence</h3><ol><li>Have the lead check the editor’s result before closing the job.</li><li>With Harbor selected, choose Read worker report → Review return.</li><li>Block the editor or withhold its evidence. The supervisor should keep the assignment open.</li></ol></div></section><section class="lab-note" data-details="UX365" hidden>
+<div><h2>Reporting lines</h2><p>Show the reporting line in text and visually. Effective scope is limited by the whole chain, including any narrower role in the middle.</p>
+<a href="../../patterns/UX365/index.html">UX365 · Agent hierarchy <svg class="ico" width="16" height="16" viewBox="0 0 512 512" aria-hidden="true" focusable="false"><path fill="currentColor" d="M502.6 278.6c12.5-12.5 12.5-32.8 0-45.3l-160-160c-12.5-12.5-32.8-12.5-45.3 0s-12.5 32.8 0 45.3L402.7 224 32 224c-17.7 0-32 14.3-32 32s14.3 32 32 32l370.7 0-105.4 105.4c-12.5 12.5-12.5 32.8 0 45.3s32.8 12.5 45.3 0l160-160z"/></svg></a></div>
+<div><h3>Try this sequence</h3><ol><li>Trace which tasks the assistant can inherit from the producer.</li><li>With Harbor selected, choose Expand team → Check assigned scope.</li><li>Request publishing or remove the parent. Neither action should expand the assistant’s role.</li></ol></div></section><section class="lab-note" data-details="UX366" hidden>
+<div><h2>Choose a worker</h2><p>Show the worker’s capability, location and scope before selection. A preferred worker must still qualify for the current material.</p>
+<a href="../../patterns/UX366/index.html">UX366 · Subagent selection <svg class="ico" width="16" height="16" viewBox="0 0 512 512" aria-hidden="true" focusable="false"><path fill="currentColor" d="M502.6 278.6c12.5-12.5 12.5-32.8 0-45.3l-160-160c-12.5-12.5-32.8-12.5-45.3 0s-12.5 32.8 0 45.3L402.7 224 32 224c-17.7 0-32 14.3-32 32s14.3 32 32 32l370.7 0-105.4 105.4c-12.5 12.5-12.5 32.8 0 45.3s32.8 12.5 45.3 0l160-160z"/></svg></a></div>
+<div><h3>Try this sequence</h3><ol><li>Choose where to caption a restricted interview.</li><li>With Harbor selected, choose Compare workers → Select worker.</li><li>Choose the remote worker or remove caption support. The assignment should stay local and wait.</li></ol></div></section><section class="lab-note" data-details="UX367" hidden>
+<div><h2>Trace the route</h2><p>Give each connection a direction and a text equivalent. Identify missing inputs and unexpected cycles before offering a run.</p>
+<a href="../../patterns/UX367/index.html">UX367 · Orchestration diagram <svg class="ico" width="16" height="16" viewBox="0 0 512 512" aria-hidden="true" focusable="false"><path fill="currentColor" d="M502.6 278.6c12.5-12.5 12.5-32.8 0-45.3l-160-160c-12.5-12.5-32.8-12.5-45.3 0s-12.5 32.8 0 45.3L402.7 224 32 224c-17.7 0-32 14.3-32 32s14.3 32 32 32l370.7 0-105.4 105.4c-12.5 12.5-12.5 32.8 0 45.3s32.8 12.5 45.3 0l160-160z"/></svg></a></div>
+<div><h3>Try this sequence</h3><ol><li>Trace the path from a recording through edits to review.</li><li>With Harbor selected, choose Trace inputs → Check path.</li><li>Loop the last step to an earlier one. Then remove the source and check for a different explanation.</li></ol></div></section><section class="lab-note" data-details="UX368" hidden>
+<div><h2>Team desk</h2><p>Keep owners, tasks and outputs together under a stable assignment identifier. Withhold unrelated payloads even when the display name matches.</p>
+<a href="../../patterns/UX368/index.html">UX368 · Multi-agent workspace <svg class="ico" width="16" height="16" viewBox="0 0 512 512" aria-hidden="true" focusable="false"><path fill="currentColor" d="M502.6 278.6c12.5-12.5 12.5-32.8 0-45.3l-160-160c-12.5-12.5-32.8-12.5-45.3 0s-12.5 32.8 0 45.3L402.7 224 32 224c-17.7 0-32 14.3-32 32s14.3 32 32 32l370.7 0-105.4 105.4c-12.5 12.5-12.5 32.8 0 45.3s32.8 12.5 45.3 0l160-160z"/></svg></a></div>
+<div><h3>Try this sequence</h3><ol><li>Separate current show work from a late update to another desk.</li><li>With Harbor selected, choose Inspect updates → Collect current work.</li><li>Add an old result or open an empty desk. Only work for this assignment should be visible.</li></ol></div></section><section class="lab-note" data-details="UX369" hidden>
+<div><h2>Presence</h2><p>Limit presence to shared activity with a current timestamp. Distinguish people from agents and show status in text without exposing hidden work.</p>
+<a href="../../patterns/UX369/index.html">UX369 · Live collaborator presence <svg class="ico" width="16" height="16" viewBox="0 0 512 512" aria-hidden="true" focusable="false"><path fill="currentColor" d="M502.6 278.6c12.5-12.5 12.5-32.8 0-45.3l-160-160c-12.5-12.5-32.8-12.5-45.3 0s-12.5 32.8 0 45.3L402.7 224 32 224c-17.7 0-32 14.3-32 32s14.3 32 32 32l370.7 0-105.4 105.4c-12.5 12.5-12.5 32.8 0 45.3s32.8 12.5 45.3 0l160-160z"/></svg></a></div>
+<div><h3>Try this sequence</h3><ol><li>Check who is still editing the script without broadcasting private activity.</li><li>With Harbor selected, choose See collaborators → Refresh presence.</li><li>Advance the clock beyond the presence window. Opting out should also remove the location.</li></ol></div></section><section class="lab-note" data-details="UX370" hidden>
+<div><h2>Join branches</h2><p>Label each branch and keep partial results intact. Require all expected outputs from this run before declaring the package ready.</p>
+<a href="../../patterns/UX370/index.html">UX370 · Parallel tasks and merge <svg class="ico" width="16" height="16" viewBox="0 0 512 512" aria-hidden="true" focusable="false"><path fill="currentColor" d="M502.6 278.6c12.5-12.5 12.5-32.8 0-45.3l-160-160c-12.5-12.5-32.8-12.5-45.3 0s-12.5 32.8 0 45.3L402.7 224 32 224c-17.7 0-32 14.3-32 32s14.3 32 32 32l370.7 0-105.4 105.4c-12.5 12.5-12.5 32.8 0 45.3s32.8 12.5 45.3 0l160-160z"/></svg></a></div>
+<div><h3>Try this sequence</h3><ol><li>Collect a script and captions that finish at different times.</li><li>With Harbor selected, choose Inspect branches → Collect both.</li><li>Delay or fail the captions. The script should remain available while the package stays incomplete.</li></ol></div></section><section class="lab-note" data-details="UX371" hidden>
+<div><h2>Combine slices</h2><p>Track expected partition IDs, report coverage and reject conflicting or missing results. A repeated response must not inflate totals.</p>
+<a href="../../patterns/UX371/index.html">UX371 · Partition and aggregate <svg class="ico" width="16" height="16" viewBox="0 0 512 512" aria-hidden="true" focusable="false"><path fill="currentColor" d="M502.6 278.6c12.5-12.5 12.5-32.8 0-45.3l-160-160c-12.5-12.5-32.8-12.5-45.3 0s-12.5 32.8 0 45.3L402.7 224 32 224c-17.7 0-32 14.3-32 32s14.3 32 32 32l370.7 0-105.4 105.4c-12.5 12.5-12.5 32.8 0 45.3s32.8 12.5 45.3 0l160-160z"/></svg></a></div>
+<div><h3>Try this sequence</h3><ol><li>Count three transcript sections once each across retries.</li><li>With Harbor selected, choose Review slices → Combine sections.</li><li>Repeat the second slice. Then remove the last one and check that the partial count stays visible.</li></ol></div></section><section class="lab-note" data-details="UX372" hidden>
+<div><h2>Compare takes</h2><p>Keep drafts independent and label authors and differences. Make selection explicit and preserve both candidates until the user discards one.</p>
+<a href="../../patterns/UX372/index.html">UX372 · Independent attempts <svg class="ico" width="16" height="16" viewBox="0 0 512 512" aria-hidden="true" focusable="false"><path fill="currentColor" d="M502.6 278.6c12.5-12.5 12.5-32.8 0-45.3l-160-160c-12.5-12.5-32.8-12.5-45.3 0s-12.5 32.8 0 45.3L402.7 224 32 224c-17.7 0-32 14.3-32 32s14.3 32 32 32l370.7 0-105.4 105.4c-12.5 12.5-12.5 32.8 0 45.3s32.8 12.5 45.3 0l160-160z"/></svg></a></div>
+<div><h3>Try this sequence</h3><ol><li>Pick an opening line from two separately written takes.</li><li>With Harbor selected, choose Read both takes → Keep selection.</li><li>Choose B or defer. The alternative should stay available without silently replacing the selection.</li></ol></div></section><section class="lab-note" data-details="UX373" hidden>
+<div><h2>Judge a pair</h2><p>Name the criterion, show comparable evidence and explain who advances. Keep ties and missing evidence open for review.</p>
+<a href="../../patterns/UX373/index.html">UX373 · Pairwise judging <svg class="ico" width="16" height="16" viewBox="0 0 512 512" aria-hidden="true" focusable="false"><path fill="currentColor" d="M502.6 278.6c12.5-12.5 12.5-32.8 0-45.3l-160-160c-12.5-12.5-32.8-12.5-45.3 0s-12.5 32.8 0 45.3L402.7 224 32 224c-17.7 0-32 14.3-32 32s14.3 32 32 32l370.7 0-105.4 105.4c-12.5 12.5-12.5 32.8 0 45.3s32.8 12.5 45.3 0l160-160z"/></svg></a></div>
+<div><h3>Try this sequence</h3><ol><li>Choose the shorter intro under a stated timing rule.</li><li>With Harbor selected, choose Compare durations → Judge this pair.</li><li>Make the durations equal or remove a measurement. Neither case should produce a winner.</li></ol></div></section><section class="lab-note" data-details="UX374" hidden>
+<div><h2>Critique</h2><p>Tie a critique to its reviewer and exact draft. Preserve the proposed change separately until the writer accepts it.</p>
+<a href="../../patterns/UX374/index.html">UX374 · Independent critique <svg class="ico" width="16" height="16" viewBox="0 0 512 512" aria-hidden="true" focusable="false"><path fill="currentColor" d="M502.6 278.6c12.5-12.5 12.5-32.8 0-45.3l-160-160c-12.5-12.5-32.8-12.5-45.3 0s-12.5 32.8 0 45.3L402.7 224 32 224c-17.7 0-32 14.3-32 32s14.3 32 32 32l370.7 0-105.4 105.4c-12.5 12.5-12.5 32.8 0 45.3s32.8 12.5 45.3 0l160-160z"/></svg></a></div>
+<div><h3>Try this sequence</h3><ol><li>Ask a second editor to flag an unsupported date in a draft.</li><li>With Harbor selected, choose Check reviewer → Record critique.</li><li>Select the author as reviewer or change the draft after review. Prior feedback cannot certify the edit.</li></ol></div></section><section class="lab-note" data-details="UX375" hidden>
+<div><h2>Revision loop</h2><p>Show the goal, current result and remaining attempts. Stop on success or a defined limit and offer a manual path when progress stalls.</p>
+<a href="../../patterns/UX375/index.html">UX375 · Self-review cycle <svg class="ico" width="16" height="16" viewBox="0 0 512 512" aria-hidden="true" focusable="false"><path fill="currentColor" d="M502.6 278.6c12.5-12.5 12.5-32.8 0-45.3l-160-160c-12.5-12.5-32.8-12.5-45.3 0s-12.5 32.8 0 45.3L402.7 224 32 224c-17.7 0-32 14.3-32 32s14.3 32 32 32l370.7 0-105.4 105.4c-12.5 12.5-12.5 32.8 0 45.3s32.8 12.5 45.3 0l160-160z"/></svg></a></div>
+<div><h3>Try this sequence</h3><ol><li>Shorten a script to 30 words with at most two revisions.</li><li>With Harbor selected, choose Review word count → Revise once.</li><li>Keep the draft over budget and try the last attempt. The loop should exit for a person to review.</li></ol></div></section><section class="lab-note" data-details="UX502" hidden>
+<div><h2>Opposing views</h2><p>Represent opposing proposals with their supporting observations and tradeoffs. Keep the decision with the designated reviewer.</p>
+<a href="../../patterns/UX502/index.html">UX502 · Competing proposals <svg class="ico" width="16" height="16" viewBox="0 0 512 512" aria-hidden="true" focusable="false"><path fill="currentColor" d="M502.6 278.6c12.5-12.5 12.5-32.8 0-45.3l-160-160c-12.5-12.5-32.8-12.5-45.3 0s-12.5 32.8 0 45.3L402.7 224 32 224c-17.7 0-32 14.3-32 32s14.3 32 32 32l370.7 0-105.4 105.4c-12.5 12.5-12.5 32.8 0 45.3s32.8 12.5 45.3 0l160-160z"/></svg></a></div>
+<div><h3>Try this sequence</h3><ol><li>Weigh a live guest against a recorded interview for the show.</li><li>With Harbor selected, choose Hear both views → Send to reviewer.</li><li>Withdraw one view. Then request evidence and verify that no choice was approved automatically.</li></ol></div></section><section class="lab-note" data-details="UX376" hidden>
+<div><h2>Plan and act</h2><p>Show the observable result of each action and its effect on the next step. Keep incomplete work pending when evidence is unavailable.</p>
+<a href="../../patterns/UX376/index.html">UX376 · Plan and act in steps <svg class="ico" width="16" height="16" viewBox="0 0 512 512" aria-hidden="true" focusable="false"><path fill="currentColor" d="M502.6 278.6c12.5-12.5 12.5-32.8 0-45.3l-160-160c-12.5-12.5-32.8-12.5-45.3 0s-12.5 32.8 0 45.3L402.7 224 32 224c-17.7 0-32 14.3-32 32s14.3 32 32 32l370.7 0-105.4 105.4c-12.5 12.5-12.5 32.8 0 45.3s32.8 12.5 45.3 0l160-160z"/></svg></a></div>
+<div><h3>Try this sequence</h3><ol><li>Choose the next edit after listening for a gap in a clip.</li><li>With Harbor selected, choose Inspect the plan → Read observation.</li><li>Find a gap and watch the plan change. Lose the observation and check that the next step waits.</li></ol></div></section><section class="lab-note" data-details="UX377" hidden>
+<div><h2>Pipeline</h2><p>Show the input version and output for each stage. Continue only from a successful result that matches the expected predecessor.</p>
+<a href="../../patterns/UX377/index.html">UX377 · Sequential pipeline <svg class="ico" width="16" height="16" viewBox="0 0 512 512" aria-hidden="true" focusable="false"><path fill="currentColor" d="M502.6 278.6c12.5-12.5 12.5-32.8 0-45.3l-160-160c-12.5-12.5-32.8-12.5-45.3 0s-12.5 32.8 0 45.3L402.7 224 32 224c-17.7 0-32 14.3-32 32s14.3 32 32 32l370.7 0-105.4 105.4c-12.5 12.5-12.5 32.8 0 45.3s32.8 12.5 45.3 0l160-160z"/></svg></a></div>
+<div><h3>Try this sequence</h3><ol><li>Follow a transcript through editing and captioning.</li><li>With Harbor selected, choose Inspect stages → Prepare captions.</li><li>Try a previous revision or a failed transcript. Captioning should wait for the current output.</li></ol></div></section><section class="lab-note" data-details="UX378" hidden>
+<div><h2>One writer</h2><p>Identify the current writer and separate suggestions from applied changes. Require an up-to-date host decision before representing a write as complete.</p>
+<a href="../../patterns/UX378/index.html">UX378 · Single writer <svg class="ico" width="16" height="16" viewBox="0 0 512 512" aria-hidden="true" focusable="false"><path fill="currentColor" d="M502.6 278.6c12.5-12.5 12.5-32.8 0-45.3l-160-160c-12.5-12.5-32.8-12.5-45.3 0s-12.5 32.8 0 45.3L402.7 224 32 224c-17.7 0-32 14.3-32 32s14.3 32 32 32l370.7 0-105.4 105.4c-12.5 12.5-12.5 32.8 0 45.3s32.8 12.5 45.3 0l160-160z"/></svg></a></div>
+<div><h3>Try this sequence</h3><ol><li>Let the producer apply a suggested change to the rundown.</li><li>With Harbor selected, choose Review suggestion → Try the edit.</li><li>Act as the adviser or reassign ownership. An earlier writer should lose the ability to apply the suggestion.</li></ol></div></section><section class="lab-note" data-details="UX379" hidden>
+<div><h2>Separate drafts</h2><p>Give each attempt a separate workspace. Show destination and selected material before an explicit transfer and never treat local notes as shared.</p>
+<a href="../../patterns/UX379/index.html">UX379 · Isolated workspaces <svg class="ico" width="16" height="16" viewBox="0 0 512 512" aria-hidden="true" focusable="false"><path fill="currentColor" d="M502.6 278.6c12.5-12.5 12.5-32.8 0-45.3l-160-160c-12.5-12.5-32.8-12.5-45.3 0s-12.5 32.8 0 45.3L402.7 224 32 224c-17.7 0-32 14.3-32 32s14.3 32 32 32l370.7 0-105.4 105.4c-12.5 12.5-12.5 32.8 0 45.3s32.8 12.5 45.3 0l160-160z"/></svg></a></div>
+<div><h3>Try this sequence</h3><ol><li>Compare two edits without copying private scratch notes.</li><li>With Harbor selected, choose Inspect workspaces → Copy selected line.</li><li>Select a private line or cancel the transfer. Neither should update the other draft.</li></ol></div></section><section class="lab-note" data-details="UX380" hidden>
+<div><h2>Overlapping edits</h2><p>Compare the same base revision and identify the affected field and editors. Keep both values until someone resolves an overlap.</p>
+<a href="../../patterns/UX380/index.html">UX380 · Conflict detection <svg class="ico" width="16" height="16" viewBox="0 0 512 512" aria-hidden="true" focusable="false"><path fill="currentColor" d="M502.6 278.6c12.5-12.5 12.5-32.8 0-45.3l-160-160c-12.5-12.5-32.8-12.5-45.3 0s-12.5 32.8 0 45.3L402.7 224 32 224c-17.7 0-32 14.3-32 32s14.3 32 32 32l370.7 0-105.4 105.4c-12.5 12.5-12.5 32.8 0 45.3s32.8 12.5 45.3 0l160-160z"/></svg></a></div>
+<div><h3>Try this sequence</h3><ol><li>Check which lines two editors changed before combining their drafts.</li><li>With Harbor selected, choose Compare edits → Check for overlap.</li><li>Move both edits onto the same line, then change the baseline. Distinguish a real conflict from an outdated comparison.</li></ol></div></section><section class="lab-note" data-details="UX381" hidden>
+<div><h2>Brief</h2><p>Pass only the goal, decision, necessary evidence and remaining work to the intended recipient. Explain what is missing before transfer.</p>
+<a href="../../patterns/UX381/index.html">UX381 · Handoff brief <svg class="ico" width="16" height="16" viewBox="0 0 512 512" aria-hidden="true" focusable="false"><path fill="currentColor" d="M502.6 278.6c12.5-12.5 12.5-32.8 0-45.3l-160-160c-12.5-12.5-32.8-12.5-45.3 0s-12.5 32.8 0 45.3L402.7 224 32 224c-17.7 0-32 14.3-32 32s14.3 32 32 32l370.7 0-105.4 105.4c-12.5 12.5-12.5 32.8 0 45.3s32.8 12.5 45.3 0l160-160z"/></svg></a></div>
+<div><h3>Try this sequence</h3><ol><li>Pass the goal, source and unresolved question to the next editor.</li><li>With Harbor selected, choose Preview brief → Prepare handoff.</li><li>Include a private note and check the outgoing fields. Removing the source should hold the brief.</li></ol></div></section><section class="lab-note" data-details="UX382" hidden>
+<div><h2>Timeline</h2><p>Distinguish an offered handoff from a completed one. Order the events, show what moved and retain the previous owner until acceptance.</p>
+<a href="../../patterns/UX382/index.html">UX382 · Handoff timeline <svg class="ico" width="16" height="16" viewBox="0 0 512 512" aria-hidden="true" focusable="false"><path fill="currentColor" d="M502.6 278.6c12.5-12.5 12.5-32.8 0-45.3l-160-160c-12.5-12.5-32.8-12.5-45.3 0s-12.5 32.8 0 45.3L402.7 224 32 224c-17.7 0-32 14.3-32 32s14.3 32 32 32l370.7 0-105.4 105.4c-12.5 12.5-12.5 32.8 0 45.3s32.8 12.5 45.3 0l160-160z"/></svg></a></div>
+<div><h3>Try this sequence</h3><ol><li>Identify the owner after offering the script to the next shift.</li><li>With Harbor selected, choose Review events → Check acceptance.</li><li>Leave the offer open or decline it. The original producer should remain responsible.</li></ol></div></section><section class="lab-note" data-details="UX383" hidden>
+<div><h2>Messages</h2><p>Show who asked, who answered and which request the response addresses. Keep unmatched messages separate and private context out of the thread.</p>
+<a href="../../patterns/UX383/index.html">UX383 · Inter-agent messages <svg class="ico" width="16" height="16" viewBox="0 0 512 512" aria-hidden="true" focusable="false"><path fill="currentColor" d="M502.6 278.6c12.5-12.5 12.5-32.8 0-45.3l-160-160c-12.5-12.5-32.8-12.5-45.3 0s-12.5 32.8 0 45.3L402.7 224 32 224c-17.7 0-32 14.3-32 32s14.3 32 32 32l370.7 0-105.4 105.4c-12.5 12.5-12.5 32.8 0 45.3s32.8 12.5 45.3 0l160-160z"/></svg></a></div>
+<div><h3>Try this sequence</h3><ol><li>Find the response to a timing question among unrelated replies.</li><li>With Harbor selected, choose Inspect exchange → Find the reply.</li><li>Add a newer but unrelated response. Withdraw the matching reply and check for an unanswered question.</li></ol></div></section><section class="lab-note" data-details="UX384" hidden>
+<div><h2>Fallback</h2><p>Describe the selected model, fallback reason and impact. Recheck the destination and permitted data before allowing a backup route.</p>
+<a href="../../patterns/UX384/index.html">UX384 · Model routing and fallback <svg class="ico" width="16" height="16" viewBox="0 0 512 512" aria-hidden="true" focusable="false"><path fill="currentColor" d="M502.6 278.6c12.5-12.5 12.5-32.8 0-45.3l-160-160c-12.5-12.5-32.8-12.5-45.3 0s-12.5 32.8 0 45.3L402.7 224 32 224c-17.7 0-32 14.3-32 32s14.3 32 32 32l370.7 0-105.4 105.4c-12.5 12.5-12.5 32.8 0 45.3s32.8 12.5 45.3 0l160-160z"/></svg></a></div>
+<div><h3>Try this sequence</h3><ol><li>Choose a permitted backup when a caption model stops responding.</li><li>With Harbor selected, choose Review model options → Use available model.</li><li>Simulate an outage and read the quality change. Block the backup and confirm that nothing was sent.</li></ol></div></section><section class="lab-note" data-details="UX385" hidden>
+<div><h2>Versions</h2><p>Identify the deployed behavior, previous version and rollout scope. Show a measured result and a verified rollback path before widening release.</p>
+<a href="../../patterns/UX385/index.html">UX385 · Agent releases <svg class="ico" width="16" height="16" viewBox="0 0 512 512" aria-hidden="true" focusable="false"><path fill="currentColor" d="M502.6 278.6c12.5-12.5 12.5-32.8 0-45.3l-160-160c-12.5-12.5-32.8-12.5-45.3 0s-12.5 32.8 0 45.3L402.7 224 32 224c-17.7 0-32 14.3-32 32s14.3 32 32 32l370.7 0-105.4 105.4c-12.5 12.5-12.5 32.8 0 45.3s32.8 12.5 45.3 0l160-160z"/></svg></a></div>
+<div><h3>Try this sequence</h3><ol><li>Review a captioning change tested on a small share of shows.</li><li>With Harbor selected, choose Inspect rollout → Check sample.</li><li>Report errors and inspect the restored version. With no health data the rollout should pause.</li></ol></div></section><section class="lab-note" data-details="UX515" hidden>
+<div><h2>Action catalog</h2><p>Describe inputs, scope, effects and return evidence for each action. Discovery grants no authority. Wait for a matching service result before displaying a completed change.</p>
+<a href="../../patterns/UX515/index.html">UX515 · Agent-accessible actions <svg class="ico" width="16" height="16" viewBox="0 0 512 512" aria-hidden="true" focusable="false"><path fill="currentColor" d="M502.6 278.6c12.5-12.5 12.5-32.8 0-45.3l-160-160c-12.5-12.5-32.8-12.5-45.3 0s-12.5 32.8 0 45.3L402.7 224 32 224c-17.7 0-32 14.3-32 32s14.3 32 32 32l370.7 0-105.4 105.4c-12.5 12.5-12.5 32.8 0 45.3s32.8 12.5 45.3 0l160-160z"/></svg></a></div>
+<div><h3>Try this sequence</h3><ol><li>Inspect a documented request to create a draft for one show.</li><li>With Harbor selected, choose Inspect contract → Simulate request.</li><li>Remove a required field or revoke permission. A listed action alone should never produce success.</li></ol></div></section>
+  <section class="code-area" id="reuse" aria-label="Reusable agent coordination controls">
+    <div class="code-head"><div><h2>Use these components</h2>
+      <p>Reuse your design system or try the 29 portable controls. Supply your own task state, permissions and receipts.</p></div>
+      <div class="lab-downloads"><a data-catalog class="button primary" href="../../downloads/radio-components.zip" download>↓ Components</a>
+      <a data-catalog class="button" href="../../downloads/radio-examples.zip" download>↓ Example apps</a></div>
+    </div>
+    <details data-host-code="javascript"><summary>View the running host code</summary>
+<div class="code-top"><span>examples/javascript.js</span><button class="button" data-copy-source="src-javascript">Select code</button></div>
+<pre tabindex="0"><code id="src-javascript">import {session,start} from &#x27;../lab/ui.js&#x27;;
+const host=session(),root=document.querySelector(&#x27;#runtime&#x27;);
+const toolbar=document.createElement(&#x27;radio-controls&#x27;);
+root.append(toolbar);
+const panels=[&#x27;bad&#x27;,&#x27;good&#x27;].map(side=&gt;{
+ const panel=document.createElement(&#x27;radio-panel&#x27;);
+ panel.dataset.side=side;root.append(panel);return panel;
+});
+function render(v){
+ toolbar.view=v;
+ for(const panel of panels){
+  panel.view=v;
+  if(v.closed){panel.replaceChildren();continue}
+  if(!panel.firstElementChild)panel.append(document.createElement(v.tag));
+  panel.firstElementChild.model=v[panel.dataset.side];
+ }
+}
+root.addEventListener(&#x27;ux-radio&#x27;,e=&gt;{
+ const side=e.target.closest(&#x27;radio-panel&#x27;)?.dataset.side||e.detail.side;
+ render(host.dispatch({...e.detail,side}));
+});
+render(host.view());
+start(&#x27;javascript&#x27;,&#x27;Browser APIs&#x27;);
+</code></pre></details><details data-host-code="react" hidden><summary>View the running host code</summary>
+<div class="code-top"><span>examples/react.jsx</span><button class="button" data-copy-source="src-react">Select code</button></div>
+<pre tabindex="0"><code id="src-react">import React,{useState} from &#x27;react&#x27;;
+import {createRoot} from &#x27;react-dom/client&#x27;;
+import {session,start} from &#x27;../lab/ui.js&#x27;;
+function RadioExample(){
+ const [host]=useState(session);
+ const [v,setView]=useState(()=&gt;host.view());
+ const act=side=&gt;event=&gt;setView(host.dispatch({...event.detail,side:side||event.detail.side}));
+ const Control=v.tag;
+ return &lt;&gt;
+   &lt;radio-controls view={v} onux-radio={act()}/&gt;
+   {[&#x27;bad&#x27;,&#x27;good&#x27;].map(side=&gt;
+    &lt;radio-panel key={side} data-side={side} view={v} onux-radio={act(side)}&gt;
+     {!v.closed&amp;&amp;&lt;Control model={v[side]}/&gt;}
+    &lt;/radio-panel&gt;)}
+ &lt;/&gt;;
+}
+createRoot(document.getElementById(&#x27;runtime&#x27;)).render(&lt;RadioExample/&gt;);
+start(&#x27;react&#x27;,&#x27;React &#x27;+React.version);
+</code></pre></details><details data-host-code="angular" hidden><summary>View the running host code</summary>
+<div class="code-top"><span>examples/angular.ts</span><button class="button" data-copy-source="src-angular">Select code</button></div>
+<pre tabindex="0"><code id="src-angular">import {Component,CUSTOM_ELEMENTS_SCHEMA,signal,VERSION,provideZonelessChangeDetection} from &#x27;@angular/core&#x27;;
+import {bootstrapApplication} from &#x27;@angular/platform-browser&#x27;;
+import {session,start} from &#x27;../lab/ui.js&#x27;;
+
+@Component({
+ standalone:true,selector:&#x27;#runtime&#x27;,schemas:[CUSTOM_ELEMENTS_SCHEMA],
+ template:`
+   &lt;radio-controls [view]=&quot;view()&quot; (ux-radio)=&quot;act($event)&quot;&gt;&lt;/radio-controls&gt;
+   @for(side of sides;track side){
+     &lt;radio-panel [attr.data-side]=&quot;side&quot; [view]=&quot;view()&quot; (ux-radio)=&quot;act($event,side)&quot;&gt;
+       @if(!view().closed){
+          @switch(view().id){
+            @case (&quot;UX359&quot;) { &lt;ux-rundown-flow [model]=&quot;view()[side]&quot;&gt;&lt;/ux-rundown-flow&gt; }
+            @case (&quot;UX360&quot;) { &lt;ux-branch-choice [model]=&quot;view()[side]&quot;&gt;&lt;/ux-branch-choice&gt; }
+            @case (&quot;UX361&quot;) { &lt;ux-policy-template [model]=&quot;view()[side]&quot;&gt;&lt;/ux-policy-template&gt; }
+            @case (&quot;UX362&quot;) { &lt;ux-skill-recipe [model]=&quot;view()[side]&quot;&gt;&lt;/ux-skill-recipe&gt; }
+            @case (&quot;UX363&quot;) { &lt;ux-specialist-route [model]=&quot;view()[side]&quot;&gt;&lt;/ux-specialist-route&gt; }
+            @case (&quot;UX364&quot;) { &lt;ux-producer-review [model]=&quot;view()[side]&quot;&gt;&lt;/ux-producer-review&gt; }
+            @case (&quot;UX365&quot;) { &lt;ux-agent-tree [model]=&quot;view()[side]&quot;&gt;&lt;/ux-agent-tree&gt; }
+            @case (&quot;UX366&quot;) { &lt;ux-worker-picker [model]=&quot;view()[side]&quot;&gt;&lt;/ux-worker-picker&gt; }
+            @case (&quot;UX367&quot;) { &lt;ux-dependency-map [model]=&quot;view()[side]&quot;&gt;&lt;/ux-dependency-map&gt; }
+            @case (&quot;UX368&quot;) { &lt;ux-shared-desk [model]=&quot;view()[side]&quot;&gt;&lt;/ux-shared-desk&gt; }
+            @case (&quot;UX369&quot;) { &lt;ux-presence-list [model]=&quot;view()[side]&quot;&gt;&lt;/ux-presence-list&gt; }
+            @case (&quot;UX370&quot;) { &lt;ux-parallel-join [model]=&quot;view()[side]&quot;&gt;&lt;/ux-parallel-join&gt; }
+            @case (&quot;UX371&quot;) { &lt;ux-slice-count [model]=&quot;view()[side]&quot;&gt;&lt;/ux-slice-count&gt; }
+            @case (&quot;UX372&quot;) { &lt;ux-take-selection [model]=&quot;view()[side]&quot;&gt;&lt;/ux-take-selection&gt; }
+            @case (&quot;UX373&quot;) { &lt;ux-pair-review [model]=&quot;view()[side]&quot;&gt;&lt;/ux-pair-review&gt; }
+            @case (&quot;UX374&quot;) { &lt;ux-independent-editor [model]=&quot;view()[side]&quot;&gt;&lt;/ux-independent-editor&gt; }
+            @case (&quot;UX375&quot;) { &lt;ux-revision-cycle [model]=&quot;view()[side]&quot;&gt;&lt;/ux-revision-cycle&gt; }
+            @case (&quot;UX502&quot;) { &lt;ux-proposal-review [model]=&quot;view()[side]&quot;&gt;&lt;/ux-proposal-review&gt; }
+            @case (&quot;UX376&quot;) { &lt;ux-observation-step [model]=&quot;view()[side]&quot;&gt;&lt;/ux-observation-step&gt; }
+            @case (&quot;UX377&quot;) { &lt;ux-stage-chain [model]=&quot;view()[side]&quot;&gt;&lt;/ux-stage-chain&gt; }
+            @case (&quot;UX378&quot;) { &lt;ux-single-editor [model]=&quot;view()[side]&quot;&gt;&lt;/ux-single-editor&gt; }
+            @case (&quot;UX379&quot;) { &lt;ux-draft-boundary [model]=&quot;view()[side]&quot;&gt;&lt;/ux-draft-boundary&gt; }
+            @case (&quot;UX380&quot;) { &lt;ux-edit-conflict [model]=&quot;view()[side]&quot;&gt;&lt;/ux-edit-conflict&gt; }
+            @case (&quot;UX381&quot;) { &lt;ux-handoff-packet [model]=&quot;view()[side]&quot;&gt;&lt;/ux-handoff-packet&gt; }
+            @case (&quot;UX382&quot;) { &lt;ux-ownership-trail [model]=&quot;view()[side]&quot;&gt;&lt;/ux-ownership-trail&gt; }
+            @case (&quot;UX383&quot;) { &lt;ux-reply-thread [model]=&quot;view()[side]&quot;&gt;&lt;/ux-reply-thread&gt; }
+            @case (&quot;UX384&quot;) { &lt;ux-model-fallback [model]=&quot;view()[side]&quot;&gt;&lt;/ux-model-fallback&gt; }
+            @case (&quot;UX385&quot;) { &lt;ux-release-track [model]=&quot;view()[side]&quot;&gt;&lt;/ux-release-track&gt; }
+            @case (&quot;UX515&quot;) { &lt;ux-action-offer [model]=&quot;view()[side]&quot;&gt;&lt;/ux-action-offer&gt; }
+          }
+       }
+     &lt;/radio-panel&gt;
+   }`
+})
+class RadioExample{
+ private host=session();
+ readonly sides=[&#x27;bad&#x27;,&#x27;good&#x27;] as const;
+ readonly view=signal(this.host.view());
+ act(event:Event,side?:string){
+   const detail=(event as CustomEvent).detail;
+   this.view.set(this.host.dispatch({...detail,side:side||detail.side}));
+ }
+}
+bootstrapApplication(RadioExample,{providers:[provideZonelessChangeDetection()]})
+ .then(()=&gt;start(&#x27;angular&#x27;,&#x27;Angular &#x27;+VERSION.full));
+</code></pre></details><details data-host-code="vue" hidden><summary>View the running host code</summary>
+<div class="code-top"><span>examples/vue.js</span><button class="button" data-copy-source="src-vue">Select code</button></div>
+<pre tabindex="0"><code id="src-vue">import {createApp,h,shallowRef,version} from &#x27;vue&#x27;;
+import {session,start} from &#x27;../lab/ui.js&#x27;;
+createApp({
+ setup(){
+  const host=session(),view=shallowRef(host.view());
+  const act=side=&gt;event=&gt;{
+    const detail=event.detail;
+    view.value=host.dispatch({...detail,side:side||detail.side});
+  };
+  return ()=&gt;{
+   const v=view.value;
+   return [h(&#x27;radio-controls&#x27;,{view:v,onUxRadio:act()}),
+    ...[&#x27;bad&#x27;,&#x27;good&#x27;].map(side=&gt;h(&#x27;radio-panel&#x27;,
+      {key:side,&#x27;data-side&#x27;:side,view:v,onUxRadio:act(side)},
+      v.closed?[]:[h(v.tag,{model:v[side]})]))];
+  };
+ }
+}).mount(&#x27;#runtime&#x27;);
+start(&#x27;vue&#x27;,&#x27;Vue &#x27;+version);
+</code></pre></details>
+    <p class="fine">These examples run without live agents or broadcasts. Check the actual work and permissions in your own test environment.</p>
+    <a href="../../assets/radio/notices.txt">Third-party notices</a>
+  </section>
+</div>
+</main>
+<footer><div class="wrap foot"><span>AI-UX &nbsp; / &nbsp; <a href="https://tedt.org/">Ted Tschopp</a></span>
+<a href="../../sources/index.html">Sources</a><a href="../../patterns.json" download>JSON index</a><a href="../../llms.txt">llms.txt</a>
+<span class="version">v0.14.0+66422c170f12</span></div></footer>
+<div class="toast" role="status" aria-live="polite"></div></body></html>

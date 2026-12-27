@@ -4,15 +4,71 @@ Agent coordination
 
 Offer a documented set of actions another tool can call on someone’s behalf, with identifiable inputs and results.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX515/) · [JSON](https://ai-ux.tedt.org/patterns/UX515/index.json) · Release 0.13.0+9d451ad4d585
+[Canonical page](https://ai-ux.tedt.org/patterns/UX515/) · [JSON](https://ai-ux.tedt.org/patterns/UX515/index.json) · Release 0.14.0+66422c170f12
 
 Reference.
 
-No interactive demo, verified tests or verified component package in this release.
+[Try the comparison](https://ai-ux.tedt.org/learn/radio/?pattern=UX515)
+
+Describe inputs, scope, effects and return evidence for each action.
+
+Available actions → Review create-draft inputs → Draft confirmed
+
+Use Tab to reach Inspect contract. Choose with Enter or Space. Press Escape where Cancel is available. Announce changes and keep focus with the selected show.
+
+Public documentation may list commands unavailable to the viewer.
+
+## Portable code
+
+[ux-action-offer](https://ai-ux.tedt.org/downloads/radio-components.zip) · [Host examples](https://ai-ux.tedt.org/downloads/radio-examples.zip)
+
+Web integrations tested with Plain JavaScript, React, Angular, Vue.
+
+These are fictional production tasks. Verify real agent actions, authority and outcomes in a test environment.
+
+## Guidance
+
+Describe inputs, scope, effects and return evidence for each action. Discovery grants no authority. Wait for a matching service result before displaying a completed change.
+
+## Listing mistaken for authorization
+
+**Impact.** A discovered action can run outside the current role.
+
+**How to check.** Compare a listed action against the host’s current permission result.
+
+**Correction.** Separate discovery from permission and recheck scope at invocation.
+
+**Regression test.** Revoke permission between discovery and use. Assert no confirmed action.
+
+**Example severity.** High
+
+**Check for false alarms.** Public documentation may list commands unavailable to the viewer.
+
+Security · Autonomous agent behavior
+
+## No input or result contract
+
+**Impact.** A caller cannot tell whether a draft exists or what is missing.
+
+**How to check.** Omit the required title, then return an unrelated request ID.
+
+**Correction.** Publish required fields and effects, then match the receipt to the request.
+
+**Regression test.** Try a blank title and an old receipt. Neither should create a success state.
+
+**Example severity.** Medium
+
+**Check for false alarms.** A discovery-only entry may describe a future operation.
+
+Trust · Autonomous agent behavior
+
+## Related patterns
+
+[UX359](../UX359/index.md) · [UX361](../UX361/index.md) · [UX384](../UX384/index.md)
 
 ## Alternate terms
 
-Discover · Understand the offer · Delegation loop · Your Customers Are Choosing Their Own Interface Now · Public API · API / SDK
+document callable actions and their result receipts · Discover · Understand the offer · Delegation loop · Your Customers Are Choosing Their Own Interface Now · Public API · API / SDK
 
 ## Sources
 

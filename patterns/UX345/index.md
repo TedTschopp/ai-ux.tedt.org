@@ -4,7 +4,7 @@ Shopping and payments
 
 Name the actual seller and show who handles payment, delivery and returns before checkout.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX345/) · [JSON](https://ai-ux.tedt.org/patterns/UX345/index.json) · Release 0.13.0+9d451ad4d585
+[Canonical page](https://ai-ux.tedt.org/patterns/UX345/) · [JSON](https://ai-ux.tedt.org/patterns/UX345/index.json) · Release 0.14.0+66422c170f12
 
 Reference.
 

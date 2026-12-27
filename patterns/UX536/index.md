@@ -4,7 +4,7 @@ Conversation and navigation
 
 Identify senders in a shared thread and let the group combine text, voice and attachments.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX536/) · [JSON](https://ai-ux.tedt.org/patterns/UX536/index.json) · Release 0.13.0+9d451ad4d585
+[Canonical page](https://ai-ux.tedt.org/patterns/UX536/) · [JSON](https://ai-ux.tedt.org/patterns/UX536/index.json) · Release 0.14.0+66422c170f12
 
 Reference.
 
