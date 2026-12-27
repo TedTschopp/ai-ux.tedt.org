@@ -25,5 +25,59 @@
   ],
   "cases": [],
   "sites": 1,
-  "sources": 1
+  "sources": 1,
+  "aliases": [
+    "keep floating controls legible when blur or transparency is unavailable"
+  ],
+  "related": [
+    "UX538",
+    "UX539",
+    "UX476"
+  ],
+  "guidance": "Put floating controls on a dependable surface. Preserve labels, focus and boundaries when the scenery changes or blur is unavailable.",
+  "failures": [
+    {
+      "name": "Blur alone protects a critical label",
+      "impact": "A bright image can blend into the toolbar and make a control hard to identify.",
+      "detect": "Replace the image with black and white patches, disable backdrop filters and inspect text, icons and focus.",
+      "exception": "An opaque host toolbar with verified contrast already provides separation.",
+      "repair": "Give the toolbar a high-opacity backing and explicit boundary. Fall back to a solid surface when blur is unavailable.",
+      "test": "Try both extremes with filters disabled and verify the label, selected state and focus indicator remain clear.",
+      "areas": [
+        "Accessibility",
+        "Trust"
+      ],
+      "severity": "high"
+    },
+    {
+      "name": "Controls reveal restricted content underneath",
+      "impact": "Text behind a translucent layer can remain visible even when someone expects it to be covered.",
+      "detect": "Use synthetic restricted text and inspect the rendered content and accessibility tree before, during and after opening the surface.",
+      "exception": "Public scenery intentionally visible behind controls is appropriate.",
+      "repair": "Authorize data at the source. Remove restricted material before rendering and use an opaque surface for sensitive states.",
+      "test": "Change access during display. Check that no restricted string survives in the underlying document or accessibility tree.",
+      "areas": [
+        "Security",
+        "Privacy"
+      ],
+      "severity": "high"
+    }
+  ],
+  "web": {
+    "lesson": "Floating controls",
+    "purpose": "Put floating controls on a dependable surface.",
+    "component": "ux-floating-tools",
+    "states": [
+      "Floating controls",
+      "New background",
+      "Labels protected"
+    ],
+    "keyboard": "Use Tab to reach Change the light. Choose with Enter or Space. Press Escape where Cancel is available. Tab to each scene button. Activate it with Space and check the pressed state and focus ring against both backdrops.",
+    "exceptions": "An opaque host toolbar with verified contrast already provides separation.",
+    "steps": [
+      "Switch the sky behind the floating controls. Read the selected scene without relying on tint.",
+      "With Iris selected, choose Change the light → Check the toolbar.",
+      "Disable blur, then check the toolbar. Switch between both skies with the buttons inside the example."
+    ]
+  }
 }

@@ -16,5 +16,60 @@
   ],
   "cases": [],
   "sites": 1,
-  "sources": 1
+  "sources": 1,
+  "aliases": [
+    "animate a confirmed count without announcing intermediate values"
+  ],
+  "related": [
+    "UX469",
+    "UX478",
+    "UX475"
+  ],
+  "guidance": "Show the confirmed total and the signed change. Keep any interpolated numbers decorative and reject older revisions.",
+  "failures": [
+    {
+      "name": "The animated count becomes a stream of false updates",
+      "impact": "People and monitoring agents can mistake intermediate frames for measurements.",
+      "detect": "Observe live region mutations, exported values and change events during one update.",
+      "exception": "A live counter may show real events as they arrive if it identifies the updates and offers a usable summary.",
+      "repair": "Separate the decorative number from a single canonical value. Announce and export only committed observations.",
+      "test": "Update from 24 to 36 and verify one committed value, a change of +12 and no intermediate live text.",
+      "areas": [
+        "Accessibility",
+        "Autonomous agent behavior",
+        "Trust"
+      ],
+      "severity": "high"
+    },
+    {
+      "name": "A stale count reverses a confirmed update",
+      "impact": "A late response can overwrite the current total or hide a genuine zero.",
+      "detect": "Deliver two numbered responses out of order, then send a zero and a missing value.",
+      "exception": "A clearly labeled historical replay may deliberately show prior values.",
+      "repair": "Compare the record identity and revision before committing. Distinguish a measured zero from missing data.",
+      "test": "Resolve revision 3 before revision 2. Preserve revision 3 and accept zero at revision 4.",
+      "areas": [
+        "Autonomous agent behavior",
+        "Trust"
+      ],
+      "severity": "high"
+    }
+  ],
+  "web": {
+    "lesson": "Number change",
+    "purpose": "Show the confirmed total and the signed change.",
+    "component": "ux-value-change",
+    "states": [
+      "Lantern count",
+      "Latest count",
+      "Latest count kept"
+    ],
+    "keyboard": "Use Tab to reach Update the count. Choose with Enter or Space. Press Escape where Cancel is available. Activate an update with the keyboard. Check the status for one final value and verify the same change when motion is reduced.",
+    "exceptions": "A live counter may show real events as they arrive if it identifies the updates and offers a usable summary.",
+    "steps": [
+      "Update the lantern count. Check which number reaches the announcement and the saved record.",
+      "With Iris selected, choose Update the count → Check the total.",
+      "Deliver the older count after the update. Then try a confirmed zero and compare the signed changes."
+    ]
+  }
 }

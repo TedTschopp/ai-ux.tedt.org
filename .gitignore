@@ -42,3 +42,5 @@ web/blueprint/build/
 web/blueprint/.angular/
 web/cycle/build/
 web/cycle/.angular/
+web/glow/build/
+web/glow/.angular/

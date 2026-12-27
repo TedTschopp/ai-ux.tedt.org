@@ -89,6 +89,9 @@ def build(dest,live=False):
 - [Explore bike trips](./learn/cycle/)
 - [Data visualization controls](./downloads/cycle-components.zip)
 - [Data visualization examples](./downloads/cycle-examples.zip)
+- [Light a night garden](./learn/glow/)
+- [Visual feedback controls](./downloads/glow-components.zip)
+- [Visual feedback examples](./downloads/glow-examples.zip)
 - [Web implementation coverage for each ID](./coverage.json)
 
 {', '.join(cat.WEB_IDS)} have interactive comparisons. For UX253–UX259 test the actual effects of validation, repair and repeated actions. UX319 and UX341 simulate transcripts and tactile timing visually. Verify native behavior separately. For UX230 and UX232 follow each claim to its passage and inspect scope, date and limitations. For UX166 and UX178 test a different action, a new request, and a retry of the same request separately. The browser simulates effects. Verify service behavior independently. UX283 and UX284 are retired. Replace implicit agreement and bundled offers with UX270 and a receipt that reports the actual choice. Never implement implied consent. UX295 is a detection target only. Use UX294 or another approved recovery method. Never collect personal answers. Only the component archives are for reuse. The example applications contain deliberate failures.
@@ -114,6 +117,7 @@ Investigate before editing. When fixes are requested, repair and test confirmed 
     page('learn/market/','Pack for a camping trip',approval.lesson(directory,'market'),'Learn')
     page('learn/blueprint/','Design a train timetable',approval.lesson(directory,'blueprint'),'Learn')
     page('learn/cycle/','Explore bike trips',approval.lesson(directory,'cycle'),'Learn')
+    page('learn/glow/','Light a night garden',approval.lesson(directory,'glow'),'Learn')
     page('coverage/','Web coverage',web_coverage.page(inventory))
     page('learn/permissions/','Limit permissions',approval.lesson(directory,'permissions'),'Learn')
     page('agents/','For coding agents',pages.agents(data),'For agents')
@@ -132,7 +136,7 @@ Investigate before editing. When fixes are requested, repair and test confirmed 
     put('downloads/patterns.csv','\ufeff'+buf.getvalue())
     cat.pack(dest/'downloads/ai-ux.zip',cat.skill_files(data))
     approval.package(put,dest)
-    urls=[cat.BASE+p for p in ('','agents/','learn/','learn/approval/','learn/privacy/','learn/permissions/','learn/evidence/','learn/recovery/','learn/sharing/','learn/studio/','learn/press/','learn/field/','learn/museum/','learn/sky/','learn/workshop/','learn/radio/','learn/market/','learn/blueprint/','learn/cycle/','coverage/','sources/')]+[r['url'] for r in directory.values()]
+    urls=[cat.BASE+p for p in ('','agents/','learn/','learn/approval/','learn/privacy/','learn/permissions/','learn/evidence/','learn/recovery/','learn/sharing/','learn/studio/','learn/press/','learn/field/','learn/museum/','learn/sky/','learn/workshop/','learn/radio/','learn/market/','learn/blueprint/','learn/cycle/','learn/glow/','coverage/','sources/')]+[r['url'] for r in directory.values()]
     put('sitemap.xml','<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'+''.join('<url><loc>'+url+'</loc></url>\n' for url in urls)+'</urlset>')
     print(version,len(directory),'records,',len(urls),'pages')
 

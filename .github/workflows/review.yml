@@ -5,7 +5,7 @@ permissions:
 jobs:
   review:
     runs-on: ubuntu-latest
-    timeout-minutes: 75
+    timeout-minutes: 105
     steps:
       - uses: actions/checkout@v4
         with:
@@ -35,6 +35,7 @@ jobs:
           node --test web/market/tests/market.test.mjs
           node --test web/blueprint/tests/blueprint.test.mjs
           node --test web/cycle/tests/cycle.test.mjs
+          node --test web/glow/tests/glow.test.mjs
       - name: Build and compare all records
         run: |
           python3 build.py
@@ -99,6 +100,9 @@ jobs:
           node web/cycle/tests/hosts.cjs
           AIUX_BASE=http://127.0.0.1:8641/learn/cycle/ node web/cycle/tests/hosts.cjs
           node tests/cycle.cjs
+          node web/glow/tests/hosts.cjs
+          AIUX_BASE=http://127.0.0.1:8641/learn/glow/ node web/glow/tests/hosts.cjs
+          node tests/glow.cjs
       - name: Write review summary
         run: |
           echo '### AI-UX verification' >> "$GITHUB_STEP_SUMMARY"

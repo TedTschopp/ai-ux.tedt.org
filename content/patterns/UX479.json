@@ -16,5 +16,59 @@
   ],
   "cases": [],
   "sites": 1,
-  "sources": 1
+  "sources": 1,
+  "aliases": [
+    "offer the same card details with hover touch and keyboard"
+  ],
+  "related": [
+    "UX474",
+    "UX475",
+    "UX555"
+  ],
+  "guidance": "Use shallow tilt as optional decoration. Keep the hit target fixed and give touch and keyboard users the same action.",
+  "failures": [
+    {
+      "name": "A hover-only postcard hides the route",
+      "impact": "A visitor using a keyboard, switch or touch screen cannot reach information that appears only on hover.",
+      "detect": "Use the interface without a mouse. Compare the available note and actions against the hover view.",
+      "exception": "A redundant highlight may be exclusive to hover if it adds no functionality or information.",
+      "repair": "Use a persistent native disclosure with a visible label and expanded state. Keep the illustration decorative.",
+      "test": "Open and close the same note with Enter, Space and tap. Confirm that the text is the same each time.",
+      "areas": [
+        "Accessibility"
+      ],
+      "severity": "high"
+    },
+    {
+      "name": "A moving hit target triggers unintended actions",
+      "impact": "Moving the control under a pointer can cancel or misdirect a click. Collecting movement for an unrelated purpose can also surprise visitors.",
+      "detect": "Track the button rectangle during tilt and check whether hovering dispatches commands or stores pointer coordinates.",
+      "exception": "A user-controlled spatial manipulation tool may need coordinates for the current gesture.",
+      "repair": "Transform only a non-interactive layer, cap the angle, clear it on exit and avoid persisting pointer coordinates.",
+      "test": "Move to every corner and cancel a pointer. Check a fixed target, no automatic action and a neutral resting position.",
+      "areas": [
+        "Accessibility",
+        "Consent",
+        "Privacy"
+      ],
+      "severity": "medium"
+    }
+  ],
+  "web": {
+    "lesson": "Pointer card",
+    "purpose": "Use shallow tilt as optional decoration.",
+    "component": "ux-tilt-preview",
+    "states": [
+      "Garden postcard",
+      "Postcard ready",
+      "One action for all"
+    ],
+    "keyboard": "Use Tab to reach Inspect postcard. Choose with Enter or Space. Press Escape where Cancel is available. Focus the note button, press Space and press Enter to close. Hover and focus alone must leave the action untouched.",
+    "exceptions": "A redundant highlight may be exclusive to hover if it adds no functionality or information.",
+    "steps": [
+      "Move a pointer across the postcard. Open its notes with a tap or the keyboard.",
+      "With Iris selected, choose Inspect postcard → Check access.",
+      "Try touch only, then open the note. Leave the card and confirm it returns to rest without activating anything."
+    ]
+  }
 }

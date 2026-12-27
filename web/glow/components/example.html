@@ -1,0 +1,38 @@
+<!doctype html><html lang="en"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Preview a panel preference</title>
+<style>body{margin:5vh auto;padding:1rem;max-width:32rem;font:1rem/1.5 system-ui;color:#182838;background:#f7f5eb;--ux-action:#184e54}</style>
+<h1>Preview a panel preference</h1>
+<p>Preview your choice. Switch gardens before applying to check the scope. The example stores no account data.</p>
+<ux-surface-opacity></ux-surface-opacity><p id="receipt" role="status"></p>
+<script type="module">
+import './controls.js';
+import {createGlow,canApply} from './state.js';
+const control=document.querySelector('ux-surface-opacity'),flow=createGlow('UX539');
+let scope={id:'Iris',revision:2},proposal={...scope,opacity:88};
+const saved=new Map([['Iris',96],['Fern',100]]);
+function display(){
+ const here=scope.id,active=here===proposal.id;
+ control.model=flow.present(here,{title:here+' garden',detail:'Current choice '+saved.get(here)+'%',
+   visual:{ref:here,area:'Evening guide',opacity:active?proposal.opacity:saved.get(here),adjust:active},
+   actions:[{key:'apply',label:'Apply opacity'},{key:'change',label:'Switch garden'}]});
+}
+control.addEventListener('ux-glow',({detail})=>{
+ if(detail.type==='preview'){
+  if(flow.model?.version===detail.version&&detail.context===proposal.id)proposal.opacity=detail.opacity;
+  return;
+ }
+ const cmd=flow.accept(detail);
+ if(!cmd)return;
+ const output=document.querySelector('#receipt');
+ if(cmd.action==='change'){
+  scope={id:scope.id==='Iris'?'Fern':'Iris',revision:scope.revision+1};
+  proposal={id:'Iris',revision:scope.revision,opacity:saved.get('Iris')};
+  output.textContent='Previous draft cleared.';
+ }else if(canApply(scope,{...proposal,confirmed:true})){
+  saved.set(scope.id,proposal.opacity);output.textContent='Opacity applied to '+scope.id+' in this example.';
+ }else output.textContent='Review required. The choice belongs to a different garden.';
+ display();
+});
+display();
+</script></html>

@@ -16,5 +16,58 @@
   ],
   "cases": [],
   "sites": 1,
-  "sources": 1
+  "sources": 1,
+  "aliases": [
+    "keep gradient lettering readable when text clipping is unavailable"
+  ],
+  "related": [
+    "UX474",
+    "UX516",
+    "UX539"
+  ],
+  "guidance": "Emphasize a short phrase while retaining solid, selectable text. Use a solid fallback when clipping or color support is uncertain.",
+  "failures": [
+    {
+      "name": "Transparent type loses its fill",
+      "impact": "Clipping or background removal can turn a heading into a blank space.",
+      "detect": "Disable background clipping, print without backgrounds and try forced colors. Check the computed text fill.",
+      "exception": "A decorative duplicate can disappear when the real heading remains visible.",
+      "repair": "Set the solid color first. Add transparent fill only when the effect is supported and restore normal text for print and forced colors.",
+      "test": "Disable the effect and verify visible, selectable words and the same accessible name.",
+      "areas": [
+        "Accessibility"
+      ],
+      "severity": "high"
+    },
+    {
+      "name": "A pale gradient stop hides the key word",
+      "impact": "A visitor may miss an opening time even when the start of the line is readable.",
+      "detect": "Sample the rendered foreground across the phrase, including intermediate colors, over every supported background.",
+      "exception": "A decorative rule can use pale colors when it conveys no content.",
+      "repair": "Limit the accent to a short phrase on a stable background. Give essential information a separate text label.",
+      "test": "Test every stop and the colors between stops on the actual backing. Recheck both themes and a narrow viewport.",
+      "areas": [
+        "Accessibility",
+        "Trust"
+      ],
+      "severity": "medium"
+    }
+  ],
+  "web": {
+    "lesson": "Gradient type",
+    "purpose": "Emphasize a short phrase while retaining solid, selectable text.",
+    "component": "ux-accent-heading",
+    "states": [
+      "Garden notice",
+      "Color treatment",
+      "Short accent"
+    ],
+    "keyboard": "Use Tab to reach Color the title. Choose with Enter or Space. Press Escape where Cancel is available. Select and copy the heading as text. Test enlarged type and system colors without relying on the accent.",
+    "exceptions": "A decorative duplicate can disappear when the real heading remains visible.",
+    "steps": [
+      "Read the opening time with the color treatment enabled and disabled.",
+      "With Iris selected, choose Color the title → Check the words.",
+      "Remove text clipping. The fallback keeps the words and the time visible. Compare system colors too."
+    ]
+  }
 }

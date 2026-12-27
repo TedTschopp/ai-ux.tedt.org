@@ -25,5 +25,60 @@
   ],
   "cases": [],
   "sites": 1,
-  "sources": 1
+  "sources": 1,
+  "aliases": [
+    "preview a surface opacity setting without silently saving it"
+  ],
+  "related": [
+    "UX516",
+    "UX538",
+    "UX476"
+  ],
+  "guidance": "Let visitors preview a bounded opacity range with the keyboard or touch. Separate a draft from a confirmed preference and honor a solid surface request.",
+  "failures": [
+    {
+      "name": "Moving the slider silently saves a preference",
+      "impact": "Trying a setting can unexpectedly alter other screens or shared accounts.",
+      "detect": "Move the slider, cancel and switch profiles. Inspect saved settings and outgoing changes before confirmation.",
+      "exception": "An explicitly labeled immediate preference may save as it changes if the effect is clear and reversible.",
+      "repair": "Keep a local draft tied to its owner and revision. Commit only on a current, explicit choice and restore the prior value on cancel.",
+      "test": "Move the slider, change gardens and attempt to apply the old event. Reject the stale update and preserve both confirmed settings.",
+      "areas": [
+        "Consent",
+        "Privacy",
+        "Autonomous agent behavior"
+      ],
+      "severity": "high"
+    },
+    {
+      "name": "The panel fades along with the text",
+      "impact": "At low opacity the label, focus indicator and reset control may disappear with the surface.",
+      "detect": "Inspect foreground opacity at both endpoints and request reduced transparency while the slider is active.",
+      "exception": "A purely decorative overlay may fade as one layer if it has no text or controls.",
+      "repair": "Change only the backing fill, constrain the range and let solid mode override transparency without overwriting the preference.",
+      "test": "Use Home and End, then enable solid mode. The panel becomes opaque, its contents stay legible and the underlying choice survives.",
+      "areas": [
+        "Accessibility",
+        "Security"
+      ],
+      "severity": "high"
+    }
+  ],
+  "web": {
+    "lesson": "Opacity",
+    "purpose": "Let visitors preview a bounded opacity range with the keyboard or touch.",
+    "component": "ux-surface-opacity",
+    "states": [
+      "Panel opacity",
+      "Preview only",
+      "Original restored"
+    ],
+    "keyboard": "Use Tab to reach Preview opacity. Choose with Enter or Space. Press Escape where Cancel is available. Use the arrow keys, Home and End on the labeled slider. Cancel restores its prior value. Check that applying it changes only the selected garden.",
+    "exceptions": "An explicitly labeled immediate preference may save as it changes if the effect is clear and reversible.",
+    "steps": [
+      "Adjust the sign opacity. Compare a preview with the value retained after cancellation.",
+      "With Iris selected, choose Preview opacity → Cancel the preview.",
+      "Require solid panels before canceling. Use Apply this setting in another run to keep the preview locally for this garden."
+    ]
+  }
 }

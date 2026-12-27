@@ -52,5 +52,60 @@
   ],
   "cases": [],
   "sites": 1,
-  "sources": 1
+  "sources": 1,
+  "aliases": [
+    "pause a moving background and protect the text contrast"
+  ],
+  "related": [
+    "UX475",
+    "UX479",
+    "UX516"
+  ],
+  "guidance": "Put decorative motion behind a stable reading surface. Start still, offer a pause control and honor reduced motion even after playback starts.",
+  "failures": [
+    {
+      "name": "Ambient motion restarts against a visitor’s choice",
+      "impact": "Continued movement can distract a reader and make the visit details hard to follow.",
+      "detect": "Pause the lights, switch tabs and return. Then request reduced motion during playback and check for running animations.",
+      "exception": "A necessary live signal may continue if it conveys information that a still alternative cannot provide.",
+      "repair": "Keep user pause separate from page visibility. Cancel decorative motion on a reduced motion request and wait for a new start.",
+      "test": "Play, pause, hide, restore and change the system preference. The scene stays still until a deliberate restart.",
+      "areas": [
+        "Accessibility",
+        "Consent",
+        "Autonomous agent behavior"
+      ],
+      "severity": "high"
+    },
+    {
+      "name": "Moving highlights wash out the sign",
+      "impact": "A time that is readable on the first frame can disappear when a light passes behind it.",
+      "detect": "Inspect the brightest and darkest frames at the location of the lettering and pause control.",
+      "exception": "An opaque foreground with verified text contrast can cover a changing background.",
+      "repair": "Isolate the decorative layer from the text, controls and focus indicators.",
+      "test": "Move the brightest point behind every label. Check that contrast holds and the same actions work with the animation disabled.",
+      "areas": [
+        "Accessibility",
+        "Trust"
+      ],
+      "severity": "high"
+    }
+  ],
+  "web": {
+    "lesson": "Backdrop",
+    "purpose": "Put decorative motion behind a stable reading surface.",
+    "component": "ux-ambient-layer",
+    "states": [
+      "Evening lights",
+      "Lights requested",
+      "Pause available"
+    ],
+    "keyboard": "Use Tab to reach Play lights. Choose with Enter or Space. Press Escape where Cancel is available. Tab to Pause lights and activate it with Enter or Space. Check that the same control can resume the effect.",
+    "exceptions": "A necessary live signal may continue if it conveys information that a still alternative cannot provide.",
+    "steps": [
+      "Play the garden lights. Try pausing them without leaving the visit details.",
+      "With Iris selected, choose Play lights → Check playback.",
+      "Choose Reduce motion while the lights are running. The sign stays readable. Hide the page to test suspension."
+    ]
+  }
 }

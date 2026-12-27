@@ -16,5 +16,59 @@
   ],
   "cases": [],
   "sites": 1,
-  "sources": 1
+  "sources": 1,
+  "aliases": [
+    "skip a staged text reveal and read the whole message immediately"
+  ],
+  "related": [
+    "UX475",
+    "UX477",
+    "UX476"
+  ],
+  "guidance": "Make the complete message available immediately. Stage a visual copy only and let people skip straight to the end.",
+  "failures": [
+    {
+      "name": "A staged message hides the important instruction",
+      "impact": "Someone who moves on early can miss the last step or act on a partial message.",
+      "detect": "Read the accessible text on the first frame and try to finish the reveal without waiting.",
+      "exception": "A real streaming response may be incomplete. Label it as pending and wait for confirmation before offering dependent actions.",
+      "repair": "Expose the complete known message once. Keep the decorative sequence separate, with skip and reduced motion paths.",
+      "test": "Start a long reveal and immediately skip it. Confirm all words remain available with no repeated announcements.",
+      "areas": [
+        "Accessibility",
+        "Autonomous agent behavior"
+      ],
+      "severity": "high"
+    },
+    {
+      "name": "Words from a previous message finish in the new one",
+      "impact": "An outdated instruction can appear to belong to the latest note.",
+      "detect": "Replace a message mid-reveal, then let the original callbacks finish. Check the text, selection and live region.",
+      "exception": "A transcript may keep earlier messages when each has its own identity and order.",
+      "repair": "Key the reveal to a message revision. Cancel prior animations and discard late fragments.",
+      "test": "Replace East gate with West gate before completion. Only West gate remains in the current note.",
+      "areas": [
+        "Trust",
+        "Autonomous agent behavior"
+      ],
+      "severity": "high"
+    }
+  ],
+  "web": {
+    "lesson": "Text reveal",
+    "purpose": "Make the complete message available immediately.",
+    "component": "ux-phrase-reveal",
+    "states": [
+      "Guide note",
+      "Message available",
+      "Complete message"
+    ],
+    "keyboard": "Use Tab to reach Reveal message. Choose with Enter or Space. Press Escape where Cancel is available. Reach Show all by keyboard. Confirm the whole message is available as a single text alternative from the beginning.",
+    "exceptions": "A real streaming response may be incomplete. Label it as pending and wait for confirmation before offering dependent actions.",
+    "steps": [
+      "Reveal a garden message. Read the final instruction without waiting for the last word.",
+      "With Iris selected, choose Reveal message → Check the ending.",
+      "Replace the message during the reveal. Only the new instruction should remain. Show all now bypasses the sequence."
+    ]
+  }
 }

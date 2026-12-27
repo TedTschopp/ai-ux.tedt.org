@@ -16,5 +16,58 @@
   ],
   "cases": [],
   "sites": 1,
-  "sources": 1
+  "sources": 1,
+  "aliases": [
+    "separate a sticky bar at the scroll edge without hiding keyboard focus"
+  ],
+  "related": [
+    "UX516",
+    "UX539",
+    "UX475"
+  ],
+  "guidance": "Separate a sticky bar from moving rows only when content passes underneath it. Reserve enough space for each focused row.",
+  "failures": [
+    {
+      "name": "The fixed bar hides the first focused item",
+      "impact": "The selected time can sit under a sticky heading even though the browser considers it in view.",
+      "detect": "Focus each row at narrow widths and after increasing text size. Compare the row and heading rectangles.",
+      "exception": "A separate stationary header outside the scroller already reserves the required space.",
+      "repair": "Reserve the actual bar height and scroll a focused row clear of the bar. Keep the focus ring inside the viewport.",
+      "test": "Move backward across the top visible row and verify the entire focused target remains visible.",
+      "areas": [
+        "Accessibility"
+      ],
+      "severity": "high"
+    },
+    {
+      "name": "A permanent shadow implies hidden content",
+      "impact": "A short schedule looks as though earlier stops are missing.",
+      "detect": "Compare the scrolled, top, resized and no-overflow states. Test switching from a long list to a short one.",
+      "exception": "A persistent border may mark a region when it does not signal scroll position.",
+      "repair": "Tie the directional cue to the current scroll offset and actual overflow. Recompute it after list or layout changes.",
+      "test": "Scroll down and then home. Shorten the list and resize. The raised edge appears only while content is above it.",
+      "areas": [
+        "Accessibility",
+        "Trust"
+      ],
+      "severity": "medium"
+    }
+  ],
+  "web": {
+    "lesson": "Scroll edge",
+    "purpose": "Separate a sticky bar from moving rows only when content passes underneath it.",
+    "component": "ux-scroll-edge",
+    "states": [
+      "Evening schedule",
+      "Schedule scrolled",
+      "Edge visible"
+    ],
+    "keyboard": "Use Tab to reach Scroll the list. Choose with Enter or Space. Press Escape where Cancel is available. Tab to the schedule, use arrow keys, Home and End and check that the first visible row clears the sticky bar.",
+    "exceptions": "A separate stationary header outside the scroller already reserves the required space.",
+    "steps": [
+      "Scroll the garden schedule, then return to the top. Watch where the fixed bar ends.",
+      "With Iris selected, choose Scroll the list → Check separation.",
+      "Return to the top or use a short list. The divider should clear. Use the schedule itself to test scrolling by keyboard."
+    ]
+  }
 }
