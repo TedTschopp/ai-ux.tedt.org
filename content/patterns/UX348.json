@@ -24,5 +24,59 @@
     }
   ],
   "sites": 1,
-  "sources": 1
+  "sources": 1,
+  "aliases": [
+    "reject a second use of a payment pass"
+  ],
+  "related": [
+    "UX346",
+    "UX347",
+    "UX349"
+  ],
+  "guidance": "Limit each payment reference to one order, amount and merchant. Expose only a masked reference and verify redemption in the host.",
+  "failures": [
+    {
+      "name": "The same pass can be reused",
+      "impact": "A replay can appear to authorize a second order.",
+      "detect": "Repeat a successful request after the host marks the pass spent.",
+      "exception": "Looking up a prior receipt can be safely repeatable.",
+      "repair": "Consume once in the payment service and expose a spent status to the shopper.",
+      "test": "Replay the same scope with used set. Verify the interface refuses reuse.",
+      "areas": [
+        "Security",
+        "Autonomous agent behavior"
+      ],
+      "severity": "high"
+    },
+    {
+      "name": "Raw payment details appear in the comparison",
+      "impact": "A copied receipt or log can expose reusable credentials.",
+      "detect": "Inspect the markup, event log and announcements for unmasked data.",
+      "exception": "A separate authenticated issuer view may reveal details on an explicit request.",
+      "repair": "Use opaque references and a masked suffix. Keep payment secrets out of UI events.",
+      "test": "Inspect the saved history and verify only the masked reference appears.",
+      "areas": [
+        "Privacy",
+        "Security"
+      ],
+      "severity": "high"
+    }
+  ],
+  "web": {
+    "lesson": "Use a pass",
+    "purpose": "Limit each payment reference to one order, amount and merchant.",
+    "component": "ux-single-use-match",
+    "states": [
+      "One-use pass",
+      "Card ending 07",
+      "Scope matches"
+    ],
+    "keyboard": "Use Tab to reach Inspect pass. Choose with Enter or Space. Press Escape where Cancel is available. Announce changes and keep focus with the selected trip.",
+    "exceptions": "Looking up a prior receipt can be safely repeatable.",
+    "steps": [
+      "Test a one-use $24 pass against its order, then try a replay.",
+      "With Cedar selected, choose Inspect pass → Test match.",
+      "Mark the pass used. Confirm the same request no longer qualifies."
+    ]
+  }
 }

@@ -58,5 +58,59 @@
     }
   ],
   "sites": 3,
-  "sources": 3
+  "sources": 3,
+  "aliases": [
+    "align tent weights in kilograms"
+  ],
+  "related": [
+    "UX350",
+    "UX351",
+    "UX356"
+  ],
+  "guidance": "Compare equivalent measurements in the same unit. Clearly distinguish missing values from zero and let shoppers examine tradeoffs.",
+  "failures": [
+    {
+      "name": "Comparison columns mix units",
+      "impact": "Bare numbers can make a heavier product look lighter.",
+      "detect": "Compare grams with kilograms and read both labels out of context.",
+      "exception": "Separate specifications may use original units if no ranking depends on them.",
+      "repair": "Normalize equivalent measures and repeat units with each accessible value.",
+      "test": "Compare 1.8 kg with 2100 g and verify 1.8 kg is lighter.",
+      "areas": [
+        "Accessibility",
+        "Trust"
+      ],
+      "severity": "medium"
+    },
+    {
+      "name": "Missing data wins a ranking",
+      "impact": "An assistant can recommend an item on evidence it does not have.",
+      "detect": "Drop one weight and inspect the sort and recommendation.",
+      "exception": "An explicit zero may be a valid value for a fee.",
+      "repair": "Mark missing measurements as unknown and withhold the affected ranking.",
+      "test": "Remove Birch weight. Verify capacity remains comparable without a weight winner.",
+      "areas": [
+        "Autonomous agent behavior",
+        "Trust"
+      ],
+      "severity": "medium"
+    }
+  ],
+  "web": {
+    "lesson": "Compare tents",
+    "purpose": "Compare equivalent measurements in the same unit.",
+    "component": "ux-tent-measure",
+    "states": [
+      "Two shelters",
+      "Weight and capacity",
+      "Aspen is lighter"
+    ],
+    "keyboard": "Use Tab to reach Compare tents. Choose with Enter or Space. Press Escape where Cancel is available. Announce changes and keep focus with the selected trip.",
+    "exceptions": "Separate specifications may use original units if no ranking depends on them.",
+    "steps": [
+      "Find the lighter tent while checking how many people each sleeps.",
+      "With Cedar selected, choose Compare tents → Check weight.",
+      "Hide the Birch weight. Check that the comparison stops ranking the tents by weight."
+    ]
+  }
 }

@@ -16,5 +16,59 @@
   ],
   "cases": [],
   "sites": 1,
-  "sources": 1
+  "sources": 1,
+  "aliases": [
+    "distinguish a pending order from a receipt"
+  ],
+  "related": [
+    "UX343",
+    "UX346",
+    "UX358"
+  ],
+  "guidance": "Keep one timeline per order and identify the requester. Retain pending requests and reconcile receipts by order and revision.",
+  "failures": [
+    {
+      "name": "A request is logged as a purchase",
+      "impact": "The shopper may assume a pending item has already shipped.",
+      "detect": "Compare actor and status against each order receipt.",
+      "exception": "A list of requests can include pending items when clearly marked.",
+      "repair": "Distinguish requested, confirmed and delivered states with their actor and evidence.",
+      "test": "Keep one request pending. Verify it is excluded from completed orders.",
+      "areas": [
+        "Autonomous agent behavior",
+        "Trust"
+      ],
+      "severity": "high"
+    },
+    {
+      "name": "Old updates overwrite the latest receipt",
+      "impact": "A duplicate event can reverse a delivery or conceal an outstanding request.",
+      "detect": "Replay an older event after a confirmed delivery.",
+      "exception": "A separate chronological audit trail may display older facts with dates.",
+      "repair": "Reconcile by account, order and monotonically increasing revision. Keep the latest confirmed status.",
+      "test": "Replay revision one after revision two and confirm delivery remains visible.",
+      "areas": [
+        "Security",
+        "Trust"
+      ],
+      "severity": "high"
+    }
+  ],
+  "web": {
+    "lesson": "Track orders",
+    "purpose": "Keep one timeline per order and identify the requester.",
+    "component": "ux-order-ledger",
+    "states": [
+      "Trip activity",
+      "Order history",
+      "Activity reconciled"
+    ],
+    "keyboard": "Use Tab to reach Open activity. Choose with Enter or Space. Press Escape where Cancel is available. Announce changes and keep focus with the selected trip.",
+    "exceptions": "A list of requests can include pending items when clearly marked.",
+    "steps": [
+      "Reconcile one assistant request and a lantern order against the latest receipts.",
+      "With Cedar selected, choose Open activity → Match receipts.",
+      "Replay an old update. It should leave the newer delivery status intact."
+    ]
+  }
 }

@@ -24,5 +24,59 @@
     }
   ],
   "sites": 1,
-  "sources": 1
+  "sources": 1,
+  "aliases": [
+    "check remaining agent allowance"
+  ],
+  "related": [
+    "UX346",
+    "UX348",
+    "UX349"
+  ],
+  "guidance": "Show the merchant, expiry, committed spend and remaining allowance. Count reservations before checking the next request.",
+  "failures": [
+    {
+      "name": "Reservations are absent from the allowance",
+      "impact": "Two concurrent requests can both fit an obsolete balance.",
+      "detect": "Reserve funds for one order and inspect the other request.",
+      "exception": "A fully released reservation should no longer count.",
+      "repair": "Show settled spend and active holds. Check and reserve atomically in the host.",
+      "test": "Add a $15 hold and confirm the $24 request no longer fits.",
+      "areas": [
+        "Autonomous agent behavior",
+        "Security"
+      ],
+      "severity": "high"
+    },
+    {
+      "name": "A limit appears valid everywhere",
+      "impact": "A shopper may think an expired or out-of-scope request is protected.",
+      "detect": "Change the merchant or advance beyond expiry without changing the amount.",
+      "exception": "An explicitly broad policy may allow multiple named merchants.",
+      "repair": "Show the eligible merchant and expiry beside the remaining amount and enforce both.",
+      "test": "Try a different seller and the exact expiry time. Both should require a new decision.",
+      "areas": [
+        "Consent",
+        "Trust"
+      ],
+      "severity": "high"
+    }
+  ],
+  "web": {
+    "lesson": "Limit spending",
+    "purpose": "Show the merchant, expiry, committed spend and remaining allowance.",
+    "component": "ux-spend-room",
+    "states": [
+      "Camp allowance",
+      "Allowance ledger",
+      "Within allowance"
+    ],
+    "keyboard": "Use Tab to reach Review limit. Choose with Enter or Space. Press Escape where Cancel is available. Announce changes and keep focus with the selected trip.",
+    "exceptions": "A fully released reservation should no longer count.",
+    "steps": [
+      "Check whether a $24 request fits a $60 allowance with earlier commitments.",
+      "With Cedar selected, choose Review limit → Check $24 request.",
+      "Add a $15 reservation. The next $24 request should be held without increasing the limit."
+    ]
+  }
 }

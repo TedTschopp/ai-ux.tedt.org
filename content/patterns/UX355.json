@@ -25,5 +25,59 @@
   ],
   "cases": [],
   "sites": 2,
-  "sources": 2
+  "sources": 2,
+  "aliases": [
+    "tell stock from a restock estimate"
+  ],
+  "related": [
+    "UX353",
+    "UX354",
+    "UX358"
+  ],
+  "guidance": "Separate confirmed inventory from a forecast. Show the observation time and qualify any predicted arrival.",
+  "failures": [
+    {
+      "name": "Predictions are treated as inventory",
+      "impact": "A shopper can commit to an item unavailable before departure.",
+      "detect": "Compare displayed stock against current inventory and forecast records.",
+      "exception": "A labeled preorder may accept an order for future delivery.",
+      "repair": "Separate forecast copy from current stock and gate pickup on a current count.",
+      "test": "Set stock to zero with a positive forecast. Verify pickup is unavailable.",
+      "areas": [
+        "Autonomous agent behavior",
+        "Trust"
+      ],
+      "severity": "high"
+    },
+    {
+      "name": "An estimate has no date or qualifier",
+      "impact": "People can read an old prediction as a firm promise.",
+      "detect": "Read the stock label without badges and check its timestamp.",
+      "exception": "An undated message is acceptable when it simply says availability is unknown.",
+      "repair": "Include the check time, prediction window and uncertainty in text.",
+      "test": "Hide the forecast and confirm the interface still explains current availability.",
+      "areas": [
+        "Accessibility",
+        "Trust"
+      ],
+      "severity": "medium"
+    }
+  ],
+  "web": {
+    "lesson": "Check stock",
+    "purpose": "Separate confirmed inventory from a forecast.",
+    "component": "ux-supply-status",
+    "states": [
+      "Water filter",
+      "Shelf and forecast",
+      "No stock today"
+    ],
+    "keyboard": "Use Tab to reach See supply. Choose with Enter or Space. Press Escape where Cancel is available. Announce changes and keep focus with the selected trip.",
+    "exceptions": "A labeled preorder may accept an order for future delivery.",
+    "steps": [
+      "Decide whether a water filter is available today or only expected next week.",
+      "With Cedar selected, choose See supply → Check availability.",
+      "Confirm two on the shelf. Only the current count should change availability."
+    ]
+  }
 }

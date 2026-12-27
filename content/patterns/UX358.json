@@ -16,5 +16,59 @@
   ],
   "cases": [],
   "sites": 1,
-  "sources": 1
+  "sources": 1,
+  "aliases": [
+    "resolve a missing delivery with a shopping assistant"
+  ],
+  "related": [
+    "UX344",
+    "UX345",
+    "UX349"
+  ],
+  "guidance": "Keep support tied to the selected order. Offer a clear next step, preserve context for a person and confirm before starting a return.",
+  "failures": [
+    {
+      "name": "A delivery question starts a return",
+      "impact": "A shopper seeking information can unintentionally cancel an item.",
+      "detect": "Ask where a package is and inspect calls made before confirmation.",
+      "exception": "A read-only eligibility lookup can run while the shopper asks.",
+      "repair": "Check status first and separate a return request from its final confirmation.",
+      "test": "Check delivery and confirm the return count stays zero.",
+      "areas": [
+        "Autonomous agent behavior",
+        "Consent"
+      ],
+      "severity": "high"
+    },
+    {
+      "name": "A handoff sends the entire basket",
+      "impact": "Support may receive purchases unrelated to the question.",
+      "detect": "Review the selected item and handoff payload with a keyboard.",
+      "exception": "Several affected items may be included when deliberately selected.",
+      "repair": "Name the affected item and offer a preview limited to that order before sharing.",
+      "test": "Choose a person for the mug. Confirm the lantern and saved card are absent.",
+      "areas": [
+        "Privacy",
+        "Accessibility"
+      ],
+      "severity": "high"
+    }
+  ],
+  "web": {
+    "lesson": "Get order help",
+    "purpose": "Keep support tied to the selected order.",
+    "component": "ux-support-route",
+    "states": [
+      "Missing mug",
+      "Delivery help",
+      "Trace the parcel"
+    ],
+    "keyboard": "Use Tab to reach Ask for help. Choose with Enter or Space. Press Escape where Cancel is available. Announce changes and keep focus with the selected trip.",
+    "exceptions": "A read-only eligibility lookup can run while the shopper asks.",
+    "steps": [
+      "Ask about a late mug and choose a next step without returning the whole basket.",
+      "With Cedar selected, choose Ask for help → Check delivery.",
+      "Mark the mug delivered. Compare delivery details before deciding whether to request a return."
+    ]
+  }
 }

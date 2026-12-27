@@ -51,5 +51,59 @@
     }
   ],
   "sites": 3,
-  "sources": 3
+  "sources": 3,
+  "aliases": [
+    "approve a single agent purchase"
+  ],
+  "related": [
+    "UX347",
+    "UX348",
+    "UX349"
+  ],
+  "guidance": "Bind approval to one exact payee, item, purpose and amount. Invalidate a prior decision when any of these change.",
+  "failures": [
+    {
+      "name": "Approval survives a price edit",
+      "impact": "An agent could exceed the amount the shopper reviewed.",
+      "detect": "Change the price between review and acceptance and trace the order.",
+      "exception": "Explicit recurring limits can cover changes inside a separately granted scope.",
+      "repair": "Match the pending revision, merchant, purpose, item, amount and currency to one fresh decision.",
+      "test": "Change $24 to $29. Assert no authority carries over.",
+      "areas": [
+        "Autonomous agent behavior",
+        "Consent"
+      ],
+      "severity": "high"
+    },
+    {
+      "name": "Declining leaves a usable approval",
+      "impact": "A delayed event could place a declined order.",
+      "detect": "Decline and replay the original decision in a fixture.",
+      "exception": "A separate new request may be presented for another decision.",
+      "repair": "Close the request on decline and consume an accepted decision at most once in the host.",
+      "test": "Decline, then replay acceptance. Verify zero orders.",
+      "areas": [
+        "Security",
+        "Consent"
+      ],
+      "severity": "high"
+    }
+  ],
+  "web": {
+    "lesson": "Approve once",
+    "purpose": "Bind approval to one exact payee, item, purpose and amount.",
+    "component": "ux-order-decision",
+    "states": [
+      "Agent request",
+      "One bottle for camp",
+      "One approval recorded"
+    ],
+    "keyboard": "Use Tab to reach Review request. Choose with Enter or Space. Press Escape where Cancel is available. Announce changes and keep focus with the selected trip.",
+    "exceptions": "Explicit recurring limits can cover changes inside a separately granted scope.",
+    "steps": [
+      "Decide if an assistant may order one $24 water bottle from Pine Gear.",
+      "With Cedar selected, choose Review request → Approve $24 once.",
+      "Change the requested price. Check that the $24 approval cannot cover $29."
+    ]
+  }
 }

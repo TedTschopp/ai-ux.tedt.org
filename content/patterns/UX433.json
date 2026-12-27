@@ -25,5 +25,59 @@
   ],
   "cases": [],
   "sites": 1,
-  "sources": 1
+  "sources": 1,
+  "aliases": [
+    "locate the next renewal after a trial"
+  ],
+  "related": [
+    "UX432",
+    "UX434",
+    "UX353"
+  ],
+  "guidance": "List upcoming charges with dates and amounts. Distinguish a trial, a scheduled debit and an effective cancellation.",
+  "failures": [
+    {
+      "name": "The trial obscures the first charge",
+      "impact": "A shopper can miss when the paid period starts.",
+      "detect": "Read the renewal schedule before accepting a trial.",
+      "exception": "An offer with no automatic billing needs no debit date.",
+      "repair": "Show the trial end, first debit and next scheduled amount before enrollment.",
+      "test": "Check the free period and confirm May 1 is the first paid date.",
+      "areas": [
+        "Consent",
+        "Trust"
+      ],
+      "severity": "high"
+    },
+    {
+      "name": "Cancellation leaves ghost charges",
+      "impact": "A stale schedule can make people believe a canceled plan will renew.",
+      "detect": "Apply an effective cancellation and inspect the announced upcoming charges.",
+      "exception": "A final already-incurred balance may still be due if identified.",
+      "repair": "Filter scheduled charges by the effective date, retain history and announce the new count.",
+      "test": "Cancel before the first renewal and verify zero upcoming charges.",
+      "areas": [
+        "Autonomous agent behavior",
+        "Accessibility"
+      ],
+      "severity": "high"
+    }
+  ],
+  "web": {
+    "lesson": "See charges",
+    "purpose": "List upcoming charges with dates and amounts.",
+    "component": "ux-billing-dates",
+    "states": [
+      "Guide trial",
+      "Billing calendar",
+      "Next charge on May 1"
+    ],
+    "keyboard": "Use Tab to reach Open schedule. Choose with Enter or Space. Press Escape where Cancel is available. Announce changes and keep focus with the selected trip.",
+    "exceptions": "An offer with no automatic billing needs no debit date.",
+    "steps": [
+      "Read the next two billing dates for a monthly trail guide.",
+      "With Cedar selected, choose Open schedule → Check next charge.",
+      "Cancel before May 1. The schedule should remove both future charges."
+    ]
+  }
 }

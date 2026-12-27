@@ -25,5 +25,59 @@
   ],
   "cases": [],
   "sites": 1,
-  "sources": 1
+  "sources": 1,
+  "aliases": [
+    "verify quote permission and attribution"
+  ],
+  "related": [
+    "UX351",
+    "UX557",
+    "UX345"
+  ],
+  "guidance": "Show the exact approved words with attribution and context. Remove the endorsement when permission ends or its source is missing.",
+  "failures": [
+    {
+      "name": "A quote outlives permission",
+      "impact": "A withdrawn endorsement remains publicly attributed to the customer.",
+      "detect": "Withdraw permission and inspect every rendered placement.",
+      "exception": "A restricted internal archive can retain an authorized record.",
+      "repair": "Check current permission for this placement and remove the whole endorsement on withdrawal.",
+      "test": "Withdraw permission and verify both the attribution and excerpt leave the public card.",
+      "areas": [
+        "Privacy",
+        "Consent"
+      ],
+      "severity": "high"
+    },
+    {
+      "name": "A logo implies an invented claim",
+      "impact": "An anonymous graphic can make a limited comment look like a broad recommendation.",
+      "detect": "Compare the accessible endorsement with the approved source text.",
+      "exception": "A clearly labeled customer list can use marks without a quotation.",
+      "repair": "Give the speaker, role, product context and exact words in text.",
+      "test": "Remove the source and verify no synthesized endorsement replaces it.",
+      "areas": [
+        "Trust",
+        "Accessibility"
+      ],
+      "severity": "medium"
+    }
+  ],
+  "web": {
+    "lesson": "Check a quote",
+    "purpose": "Show the exact approved words with attribution and context.",
+    "component": "ux-quote-credit",
+    "states": [
+      "Club endorsement",
+      "Review the source",
+      "Approved quote"
+    ],
+    "keyboard": "Use Tab to reach View quote. Choose with Enter or Space. Press Escape where Cancel is available. Announce changes and keep focus with the selected trip.",
+    "exceptions": "A restricted internal archive can retain an authorized record.",
+    "steps": [
+      "Inspect a fictional walking club’s quote before using it on a product page.",
+      "With Cedar selected, choose View quote → Check credit.",
+      "Withdraw permission. Confirm the comparison suppresses the quote on the corrected side."
+    ]
+  }
 }

@@ -24,5 +24,59 @@
     }
   ],
   "sites": 1,
-  "sources": 1
+  "sources": 1,
+  "aliases": [
+    "who handles my gear return"
+  ],
+  "related": [
+    "UX344",
+    "UX343",
+    "UX358"
+  ],
+  "guidance": "Identify the contracting seller and each service provider. Give shoppers the right contact before they commit.",
+  "failures": [
+    {
+      "name": "The marketplace masks the seller",
+      "impact": "The shopper cannot tell which merchant is being paid.",
+      "detect": "Compare the named storefront with the actual merchant on the order.",
+      "exception": "A storefront that is the sole contracting seller can show its own name.",
+      "repair": "Use the verified seller record and pause checkout when the merchant is unknown.",
+      "test": "Remove seller data. Check that no one can submit the order.",
+      "areas": [
+        "Security",
+        "Trust"
+      ],
+      "severity": "high"
+    },
+    {
+      "name": "An unlabeled contact receives return details",
+      "impact": "A customer may share order information with the wrong business.",
+      "detect": "Follow the return link by keyboard and compare its destination with the return provider.",
+      "exception": "A shared service desk may handle every role under a disclosed arrangement.",
+      "repair": "Label payment, fulfillment and return contacts separately and route only the relevant order.",
+      "test": "Check that the return link names the right provider and excludes unrelated order details.",
+      "areas": [
+        "Accessibility",
+        "Privacy"
+      ],
+      "severity": "medium"
+    }
+  ],
+  "web": {
+    "lesson": "Find the seller",
+    "purpose": "Identify the contracting seller and each service provider.",
+    "component": "ux-seller-roles",
+    "states": [
+      "Camp stove",
+      "Who does what?",
+      "Return to Pine Gear"
+    ],
+    "keyboard": "Use Tab to reach View listing. Choose with Enter or Space. Press Escape where Cancel is available. Announce changes and keep focus with the selected trip.",
+    "exceptions": "A storefront that is the sole contracting seller can show its own name.",
+    "steps": [
+      "Find out who sells, ships and accepts returns for a camp stove.",
+      "With Cedar selected, choose View listing → Find return desk.",
+      "Hide the seller record. Check that the page withholds checkout and avoids guessing a merchant."
+    ]
+  }
 }

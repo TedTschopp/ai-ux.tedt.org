@@ -16,5 +16,59 @@
   ],
   "cases": [],
   "sites": 1,
-  "sources": 1
+  "sources": 1,
+  "aliases": [
+    "remove the optional camping mug"
+  ],
+  "related": [
+    "UX352",
+    "UX356",
+    "UX344"
+  ],
+  "guidance": "Break the kit into individually priced pieces. Check compatibility and recalculate the total after each removal.",
+  "failures": [
+    {
+      "name": "An optional accessory cannot be removed",
+      "impact": "The shopper spends more than intended or abandons the kit.",
+      "detect": "Look for individual remove actions and compare prices after removal.",
+      "exception": "A sealed manufacturer pack may be sold only as a unit if clearly marked.",
+      "repair": "List each optional item, its price and an accessible remove action.",
+      "test": "Remove the mug and verify a $12 reduction while retaining the stove.",
+      "areas": [
+        "Consent",
+        "Trust"
+      ],
+      "severity": "medium"
+    },
+    {
+      "name": "Compatibility is conveyed by color alone",
+      "impact": "A shopper can miss that the pot is too wide for the stove.",
+      "detect": "Select a larger pot without relying on color and read the fit message.",
+      "exception": "Items with no compatibility dependency need no warning.",
+      "repair": "State both measurements, identify the incompatible part and offer a replacement.",
+      "test": "Choose the wide pot and check that the size problem is announced.",
+      "areas": [
+        "Accessibility",
+        "Trust"
+      ],
+      "severity": "medium"
+    }
+  ],
+  "web": {
+    "lesson": "Edit a kit",
+    "purpose": "Break the kit into individually priced pieces.",
+    "component": "ux-kit-total",
+    "states": [
+      "Cook kit",
+      "Check pot size",
+      "Kit fits"
+    ],
+    "keyboard": "Use Tab to reach Inspect kit. Choose with Enter or Space. Press Escape where Cancel is available. Announce changes and keep focus with the selected trip.",
+    "exceptions": "A sealed manufacturer pack may be sold only as a unit if clearly marked.",
+    "steps": [
+      "Build a stove kit, then try removing the optional mug.",
+      "With Cedar selected, choose Inspect kit → Check kit.",
+      "Try the wide pot. Look for the size mismatch and a way to keep the stove."
+    ]
+  }
 }

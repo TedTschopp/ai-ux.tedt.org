@@ -16,5 +16,59 @@
   ],
   "cases": [],
   "sites": 1,
-  "sources": 1
+  "sources": 1,
+  "aliases": [
+    "review saved pickup and payment choices"
+  ],
+  "related": [
+    "UX343",
+    "UX345",
+    "UX346"
+  ],
+  "guidance": "Let shoppers inspect and change masked defaults before submitting. Require a fresh review when the account or destination changes.",
+  "failures": [
+    {
+      "name": "Saved details cross accounts",
+      "impact": "One shopper sees someone else’s payment or delivery information.",
+      "detect": "Change accounts with a cart open and inspect both panels and accessible names.",
+      "exception": "A deliberately shared address book may contain authorized household addresses.",
+      "repair": "Clear stale preferences before rendering another account and mask private details.",
+      "test": "Switch accounts before a delayed prefill returns. Confirm no previous values appear.",
+      "areas": [
+        "Privacy",
+        "Security"
+      ],
+      "severity": "high"
+    },
+    {
+      "name": "Prefill submits the order",
+      "impact": "Accepting an address can trigger a charge without a clear decision.",
+      "detect": "Change the pickup option by keyboard and trace order calls.",
+      "exception": "Saving a draft automatically is reasonable when it has no purchasing effect.",
+      "repair": "Separate editable defaults from the final order action and label each choice.",
+      "test": "Save pickup and verify no order is placed and the card stays editable.",
+      "areas": [
+        "Consent",
+        "Accessibility"
+      ],
+      "severity": "high"
+    }
+  ],
+  "web": {
+    "lesson": "Check saved details",
+    "purpose": "Let shoppers inspect and change masked defaults before submitting.",
+    "component": "ux-checkout-review",
+    "states": [
+      "Saved preferences",
+      "Check delivery details",
+      "Cart preferences saved"
+    ],
+    "keyboard": "Use Tab to reach Show preferences. Choose with Enter or Space. Press Escape where Cancel is available. Announce changes and keep focus with the selected trip.",
+    "exceptions": "A deliberately shared address book may contain authorized household addresses.",
+    "steps": [
+      "Review a saved card and switch from delivery to pickup without placing an order.",
+      "With Cedar selected, choose Show preferences → Save for this cart.",
+      "Switch accounts. Check that old saved details disappear and the new shopper must choose again."
+    ]
+  }
 }

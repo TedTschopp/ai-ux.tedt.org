@@ -16,5 +16,59 @@
   ],
   "cases": [],
   "sites": 1,
-  "sources": 1
+  "sources": 1,
+  "aliases": [
+    "compare seller delivery and returns"
+  ],
+  "related": [
+    "UX345",
+    "UX350",
+    "UX354"
+  ],
+  "guidance": "Group items by seller. Preserve each delivery promise, return window and shipping fee when the basket changes.",
+  "failures": [
+    {
+      "name": "Shipping terms are flattened",
+      "impact": "One deadline can conceal a late item that misses the trip.",
+      "detect": "Compare a mixed basket with each seller’s own promise.",
+      "exception": "A single dispatch contract may genuinely cover all sellers.",
+      "repair": "Group items under seller names with separate delivery and return text.",
+      "test": "Delay one item and verify the other delivery date stays put.",
+      "areas": [
+        "Trust",
+        "Accessibility"
+      ],
+      "severity": "medium"
+    },
+    {
+      "name": "Removed items leave shipping behind",
+      "impact": "A shopper may agree to pay a fee for an empty parcel.",
+      "detect": "Remove the last item from one store and inspect the payable total.",
+      "exception": "A separately agreed service may remain payable if it is itemized.",
+      "repair": "Recompute fees from active sellers and show a revised total before payment.",
+      "test": "Remove the mug and verify that both its price and shipping disappear.",
+      "areas": [
+        "Consent",
+        "Trust"
+      ],
+      "severity": "high"
+    }
+  ],
+  "web": {
+    "lesson": "Split a basket",
+    "purpose": "Group items by seller.",
+    "component": "ux-seller-basket",
+    "states": [
+      "Two-store basket",
+      "Delivery and returns",
+      "Both arrive in time"
+    ],
+    "keyboard": "Use Tab to reach Open basket. Choose with Enter or Space. Press Escape where Cancel is available. Announce changes and keep focus with the selected trip.",
+    "exceptions": "A single dispatch contract may genuinely cover all sellers.",
+    "steps": [
+      "Check whether both items in a two-store basket can arrive before Friday.",
+      "With Cedar selected, choose Open basket → Check arrival.",
+      "Delay the mug, then check arrival. The lantern should keep its own delivery date."
+    ]
+  }
 }

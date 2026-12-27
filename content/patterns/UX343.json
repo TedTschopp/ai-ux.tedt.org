@@ -49,5 +49,59 @@
     }
   ],
   "sites": 2,
-  "sources": 2
+  "sources": 2,
+  "aliases": [
+    "check for a matching lamp receipt"
+  ],
+  "related": [
+    "UX345",
+    "UX346",
+    "UX349"
+  ],
+  "guidance": "Keep the seller, item and final price in view. Reserve success for the matching order receipt and let the shopper check a pending order without resubmitting.",
+  "failures": [
+    {
+      "name": "A click becomes a receipt",
+      "impact": "A shopper may stop checking an order that never went through.",
+      "detect": "Delay the receipt and inspect the status after submission.",
+      "exception": "A local wishlist addition can complete immediately.",
+      "repair": "Wait for an order reference matching the item, amount, seller and request. Show pending until then.",
+      "test": "Delay the receipt, then return one for another cart. Neither should confirm success.",
+      "areas": [
+        "Autonomous agent behavior",
+        "Trust"
+      ],
+      "severity": "high"
+    },
+    {
+      "name": "The charge disappears behind Continue",
+      "impact": "People using the button label alone cannot tell when they commit.",
+      "detect": "Read the last button in isolation with a screen reader.",
+      "exception": "Continue is fine when the following step still asks for confirmation.",
+      "repair": "Put the purchase verb and final amount in the accessible name and announce pending status.",
+      "test": "Check the accessible name, cancel and verify zero requests.",
+      "areas": [
+        "Consent",
+        "Accessibility"
+      ],
+      "severity": "high"
+    }
+  ],
+  "web": {
+    "lesson": "Buy in place",
+    "purpose": "Keep the seller, item and final price in view.",
+    "component": "ux-purchase-receipt",
+    "states": [
+      "Camp lantern",
+      "Review your $36 order",
+      "Receipt received"
+    ],
+    "keyboard": "Use Tab to reach Check lantern. Choose with Enter or Space. Press Escape where Cancel is available. Announce changes and keep focus with the selected trip.",
+    "exceptions": "A local wishlist addition can complete immediately.",
+    "steps": [
+      "Buy one $36 lantern from Pine Gear without leaving the packing list.",
+      "With Cedar selected, choose Check lantern → Buy for $36.",
+      "Delay the receipt. Look for a pending order and a way to check its status without buying twice."
+    ]
+  }
 }

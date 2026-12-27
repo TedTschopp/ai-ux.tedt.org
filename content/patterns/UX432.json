@@ -16,5 +16,59 @@
   ],
   "cases": [],
   "sites": 1,
-  "sources": 1
+  "sources": 1,
+  "aliases": [
+    "compare monthly fees and trip limits"
+  ],
+  "related": [
+    "UX433",
+    "UX434",
+    "UX354"
+  ],
+  "guidance": "Put price, billing interval, usage limits and included features on the same basis. Distinguish a monthly equivalent from the amount due today.",
+  "failures": [
+    {
+      "name": "The equivalent monthly rate hides prepayment",
+      "impact": "Shoppers may choose a plan whose first debit exceeds their budget.",
+      "detect": "Compare advertised amounts with the due-today amount for each interval.",
+      "exception": "Monthly equivalents are useful when the commitment is equally clear.",
+      "repair": "Show the actual upfront amount, interval and monthly equivalent together.",
+      "test": "Set a $20 budget and verify the $48 annual option is excluded.",
+      "areas": [
+        "Trust",
+        "Consent"
+      ],
+      "severity": "high"
+    },
+    {
+      "name": "Limits appear only behind icons",
+      "impact": "A shopper can miss a usage cap or compare different time periods.",
+      "detect": "Read the plan cards linearly without tooltips.",
+      "exception": "An icon can supplement an already visible label.",
+      "repair": "Give each plan the same labeled features, trip units and time window.",
+      "test": "Check three trips versus one and confirm the monthly limit affects eligibility.",
+      "areas": [
+        "Accessibility",
+        "Trust"
+      ],
+      "severity": "medium"
+    }
+  ],
+  "web": {
+    "lesson": "Compare plans",
+    "purpose": "Put price, billing interval, usage limits and included features on the same basis.",
+    "component": "ux-plan-break-even",
+    "states": [
+      "Trail map plans",
+      "Cost and trip limits",
+      "Explorer covers three"
+    ],
+    "keyboard": "Use Tab to reach See map plans. Choose with Enter or Space. Press Escape where Cancel is available. Announce changes and keep focus with the selected trip.",
+    "exceptions": "Monthly equivalents are useful when the commitment is equally clear.",
+    "steps": [
+      "Find a trail map plan for three trips, including the cost due at signup.",
+      "With Cedar selected, choose See map plans → Check three trips.",
+      "Set a $20 upfront budget. Check that the prepaid plan no longer qualifies."
+    ]
+  }
 }

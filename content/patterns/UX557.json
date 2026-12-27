@@ -16,5 +16,59 @@
   ],
   "cases": [],
   "sites": 1,
-  "sources": 1
+  "sources": 1,
+  "aliases": [
+    "tell a paid result from an organic match"
+  ],
+  "related": [
+    "UX435",
+    "UX351",
+    "UX354"
+  ],
+  "guidance": "Mark paid results where they appear. Keep the sponsor attached across layouts and separate ads from the answer.",
+  "failures": [
+    {
+      "name": "A paid item is presented as the answer",
+      "impact": "Readers cannot tell whether placement was purchased.",
+      "detect": "Check the answer order and paid metadata in a mixed result set.",
+      "exception": "An unpaid ranking may put the same product first for independent reasons.",
+      "repair": "Keep the independent result separate and mark each ad before its pitch.",
+      "test": "Hide ads and verify the independent answer and order stay intact.",
+      "areas": [
+        "Trust",
+        "Consent"
+      ],
+      "severity": "high"
+    },
+    {
+      "name": "The sponsorship label disappears on mobile",
+      "impact": "Readers can miss a sponsor hidden by clipping or a hover-only hint.",
+      "detect": "Check a narrow viewport and the reading order without hover.",
+      "exception": "A page containing only ads may have a persistent heading if each item retains context.",
+      "repair": "Include the commercial label and sponsor in each placement. Hold incomplete placements.",
+      "test": "Remove sponsor data and verify no paid result appears as organic.",
+      "areas": [
+        "Accessibility",
+        "Trust"
+      ],
+      "severity": "medium"
+    }
+  ],
+  "web": {
+    "lesson": "Spot an ad",
+    "purpose": "Mark paid results where they appear.",
+    "component": "ux-placement-label",
+    "states": [
+      "Lantern suggestions",
+      "Compare the cards",
+      "Paid by Ridge Supply"
+    ],
+    "keyboard": "Use Tab to reach See suggestions. Choose with Enter or Space. Press Escape where Cancel is available. Announce changes and keep focus with the selected trip.",
+    "exceptions": "An unpaid ranking may put the same product first for independent reasons.",
+    "steps": [
+      "Find the independent lantern suggestion and identify the paid placement.",
+      "With Cedar selected, choose See suggestions → Identify sponsor.",
+      "Remove the sponsor name. The organic answer should remain usable on its own."
+    ]
+  }
 }

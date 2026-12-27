@@ -16,5 +16,59 @@
   ],
   "cases": [],
   "sites": 1,
-  "sources": 1
+  "sources": 1,
+  "aliases": [
+    "explain a backpack size mismatch"
+  ],
+  "related": [
+    "UX350",
+    "UX352",
+    "UX358"
+  ],
+  "guidance": "Explain the measurement behind a fit warning and offer a compatible option. Preserve shopper choice when measurements are missing.",
+  "failures": [
+    {
+      "name": "The assistant invents a body measurement",
+      "impact": "An unsupported personal inference can produce a misleading recommendation.",
+      "detect": "Skip the optional measurement and inspect the suggested size.",
+      "exception": "An explicitly selected prior measurement can be reused within its stated scope.",
+      "repair": "Allow skipping and show a size chart without predicting a fit.",
+      "test": "With no input, verify the chart remains and the recommendation disappears.",
+      "areas": [
+        "Privacy",
+        "Trust"
+      ],
+      "severity": "medium"
+    },
+    {
+      "name": "The warning blocks a deliberate choice",
+      "impact": "People buying a gift cannot compare or override a suggested size.",
+      "detect": "Try a different size by keyboard after a warning.",
+      "exception": "A documented safety restriction may require a hard stop.",
+      "repair": "Explain the range and keep size choices and measured alternatives available.",
+      "test": "Check 49 cm against both ranges. Confirm the longer pack is offered.",
+      "areas": [
+        "Accessibility",
+        "Consent"
+      ],
+      "severity": "medium"
+    }
+  ],
+  "web": {
+    "lesson": "Check the fit",
+    "purpose": "Explain the measurement behind a fit warning and offer a compatible option.",
+    "component": "ux-fit-range",
+    "states": [
+      "Trail backpack",
+      "Torso length in cm",
+      "Try the long pack"
+    ],
+    "keyboard": "Use Tab to reach Check backpack. Choose with Enter or Space. Press Escape where Cancel is available. Announce changes and keep focus with the selected trip.",
+    "exceptions": "An explicitly selected prior measurement can be reused within its stated scope.",
+    "steps": [
+      "Check a pack for a 49 cm torso and compare a longer size.",
+      "With Cedar selected, choose Check backpack → Compare fit.",
+      "Use 45 cm. The regular size should now fit without a warning."
+    ]
+  }
 }

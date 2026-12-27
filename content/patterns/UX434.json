@@ -16,5 +16,59 @@
   ],
   "cases": [],
   "sites": 1,
-  "sources": 1
+  "sources": 1,
+  "aliases": [
+    "match a credit note to an invoice line"
+  ],
+  "related": [
+    "UX433",
+    "UX349",
+    "UX358"
+  ],
+  "guidance": "Keep the original invoice visible beside the credit. Match the invoice, currency and line before displaying a revised balance.",
+  "failures": [
+    {
+      "name": "An unrelated credit changes the balance",
+      "impact": "A customer may rely on the wrong outstanding amount.",
+      "detect": "Present a credit for a different invoice with the same total.",
+      "exception": "An explicitly allocated account credit may span multiple invoices.",
+      "repair": "Check invoice, line, currency and amount against the original before adjusting.",
+      "test": "Use another invoice number. The $48 balance must remain intact.",
+      "areas": [
+        "Security",
+        "Trust"
+      ],
+      "severity": "high"
+    },
+    {
+      "name": "The revised total erases its history",
+      "impact": "The shopper cannot reconcile the credit with the item that changed.",
+      "detect": "Read the adjustment without color and try to recover the original cost.",
+      "exception": "A compact account summary may link to a complete reconciliation.",
+      "repair": "Show original lines, signed credit and revised balance in reading order.",
+      "test": "Match the $12 mug credit and confirm the original $48 and new $36 remain available.",
+      "areas": [
+        "Accessibility",
+        "Trust"
+      ],
+      "severity": "medium"
+    }
+  ],
+  "web": {
+    "lesson": "Apply a credit",
+    "purpose": "Keep the original invoice visible beside the credit.",
+    "component": "ux-invoice-balance",
+    "states": [
+      "Gear invoice",
+      "Credit note for one mug",
+      "Revised balance $36"
+    ],
+    "keyboard": "Use Tab to reach View invoice. Choose with Enter or Space. Press Escape where Cancel is available. Announce changes and keep focus with the selected trip.",
+    "exceptions": "An explicitly allocated account credit may span multiple invoices.",
+    "steps": [
+      "Reconcile a $12 mug credit against a $48 gear invoice.",
+      "With Cedar selected, choose View invoice → Reconcile credit.",
+      "Use the wrong invoice number. The original balance should remain visible and unchanged."
+    ]
+  }
 }

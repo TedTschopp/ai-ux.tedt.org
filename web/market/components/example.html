@@ -1,0 +1,28 @@
+<!doctype html><html lang="en"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Check a lantern receipt</title>
+<style>body{margin:2rem auto;padding:0 1rem;max-width:32rem;font:1rem/1.5 system-ui;color:#152c42}h1{font-size:1.5rem}</style>
+<main><h1>Check a lantern receipt</h1><p>Match the fictional receipt, then reload and change the cart before checking again. No purchase takes place.</p>
+<ux-purchase-receipt></ux-purchase-receipt><p role="status" id="receipt"></p></main>
+<script type="module">
+import './controls.js';
+import {createMarket,purchaseReceipt} from './state.js';
+const ui=document.querySelector('ux-purchase-receipt'),host=createMarket('UX343');
+let current={account:'Cedar',request:'C07',seller:'Pine Gear',item:'Lantern',currency:'USD',cents:3600,revision:'2'};
+const receipt={...current,status:'confirmed',reference:'PG-C07'};
+function show(message,done=false){
+ ui.model=host.present(current.request,{title:message,receipt:true,lines:[{name:current.seller,status:current.item},{name:'Cart version',status:current.revision},{name:'Total',status:'$'+current.cents/100}],
+ actions:done?[]:[{key:'apply',label:'Check receipt'},{key:'change',label:'Change cart'}]});
+}
+ui.addEventListener('ux-market',event=>{
+ const decision=host.accept(event.detail);
+ if(!decision)return;
+ if(decision.action==='change'){
+  current={...current,revision:String(Number(current.revision)+1),cents:4200};show('Pickup changed to shipping');return;
+ }
+ const matched=purchaseReceipt(current,receipt);
+ document.querySelector('#receipt').textContent=matched?'Order confirmed.':'Review required. Check order status before trying again.';
+ show(matched?'Receipt PG-C07':'Check the latest order',true);
+});
+show('Does the receipt match this cart?');
+</script></html>

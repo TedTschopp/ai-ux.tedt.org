@@ -16,5 +16,59 @@
   ],
   "cases": [],
   "sites": 1,
-  "sources": 1
+  "sources": 1,
+  "aliases": [
+    "trace a review summary to its sources"
+  ],
+  "related": [
+    "UX435",
+    "UX352",
+    "UX557"
+  ],
+  "guidance": "Show which reviews support each claim and keep minority complaints visible. Mark gaps in the sample and let shoppers inspect the underlying comments.",
+  "failures": [
+    {
+      "name": "The summary omits recurring complaints",
+      "impact": "Shoppers can mistake a mixed sample for universal approval.",
+      "detect": "Compare claims with positive and negative source notes.",
+      "exception": "An explicitly labeled list of highlights may focus on strengths alongside drawbacks.",
+      "repair": "Show sample counts and a separate complaint with supporting references.",
+      "test": "Include a loose strap review and verify it survives summarization.",
+      "areas": [
+        "Autonomous agent behavior",
+        "Trust"
+      ],
+      "severity": "medium"
+    },
+    {
+      "name": "Untraceable quotes expose reviewers",
+      "impact": "A generated claim may reveal a private note or invent a source.",
+      "detect": "Withdraw a review and inspect summaries, excerpts and source controls.",
+      "exception": "Private notes can remain available to their authorized author.",
+      "repair": "Use eligible source identifiers, suppress unavailable text and qualify partial samples.",
+      "test": "Remove one review and assert that its excerpt and contribution disappear.",
+      "areas": [
+        "Privacy",
+        "Trust"
+      ],
+      "severity": "medium"
+    }
+  ],
+  "web": {
+    "lesson": "Read reviews",
+    "purpose": "Show which reviews support each claim and keep minority complaints visible.",
+    "component": "ux-review-evidence",
+    "states": [
+      "Headlamp reviews",
+      "Check the sample",
+      "Source notes open"
+    ],
+    "keyboard": "Use Tab to reach Read summary. Choose with Enter or Space. Press Escape where Cancel is available. Announce changes and keep focus with the selected trip.",
+    "exceptions": "An explicitly labeled list of highlights may focus on strengths alongside drawbacks.",
+    "steps": [
+      "Check a headlamp summary against three fictional reviews, including a complaint.",
+      "With Cedar selected, choose Read summary → Read source notes.",
+      "Remove one source. Check that the count falls and the summary qualifies its claim."
+    ]
+  }
 }

@@ -16,5 +16,59 @@
   ],
   "cases": [],
   "sites": 1,
-  "sources": 1
+  "sources": 1,
+  "aliases": [
+    "opt in to a price drop reminder"
+  ],
+  "related": [
+    "UX354",
+    "UX355",
+    "UX357"
+  ],
+  "guidance": "Bind each alert to an item, threshold and chosen channel. Make cancellation effective before processing another price update.",
+  "failures": [
+    {
+      "name": "A price watch enrolls shoppers by default",
+      "impact": "Messages reach a channel the shopper did not choose.",
+      "detect": "Open a product or disable its watch and trace pending alerts.",
+      "exception": "A requested one-time on-screen price check can show immediately.",
+      "repair": "Require an explicit channel choice and honor cancellation before delivery.",
+      "test": "Disable the watch, lower the price and verify no notification is queued.",
+      "areas": [
+        "Privacy",
+        "Consent"
+      ],
+      "severity": "high"
+    },
+    {
+      "name": "Every discount triggers a notification",
+      "impact": "Repeated irrelevant messages undermine a chosen target.",
+      "detect": "Test prices above, at and below the chosen amount.",
+      "exception": "A separately selected any-drop alert can use a different trigger.",
+      "repair": "Match the watched item and currency, then compare the current amount with the inclusive threshold.",
+      "test": "Test $32 and $30 against $30. Only the latter qualifies.",
+      "areas": [
+        "Autonomous agent behavior",
+        "Trust"
+      ],
+      "severity": "medium"
+    }
+  ],
+  "web": {
+    "lesson": "Watch a price",
+    "purpose": "Bind each alert to an item, threshold and chosen channel.",
+    "component": "ux-price-watch",
+    "states": [
+      "Lantern price watch",
+      "Alert at $30 or less",
+      "One alert queued"
+    ],
+    "keyboard": "Use Tab to reach Review alert. Choose with Enter or Space. Press Escape where Cancel is available. Announce changes and keep focus with the selected trip.",
+    "exceptions": "A requested one-time on-screen price check can show immediately.",
+    "steps": [
+      "Set a $30 lantern alert and check whether a price drop qualifies.",
+      "With Cedar selected, choose Review alert → Enable and test.",
+      "Keep the price at $32. Check that the watch remains on without a notification."
+    ]
+  }
 }

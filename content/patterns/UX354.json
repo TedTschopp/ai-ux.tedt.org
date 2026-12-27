@@ -16,5 +16,59 @@
   ],
   "cases": [],
   "sites": 1,
-  "sources": 1
+  "sources": 1,
+  "aliases": [
+    "explain why a cart total changed"
+  ],
+  "related": [
+    "UX343",
+    "UX353",
+    "UX346"
+  ],
+  "guidance": "Show the old and new amount with a sourced reason. Hold the changed offer for a fresh decision before charging.",
+  "failures": [
+    {
+      "name": "An expired discount silently increases the charge",
+      "impact": "The shopper can pay more than the amount previously reviewed.",
+      "detect": "Refresh a quote in an open cart and inspect the submitted amount.",
+      "exception": "A preview may refresh before any commitment if the new price is explicit.",
+      "repair": "Keep both prices visible and request a fresh decision on a changed amount.",
+      "test": "Raise the quote by $6. Verify the old decision cannot charge the new amount.",
+      "areas": [
+        "Consent",
+        "Trust"
+      ],
+      "severity": "high"
+    },
+    {
+      "name": "A plausible reason is invented",
+      "impact": "A shopper may act on false urgency or blame the wrong event.",
+      "detect": "Remove the change reason and inspect the generated message.",
+      "exception": "A hypothetical explanation is appropriate in a clearly labeled training exercise.",
+      "repair": "Use a sourced reason for this quote or state that the reason is unavailable.",
+      "test": "Remove the reason. Confirm the amount remains visible without a guessed cause.",
+      "areas": [
+        "Autonomous agent behavior",
+        "Trust"
+      ],
+      "severity": "medium"
+    }
+  ],
+  "web": {
+    "lesson": "Trace a price",
+    "purpose": "Show the old and new amount with a sourced reason.",
+    "component": "ux-quote-change",
+    "states": [
+      "Sleeping pad",
+      "Offer comparison",
+      "Discount ended"
+    ],
+    "keyboard": "Use Tab to reach Review price. Choose with Enter or Space. Press Escape where Cancel is available. Announce changes and keep focus with the selected trip.",
+    "exceptions": "A preview may refresh before any commitment if the new price is explicit.",
+    "steps": [
+      "Check why a sleeping pad rose from $40 to $46.",
+      "With Cedar selected, choose Review price → Compare offers.",
+      "Remove the reason. Confirm the increase is visible without an invented explanation."
+    ]
+  }
 }
