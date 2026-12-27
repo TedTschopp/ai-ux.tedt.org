@@ -4,7 +4,7 @@ Results and editing
 
 Compare original and proposed content side by side or inline, with controls to keep or reject each change.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX125/) · [JSON](https://ai-ux.tedt.org/patterns/UX125/index.json) · Release 0.14.0+66422c170f12
+[Canonical page](https://ai-ux.tedt.org/patterns/UX125/) · [JSON](https://ai-ux.tedt.org/patterns/UX125/index.json) · Release 0.15.0+d90a73be19c8
 
 Reference.
 

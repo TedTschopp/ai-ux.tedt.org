@@ -4,7 +4,7 @@ Collaboration and knowledge
 
 Keep accounts or contacts in a searchable list and open the selected record with its recent activity.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX425/) · [JSON](https://ai-ux.tedt.org/patterns/UX425/index.json) · Release 0.14.0+66422c170f12
+[Canonical page](https://ai-ux.tedt.org/patterns/UX425/) · [JSON](https://ai-ux.tedt.org/patterns/UX425/index.json) · Release 0.15.0+d90a73be19c8
 
 Reference.
 

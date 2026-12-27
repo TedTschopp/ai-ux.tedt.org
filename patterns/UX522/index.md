@@ -4,7 +4,7 @@ Interface components
 
 Group controls that act on the current screen or selection in a predictable strip.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX522/) · [JSON](https://ai-ux.tedt.org/patterns/UX522/index.json) · Release 0.14.0+66422c170f12
+[Canonical page](https://ai-ux.tedt.org/patterns/UX522/) · [JSON](https://ai-ux.tedt.org/patterns/UX522/index.json) · Release 0.15.0+d90a73be19c8
 
 Reference.
 

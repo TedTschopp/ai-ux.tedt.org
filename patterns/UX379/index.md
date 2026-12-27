@@ -4,7 +4,7 @@ Agent coordination
 
 Keep parallel attempts in separate work areas until their results can be safely compared or combined.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX379/) · [JSON](https://ai-ux.tedt.org/patterns/UX379/index.json) · Release 0.14.0+66422c170f12
+[Canonical page](https://ai-ux.tedt.org/patterns/UX379/) · [JSON](https://ai-ux.tedt.org/patterns/UX379/index.json) · Release 0.15.0+d90a73be19c8
 
 Reference.
 

@@ -4,7 +4,7 @@ Evidence and trust
 
 Surface credible conflicting information beside a recommendation so the user can examine more than one interpretation.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX236/) · [JSON](https://ai-ux.tedt.org/patterns/UX236/index.json) · Release 0.14.0+66422c170f12
+[Canonical page](https://ai-ux.tedt.org/patterns/UX236/) · [JSON](https://ai-ux.tedt.org/patterns/UX236/index.json) · Release 0.15.0+d90a73be19c8
 
 Reference.
 

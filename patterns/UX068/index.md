@@ -4,7 +4,7 @@ Prompts and inputs
 
 Choose which tool or connector should handle the next request and show the active choice in the composer.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX068/) · [JSON](https://ai-ux.tedt.org/patterns/UX068/index.json) · Release 0.14.0+66422c170f12
+[Canonical page](https://ai-ux.tedt.org/patterns/UX068/) · [JSON](https://ai-ux.tedt.org/patterns/UX068/index.json) · Release 0.15.0+d90a73be19c8
 
 Reference.
 

@@ -4,7 +4,7 @@ Evidence and trust
 
 Publish accessible information about model behavior, data use, limits and incidents for people who want a broader review.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX245/) · [JSON](https://ai-ux.tedt.org/patterns/UX245/index.json) · Release 0.14.0+66422c170f12
+[Canonical page](https://ai-ux.tedt.org/patterns/UX245/) · [JSON](https://ai-ux.tedt.org/patterns/UX245/index.json) · Release 0.15.0+d90a73be19c8
 
 Reference.
 

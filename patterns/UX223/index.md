@@ -4,7 +4,7 @@ Progress and monitoring
 
 Suggest a specific change to reduce waiting, cost or resource use, with its expected tradeoff.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX223/) · [JSON](https://ai-ux.tedt.org/patterns/UX223/index.json) · Release 0.14.0+66422c170f12
+[Canonical page](https://ai-ux.tedt.org/patterns/UX223/) · [JSON](https://ai-ux.tedt.org/patterns/UX223/index.json) · Release 0.15.0+d90a73be19c8
 
 Reference.
 

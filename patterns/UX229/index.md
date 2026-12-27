@@ -4,7 +4,7 @@ Evidence and trust
 
 Tell users about known limitations at the moment a mistake could influence their next decision.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX229/) · [JSON](https://ai-ux.tedt.org/patterns/UX229/index.json) · Release 0.14.0+66422c170f12
+[Canonical page](https://ai-ux.tedt.org/patterns/UX229/) · [JSON](https://ai-ux.tedt.org/patterns/UX229/index.json) · Release 0.15.0+d90a73be19c8
 
 Reference.
 

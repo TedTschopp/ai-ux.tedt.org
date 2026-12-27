@@ -4,7 +4,7 @@ Delegation and permissions
 
 Increase an agent’s authority in stages as it demonstrates competence. Let users reduce that authority again.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX167/) · [JSON](https://ai-ux.tedt.org/patterns/UX167/index.json) · Release 0.14.0+66422c170f12
+[Canonical page](https://ai-ux.tedt.org/patterns/UX167/) · [JSON](https://ai-ux.tedt.org/patterns/UX167/index.json) · Release 0.15.0+d90a73be19c8
 
 Reference.
 

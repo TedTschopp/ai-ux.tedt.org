@@ -4,7 +4,7 @@ Agent coordination
 
 Provide reusable templates for repeatable tasks and the permission and approval rules that go with them.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX361/) · [JSON](https://ai-ux.tedt.org/patterns/UX361/index.json) · Release 0.14.0+66422c170f12
+[Canonical page](https://ai-ux.tedt.org/patterns/UX361/) · [JSON](https://ai-ux.tedt.org/patterns/UX361/index.json) · Release 0.15.0+d90a73be19c8
 
 Reference.
 

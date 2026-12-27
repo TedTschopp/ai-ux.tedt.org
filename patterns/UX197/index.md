@@ -4,7 +4,7 @@ Progress and monitoring
 
 Place the request, materials, progress and output together so the user can inspect a job without leaving its context.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX197/) · [JSON](https://ai-ux.tedt.org/patterns/UX197/index.json) · Release 0.14.0+66422c170f12
+[Canonical page](https://ai-ux.tedt.org/patterns/UX197/) · [JSON](https://ai-ux.tedt.org/patterns/UX197/index.json) · Release 0.15.0+d90a73be19c8
 
 Reference.
 

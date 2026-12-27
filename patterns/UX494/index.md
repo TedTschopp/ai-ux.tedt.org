@@ -4,7 +4,7 @@ Design system workflows
 
 Turn recurring product-team needs into tracked improvement requests with a human decision before the library changes.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX494/) · [JSON](https://ai-ux.tedt.org/patterns/UX494/index.json) · Release 0.14.0+66422c170f12
+[Canonical page](https://ai-ux.tedt.org/patterns/UX494/) · [JSON](https://ai-ux.tedt.org/patterns/UX494/index.json) · Release 0.15.0+d90a73be19c8
 
 Reference.
 

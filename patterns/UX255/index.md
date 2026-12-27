@@ -4,7 +4,7 @@ Feedback and recovery
 
 Report successful and failed items separately, and make it possible to retry just the unresolved work.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX255/) · [JSON](https://ai-ux.tedt.org/patterns/UX255/index.json) · Release 0.14.0+66422c170f12
+[Canonical page](https://ai-ux.tedt.org/patterns/UX255/) · [JSON](https://ai-ux.tedt.org/patterns/UX255/index.json) · Release 0.15.0+d90a73be19c8
 
 Reference.
 

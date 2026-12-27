@@ -4,7 +4,7 @@ Interface components
 
 Place a status or warning in the flow of a page, close to the affected content and any corrective action.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX548/) · [JSON](https://ai-ux.tedt.org/patterns/UX548/index.json) · Release 0.14.0+66422c170f12
+[Canonical page](https://ai-ux.tedt.org/patterns/UX548/) · [JSON](https://ai-ux.tedt.org/patterns/UX548/index.json) · Release 0.15.0+d90a73be19c8
 
 Reference.
 

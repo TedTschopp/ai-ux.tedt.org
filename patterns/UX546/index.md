@@ -4,7 +4,7 @@ Interface components
 
 Place related views under a row of named tabs and switch the visible panel without leaving the screen.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX546/) · [JSON](https://ai-ux.tedt.org/patterns/UX546/index.json) · Release 0.14.0+66422c170f12
+[Canonical page](https://ai-ux.tedt.org/patterns/UX546/) · [JSON](https://ai-ux.tedt.org/patterns/UX546/index.json) · Release 0.15.0+d90a73be19c8
 
 Reference.
 
