@@ -25,5 +25,58 @@
   ],
   "cases": [],
   "sites": 2,
-  "sources": 2
+  "sources": 2,
+  "aliases": [
+    "order late events by occurrence and deduplicate retries"
+  ],
+  "related": [
+    "UX468",
+    "UX471"
+  ],
+  "guidance": "Sort by when events happened, display the time zone and preserve identity across retries. Let readers inspect a delayed event without treating arrival order as cause.",
+  "failures": [
+    {
+      "name": "A delayed event rewrites the sequence",
+      "impact": "A reviewer could infer that the dock reopened before inspection.",
+      "detect": "Compare occurrence and receipt times using offsets. Send an early event last.",
+      "exception": "A transport log can use receipt order when labeled and used for delivery diagnostics.",
+      "repair": "Order by occurrence in a declared zone. Separate undated events and identify ties without claiming causation.",
+      "test": "Deliver inspection after reopening with an earlier timestamp. Check the displayed order and one missing timestamp.",
+      "areas": [
+        "Trust",
+        "Accessibility"
+      ],
+      "severity": "high"
+    },
+    {
+      "name": "A retry becomes a second inspection",
+      "impact": "A duplicate can inflate audit counts or trigger repeated follow-up work.",
+      "detect": "Replay an event with the same scoped ID and inspect the event count. Then reuse the ID with different content.",
+      "exception": "Distinct event IDs can represent separate inspections at the same instant.",
+      "repair": "Collapse exact replays by source and event ID. Flag conflicting payloads for review before acting.",
+      "test": "Submit an identical retry and a conflicting one. Verify one visible inspection for the first and an unresolved conflict for the second.",
+      "areas": [
+        "Security",
+        "Autonomous agent behavior"
+      ],
+      "severity": "high"
+    }
+  ],
+  "web": {
+    "lesson": "Timeline",
+    "purpose": "Sort by when events happened, display the time zone and preserve identity across retries.",
+    "component": "ux-event-sequence",
+    "states": [
+      "Dock repair",
+      "Three repair events",
+      "Sequence restored"
+    ],
+    "keyboard": "Use Tab to reach Read the log. Choose with Enter or Space. Press Escape where Cancel is available. Announce changes and keep focus with the selected network. Use the chart buttons or open View data table to inspect exact values.",
+    "exceptions": "A transport log can use receipt order when labeled and used for delivery diagnostics.",
+    "steps": [
+      "Reconstruct a dock repair after a delayed report. Check whether reopening came after inspection.",
+      "With Harbor selected, choose Read the log → Order events.",
+      "Replay the same inspection. Its event ID should keep it from being counted twice."
+    ]
+  }
 }

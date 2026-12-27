@@ -1,0 +1,51 @@
+.cycle-lab .lab-tabs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0 6px;padding:6px 0;border-top:1px solid var(--line)}
+.cycle-lab .lab-tabs a{justify-content:center;border-radius:5px}
+.cycle-lab .lab-tabs a:hover,.cycle-lab .lab-tabs a[aria-current]{background:var(--tint)}
+.cycle-lab .lab-tabs a[aria-current]::after{left:14px;right:14px;bottom:0;height:3px}
+.cycle-lab .lab-tabs a{font-size:14px;min-height:34px;white-space:nowrap}
+.cycle-lab .pick{display:none}
+.cycle-lab cycle-controls,.cycle-lab .instruction,.cycle-lab .controls label{display:flex;align-items:center}
+.cycle-lab cycle-controls{gap:12px;grid-column:1/-1;justify-content:space-between;padding:17px 0}
+.cycle-lab .instruction{gap:13px;font-size:15px;line-height:1.5}
+.cycle-lab .instruction span{flex:none;white-space:nowrap;font:650 13px ui-monospace,monospace;color:var(--blue);border-radius:5px;background:var(--tint);padding:6px 8px}
+.cycle-lab .instruction strong{font-weight:570}
+.cycle-lab .controls label,.cycle-lab .pick{gap:8px;color:var(--dim);font-weight:590;font-size:14px}
+.cycle-lab .controls select,.cycle-lab .pick select{font:inherit;font-weight:540;min-height:40px;color:var(--ink);background:var(--box);border:1px solid var(--border);border-radius:7px;padding:6px 10px}
+.cycle-lab .controls{flex-shrink:0}
+.cycle-lab .controls .button{font-size:14px;min-height:40px}
+.cycle-lab select:focus-visible{outline:3px solid var(--focus);outline-offset:3px}
+.cycle-lab .coverage-link{display:inline-block;font-weight:570;font-size:14px;margin-top:16px}
+.cycle-inline{--ux-subtle:var(--subtle);--ux-error:var(--warn);--ux-link:var(--blue)}
+@media(max-width:1100px){
+ .cycle-lab .lab-tabs{display:none}
+ .cycle-lab .pick{display:flex;align-items:center;border-block-end:1px solid var(--line);padding:0 0 16px}
+ .cycle-lab .pick select{max-width:100%;min-width:0}
+}
+@media(max-width:900px){
+ .cycle-lab cycle-controls{flex-direction:column;align-items:start}
+}
+@media(max-width:735px){
+ .cycle-lab .instruction{align-items:baseline;gap:8px;font-size:14px}
+ .cycle-lab .instruction span{font-size:12px}
+ .cycle-lab .pick select{flex:1}
+ .cycle-lab cycle-controls{padding-bottom:0}
+ .cycle-lab .controls{width:100%}
+ .cycle-lab .controls label{margin-right:auto;gap:4px}
+ .cycle-lab .controls select{padding-inline:4px;font-size:13px}
+ .cycle-lab .controls .button{padding-inline:7px;font-size:13px}
+}
+
+@media(max-width:370px){.cycle-lab .controls{gap:6px;flex-wrap:wrap}.cycle-lab .controls label{font-size:13px}}
+
+.cycle-lab .lab-tabs[hidden],.cycle-lab [data-lesson][hidden]{display:none}
+.cycle-lab .lab-tabs.collections{border-top:0;background:var(--subtle);border-radius:8px;padding:4px}
+.cycle-lab .collections a{font-size:14px;font-weight:620;gap:8px}
+.cycle-lab .collections span{font:600 11px ui-monospace,monospace;color:var(--dim)}
+.cycle-lab .collections a[aria-current]{color:var(--ink);background:var(--box);box-shadow:0 1px 3px #0518291a}
+.cycle-lab .collections a[aria-current]::after{display:none}
+.cycle-lab .lab-tabs:not(.collections){border-top:0;display:flex}
+.cycle-lab .lab-tabs:not(.collections) a{flex:1}
+@media(max-width:1100px){.cycle-lab .lab-tabs:not(.collections){display:none}}
+.cycle-lab .lab-tabs a{min-height:42px}
+.cycle-lab .lab-intro{margin-bottom:12px}
+@media(max-width:1100px){.cycle-lab .collections{display:none}}

@@ -43,5 +43,60 @@
   ],
   "cases": [],
   "sites": 2,
-  "sources": 2
+  "sources": 2,
+  "aliases": [
+    "keep a dashboard filter and its drilldown in the same scope"
+  ],
+  "related": [
+    "UX469",
+    "UX471",
+    "UX473"
+  ],
+  "guidance": "Apply the same time window and network to every linked measure. Show the scope on the dashboard and require a current grant before revealing the supporting rows.",
+  "failures": [
+    {
+      "name": "The dashboard mixes time windows",
+      "impact": "A weekend label over a weekly total can make demand look much higher and mislead an automated planner.",
+      "detect": "Switch from seven days to two and compare the dates and sum in each card, query and detail view.",
+      "exception": "A labeled benchmark can retain a different period if the comparison needs it.",
+      "repair": "Use one immutable filter for all dependent queries. Reject results from an older filter.",
+      "test": "Select the weekend, deliver a late weekly response and verify that only Saturday and Sunday count.",
+      "areas": [
+        "Trust",
+        "Autonomous agent behavior"
+      ],
+      "severity": "high"
+    },
+    {
+      "name": "Summary access unlocks the underlying rows",
+      "impact": "A reader allowed to see an aggregate may learn a restricted travel pattern.",
+      "detect": "Revoke the detail grant while a breakdown is open. Inspect the response, the rendered rows and the accessibility tree.",
+      "exception": "A separately authorized public aggregate can stay visible.",
+      "repair": "Authorize each query at the service. Invalidate cached detail when the network, revision or grant changes.",
+      "test": "Use a summary-only account. Verify that the detail endpoint denies access and that no earlier rows remain.",
+      "areas": [
+        "Security",
+        "Privacy",
+        "Consent"
+      ],
+      "severity": "high"
+    }
+  ],
+  "web": {
+    "lesson": "Dashboard",
+    "purpose": "Apply the same time window and network to every linked measure.",
+    "component": "ux-trip-dashboard",
+    "states": [
+      "Weekly bike report",
+      "Saturday and Sunday",
+      "Weekend reconciled"
+    ],
+    "keyboard": "Use Tab to reach Select weekend. Choose with Enter or Space. Press Escape where Cancel is available. Announce changes and keep focus with the selected network. Use the chart buttons or open View data table to inspect exact values.",
+    "exceptions": "A labeled benchmark can retain a different period if the comparison needs it.",
+    "steps": [
+      "Filter the bike dashboard to the weekend. Compare the total with the days behind it.",
+      "With Harbor selected, choose Select weekend → Open daily totals.",
+      "Take away detail access. The weekend total can stay, but the list of daily trips must close."
+    ]
+  }
 }

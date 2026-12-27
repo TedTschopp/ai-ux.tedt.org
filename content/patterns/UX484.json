@@ -34,5 +34,58 @@
   ],
   "cases": [],
   "sites": 1,
-  "sources": 1
+  "sources": 1,
+  "aliases": [
+    "compare an estimate and prediction interval with a planning threshold"
+  ],
+  "related": [
+    "UX471",
+    "UX469"
+  ],
+  "guidance": "Display a prediction interval with its horizon, unit and coverage level. Flag a threshold inside the interval and keep operational decisions under separate human control.",
+  "failures": [
+    {
+      "name": "The estimate hides a possible shortfall",
+      "impact": "A single number can look certain and cause the planner to overlook plausible demand above capacity.",
+      "detect": "Hold the center constant and widen the interval across the capacity line. Inspect both the graphic and its text.",
+      "exception": "A retrospective count with no prediction does not need a forecast band.",
+      "repair": "Label the point, bounds, coverage, horizon and units. Show how the interval relates to the threshold.",
+      "test": "With an estimate of 200, move the upper bound from 220 to 260 past a limit of 230. The status should change.",
+      "areas": [
+        "Trust",
+        "Accessibility"
+      ],
+      "severity": "high"
+    },
+    {
+      "name": "A forecast silently authorizes a dispatch",
+      "impact": "A model output alone can trigger an unapproved operational change or hide an invalid input.",
+      "detect": "Remove or invert the bounds. Verify that neither the comparison nor an agent creates a work order.",
+      "exception": "A separately authorized policy can propose an action within its explicit scope and limits.",
+      "repair": "Validate the bounds and horizon. Present a recommendation with uncertainty and route any change through a separate approval.",
+      "test": "Test absent bounds, a threshold crossing and an expired approval. Verify no dispatch and retain the reason for review.",
+      "areas": [
+        "Autonomous agent behavior",
+        "Consent"
+      ],
+      "severity": "high"
+    }
+  ],
+  "web": {
+    "lesson": "Forecast",
+    "purpose": "Display a prediction interval with its horizon, unit and coverage level.",
+    "component": "ux-forecast-band",
+    "states": [
+      "Tomorrow’s demand",
+      "One-day forecast",
+      "Band below capacity"
+    ],
+    "keyboard": "Use Tab to reach Inspect forecast. Choose with Enter or Space. Press Escape where Cancel is available. Announce changes and keep focus with the selected network. Use the chart buttons or open View data table to inspect exact values.",
+    "exceptions": "A retrospective count with no prediction does not need a forecast band.",
+    "steps": [
+      "Compare the next day’s expected trips with capacity. See when the interval crosses the limit.",
+      "With Harbor selected, choose Inspect forecast → Check capacity.",
+      "Widen the interval without moving the estimate. A possible overrun should prompt review."
+    ]
+  }
 }

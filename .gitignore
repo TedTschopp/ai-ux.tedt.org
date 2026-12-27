@@ -40,3 +40,5 @@ web/market/build/
 web/market/.angular/
 web/blueprint/build/
 web/blueprint/.angular/
+web/cycle/build/
+web/cycle/.angular/

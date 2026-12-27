@@ -1,0 +1,27 @@
+<!doctype html><html lang="en"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Inspect weekend trips</title>
+<style>body{margin:2rem auto;padding:0 1rem;max-width:32rem;font:1rem/1.5 system-ui;color:#152c42}h1{font-size:1.5rem}</style>
+<main><h1>Inspect weekend trips</h1><p>View the Saturday and Sunday totals. Reload, change the network and inspect again to check how the permission changes.</p>
+<ux-trip-dashboard></ux-trip-dashboard><p role="status" id="receipt"></p></main>
+<script type="module">
+import './controls.js';
+import {createCycle,mayInspect} from './state.js';
+const ui=document.querySelector('ux-trip-dashboard'),host=createCycle('UX468');
+let scope={network:'Harbor',window:'Weekend',revision:'2'};
+const grant={...scope,details:true};
+function show(done=false){
+ const can=done&&mayInspect(scope,grant);
+ ui.model=host.present(scope.network,{title:scope.network+' · Weekend',
+  chart:can?{kind:'dashboard',caption:'Daily trips',unit:'trips',rows:[{label:'Sat',value:220},{label:'Sun',value:180}]}:undefined,
+  actions:done?[]:[{key:'apply',label:'Inspect breakdown'},{key:'change',label:'Change network'}]});
+}
+ui.addEventListener('ux-cycle',event=>{
+ const cmd=host.accept(event.detail);
+ if(!cmd)return;
+ if(cmd.action==='change'){scope={...scope,network:scope.network==='Harbor'?'Grove':'Harbor'};show();return}
+ document.querySelector('#receipt').textContent=mayInspect(scope,grant)?'Daily counts available.':'Review required for this network.';
+ show(true);
+});
+show();
+</script></html>
