@@ -25,5 +25,59 @@
   ],
   "cases": [],
   "sites": 1,
-  "sources": 1
+  "sources": 1,
+  "aliases": [
+    "follow screen transitions and gesture alternatives"
+  ],
+  "related": [
+    "UX551",
+    "UX553",
+    "UX496"
+  ],
+  "guidance": "Label each transition with its trigger and destination. Include an accessible alternative for gestures and show recovery routes.",
+  "failures": [
+    {
+      "name": "The diagram requires a gesture to understand it",
+      "impact": "A swipe-only route excludes people using a keyboard or switch.",
+      "detect": "Trace the flow from the written actions without seeing the connecting arrows.",
+      "exception": "A purely visual complement can use gestures if an equivalent text route is present.",
+      "repair": "Label the trigger, provide a keyboard action and name the next screen in reading order.",
+      "test": "Use Enter instead of tapping a train. Confirm that the same details screen opens.",
+      "areas": [
+        "Accessibility",
+        "Trust"
+      ],
+      "severity": "medium"
+    },
+    {
+      "name": "The diagram always ends in success",
+      "impact": "A failed save may be treated as a completed trip in generated code.",
+      "detect": "Follow the save route with the connection unavailable.",
+      "exception": "A happy-path sketch may defer errors to a clearly linked recovery diagram.",
+      "repair": "Include an explicit pending or failed branch, preserved selection and a retry decision.",
+      "test": "Go offline before save and verify that the route ends in retry with zero confirmed saves.",
+      "areas": [
+        "Autonomous agent behavior",
+        "Trust"
+      ],
+      "severity": "high"
+    }
+  ],
+  "web": {
+    "lesson": "Trace a flow",
+    "purpose": "Label each transition with its trigger and destination.",
+    "component": "ux-journey-path",
+    "states": [
+      "Trip flow",
+      "Choose a route",
+      "Trip saved"
+    ],
+    "keyboard": "Use Tab to reach See screens. Choose with Enter or Space. Press Escape where Cancel is available. Announce changes and keep focus with the selected route.",
+    "exceptions": "A purely visual complement can use gestures if an equivalent text route is present.",
+    "steps": [
+      "Trace how a traveler opens a train, saves it or returns to departures.",
+      "With Coast selected, choose See screens → Trace save.",
+      "Go offline. The flow should stop with a retry option and keep the selected train."
+    ]
+  }
 }

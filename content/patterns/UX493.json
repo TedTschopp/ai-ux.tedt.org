@@ -52,5 +52,59 @@
   ],
   "cases": [],
   "sites": 3,
-  "sources": 3
+  "sources": 3,
+  "aliases": [
+    "review design drift and retain approved exceptions"
+  ],
+  "related": [
+    "UX498",
+    "UX494",
+    "UX495"
+  ],
+  "guidance": "Match a deviation to the current design token and any scoped exception. Correct reproducible defects in scope and send uncertain findings to the named reviewer.",
+  "failures": [
+    {
+      "name": "Every visual difference triggers a repair",
+      "impact": "A valid compact layout can be overwritten by an unrelated rule.",
+      "detect": "Run the reviewer against a versioned exception and examine the proposed diff.",
+      "exception": "A confirmed violation covered by the current task can be fixed and retested automatically.",
+      "repair": "Check component, variant, scope and revision before editing. Keep a confirmed exception and continue other checks.",
+      "test": "Apply the compact exception and verify the 12 px gap remains.",
+      "areas": [
+        "Autonomous agent behavior",
+        "Consent"
+      ],
+      "severity": "high"
+    },
+    {
+      "name": "A guess gets the same status as a measured defect",
+      "impact": "Reviewers cannot distinguish a verified mismatch from missing evidence.",
+      "detect": "Remove the measured gap and read the finding without any color cues.",
+      "exception": "An exploratory critique may be speculative when clearly labeled as a suggestion.",
+      "repair": "Report expected and observed values, rule source and owner. Leave unknowns as proposals.",
+      "test": "Remove the measurement. Verify the owner receives a question and the code stays unchanged.",
+      "areas": [
+        "Accessibility",
+        "Trust"
+      ],
+      "severity": "medium"
+    }
+  ],
+  "web": {
+    "lesson": "Check drift",
+    "purpose": "Match a deviation to the current design token and any scoped exception.",
+    "component": "ux-drift-decision",
+    "states": [
+      "Spacing review",
+      "Expected 16 px",
+      "Gap restored to 16 px"
+    ],
+    "keyboard": "Use Tab to reach Inspect gap. Choose with Enter or Space. Press Escape where Cancel is available. Announce changes and keep focus with the selected route.",
+    "exceptions": "A confirmed violation covered by the current task can be fixed and retested automatically.",
+    "steps": [
+      "Check a 12 px gap against the 16 px Rail rule, then try a documented exception.",
+      "With Coast selected, choose Inspect gap → Apply confirmed fix.",
+      "Use the approved compact variant. The reviewer should preserve its documented 12 px spacing."
+    ]
+  }
 }

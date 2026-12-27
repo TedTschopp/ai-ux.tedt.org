@@ -52,5 +52,59 @@
   ],
   "cases": [],
   "sites": 2,
-  "sources": 2
+  "sources": 2,
+  "aliases": [
+    "keep button variants behavior and constraints together"
+  ],
+  "related": [
+    "UX490",
+    "UX495",
+    "UX498"
+  ],
+  "guidance": "Keep appearance, accessible name, behavior and limits in one versioned component specification. Require each platform to implement the same intent with its own controls.",
+  "failures": [
+    {
+      "name": "The specification shows only the default picture",
+      "impact": "Keyboard and screen reader behavior can diverge across implementations.",
+      "detect": "Read the spec without the screenshot. Look for an accessible name, focus behavior and disabled state.",
+      "exception": "A cosmetic reference can omit behavior when it links to the complete component contract.",
+      "repair": "Put state, label, keyboard action, focus and constraints beside the variant.",
+      "test": "Check the busy state with Enter and Space. Focus should stay on the action and a second save should be suppressed.",
+      "areas": [
+        "Accessibility",
+        "Trust"
+      ],
+      "severity": "high"
+    },
+    {
+      "name": "The generator fills in missing states",
+      "impact": "An invented retry or offline action may create an unintended write.",
+      "detect": "Remove the busy rule and inspect the generated handler and readiness flag.",
+      "exception": "A team may inherit a documented default from the exact pinned version.",
+      "repair": "Mark missing behavior unresolved and ask the owner to supply it before handoff.",
+      "test": "Omit the busy rule and verify that the component is flagged as incomplete.",
+      "areas": [
+        "Autonomous agent behavior",
+        "Trust"
+      ],
+      "severity": "medium"
+    }
+  ],
+  "web": {
+    "lesson": "Specify a button",
+    "purpose": "Keep appearance, accessible name, behavior and limits in one versioned component specification.",
+    "component": "ux-component-spec",
+    "states": [
+      "Save trip button",
+      "Component contract",
+      "Busy state specified"
+    ],
+    "keyboard": "Use Tab to reach Inspect button. Choose with Enter or Space. Press Escape where Cancel is available. Announce changes and keep focus with the selected route.",
+    "exceptions": "A cosmetic reference can omit behavior when it links to the complete component contract.",
+    "steps": [
+      "Inspect the Save trip button in its idle, busy and offline states before handing it to a developer.",
+      "With Coast selected, choose Inspect button → Check busy state.",
+      "Remove the busy behavior. A missing duplicate-tap rule should block a complete handoff."
+    ]
+  }
 }

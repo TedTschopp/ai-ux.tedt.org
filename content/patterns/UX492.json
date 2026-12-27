@@ -79,5 +79,59 @@
   ],
   "cases": [],
   "sites": 3,
-  "sources": 3
+  "sources": 3,
+  "aliases": [
+    "constrain a generator to approved components and tokens"
+  ],
+  "related": [
+    "UX490",
+    "UX493",
+    "UX494"
+  ],
+  "guidance": "Give the generator an explicit list of approved controls, tokens and allowed operations. Preserve supported parts and flag missing pieces before expanding the system.",
+  "failures": [
+    {
+      "name": "The prompt can add unapproved dependencies",
+      "impact": "Generated code can pull a new package into a project without review.",
+      "detect": "Request a missing badge and inspect generated imports, manifests and asset requests.",
+      "exception": "A previously reviewed extension may have a documented local mapping.",
+      "repair": "Validate controls, tokens and operations against a host-provided allowlist. Return gaps separately.",
+      "test": "Request a badge outside the allowlist and assert that no package or import was added.",
+      "areas": [
+        "Autonomous agent behavior",
+        "Security"
+      ],
+      "severity": "high"
+    },
+    {
+      "name": "A draft changes shared defaults",
+      "impact": "A local experiment can alter unrelated production screens.",
+      "detect": "Generate custom spacing and inspect the diff for global token edits.",
+      "exception": "A separately approved token migration may legitimately update shared files.",
+      "repair": "Keep generated work in a private draft. Present proposed system changes to a maintainer.",
+      "test": "Request 13 px spacing and verify the shared spacing scale stays unchanged.",
+      "areas": [
+        "Consent",
+        "Trust"
+      ],
+      "severity": "medium"
+    }
+  ],
+  "web": {
+    "lesson": "Limit generation",
+    "purpose": "Give the generator an explicit list of approved controls, tokens and allowed operations.",
+    "component": "ux-prototype-scope",
+    "states": [
+      "Departure card",
+      "Allowed building blocks",
+      "Draft follows Rail"
+    ],
+    "keyboard": "Use Tab to reach See constraints. Choose with Enter or Space. Press Escape where Cancel is available. Announce changes and keep focus with the selected route.",
+    "exceptions": "A previously reviewed extension may have a documented local mapping.",
+    "steps": [
+      "Build a local departure card with one approved button and one spacing token.",
+      "With Coast selected, choose See constraints → Build local draft.",
+      "Request a platform badge missing from Rail. Keep the approved parts and raise one gap."
+    ]
+  }
 }

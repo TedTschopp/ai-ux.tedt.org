@@ -11,7 +11,7 @@ const records=JSON.parse(skill['references/patterns.json']).patterns;
 const ids=["UX089","UX090","UX091","UX092","UX514","UX080","UX081","UX082","UX083","UX084","UX085","UX086","UX087","UX088","UX093","UX094","UX095","UX098","UX096","UX097","UX099","UX488"];
 const report={browsers:[],scans:[],skill:[]};
 assert.equal(records.length,557);
-assert.equal(records.filter(r=>r.status.interactive).length,198);
+assert.equal(records.filter(r=>r.status.interactive).length,210);
 for(const id of ids){
  const r=records.find(r=>r.id===id);
  assert.equal(r.web.hosts.length,4);
@@ -105,8 +105,8 @@ async function exercise(engine){
    };
    await p.goto(base+'coverage/');await loc('tedt-global-header[data-ready]').waitFor();
    const length=async n=>assert.equal(await loc('[data-item]:visible').count(),n);
-   await length(557);await loc('#stage').selectOption('complete');await length(198);
-   await loc('#stage').selectOption('reference');await length(359);
+   await length(557);await loc('#stage').selectOption('complete');await length(210);
+   await loc('#stage').selectOption('reference');await length(347);
    await loc('#stage').selectOption('partial');await length(0);
    await loc('#stage').selectOption('sky');await length(22);
    await loc('.cov-overview summary').click();await scan('coverage');

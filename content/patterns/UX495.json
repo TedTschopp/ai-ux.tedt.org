@@ -61,5 +61,59 @@
   ],
   "cases": [],
   "sites": 2,
-  "sources": 2
+  "sources": 2,
+  "aliases": [
+    "compare a coded control with the design reference"
+  ],
+  "related": [
+    "UX491",
+    "UX493",
+    "UX494"
+  ],
+  "guidance": "Carry component IDs, versions, intent and states into the handoff. Compare rendered behavior with the approved design before accepting the result.",
+  "failures": [
+    {
+      "name": "A matching screenshot substitutes for behavior",
+      "impact": "A visually identical button can save twice or lose keyboard support.",
+      "detect": "Compare names, focus and duplicate activation in the running implementation with the contract.",
+      "exception": "A static visual review may assess appearance alone if it clearly states that limit.",
+      "repair": "Carry intent, revision, keyboard behavior and state transitions into an executable comparison.",
+      "test": "Allow a second save. The behavior comparison should fail despite matching pixels.",
+      "areas": [
+        "Accessibility",
+        "Trust"
+      ],
+      "severity": "high"
+    },
+    {
+      "name": "Missing test evidence is reported as a pass",
+      "impact": "An agent may claim completion for a different build or an untested revision.",
+      "detect": "Remove the test receipt or change the referenced build. Inspect the readiness status.",
+      "exception": "A preliminary handoff can omit results if explicitly labeled as awaiting verification.",
+      "repair": "Require a matching build, reference revision and observed outcomes. Propose a test when evidence is missing.",
+      "test": "Hide test results and check that the handoff remains unverified without changing the code.",
+      "areas": [
+        "Autonomous agent behavior",
+        "Trust"
+      ],
+      "severity": "high"
+    }
+  ],
+  "web": {
+    "lesson": "Compare code",
+    "purpose": "Carry component IDs, versions, intent and states into the handoff.",
+    "component": "ux-handoff-check",
+    "states": [
+      "Design to code",
+      "Reference and build",
+      "Implementation matches"
+    ],
+    "keyboard": "Use Tab to reach See handoff. Choose with Enter or Space. Press Escape where Cancel is available. Announce changes and keep focus with the selected route.",
+    "exceptions": "A static visual review may assess appearance alone if it clearly states that limit.",
+    "steps": [
+      "Compare a coded Save trip button with its reference, including how a second click behaves.",
+      "With Coast selected, choose See handoff → Compare implementation.",
+      "Allow duplicate saves. Even when the buttons look identical, the failed behavior check should block acceptance."
+    ]
+  }
 }

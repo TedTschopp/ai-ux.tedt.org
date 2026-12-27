@@ -1,0 +1,29 @@
+<!doctype html><html lang="en"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Check a library selection</title>
+<style>body{margin:2rem auto;padding:0 1rem;max-width:32rem;font:1rem/1.5 system-ui;color:#152c42}h1{font-size:1.5rem}</style>
+<main><h1>Check a library selection</h1><p>Check a fictional approval. Reload, change the candidate revision and check again. An earlier decision cannot approve a later kit.</p>
+<ux-library-choice></ux-library-choice><p role="status" id="receipt"></p></main>
+<script type="module">
+import './controls.js';
+import {createBlueprint,libraryChoice} from './state.js';
+const ui=document.querySelector('ux-library-choice'),host=createBlueprint('UX490');
+let current={project:'Coast',source:'Kits',library:'Rail',revision:'2',allowed:true};
+const decision={...current,status:'approved'};
+function show(message,done=false){
+ ui.model=host.present(current.project,{title:message,samples:[{caption:current.library+' · r'+current.revision,button:'Save trip',style:current.revision==='2'?'':'pill'}],
+ lines:[{name:'Approved revision',status:decision.revision},{name:'Proposed revision',status:current.revision}],
+ actions:done?[]:[{key:'apply',label:'Check selection'},{key:'change',label:'Preview next revision'}]});
+}
+ui.addEventListener('ux-blueprint',event=>{
+ const command=host.accept(event.detail);
+ if(!command)return;
+ if(command.action==='change'){
+  current={...current,revision:String(Number(current.revision)+1)};show('Preview an update');return;
+ }
+ const ok=libraryChoice(current,decision);
+ document.querySelector('#receipt').textContent=ok?'Selection confirmed.':'Review required. Keep the active version.';
+ show(ok?'Active kit matches':'Approval is for an earlier version',true);
+});
+show('Does the kit match the approval?');
+</script></html>

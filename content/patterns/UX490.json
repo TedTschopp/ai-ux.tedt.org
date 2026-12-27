@@ -25,5 +25,59 @@
   ],
   "cases": [],
   "sites": 2,
-  "sources": 2
+  "sources": 2,
+  "aliases": [
+    "select a component library and review updates"
+  ],
+  "related": [
+    "UX491",
+    "UX492",
+    "UX493"
+  ],
+  "guidance": "Bind generation to a chosen library and an explicit revision. Preview upgrades separately and leave the current version active until the change is approved.",
+  "failures": [
+    {
+      "name": "A preview silently switches libraries",
+      "impact": "Existing screens can take on unapproved styles the next time the agent runs.",
+      "detect": "Open an update preview and compare the active library ID and version before and after.",
+      "exception": "A disposable sandbox may switch kits if it has its own explicit scope.",
+      "repair": "Keep the selection and preview separate. Apply only a deliberate choice for this project.",
+      "test": "Preview Rail 2.2, dismiss it and regenerate. Rail 2.1 must still be active.",
+      "areas": [
+        "Autonomous agent behavior",
+        "Consent"
+      ],
+      "severity": "high"
+    },
+    {
+      "name": "A matching name substitutes for identity",
+      "impact": "A similarly named kit can supply an unintended component or dependency.",
+      "detect": "Compare the selected source, immutable library ID and revision with the generated references.",
+      "exception": "A verified alias may point to the same approved library record.",
+      "repair": "Resolve an allowed source and a pinned revision. Hold an unknown library for review.",
+      "test": "Provide a duplicate label with a different ID. Check that the generator refuses the substitution.",
+      "areas": [
+        "Security",
+        "Trust"
+      ],
+      "severity": "high"
+    }
+  ],
+  "web": {
+    "lesson": "Choose a kit",
+    "purpose": "Bind generation to a chosen library and an explicit revision.",
+    "component": "ux-library-choice",
+    "states": [
+      "Timetable styles",
+      "Which kit should generate this screen?",
+      "Rail 2.1 selected"
+    ],
+    "keyboard": "Use Tab to reach Compare kits. Choose with Enter or Space. Press Escape where Cancel is available. Announce changes and keep focus with the selected route.",
+    "exceptions": "A disposable sandbox may switch kits if it has its own explicit scope.",
+    "steps": [
+      "Choose a button library for a train timetable. Preview an update without changing the active kit.",
+      "With Coast selected, choose Compare kits → Choose Rail 2.1.",
+      "Preview Rail 2.2. Check that its round button stays in the preview and the generator still uses Rail 2.1."
+    ]
+  }
 }

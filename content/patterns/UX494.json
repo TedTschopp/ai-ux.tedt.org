@@ -34,5 +34,59 @@
   ],
   "cases": [],
   "sites": 1,
-  "sources": 1
+  "sources": 1,
+  "aliases": [
+    "review recurring component requests before changing a library"
+  ],
+  "related": [
+    "UX492",
+    "UX493",
+    "UX495"
+  ],
+  "guidance": "Gather examples under one tracked request. Separate submitting evidence from a maintainer’s decision and a later library release.",
+  "failures": [
+    {
+      "name": "Duplicate reports inflate demand",
+      "impact": "A single request can be counted repeatedly and distort priorities.",
+      "detect": "Submit the same reproducible example twice from the same source.",
+      "exception": "Distinct contexts can justify multiple linked examples even when their labels match.",
+      "repair": "Group repeated needs under a stable request and count distinct evidence records.",
+      "test": "Repeat report A. Check that it contributes exactly once.",
+      "areas": [
+        "Autonomous agent behavior",
+        "Trust"
+      ],
+      "severity": "medium"
+    },
+    {
+      "name": "A popular request publishes itself",
+      "impact": "A shared component can change without an authorized maintainer’s decision.",
+      "detect": "Compare the submission path with the library version and release history.",
+      "exception": "A scoped project experiment may proceed under its own separate authorization.",
+      "repair": "Separate submission, maintainer review and publishing. Check the actor and version at each step.",
+      "test": "Queue the request. Confirm the library version is unchanged and the decision is pending.",
+      "areas": [
+        "Consent",
+        "Security"
+      ],
+      "severity": "high"
+    }
+  ],
+  "web": {
+    "lesson": "Request a change",
+    "purpose": "Gather examples under one tracked request.",
+    "component": "ux-change-request",
+    "states": [
+      "Missing platform badge",
+      "Evidence from two layouts",
+      "Request queued"
+    ],
+    "keyboard": "Use Tab to reach Review requests. Choose with Enter or Space. Press Escape where Cancel is available. Announce changes and keep focus with the selected route.",
+    "exceptions": "Distinct contexts can justify multiple linked examples even when their labels match.",
+    "steps": [
+      "Collect two requests for a platform badge and route them to the library owner.",
+      "With Coast selected, choose Review requests → Submit for review.",
+      "Repeat the first report. The owner should see one distinct example and the published kit should stay unchanged."
+    ]
+  }
 }

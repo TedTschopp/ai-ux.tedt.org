@@ -34,5 +34,59 @@
   ],
   "cases": [],
   "sites": 1,
-  "sources": 1
+  "sources": 1,
+  "aliases": [
+    "test a wireframe with realistic text lengths"
+  ],
+  "related": [
+    "UX553",
+    "UX554",
+    "UX491"
+  ],
+  "guidance": "Mark placeholders inside a device frame and test them with varied content lengths. Keep the reading order and primary action available before final copy arrives.",
+  "failures": [
+    {
+      "name": "Perfect placeholders hide lost text",
+      "impact": "A long station name may cover the primary action or lose its destination.",
+      "detect": "Substitute a long localized name at a narrow width and zoom the page.",
+      "exception": "A short skeleton used only during loading need not contain the final string.",
+      "repair": "Use representative text lengths, allow wrapping and preserve reading order and button access.",
+      "test": "Try a long station in the phone frame. Verify all words and the action remain reachable.",
+      "areas": [
+        "Accessibility",
+        "Trust"
+      ],
+      "severity": "medium"
+    },
+    {
+      "name": "Real passenger data fills a mockup",
+      "impact": "A reusable prototype can spread private itineraries or names.",
+      "detect": "Check dummy records, image alternatives and exports for real identifiers.",
+      "exception": "A restricted usability study can use separately authorized data under its agreed scope.",
+      "repair": "Use fictional, visibly labeled samples and generic image blocks with a written purpose.",
+      "test": "Inspect the preview and exported text. Only fictional places and placeholder labels should appear.",
+      "areas": [
+        "Privacy",
+        "Trust"
+      ],
+      "severity": "medium"
+    }
+  ],
+  "web": {
+    "lesson": "Placeholders",
+    "purpose": "Mark placeholders inside a device frame and test them with varied content lengths.",
+    "component": "ux-frame-fit",
+    "states": [
+      "Station wireframe",
+      "Content before polish",
+      "Phone layout fits"
+    ],
+    "keyboard": "Use Tab to reach Open phone frame. Choose with Enter or Space. Press Escape where Cancel is available. Announce changes and keep focus with the selected route.",
+    "exceptions": "A short skeleton used only during loading need not contain the final string.",
+    "steps": [
+      "Check that a narrow train card still shows the station and Save trip after text wraps.",
+      "With Coast selected, choose Open phone frame → Check layout.",
+      "Try the longer name. The station should wrap above the action, with no missing words."
+    ]
+  }
 }

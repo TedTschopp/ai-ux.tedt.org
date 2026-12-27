@@ -16,5 +16,59 @@
   ],
   "cases": [],
   "sites": 1,
-  "sources": 1
+  "sources": 1,
+  "aliases": [
+    "compare prototype branches against a shared revision"
+  ],
+  "related": [
+    "UX490",
+    "UX493",
+    "UX495"
+  ],
+  "guidance": "Keep a common baseline with separate named alternatives. Show a comparison before choosing one and flag a changed baseline before merging.",
+  "failures": [
+    {
+      "name": "Trying an alternative replaces the shared design",
+      "impact": "A reviewer can lose a teammate’s work by exploring a second layout.",
+      "detect": "Compare the base and branch identifiers before and after choosing a preview.",
+      "exception": "A personal scratch document may overwrite its own disposable state.",
+      "repair": "Create named branches from an immutable reference and separate selection from merge.",
+      "test": "Select A and then inspect B. The shared revision and both alternatives must survive.",
+      "areas": [
+        "Consent",
+        "Trust"
+      ],
+      "severity": "high"
+    },
+    {
+      "name": "The agent merges against an outdated base",
+      "impact": "An older design can undo a more recent approved edit.",
+      "detect": "Advance the base after branching and inspect merge eligibility.",
+      "exception": "Independent, nonoverlapping edits may be reconciled by a separately verified merge policy.",
+      "repair": "Check revision and branch ownership in the host before presenting a merge proposal.",
+      "test": "Change revision 7 to 8. Keep both previews and require a fresh comparison.",
+      "areas": [
+        "Autonomous agent behavior",
+        "Security"
+      ],
+      "severity": "high"
+    }
+  ],
+  "web": {
+    "lesson": "Compare branches",
+    "purpose": "Keep a common baseline with separate named alternatives.",
+    "component": "ux-branch-preview",
+    "states": [
+      "Card alternatives",
+      "Two private branches",
+      "Both layouts available"
+    ],
+    "keyboard": "Use Tab to reach Fork two layouts. Choose with Enter or Space. Press Escape where Cancel is available. Announce changes and keep focus with the selected route.",
+    "exceptions": "A personal scratch document may overwrite its own disposable state.",
+    "steps": [
+      "Compare a compact card with a detailed card without replacing the shared draft.",
+      "With Coast selected, choose Fork two layouts → Compare A and B.",
+      "Move the shared design forward by one revision. Compare the branches but hold any merge."
+    ]
+  }
 }

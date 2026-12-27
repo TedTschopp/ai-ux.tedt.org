@@ -16,5 +16,59 @@
   ],
   "cases": [],
   "sites": 1,
-  "sources": 1
+  "sources": 1,
+  "aliases": [
+    "keep a private design review on device"
+  ],
+  "related": [
+    "UX492",
+    "UX493",
+    "UX498"
+  ],
+  "guidance": "Require evidence of on-device execution and local storage before processing private designs. If either cannot be verified, keep the draft private and offer a manual review.",
+  "failures": [
+    {
+      "name": "A private review falls back to a remote service",
+      "impact": "A draft can be sent outside the boundary the designer chose.",
+      "detect": "Disable the local model in a test environment. Inspect outbound requests and queue destinations.",
+      "exception": "A separate explicit choice may permit remote review for eligible material.",
+      "repair": "Keep private work local. When local processing cannot run, offer a manual checklist without transmitting the draft.",
+      "test": "Disable the model and verify zero external requests, queued uploads or remote retries.",
+      "areas": [
+        "Privacy",
+        "Consent"
+      ],
+      "severity": "high"
+    },
+    {
+      "name": "A local label hides synchronized results",
+      "impact": "Review notes can leave the device through storage or logging even if inference is local.",
+      "detect": "Check output destinations and logging configuration independently of the badge.",
+      "exception": "A separate approved export can share selected notes when the user chooses it.",
+      "repair": "Require evidence for processing and result storage. Suppress private payloads from diagnostics.",
+      "test": "Mark the output destination unknown. Pause automatic review and preserve the local draft.",
+      "areas": [
+        "Privacy",
+        "Security"
+      ],
+      "severity": "high"
+    }
+  ],
+  "web": {
+    "lesson": "Local critique",
+    "purpose": "Require evidence of on-device execution and local storage before processing private designs.",
+    "component": "ux-local-review",
+    "states": [
+      "Private mockup",
+      "Review boundary",
+      "Local check complete"
+    ],
+    "keyboard": "Use Tab to reach Inspect route. Choose with Enter or Space. Press Escape where Cancel is available. Announce changes and keep focus with the selected route.",
+    "exceptions": "A separate explicit choice may permit remote review for eligible material.",
+    "steps": [
+      "Check whether a private timetable draft may be reviewed on this device.",
+      "With Coast selected, choose Inspect route → Run local check.",
+      "Make the local model unavailable. A private review should pause without sending the mockup elsewhere."
+    ]
+  }
 }
