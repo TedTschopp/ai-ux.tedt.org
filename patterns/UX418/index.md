@@ -4,7 +4,7 @@ Collaboration and knowledge
 
 Give advanced users a small editable rule or expression area within a graphical application.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX418/) · [JSON](https://ai-ux.tedt.org/patterns/UX418/index.json) · Release 0.16.0+b1d2ac5adae0
+[Canonical page](https://ai-ux.tedt.org/patterns/UX418/) · [JSON](https://ai-ux.tedt.org/patterns/UX418/index.json) · Release 0.17.0+ff690125b1ce
 
 Reference.
 

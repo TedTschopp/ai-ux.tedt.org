@@ -4,7 +4,7 @@ Conversation and navigation
 
 Reveal a compact assistant response below a system control while the current app stays in view.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX540/) · [JSON](https://ai-ux.tedt.org/patterns/UX540/index.json) · Release 0.16.0+b1d2ac5adae0
+[Canonical page](https://ai-ux.tedt.org/patterns/UX540/) · [JSON](https://ai-ux.tedt.org/patterns/UX540/index.json) · Release 0.17.0+ff690125b1ce
 
 Reference.
 

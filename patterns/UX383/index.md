@@ -4,7 +4,7 @@ Agent coordination
 
 Let an observer inspect the messages exchanged among agents, including who sent each request and who responded.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX383/) · [JSON](https://ai-ux.tedt.org/patterns/UX383/index.json) · Release 0.16.0+b1d2ac5adae0
+[Canonical page](https://ai-ux.tedt.org/patterns/UX383/) · [JSON](https://ai-ux.tedt.org/patterns/UX383/index.json) · Release 0.17.0+ff690125b1ce
 
 Reference.
 

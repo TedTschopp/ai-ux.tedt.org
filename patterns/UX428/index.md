@@ -4,7 +4,7 @@ Collaboration and knowledge
 
 Switch between a calendar grid and an ordered agenda while keeping the selected date and next event visible.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX428/) · [JSON](https://ai-ux.tedt.org/patterns/UX428/index.json) · Release 0.16.0+b1d2ac5adae0
+[Canonical page](https://ai-ux.tedt.org/patterns/UX428/) · [JSON](https://ai-ux.tedt.org/patterns/UX428/index.json) · Release 0.17.0+ff690125b1ce
 
 Reference.
 

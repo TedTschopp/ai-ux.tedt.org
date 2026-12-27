@@ -4,7 +4,7 @@ Design system workflows
 
 Carry a design’s component references and intent into implementation and compare the coded result against the original.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX495/) · [JSON](https://ai-ux.tedt.org/patterns/UX495/index.json) · Release 0.16.0+b1d2ac5adae0
+[Canonical page](https://ai-ux.tedt.org/patterns/UX495/) · [JSON](https://ai-ux.tedt.org/patterns/UX495/index.json) · Release 0.17.0+ff690125b1ce
 
 Reference.
 

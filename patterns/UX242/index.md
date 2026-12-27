@@ -4,7 +4,7 @@ Evidence and trust
 
 Report unfinished checks, shortcuts and unresolved assumptions when the agent hands back the result.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX242/) · [JSON](https://ai-ux.tedt.org/patterns/UX242/index.json) · Release 0.16.0+b1d2ac5adae0
+[Canonical page](https://ai-ux.tedt.org/patterns/UX242/) · [JSON](https://ai-ux.tedt.org/patterns/UX242/index.json) · Release 0.17.0+ff690125b1ce
 
 Reference.
 

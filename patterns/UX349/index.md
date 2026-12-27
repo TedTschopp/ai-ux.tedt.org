@@ -4,7 +4,7 @@ Shopping and payments
 
 List what an agent has ordered, what needs approval and the current status of each purchase.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX349/) · [JSON](https://ai-ux.tedt.org/patterns/UX349/index.json) · Release 0.16.0+b1d2ac5adae0
+[Canonical page](https://ai-ux.tedt.org/patterns/UX349/) · [JSON](https://ai-ux.tedt.org/patterns/UX349/index.json) · Release 0.17.0+ff690125b1ce
 
 Reference.
 

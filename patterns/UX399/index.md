@@ -4,7 +4,7 @@ Operations and diagnostics
 
 Show which inputs must arrive before a parallel workflow can continue and which steps are waiting.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX399/) · [JSON](https://ai-ux.tedt.org/patterns/UX399/index.json) · Release 0.16.0+b1d2ac5adae0
+[Canonical page](https://ai-ux.tedt.org/patterns/UX399/) · [JSON](https://ai-ux.tedt.org/patterns/UX399/index.json) · Release 0.17.0+ff690125b1ce
 
 Reference.
 

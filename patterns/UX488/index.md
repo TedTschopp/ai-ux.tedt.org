@@ -4,7 +4,7 @@ Context and personalization
 
 Prepopulate an assistant’s brand and naming preferences from a supplied source, then let the owner correct the suggestions.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX488/) · [JSON](https://ai-ux.tedt.org/patterns/UX488/index.json) · Release 0.16.0+b1d2ac5adae0
+[Canonical page](https://ai-ux.tedt.org/patterns/UX488/) · [JSON](https://ai-ux.tedt.org/patterns/UX488/index.json) · Release 0.17.0+ff690125b1ce
 
 Reference.
 

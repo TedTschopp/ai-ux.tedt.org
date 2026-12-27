@@ -4,7 +4,7 @@ Feedback and recovery
 
 Collect an explicit judgment on one result with a rating control and an optional reason.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX250/) · [JSON](https://ai-ux.tedt.org/patterns/UX250/index.json) · Release 0.16.0+b1d2ac5adae0
+[Canonical page](https://ai-ux.tedt.org/patterns/UX250/) · [JSON](https://ai-ux.tedt.org/patterns/UX250/index.json) · Release 0.17.0+ff690125b1ce
 
 Reference.
 

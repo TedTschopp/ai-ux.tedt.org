@@ -4,7 +4,7 @@ Delegation and permissions
 
 Suspend current work without losing progress and let the user continue from the stopping point.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX192/) · [JSON](https://ai-ux.tedt.org/patterns/UX192/index.json) · Release 0.16.0+b1d2ac5adae0
+[Canonical page](https://ai-ux.tedt.org/patterns/UX192/) · [JSON](https://ai-ux.tedt.org/patterns/UX192/index.json) · Release 0.17.0+ff690125b1ce
 
 Reference.
 

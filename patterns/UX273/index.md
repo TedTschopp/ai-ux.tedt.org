@@ -4,7 +4,7 @@ Data and consent
 
 Show when a permission was granted and how the service has used it since then.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX273/) · [JSON](https://ai-ux.tedt.org/patterns/UX273/index.json) · Release 0.16.0+b1d2ac5adae0
+[Canonical page](https://ai-ux.tedt.org/patterns/UX273/) · [JSON](https://ai-ux.tedt.org/patterns/UX273/index.json) · Release 0.17.0+ff690125b1ce
 
 Reference.
 

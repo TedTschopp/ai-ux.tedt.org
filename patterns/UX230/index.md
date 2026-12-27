@@ -4,7 +4,7 @@ Evidence and trust
 
 Attach source markers to individual claims and make the relevant supporting passage easy to open.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX230/) · [JSON](https://ai-ux.tedt.org/patterns/UX230/index.json) · Release 0.16.0+b1d2ac5adae0
+[Canonical page](https://ai-ux.tedt.org/patterns/UX230/) · [JSON](https://ai-ux.tedt.org/patterns/UX230/index.json) · Release 0.17.0+ff690125b1ce
 
 Reference with illustration.
 

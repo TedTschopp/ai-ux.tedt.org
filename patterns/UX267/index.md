@@ -4,7 +4,7 @@ Data and consent
 
 Present relevant permissions together during initial setup and let the person choose an appropriate starting scope.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX267/) · [JSON](https://ai-ux.tedt.org/patterns/UX267/index.json) · Release 0.16.0+b1d2ac5adae0
+[Canonical page](https://ai-ux.tedt.org/patterns/UX267/) · [JSON](https://ai-ux.tedt.org/patterns/UX267/index.json) · Release 0.17.0+ff690125b1ce
 
 Reference.
 

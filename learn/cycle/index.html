@@ -1,0 +1,191 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Explore bike trips · AI-UX · Ted Tschopp</title>
+<meta name="description" content="Explore interaction patterns, product examples and design guidance for AI applications.">
+<meta name="color-scheme" content="light dark"><meta name="referrer" content="no-referrer">
+<link rel="canonical" href="https://ai-ux.tedt.org/learn/cycle/"><link rel="icon" href="../../assets/favicon.svg">
+<link rel="stylesheet" href="../../assets/header/embed.css"><link rel="stylesheet" href="../../assets/ui.css">
+<script defer src="https://tedt.org/assets/global-header/v1/header.js"></script><script defer src="../../assets/ui.js"></script><link rel="stylesheet" href="../../assets/cycle/approval.css"><script defer src="../../assets/cycle/load.js"></script></head>
+<body data-root="../../"><a class="skip" href="#main">Skip to content</a>
+<tedt-global-header site="ai-ux" section="tools"><nav class="tedt-header-fallback" aria-label="Primary"><a href="https://tedt.org/">Ted Tschopp</a><a href="../../index.html">Tools</a><a href="../../learn/index.html">Learn</a><a href="../../agents/index.html">AI Library</a></nav></tedt-global-header>
+<div class="local"><div class="wrap subnav"><a href="../../index.html" class="brand" aria-label="AI-UX home"><span class="mark" aria-hidden="true"><i></i><i></i><i></i></span>AI-UX</a>
+<nav aria-label="AI-UX"><a  href="../../index.html">Patterns</a><a aria-current="page" href="../../learn/index.html">Learn</a><a  href="../../sources/index.html">Sources</a><a  href="../../agents/index.html">For agents</a></nav><div class="actions"><a class="saved" href="../../index.html?saved=1" data-saved><svg class="ico" width="16" height="16" viewBox="0 0 384 512" aria-hidden="true" focusable="false"><path fill="currentColor" d="M0 64C0 28.7 28.7 0 64 0L320 0c35.3 0 64 28.7 64 64l0 417.1c0 25.6-28.5 40.8-49.8 26.6L192 412.8 49.8 507.7C28.5 521.9 0 506.6 0 481.1L0 64zM64 48c-8.8 0-16 7.2-16 16l0 387.2 117.4-78.2c16.1-10.7 37.1-10.7 53.2 0L336 451.2 336 64c0-8.8-7.2-16-16-16L64 48z"/></svg> Saved <span data-count>0</span></a>
+<a class="button primary skill" href="../../downloads/ai-ux.zip" download><svg class="ico" width="16" height="16" viewBox="0 0 448 512" aria-hidden="true" focusable="false"><path fill="currentColor" d="M256 32c0-17.7-14.3-32-32-32s-32 14.3-32 32l0 210.7-41.4-41.4c-12.5-12.5-32.8-12.5-45.3 0s-12.5 32.8 0 45.3l96 96c12.5 12.5 32.8 12.5 45.3 0l96-96c12.5-12.5 12.5-32.8 0-45.3s-32.8-12.5-45.3 0L256 242.7 256 32zM64 320c-35.3 0-64 28.7-64 64l0 32c0 35.3 28.7 64 64 64l320 0c35.3 0 64-28.7 64-64l0-32c0-35.3-28.7-64-64-64l-46.9 0-56.6 56.6c-31.2 31.2-81.9 31.2-113.1 0L110.9 320 64 320zm304 56a24 24 0 1 1 0 48 24 24 0 1 1 0-48z"/></svg> <span>Download skill</span></a></div></div></div>
+<main id="main" tabindex="-1" class="wrap"><div class="approval-lab cycle-lab">
+  <div class="lab-intro">
+    <div><div class="lab-crumb"><a data-catalog href="../index.html">← Learn</a><span>Interactive comparison</span></div>
+    <h1>Explore bike trips<span class="period">.</span></h1>
+    <p>Compare seven views of a fictional bike network. Try an action on either side to update both panels. Select a chart value or open its data table.</p></div>
+    <label class="run-label">Run with
+      <select id="framework"><option value="javascript">Plain JavaScript</option><option value="react">React</option><option value="angular">Angular</option><option value="vue">Vue</option></select>
+    </label>
+  </div>
+  <nav class="lab-tabs collections" aria-label="Lesson groups">
+    <a data-group="0" href="?pattern=UX468"><span>01</span>Read the numbers</a>
+    <a data-group="1" href="?pattern=UX471"><span>02</span>Compare places and time</a>
+    <a data-group="2" href="?pattern=UX484"><span>03</span>Plan ahead</a>
+  </nav>
+  <nav class="lab-tabs" aria-label="Bike data lessons">
+    <a data-lesson="UX468" href="?pattern=UX468">Dashboard</a>
+    <a data-lesson="UX469" href="?pattern=UX469">Metric card</a>
+    <a data-lesson="UX470" href="?pattern=UX470">Trip mix</a>
+    <a data-lesson="UX471" href="?pattern=UX471" hidden>Trend</a>
+    <a data-lesson="UX472" href="?pattern=UX472" hidden>District map</a>
+    <a data-lesson="UX473" href="?pattern=UX473" hidden>Timeline</a>
+    <a data-lesson="UX484" href="?pattern=UX484" hidden>Forecast</a>
+  </nav>
+  <label class="pick">Lesson<select id="lesson">
+    <optgroup label="Read the numbers"><option value="UX468">Dashboard</option><option value="UX469">Metric card</option><option value="UX470">Trip mix</option></optgroup>
+    <optgroup label="Compare places and time"><option value="UX471">Trend</option><option value="UX472">District map</option><option value="UX473">Timeline</option></optgroup>
+    <optgroup label="Plan ahead"><option value="UX484">Forecast</option></optgroup>
+  </select></label>
+  <section aria-labelledby="case-title" class="scenario">
+    <h2 class="visually" id="case-title">Compare bike data displays</h2>
+    <div id="runtime"></div>
+    <noscript><p>Enable JavaScript to try the examples. The written guidance is available below.</p></noscript>
+    <details class="event-log"><summary>Action history <span id="step-count">0</span></summary>
+      <ol id="events"></ol></details>
+    <div class="lab-foot"><span>Simulation · Fictional networks</span><span id="host-version"></span></div>
+  </section>
+  <a class="coverage-link" data-catalog href="../../coverage/index.html">Web coverage for all 557 patterns →</a>
+  <section class="lab-note" data-details="UX468">
+<div><h2>Dashboard</h2><p>Apply the same time window and network to every linked measure. Show the scope on the dashboard and require a current grant before revealing the supporting rows.</p>
+<a href="../../patterns/UX468/index.html">UX468 · Metrics dashboard <svg class="ico" width="16" height="16" viewBox="0 0 512 512" aria-hidden="true" focusable="false"><path fill="currentColor" d="M502.6 278.6c12.5-12.5 12.5-32.8 0-45.3l-160-160c-12.5-12.5-32.8-12.5-45.3 0s-12.5 32.8 0 45.3L402.7 224 32 224c-17.7 0-32 14.3-32 32s14.3 32 32 32l370.7 0-105.4 105.4c-12.5 12.5-12.5 32.8 0 45.3s32.8 12.5 45.3 0l160-160z"/></svg></a></div>
+<div><h3>Try this sequence</h3><ol><li>Filter the bike dashboard to the weekend. Compare the total with the days behind it.</li><li>With Harbor selected, choose Select weekend → Open daily totals.</li><li>Take away detail access. The weekend total can stay, but the list of daily trips must close.</li></ol></div></section><section class="lab-note" data-details="UX469" hidden>
+<div><h2>Metric card</h2><p>Label one measure with its unit and comparison period. Show the absolute change when a percentage has no valid baseline.</p>
+<a href="../../patterns/UX469/index.html">UX469 · Metric card <svg class="ico" width="16" height="16" viewBox="0 0 512 512" aria-hidden="true" focusable="false"><path fill="currentColor" d="M502.6 278.6c12.5-12.5 12.5-32.8 0-45.3l-160-160c-12.5-12.5-32.8-12.5-45.3 0s-12.5 32.8 0 45.3L402.7 224 32 224c-17.7 0-32 14.3-32 32s14.3 32 32 32l370.7 0-105.4 105.4c-12.5 12.5-12.5 32.8 0 45.3s32.8 12.5 45.3 0l160-160z"/></svg></a></div>
+<div><h3>Try this sequence</h3><ol><li>Compare this week’s trips with last week’s. Check which number divides the change.</li><li>With Harbor selected, choose Compare weeks → Calculate change.</li><li>Start last week at zero. Keep the absolute increase and withhold the percentage.</li></ol></div></section><section class="lab-note" data-details="UX470" hidden>
+<div><h2>Trip mix</h2><p>Account for the complete total and give each part a name and a value. Keep unclassified observations visible and flag overlaps before drawing shares.</p>
+<a href="../../patterns/UX470/index.html">UX470 · Composition breakdown <svg class="ico" width="16" height="16" viewBox="0 0 512 512" aria-hidden="true" focusable="false"><path fill="currentColor" d="M502.6 278.6c12.5-12.5 12.5-32.8 0-45.3l-160-160c-12.5-12.5-32.8-12.5-45.3 0s-12.5 32.8 0 45.3L402.7 224 32 224c-17.7 0-32 14.3-32 32s14.3 32 32 32l370.7 0-105.4 105.4c-12.5 12.5-12.5 32.8 0 45.3s32.8 12.5 45.3 0l160-160z"/></svg></a></div>
+<div><h3>Try this sequence</h3><ol><li>Check the mix of members and day passes. Find the rides without a pass type.</li><li>With Harbor selected, choose Inspect passes → Reconcile total.</li><li>Count the same rides in two groups. Hold the percentage chart until the overlap is resolved.</li></ol></div></section><section class="lab-note" data-details="UX471" hidden>
+<div><h2>Trend</h2><p>Break the line at missing observations and plot measured zero at the baseline. Let a reader inspect each point using touch, keyboard or a table.</p>
+<a href="../../patterns/UX471/index.html">UX471 · Trend chart <svg class="ico" width="16" height="16" viewBox="0 0 512 512" aria-hidden="true" focusable="false"><path fill="currentColor" d="M502.6 278.6c12.5-12.5 12.5-32.8 0-45.3l-160-160c-12.5-12.5-32.8-12.5-45.3 0s-12.5 32.8 0 45.3L402.7 224 32 224c-17.7 0-32 14.3-32 32s14.3 32 32 32l370.7 0-105.4 105.4c-12.5 12.5-12.5 32.8 0 45.3s32.8 12.5 45.3 0l160-160z"/></svg></a></div>
+<div><h3>Try this sequence</h3><ol><li>Inspect Wednesday on the seven-day chart. Compare a missing reading with a measured zero.</li><li>With Harbor selected, choose Inspect Wednesday → Read the point.</li><li>Remove the reading. Check the break in the line, the point label and the data table.</li></ol></div></section><section class="lab-note" data-details="UX472" hidden>
+<div><h2>District map</h2><p>Compare districts with a common denominator and a labeled key. Give each region a keyboard path and keep suppressed values out of every representation.</p>
+<a href="../../patterns/UX472/index.html">UX472 · Regional comparison map <svg class="ico" width="16" height="16" viewBox="0 0 512 512" aria-hidden="true" focusable="false"><path fill="currentColor" d="M502.6 278.6c12.5-12.5 12.5-32.8 0-45.3l-160-160c-12.5-12.5-32.8-12.5-45.3 0s-12.5 32.8 0 45.3L402.7 224 32 224c-17.7 0-32 14.3-32 32s14.3 32 32 32l370.7 0-105.4 105.4c-12.5 12.5-12.5 32.8 0 45.3s32.8 12.5 45.3 0l160-160z"/></svg></a></div>
+<div><h3>Try this sequence</h3><ol><li>Find the busiest district per dock. Compare it with the district with the most trips.</li><li>With Harbor selected, choose Inspect districts → Find the leader.</li><li>Restrict Mill. Show a withheld label and rank only the visible districts. Check the accessible table too.</li></ol></div></section><section class="lab-note" data-details="UX473" hidden>
+<div><h2>Timeline</h2><p>Sort by when events happened, display the time zone and preserve identity across retries. Let readers inspect a delayed event without treating arrival order as cause.</p>
+<a href="../../patterns/UX473/index.html">UX473 · Event timeline <svg class="ico" width="16" height="16" viewBox="0 0 512 512" aria-hidden="true" focusable="false"><path fill="currentColor" d="M502.6 278.6c12.5-12.5 12.5-32.8 0-45.3l-160-160c-12.5-12.5-32.8-12.5-45.3 0s-12.5 32.8 0 45.3L402.7 224 32 224c-17.7 0-32 14.3-32 32s14.3 32 32 32l370.7 0-105.4 105.4c-12.5 12.5-12.5 32.8 0 45.3s32.8 12.5 45.3 0l160-160z"/></svg></a></div>
+<div><h3>Try this sequence</h3><ol><li>Reconstruct a dock repair after a delayed report. Check whether reopening came after inspection.</li><li>With Harbor selected, choose Read the log → Order events.</li><li>Replay the same inspection. Its event ID should keep it from being counted twice.</li></ol></div></section><section class="lab-note" data-details="UX484" hidden>
+<div><h2>Forecast</h2><p>Display a prediction interval with its horizon, unit and coverage level. Flag a threshold inside the interval and keep operational decisions under separate human control.</p>
+<a href="../../patterns/UX484/index.html">UX484 · Prediction interval <svg class="ico" width="16" height="16" viewBox="0 0 512 512" aria-hidden="true" focusable="false"><path fill="currentColor" d="M502.6 278.6c12.5-12.5 12.5-32.8 0-45.3l-160-160c-12.5-12.5-32.8-12.5-45.3 0s-12.5 32.8 0 45.3L402.7 224 32 224c-17.7 0-32 14.3-32 32s14.3 32 32 32l370.7 0-105.4 105.4c-12.5 12.5-12.5 32.8 0 45.3s32.8 12.5 45.3 0l160-160z"/></svg></a></div>
+<div><h3>Try this sequence</h3><ol><li>Compare the next day’s expected trips with capacity. See when the interval crosses the limit.</li><li>With Harbor selected, choose Inspect forecast → Check capacity.</li><li>Widen the interval without moving the estimate. A possible overrun should prompt review.</li></ol></div></section>
+  <section class="code-area" id="reuse" aria-label="Reusable chart controls">
+    <div class="code-head"><div><h2>Use these components</h2>
+      <p>Use your own design system or adapt these seven portable controls. Supply authorized data and define the scope before rendering.</p></div>
+      <div class="lab-downloads"><a data-catalog class="button primary" href="../../downloads/cycle-components.zip" download>↓ Components</a>
+      <a data-catalog class="button" href="../../downloads/cycle-examples.zip" download>↓ Example apps</a></div>
+    </div>
+    <details data-host-code="javascript"><summary>View the running host code</summary>
+<div class="code-top"><span>examples/javascript.js</span><button class="button" data-copy-source="src-javascript">Select code</button></div>
+<pre tabindex="0"><code id="src-javascript">import {session,start} from &#x27;../lab/ui.js&#x27;;
+const host=session(),root=document.querySelector(&#x27;#runtime&#x27;);
+const toolbar=document.createElement(&#x27;cycle-controls&#x27;);
+root.append(toolbar);
+const panels=[&#x27;bad&#x27;,&#x27;good&#x27;].map(side=&gt;{
+ const panel=document.createElement(&#x27;cycle-panel&#x27;);
+ panel.dataset.side=side;root.append(panel);return panel;
+});
+function render(v){
+ toolbar.view=v;
+ for(const panel of panels){
+  panel.view=v;
+  if(v.closed){panel.replaceChildren();continue}
+  if(!panel.firstElementChild)panel.append(document.createElement(v.tag));
+  panel.firstElementChild.model=v[panel.dataset.side];
+ }
+}
+root.addEventListener(&#x27;ux-cycle&#x27;,e=&gt;{
+ const side=e.target.closest(&#x27;cycle-panel&#x27;)?.dataset.side||e.detail.side;
+ render(host.dispatch({...e.detail,side}));
+});
+render(host.view());
+start(&#x27;javascript&#x27;,&#x27;Browser APIs&#x27;);
+</code></pre></details><details data-host-code="react" hidden><summary>View the running host code</summary>
+<div class="code-top"><span>examples/react.jsx</span><button class="button" data-copy-source="src-react">Select code</button></div>
+<pre tabindex="0"><code id="src-react">import React,{useState} from &#x27;react&#x27;;
+import {createRoot} from &#x27;react-dom/client&#x27;;
+import {session,start} from &#x27;../lab/ui.js&#x27;;
+function CycleExample(){
+ const [host]=useState(session);
+ const [v,setView]=useState(()=&gt;host.view());
+ const act=side=&gt;event=&gt;setView(host.dispatch({...event.detail,side:side||event.detail.side}));
+ const Control=v.tag;
+ return &lt;&gt;
+   &lt;cycle-controls view={v} onux-cycle={act()}/&gt;
+   {[&#x27;bad&#x27;,&#x27;good&#x27;].map(side=&gt;
+    &lt;cycle-panel key={side} data-side={side} view={v} onux-cycle={act(side)}&gt;
+     {!v.closed&amp;&amp;&lt;Control model={v[side]}/&gt;}
+    &lt;/cycle-panel&gt;)}
+ &lt;/&gt;;
+}
+createRoot(document.getElementById(&#x27;runtime&#x27;)).render(&lt;CycleExample/&gt;);
+start(&#x27;react&#x27;,&#x27;React &#x27;+React.version);
+</code></pre></details><details data-host-code="angular" hidden><summary>View the running host code</summary>
+<div class="code-top"><span>examples/angular.ts</span><button class="button" data-copy-source="src-angular">Select code</button></div>
+<pre tabindex="0"><code id="src-angular">import {Component,CUSTOM_ELEMENTS_SCHEMA,signal,VERSION,provideZonelessChangeDetection} from &#x27;@angular/core&#x27;;
+import {bootstrapApplication} from &#x27;@angular/platform-browser&#x27;;
+import {session,start} from &#x27;../lab/ui.js&#x27;;
+
+@Component({
+ standalone:true,selector:&#x27;#runtime&#x27;,schemas:[CUSTOM_ELEMENTS_SCHEMA],
+ template:`
+   &lt;cycle-controls [view]=&quot;view()&quot; (ux-cycle)=&quot;act($event)&quot;&gt;&lt;/cycle-controls&gt;
+   @for(side of sides;track side){
+     &lt;cycle-panel [attr.data-side]=&quot;side&quot; [view]=&quot;view()&quot; (ux-cycle)=&quot;act($event,side)&quot;&gt;
+       @if(!view().closed){
+          @switch(view().id){
+            @case (&quot;UX468&quot;) { &lt;ux-trip-dashboard [model]=&quot;view()[side]&quot;&gt;&lt;/ux-trip-dashboard&gt; }
+            @case (&quot;UX469&quot;) { &lt;ux-metric-change [model]=&quot;view()[side]&quot;&gt;&lt;/ux-metric-change&gt; }
+            @case (&quot;UX470&quot;) { &lt;ux-part-breakdown [model]=&quot;view()[side]&quot;&gt;&lt;/ux-part-breakdown&gt; }
+            @case (&quot;UX471&quot;) { &lt;ux-daily-trend [model]=&quot;view()[side]&quot;&gt;&lt;/ux-daily-trend&gt; }
+            @case (&quot;UX472&quot;) { &lt;ux-district-rates [model]=&quot;view()[side]&quot;&gt;&lt;/ux-district-rates&gt; }
+            @case (&quot;UX473&quot;) { &lt;ux-event-sequence [model]=&quot;view()[side]&quot;&gt;&lt;/ux-event-sequence&gt; }
+            @case (&quot;UX484&quot;) { &lt;ux-forecast-band [model]=&quot;view()[side]&quot;&gt;&lt;/ux-forecast-band&gt; }
+          }
+       }
+     &lt;/cycle-panel&gt;
+   }`
+})
+class CycleExample{
+ private host=session();
+ readonly sides=[&#x27;bad&#x27;,&#x27;good&#x27;] as const;
+ readonly view=signal(this.host.view());
+ act(event:Event,side?:string){
+   const detail=(event as CustomEvent).detail;
+   this.view.set(this.host.dispatch({...detail,side:side||detail.side}));
+ }
+}
+bootstrapApplication(CycleExample,{providers:[provideZonelessChangeDetection()]})
+ .then(()=&gt;start(&#x27;angular&#x27;,&#x27;Angular &#x27;+VERSION.full));
+</code></pre></details><details data-host-code="vue" hidden><summary>View the running host code</summary>
+<div class="code-top"><span>examples/vue.js</span><button class="button" data-copy-source="src-vue">Select code</button></div>
+<pre tabindex="0"><code id="src-vue">import {createApp,h,shallowRef,version} from &#x27;vue&#x27;;
+import {session,start} from &#x27;../lab/ui.js&#x27;;
+createApp({
+ setup(){
+  const host=session(),view=shallowRef(host.view());
+  const act=side=&gt;event=&gt;{
+    const detail=event.detail;
+    view.value=host.dispatch({...detail,side:side||detail.side});
+  };
+  return ()=&gt;{
+   const v=view.value;
+   return [h(&#x27;cycle-controls&#x27;,{view:v,onUxCycle:act()}),
+    ...[&#x27;bad&#x27;,&#x27;good&#x27;].map(side=&gt;h(&#x27;cycle-panel&#x27;,
+      {key:side,&#x27;data-side&#x27;:side,view:v,onUxCycle:act(side)},
+      v.closed?[]:[h(v.tag,{model:v[side]})]))];
+  };
+ }
+}).mount(&#x27;#runtime&#x27;);
+start(&#x27;vue&#x27;,&#x27;Vue &#x27;+version);
+</code></pre></details>
+    <p class="fine">The networks, trips and forecasts are fictional. Check real data permissions and forecast quality separately.</p>
+    <a href="../../assets/cycle/notices.txt">Third-party notices</a>
+  </section>
+</div>
+</main>
+<footer><div class="wrap foot"><span>AI-UX &nbsp; / &nbsp; <a href="https://tedt.org/">Ted Tschopp</a></span>
+<a href="../../sources/index.html">Sources</a><a href="../../patterns.json" download>JSON index</a><a href="../../llms.txt">llms.txt</a>
+<span class="version">v0.17.0+ff690125b1ce</span></div></footer>
+<div class="toast" role="status" aria-live="polite"></div></body></html>

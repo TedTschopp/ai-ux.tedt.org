@@ -4,7 +4,7 @@ Interface components
 
 Display a short list of actions for the current item in a bottom panel, with a clear cancel option.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX532/) · [JSON](https://ai-ux.tedt.org/patterns/UX532/index.json) · Release 0.16.0+b1d2ac5adae0
+[Canonical page](https://ai-ux.tedt.org/patterns/UX532/) · [JSON](https://ai-ux.tedt.org/patterns/UX532/index.json) · Release 0.17.0+ff690125b1ce
 
 Reference.
 

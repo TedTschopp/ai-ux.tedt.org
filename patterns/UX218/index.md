@@ -4,7 +4,7 @@ Progress and monitoring
 
 Display remaining credits and the cost of a generation next to the consuming action.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX218/) · [JSON](https://ai-ux.tedt.org/patterns/UX218/index.json) · Release 0.16.0+b1d2ac5adae0
+[Canonical page](https://ai-ux.tedt.org/patterns/UX218/) · [JSON](https://ai-ux.tedt.org/patterns/UX218/index.json) · Release 0.17.0+ff690125b1ce
 
 Reference.
 

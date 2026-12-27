@@ -4,7 +4,7 @@ Feedback and recovery
 
 Explain why a request cannot be fulfilled and offer a permitted next step the person can actually take.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX504/) · [JSON](https://ai-ux.tedt.org/patterns/UX504/index.json) · Release 0.16.0+b1d2ac5adae0
+[Canonical page](https://ai-ux.tedt.org/patterns/UX504/) · [JSON](https://ai-ux.tedt.org/patterns/UX504/index.json) · Release 0.17.0+ff690125b1ce
 
 Reference.
 

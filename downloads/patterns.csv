@@ -2283,19 +2283,19 @@ affectUI · Notification Stack [Free code] https://www.affectui.com/components/n
 AI UX Playground · iOS 26 HUD [Public] https://aiuxplayground.com/kits/ios-26/hud
 AI UX Playground · iOS 27 HUD [Public] https://aiuxplayground.com/kits/ios-27/hud
 AI UX Playground · Wireframe Toast [Public] https://aiuxplayground.com/kits/wireframe/toast",,Reference
-UX468,Metrics dashboard,Data visualization,Group related indicators with shared filters and routes to investigate the underlying records.,https://ai-ux.tedt.org/patterns/UX468/,Analytics | KPI Board | Web Dashboard,"affectUI · Analytics [Pro code] https://www.affectui.com/screens/analytics
+UX468,Metrics dashboard,Data visualization,Group related indicators with shared filters and routes to investigate the underlying records.,https://ai-ux.tedt.org/patterns/UX468/,keep a dashboard filter and its drilldown in the same scope | Analytics | KPI Board | Web Dashboard,"affectUI · Analytics [Pro code] https://www.affectui.com/screens/analytics
 affectUI · KPI Board [Pro code] https://www.affectui.com/blocks/kpi-board
 affectUI · Metrics Dashboard [Pro code] https://www.affectui.com/blocks/metrics-dashboard
-AI Interaction Atlas · Web Dashboard [Public] https://ai-interaction.com/atlas/touchpoints",,Reference
-UX469,Metric card,Data visualization,"Display one important number with units, comparison and a small trend when it aids interpretation.",https://ai-ux.tedt.org/patterns/UX469/,Stat Card | KPI Chart,"affectUI · Stat Card [Pro code] https://www.affectui.com/components/stat-card
-affectUI · KPI Chart [Pro code] https://www.affectui.com/components/kpi-chart",,Reference
-UX470,Composition breakdown,Data visualization,Divide a total into labeled parts and link the chart to values or a table for closer inspection.,https://ai-ux.tedt.org/patterns/UX470/,Breakdown Chart | Compact Breakdown,"affectUI · Breakdown Chart [Pro code] https://www.affectui.com/components/breakdown-chart
-affectUI · Compact Breakdown [Pro code] https://www.affectui.com/components/compact-breakdown",,Reference
-UX471,Trend chart,Data visualization,Show how a measure changes over time and let readers inspect a particular point.,https://ai-ux.tedt.org/patterns/UX471/,KPI Chart,"affectUI · Trend Chart [Pro code] https://www.affectui.com/components/trend-chart
-affectUI · KPI Chart [Pro code] https://www.affectui.com/components/kpi-chart",,Reference
-UX472,Regional comparison map,Data visualization,Use geographic areas to compare a measure across locations with a clear key and selectable regions.,https://ai-ux.tedt.org/patterns/UX472/,AI Search / Regions,affectUI · AI Search / Regions [Pro code] https://www.affectui.com/screens/brand-regions,,Reference
-UX473,Event timeline,Data visualization,Arrange results or changes in time order so people can reconstruct the sequence and inspect individual events.,https://ai-ux.tedt.org/patterns/UX473/,Workflow Run Timeline | Timeline,"affectUI · Workflow Run Timeline [Pro code] https://www.affectui.com/components/workflow-run-timeline
-AI UX Patterns · Timeline [Index only] https://www.aiuxpatterns.com/patterns.html",,Reference
+AI Interaction Atlas · Web Dashboard [Public] https://ai-interaction.com/atlas/touchpoints",,Interactive web component
+UX469,Metric card,Data visualization,"Display one important number with units, comparison and a small trend when it aids interpretation.",https://ai-ux.tedt.org/patterns/UX469/,compare a metric to a matching period when the baseline is zero | Stat Card | KPI Chart,"affectUI · Stat Card [Pro code] https://www.affectui.com/components/stat-card
+affectUI · KPI Chart [Pro code] https://www.affectui.com/components/kpi-chart",,Interactive web component
+UX470,Composition breakdown,Data visualization,Divide a total into labeled parts and link the chart to values or a table for closer inspection.,https://ai-ux.tedt.org/patterns/UX470/,reconcile chart segments with the full total including unknowns | Breakdown Chart | Compact Breakdown,"affectUI · Breakdown Chart [Pro code] https://www.affectui.com/components/breakdown-chart
+affectUI · Compact Breakdown [Pro code] https://www.affectui.com/components/compact-breakdown",,Interactive web component
+UX471,Trend chart,Data visualization,Show how a measure changes over time and let readers inspect a particular point.,https://ai-ux.tedt.org/patterns/UX471/,show a missing observation as a gap in a trend line | KPI Chart,"affectUI · Trend Chart [Pro code] https://www.affectui.com/components/trend-chart
+affectUI · KPI Chart [Pro code] https://www.affectui.com/components/kpi-chart",,Interactive web component
+UX472,Regional comparison map,Data visualization,Use geographic areas to compare a measure across locations with a clear key and selectable regions.,https://ai-ux.tedt.org/patterns/UX472/,compare district rates using a denominator and a map key | AI Search / Regions,affectUI · AI Search / Regions [Pro code] https://www.affectui.com/screens/brand-regions,,Interactive web component
+UX473,Event timeline,Data visualization,Arrange results or changes in time order so people can reconstruct the sequence and inspect individual events.,https://ai-ux.tedt.org/patterns/UX473/,order late events by occurrence and deduplicate retries | Workflow Run Timeline | Timeline,"affectUI · Workflow Run Timeline [Pro code] https://www.affectui.com/components/workflow-run-timeline
+AI UX Patterns · Timeline [Index only] https://www.aiuxpatterns.com/patterns.html",,Interactive web component
 UX474,Animated backdrop,Visual feedback,Use a slowly changing gradient or grid as a background layer while maintaining readable foreground content.,https://ai-ux.tedt.org/patterns/UX474/,Apricot Gradient | Gradient Floor | Grid Background | Iris Gradient | Lagoon Gradient,"affectUI · Apricot Gradient [Pro code] https://www.affectui.com/motion/apricot-gradient
 affectUI · Gradient Floor [Pro code] https://www.affectui.com/motion/gradient-floor
 affectUI · Grid Background [Free code] https://www.affectui.com/motion/grid-background
@@ -2314,9 +2314,9 @@ UX482,Similarity map,Search and understanding,Place similar items near one anoth
 UX483,Source-to-field highlighting,Search and understanding,Connect each extracted field to the precise passage it came from and explicitly mark values that were inferred or absent.,https://ai-ux.tedt.org/patterns/UX483/,Source Map | Extract | Context Awareness,"affectUI · Source Map [Pro code] https://www.affectui.com/components/source-map
 AI Interaction Atlas · Extract [Public] https://ai-interaction.com/atlas/task/task_extract
 AI Interfaces course · Context Awareness [Outline only] https://ai-design-patterns.com/#table-of-contents",,Reference
-UX484,Prediction interval,Data visualization,Show a plausible range around a numerical estimate or trend so readers can judge the uncertainty of a forecast.,https://ai-ux.tedt.org/patterns/UX484/,Estimate | Forecast | Regress,"AI Interaction Atlas · Estimate [Public] https://ai-interaction.com/atlas/task/task_estimate
+UX484,Prediction interval,Data visualization,Show a plausible range around a numerical estimate or trend so readers can judge the uncertainty of a forecast.,https://ai-ux.tedt.org/patterns/UX484/,compare an estimate and prediction interval with a planning threshold | Estimate | Forecast | Regress,"AI Interaction Atlas · Estimate [Public] https://ai-interaction.com/atlas/task/task_estimate
 AI Interaction Atlas · Forecast [Public] https://ai-interaction.com/atlas/task/task_forecast
-AI Interaction Atlas · Regress [Public] https://ai-interaction.com/atlas/task/task_regress",,Reference
+AI Interaction Atlas · Regress [Public] https://ai-interaction.com/atlas/task/task_regress",,Interactive web component
 UX485,Alert sensitivity controls,Progress and monitoring,Group repeated notifications and let users adjust the threshold at which a monitoring event becomes an alert.,https://ai-ux.tedt.org/patterns/UX485/,Settings / Notifications | Notification Stack | Monitor,"affectUI · Settings / Notifications [Pro code] https://www.affectui.com/screens/settings-notifications
 affectUI · Notification Stack [Free code] https://www.affectui.com/components/notification-stack
 AI Interaction Atlas · Monitor [Public] https://ai-interaction.com/atlas/task/task_monitor",,Reference

@@ -4,7 +4,7 @@ Interface components
 
 Group navigation and recent items around the user’s current job, such as research, support or managing automations.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX437/) · [JSON](https://ai-ux.tedt.org/patterns/UX437/index.json) · Release 0.16.0+b1d2ac5adae0
+[Canonical page](https://ai-ux.tedt.org/patterns/UX437/) · [JSON](https://ai-ux.tedt.org/patterns/UX437/index.json) · Release 0.17.0+ff690125b1ce
 
 Reference.
 

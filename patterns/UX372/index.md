@@ -4,7 +4,7 @@ Agent coordination
 
 Run alternatives in parallel and let the user compare, select or combine the strongest outcome.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX372/) · [JSON](https://ai-ux.tedt.org/patterns/UX372/index.json) · Release 0.16.0+b1d2ac5adae0
+[Canonical page](https://ai-ux.tedt.org/patterns/UX372/) · [JSON](https://ai-ux.tedt.org/patterns/UX372/index.json) · Release 0.17.0+ff690125b1ce
 
 Reference.
 

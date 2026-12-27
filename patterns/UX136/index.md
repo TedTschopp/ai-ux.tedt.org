@@ -4,7 +4,7 @@ Results and editing
 
 Apply the visual or writing style of a reference to an existing output while retaining its subject or meaning.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX136/) · [JSON](https://ai-ux.tedt.org/patterns/UX136/index.json) · Release 0.16.0+b1d2ac5adae0
+[Canonical page](https://ai-ux.tedt.org/patterns/UX136/) · [JSON](https://ai-ux.tedt.org/patterns/UX136/index.json) · Release 0.17.0+ff690125b1ce
 
 Reference.
 

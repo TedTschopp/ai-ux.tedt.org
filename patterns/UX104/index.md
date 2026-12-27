@@ -4,7 +4,7 @@ Results and editing
 
 Combine text with media such as images or audio when a single format would leave part of the answer unclear.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX104/) · [JSON](https://ai-ux.tedt.org/patterns/UX104/index.json) · Release 0.16.0+b1d2ac5adae0
+[Canonical page](https://ai-ux.tedt.org/patterns/UX104/) · [JSON](https://ai-ux.tedt.org/patterns/UX104/index.json) · Release 0.17.0+ff690125b1ce
 
 Reference.
 

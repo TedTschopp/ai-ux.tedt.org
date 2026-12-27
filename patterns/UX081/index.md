@@ -4,7 +4,7 @@ Context and personalization
 
 Walk a person through linking an account and indicate exactly what data or actions the connection permits.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX081/) · [JSON](https://ai-ux.tedt.org/patterns/UX081/index.json) · Release 0.16.0+b1d2ac5adae0
+[Canonical page](https://ai-ux.tedt.org/patterns/UX081/) · [JSON](https://ai-ux.tedt.org/patterns/UX081/index.json) · Release 0.17.0+ff690125b1ce
 
 Reference.
 

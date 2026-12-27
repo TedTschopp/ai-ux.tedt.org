@@ -4,7 +4,7 @@ Progress and monitoring
 
 Show trends in consumption, cost and throughput with filters for time, project or model.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX220/) · [JSON](https://ai-ux.tedt.org/patterns/UX220/index.json) · Release 0.16.0+b1d2ac5adae0
+[Canonical page](https://ai-ux.tedt.org/patterns/UX220/) · [JSON](https://ai-ux.tedt.org/patterns/UX220/index.json) · Release 0.17.0+ff690125b1ce
 
 Reference.
 

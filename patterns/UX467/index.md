@@ -4,7 +4,7 @@ Interface components
 
 Acknowledge an event with a short message that leaves the current task available. Stack simultaneous notices predictably.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX467/) · [JSON](https://ai-ux.tedt.org/patterns/UX467/index.json) · Release 0.16.0+b1d2ac5adae0
+[Canonical page](https://ai-ux.tedt.org/patterns/UX467/) · [JSON](https://ai-ux.tedt.org/patterns/UX467/index.json) · Release 0.17.0+ff690125b1ce
 
 Reference.
 
