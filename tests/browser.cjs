@@ -40,7 +40,10 @@ async function run(){
  assert.equal(await loc('[data-save]').getAttribute('aria-pressed'),'true');
  assert.equal(await loc('.failure').count(),2);
  await screen('approval');await scan('detail');await loc('[data-back]').click();
+ // The static catalog contains every card until the deferred script restores the query.
+ await p.waitForURL(url=>url.searchParams.get('q')==='ux176',{waitUntil:'load'});
  assert.equal(await loc('#query').inputValue(),'ux176');
+ assert.equal(await loc('.card').count(),1);
  await loc('[data-saved]').click();assert.equal(await loc('.card').count(),1);
  await loc('[data-save=UX176]').click();assert(await loc('#empty').isVisible());await loc('#clearAll').click();
  await loc('#query').fill('ask before sending');assert.equal(await loc('.card').first().getAttribute('data-id'),'UX176');
@@ -67,6 +70,7 @@ async function run(){
  await p.reload();assert.equal(await loc('.card').first().getAttribute('data-id'),'UX025');
  await p.goBack();assert.equal(await loc('.card').first().getAttribute('data-id'),'UX001');
  await go('sources/');await scan('directory');assert.equal(await loc('.sourcebox').count(),21);await loc('.sourcebox a.textlink').first().click();
+ await p.waitForURL(url=>url.searchParams.get('source')==='1',{waitUntil:'load'});
  assert.equal(await loc('#source').inputValue(),'1');await loc('#reset').click();
  await loc('tedt-global-header button[aria-label="Show Tools menu"]').click();await loc('tedt-global-header a').filter({hasText:'AI-UX Design Patterns'}).click();
  await p.waitForURL(base+'index.html');assert.match(await loc('h1').textContent(),/AI design/);
