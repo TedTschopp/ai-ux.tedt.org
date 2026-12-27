@@ -25,5 +25,59 @@
   ],
   "cases": [],
   "sites": 2,
-  "sources": 2
+  "sources": 2,
+  "aliases": [
+    "roll back a staged agent release after regression"
+  ],
+  "related": [
+    "UX375",
+    "UX384",
+    "UX515"
+  ],
+  "guidance": "Identify the deployed behavior, previous version and rollout scope. Show a measured result and a verified rollback path before widening release.",
+  "failures": [
+    {
+      "name": "Unchecked expansion",
+      "impact": "A flawed model reaches every show without measured results.",
+      "detect": "Remove pilot health data and inspect the next rollout step.",
+      "exception": "A manual release may follow an independently recorded decision.",
+      "repair": "Keep the current cohort stable and pause expansion when observations are absent.",
+      "test": "Remove the health report. Confirm deployment does not expand.",
+      "areas": [
+        "Autonomous agent behavior",
+        "Trust"
+      ],
+      "severity": "medium"
+    },
+    {
+      "name": "Rollback announced before confirmation",
+      "impact": "Editors may rely on a previous version that is not running.",
+      "detect": "Compare a rollback request with the service’s current version.",
+      "exception": "An explicit restoration request can be shown as pending.",
+      "repair": "Update the version label only after a matching host receipt.",
+      "test": "Report errors, delay the rollback receipt and confirm the status waits.",
+      "areas": [
+        "Security",
+        "Trust"
+      ],
+      "severity": "high"
+    }
+  ],
+  "web": {
+    "lesson": "Versions",
+    "purpose": "Identify the deployed behavior, previous version and rollout scope.",
+    "component": "ux-release-track",
+    "states": [
+      "Two versions",
+      "Check a small release",
+      "Pilot retained"
+    ],
+    "keyboard": "Use Tab to reach Inspect rollout. Choose with Enter or Space. Press Escape where Cancel is available. Announce changes and keep focus with the selected show.",
+    "exceptions": "A manual release may follow an independently recorded decision.",
+    "steps": [
+      "Review a captioning change tested on a small share of shows.",
+      "With Harbor selected, choose Inspect rollout → Check sample.",
+      "Report errors and inspect the restored version. With no health data the rollout should pause."
+    ]
+  }
 }

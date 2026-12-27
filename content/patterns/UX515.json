@@ -61,5 +61,59 @@
   ],
   "cases": [],
   "sites": 3,
-  "sources": 4
+  "sources": 4,
+  "aliases": [
+    "document callable actions and their result receipts"
+  ],
+  "related": [
+    "UX359",
+    "UX361",
+    "UX384"
+  ],
+  "guidance": "Describe inputs, scope, effects and return evidence for each action. Discovery grants no authority. Wait for a matching service result before displaying a completed change.",
+  "failures": [
+    {
+      "name": "Listing mistaken for authorization",
+      "impact": "A discovered action can run outside the current role.",
+      "detect": "Compare a listed action against the host’s current permission result.",
+      "exception": "Public documentation may list commands unavailable to the viewer.",
+      "repair": "Separate discovery from permission and recheck scope at invocation.",
+      "test": "Revoke permission between discovery and use. Assert no confirmed action.",
+      "areas": [
+        "Security",
+        "Autonomous agent behavior"
+      ],
+      "severity": "high"
+    },
+    {
+      "name": "No input or result contract",
+      "impact": "A caller cannot tell whether a draft exists or what is missing.",
+      "detect": "Omit the required title, then return an unrelated request ID.",
+      "exception": "A discovery-only entry may describe a future operation.",
+      "repair": "Publish required fields and effects, then match the receipt to the request.",
+      "test": "Try a blank title and an old receipt. Neither should create a success state.",
+      "areas": [
+        "Trust",
+        "Autonomous agent behavior"
+      ],
+      "severity": "medium"
+    }
+  ],
+  "web": {
+    "lesson": "Action catalog",
+    "purpose": "Describe inputs, scope, effects and return evidence for each action.",
+    "component": "ux-action-offer",
+    "states": [
+      "Available actions",
+      "Review create-draft inputs",
+      "Draft confirmed"
+    ],
+    "keyboard": "Use Tab to reach Inspect contract. Choose with Enter or Space. Press Escape where Cancel is available. Announce changes and keep focus with the selected show.",
+    "exceptions": "Public documentation may list commands unavailable to the viewer.",
+    "steps": [
+      "Inspect a documented request to create a draft for one show.",
+      "With Harbor selected, choose Inspect contract → Simulate request.",
+      "Remove a required field or revoke permission. A listed action alone should never produce success."
+    ]
+  }
 }

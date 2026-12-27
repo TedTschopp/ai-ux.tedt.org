@@ -16,5 +16,59 @@
   ],
   "cases": [],
   "sites": 1,
-  "sources": 1
+  "sources": 1,
+  "aliases": [
+    "keep workspaces isolated until an explicit transfer"
+  ],
+  "related": [
+    "UX368",
+    "UX378",
+    "UX380"
+  ],
+  "guidance": "Give each attempt a separate workspace. Show destination and selected material before an explicit transfer and never treat local notes as shared.",
+  "failures": [
+    {
+      "name": "Scratch notes cross the workspace boundary",
+      "impact": "A second team receives material intended only for the first.",
+      "detect": "Place a unique note in one draft and inspect the other workspace.",
+      "exception": "A selected public excerpt may be deliberately transferred.",
+      "repair": "Allow only reviewed shareable fields to cross a boundary.",
+      "test": "Choose the private line. Inspect the destination for any copied text.",
+      "areas": [
+        "Privacy",
+        "Consent"
+      ],
+      "severity": "high"
+    },
+    {
+      "name": "Preview causes a transfer",
+      "impact": "Opening a comparison changes a destination draft without consent.",
+      "detect": "Compare both workspaces before and after canceling the preview.",
+      "exception": "A side-by-side local preview may show both drafts.",
+      "repair": "Separate inspecting a line from authorizing its transfer.",
+      "test": "Cancel before copying. Confirm destination content and count remain unchanged.",
+      "areas": [
+        "Consent",
+        "Autonomous agent behavior"
+      ],
+      "severity": "high"
+    }
+  ],
+  "web": {
+    "lesson": "Separate drafts",
+    "purpose": "Give each attempt a separate workspace.",
+    "component": "ux-draft-boundary",
+    "states": [
+      "Separate scripts",
+      "Pick a line to transfer",
+      "Public line copied"
+    ],
+    "keyboard": "Use Tab to reach Inspect workspaces. Choose with Enter or Space. Press Escape where Cancel is available. Announce changes and keep focus with the selected show.",
+    "exceptions": "A selected public excerpt may be deliberately transferred.",
+    "steps": [
+      "Compare two edits without copying private scratch notes.",
+      "With Harbor selected, choose Inspect workspaces → Copy selected line.",
+      "Select a private line or cancel the transfer. Neither should update the other draft."
+    ]
+  }
 }

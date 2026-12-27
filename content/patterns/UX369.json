@@ -43,5 +43,59 @@
   ],
   "cases": [],
   "sites": 4,
-  "sources": 4
+  "sources": 4,
+  "aliases": [
+    "expire stale agent and collaborator presence"
+  ],
+  "related": [
+    "UX368",
+    "UX382",
+    "UX383"
+  ],
+  "guidance": "Limit presence to shared activity with a current timestamp. Distinguish people from agents and show status in text without exposing hidden work.",
+  "failures": [
+    {
+      "name": "Presence ignores privacy choice",
+      "impact": "Someone who opted out still broadcasts where they are editing.",
+      "detect": "Turn off presence and inspect names and locations in another view.",
+      "exception": "A separate permissioned audit record can retain necessary events.",
+      "repair": "Remove the live indicator and location when sharing ends.",
+      "test": "Hide activity and verify neither the active list nor its label contains the private location.",
+      "areas": [
+        "Privacy",
+        "Consent"
+      ],
+      "severity": "high"
+    },
+    {
+      "name": "Stale cursor treated as live",
+      "impact": "People wait for an editor who left or mistake an agent for a person.",
+      "detect": "Advance the clock after the last update and read the presence labels.",
+      "exception": "A named last-seen timestamp can remain in history.",
+      "repair": "Expire old activity and label whether each participant is human or automated.",
+      "test": "Advance beyond the presence window and check that no one is marked active.",
+      "areas": [
+        "Accessibility",
+        "Trust"
+      ],
+      "severity": "medium"
+    }
+  ],
+  "web": {
+    "lesson": "Presence",
+    "purpose": "Limit presence to shared activity with a current timestamp.",
+    "component": "ux-presence-list",
+    "states": [
+      "Script open",
+      "Check the last update",
+      "Presence refreshed"
+    ],
+    "keyboard": "Use Tab to reach See collaborators. Choose with Enter or Space. Press Escape where Cancel is available. Announce changes and keep focus with the selected show.",
+    "exceptions": "A separate permissioned audit record can retain necessary events.",
+    "steps": [
+      "Check who is still editing the script without broadcasting private activity.",
+      "With Harbor selected, choose See collaborators → Refresh presence.",
+      "Advance the clock beyond the presence window. Opting out should also remove the location."
+    ]
+  }
 }

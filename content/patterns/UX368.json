@@ -61,5 +61,59 @@
   ],
   "cases": [],
   "sites": 3,
-  "sources": 3
+  "sources": 3,
+  "aliases": [
+    "scope simultaneous agent activity to the current assignment"
+  ],
+  "related": [
+    "UX369",
+    "UX370",
+    "UX379"
+  ],
+  "guidance": "Keep owners, tasks and outputs together under a stable assignment identifier. Withhold unrelated payloads even when the display name matches.",
+  "failures": [
+    {
+      "name": "Updates cross shows",
+      "impact": "A late private result can appear in another producer’s workspace.",
+      "detect": "Deliver a result from the previous assignment while viewing the next one.",
+      "exception": "An explicitly authorized multi-show overview may aggregate counts.",
+      "repair": "Filter results by stable assignment and current revision before display.",
+      "test": "Switch assignments and send an old update. Verify no old payload appears.",
+      "areas": [
+        "Privacy",
+        "Security"
+      ],
+      "severity": "high"
+    },
+    {
+      "name": "Empty desk still shows old results",
+      "impact": "A stale result can be mistaken for current work.",
+      "detect": "Move from a populated assignment to one with no returned items.",
+      "exception": "A labeled prior snapshot can be useful alongside an empty view.",
+      "repair": "Clear prior cards and announce which assignment is waiting.",
+      "test": "Open an empty desk. Verify zero current items and a readable status.",
+      "areas": [
+        "Accessibility",
+        "Trust"
+      ],
+      "severity": "medium"
+    }
+  ],
+  "web": {
+    "lesson": "Team desk",
+    "purpose": "Keep owners, tasks and outputs together under a stable assignment identifier.",
+    "component": "ux-shared-desk",
+    "states": [
+      "Shared desk",
+      "Filter by assignment",
+      "Desk updated"
+    ],
+    "keyboard": "Use Tab to reach Inspect updates. Choose with Enter or Space. Press Escape where Cancel is available. Announce changes and keep focus with the selected show.",
+    "exceptions": "An explicitly authorized multi-show overview may aggregate counts.",
+    "steps": [
+      "Separate current show work from a late update to another desk.",
+      "With Harbor selected, choose Inspect updates → Collect current work.",
+      "Add an old result or open an empty desk. Only work for this assignment should be visible."
+    ]
+  }
 }

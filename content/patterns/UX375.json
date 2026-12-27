@@ -52,5 +52,59 @@
   ],
   "cases": [],
   "sites": 3,
-  "sources": 3
+  "sources": 3,
+  "aliases": [
+    "stop an agent self review loop at a limit"
+  ],
+  "related": [
+    "UX374",
+    "UX376",
+    "UX385"
+  ],
+  "guidance": "Show the goal, current result and remaining attempts. Stop on success or a defined limit and offer a manual path when progress stalls.",
+  "failures": [
+    {
+      "name": "Retry loop without a stop",
+      "impact": "An agent consumes attempts indefinitely when edits fail.",
+      "detect": "Keep the result above the target and count requests.",
+      "exception": "A user may explicitly start another bounded attempt.",
+      "repair": "Show the maximum attempts and exit to manual review at the limit.",
+      "test": "Keep a 34-word draft through attempt two and confirm no third attempt.",
+      "areas": [
+        "Autonomous agent behavior",
+        "Trust"
+      ],
+      "severity": "medium"
+    },
+    {
+      "name": "Self-review hides the target",
+      "impact": "An editor cannot tell why the loop finished or continued.",
+      "detect": "Inspect the goal and latest count during each revision.",
+      "exception": "A collapsed summary may defer the full edit history.",
+      "repair": "Display the count, threshold and stopping reason together.",
+      "test": "Reach the target early and verify the loop stops with an announced reason.",
+      "areas": [
+        "Accessibility",
+        "Trust"
+      ],
+      "severity": "medium"
+    }
+  ],
+  "web": {
+    "lesson": "Revision loop",
+    "purpose": "Show the goal, current result and remaining attempts.",
+    "component": "ux-revision-cycle",
+    "states": [
+      "Long script",
+      "Check goal and limit",
+      "Goal reached"
+    ],
+    "keyboard": "Use Tab to reach Review word count. Choose with Enter or Space. Press Escape where Cancel is available. Announce changes and keep focus with the selected show.",
+    "exceptions": "A user may explicitly start another bounded attempt.",
+    "steps": [
+      "Shorten a script to 30 words with at most two revisions.",
+      "With Harbor selected, choose Review word count → Revise once.",
+      "Keep the draft over budget and try the last attempt. The loop should exit for a person to review."
+    ]
+  }
 }

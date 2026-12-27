@@ -25,5 +25,59 @@
   ],
   "cases": [],
   "sites": 2,
-  "sources": 2
+  "sources": 2,
+  "aliases": [
+    "save a reusable skill without guest data"
+  ],
+  "related": [
+    "UX361",
+    "UX381",
+    "UX515"
+  ],
+  "guidance": "Keep only validated steps and named input slots. Exclude the original transcript, participant details and one-time permissions.",
+  "failures": [
+    {
+      "name": "Session saved inside a skill",
+      "impact": "Guest notes travel to everyone who reuses the recipe.",
+      "detect": "Inspect a saved package for sample text, identities and one-time permissions.",
+      "exception": "Named placeholders may describe required inputs.",
+      "repair": "Export an allowlist of reviewed step definitions and empty input slots.",
+      "test": "Add a unique private note. Check that it appears nowhere in the exported recipe.",
+      "areas": [
+        "Privacy",
+        "Consent"
+      ],
+      "severity": "high"
+    },
+    {
+      "name": "Failed run becomes a trusted recipe",
+      "impact": "Others repeat an unfinished sequence that looks proven.",
+      "detect": "Follow a failed rehearsal into the skills library.",
+      "exception": "An explicitly labeled draft may be retained for editing.",
+      "repair": "Require a successful rehearsal for a ready label and preserve drafts separately.",
+      "test": "Stop before review and verify the recipe stays unavailable for execution.",
+      "areas": [
+        "Trust",
+        "Autonomous agent behavior"
+      ],
+      "severity": "medium"
+    }
+  ],
+  "web": {
+    "lesson": "Save a skill",
+    "purpose": "Keep only validated steps and named input slots.",
+    "component": "ux-skill-recipe",
+    "states": [
+      "Finished rehearsal",
+      "Choose what to save",
+      "Recipe saved"
+    ],
+    "keyboard": "Use Tab to reach Review recipe. Choose with Enter or Space. Press Escape where Cancel is available. Announce changes and keep focus with the selected show.",
+    "exceptions": "Named placeholders may describe required inputs.",
+    "steps": [
+      "Turn a checked interview workflow into a reusable outline.",
+      "With Harbor selected, choose Review recipe → Save reusable skill.",
+      "Add a private note and inspect the saved fields. A failed rehearsal should stay a draft."
+    ]
+  }
 }

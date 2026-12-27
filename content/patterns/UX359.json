@@ -79,5 +79,59 @@
   ],
   "cases": [],
   "sites": 5,
-  "sources": 5
+  "sources": 5,
+  "aliases": [
+    "review workflow order before a run"
+  ],
+  "related": [
+    "UX361",
+    "UX377",
+    "UX515"
+  ],
+  "guidance": "Separate editing from execution. Offer keyboard controls for reordering and validate review dependencies before saving a runnable plan.",
+  "failures": [
+    {
+      "name": "Editing runs the workflow",
+      "impact": "A draft reorder can trigger effects the producer never approved.",
+      "detect": "Move one step and inspect the action log for a start event.",
+      "exception": "A side-effect-free preview may update immediately.",
+      "repair": "Split plan editing, validation and starting into distinct actions.",
+      "test": "Reorder and cancel a step. Assert zero run requests.",
+      "areas": [
+        "Autonomous agent behavior",
+        "Consent"
+      ],
+      "severity": "high"
+    },
+    {
+      "name": "Review can follow export",
+      "impact": "An unchecked script could enter the delivery queue.",
+      "detect": "Try moving the review after export using the keyboard.",
+      "exception": "An export into a private review workspace may precede approval.",
+      "repair": "Offer move controls, announce the new order and block invalid dependencies.",
+      "test": "Place review last. Check the warning and confirm the prior plan remains intact.",
+      "areas": [
+        "Accessibility",
+        "Trust"
+      ],
+      "severity": "medium"
+    }
+  ],
+  "web": {
+    "lesson": "Arrange steps",
+    "purpose": "Separate editing from execution.",
+    "component": "ux-rundown-flow",
+    "states": [
+      "Show plan",
+      "Arrange the steps",
+      "Plan saved"
+    ],
+    "keyboard": "Use Tab to reach Edit workflow. Choose with Enter or Space. Press Escape where Cancel is available. Announce changes and keep focus with the selected show.",
+    "exceptions": "A side-effect-free preview may update immediately.",
+    "steps": [
+      "Edit a three-step show plan without starting the job.",
+      "With Harbor selected, choose Edit workflow → Save plan.",
+      "Put the review after the export. The editor should flag the order and keep the last valid plan."
+    ]
+  }
 }

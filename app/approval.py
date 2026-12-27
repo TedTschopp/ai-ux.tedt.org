@@ -17,6 +17,7 @@ def package(put,dest):
     families={'approval':(WEB,['components/approval.js','components/approval-gate.js','components/focus-group.js',
                               'components/plan-change.js','tests/approval.test.mjs']),
               'privacy':(WEB/'privacy',['components/state.js','components/controls.js','lab/privacy.css','tests/privacy.test.mjs']),
+              'radio':(WEB/'radio',['components/state.js','components/controls.js','lab/art.js','lab/radio.css','tests/radio.test.mjs']),
               'workshop':(WEB/'workshop',['components/state.js','components/controls.js','lab/art.js','lab/workshop.css','tests/workshop.test.mjs']),
               'sky':(WEB/'sky',['components/state.js','components/controls.js','lab/art.js','lab/sky.css','tests/sky.test.mjs']),
               'museum':(WEB/'museum',['components/state.js','components/controls.js','lab/art.js','lab/museum.css','tests/museum.test.mjs']),
@@ -93,6 +94,12 @@ def activity(row):
 <p>{prompt} This is a fictional workshop.</p><div class="try-inner"></div>
 <noscript>Enable JavaScript to try this example.</noscript>
 <div class="t-foot"><output></output><a href="../../learn/workshop/index.html?pattern={key}">Compare both versions {icon("ArrowRight")}</a></div></div>"""
+    if key in catalog.RADIO_IDS:
+        prompt=e(row['web']['steps'][0])
+        return f"""<div class="try-case radio-inline" data-try="{key}"><div class="t-top"><strong>Try it</strong><button class="button" type="button" data-reset>Reset</button></div>
+<p>{prompt} This is a fictional radio show.</p><div class="try-inner"></div>
+<noscript>Enable JavaScript to try this example.</noscript>
+<div class="t-foot"><output></output><a href="../../learn/radio/index.html?pattern={key}">Compare both versions {icon("ArrowRight")}</a></div></div>"""
     if key in catalog.EVIDENCE_IDS:
         prompt='Open each citation. Reverse the claims and find the bicycle rule again.' if key=='UX230' else 'Check the departure time. Change the evidence and compare what it supports.'
         return f"""<div class="try-case evidence-inline" data-try="{key}"><div class="t-top"><strong>Try it</strong><button class="button" type="button" data-reset>Reset</button></div>

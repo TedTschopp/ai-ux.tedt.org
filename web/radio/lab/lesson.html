@@ -1,0 +1,75 @@
+<div class="approval-lab radio-lab">
+  <div class="lab-intro">
+    <div><div class="lab-crumb"><a data-catalog href="../index.html">← Learn</a><span>Interactive comparison</span></div>
+    <h1>Produce a radio show<span class="period">.</span></h1>
+    <p>Direct a team of AI agents. Use either panel to see who gets the work and what changes. Both radio shows run entirely in this browser.</p></div>
+    <label class="run-label">Run with
+      <select id="framework"><option value="javascript">Plain JavaScript</option><option value="react">React</option><option value="angular">Angular</option><option value="vue">Vue</option></select>
+    </label>
+  </div>
+  <nav class="lab-tabs collections" aria-label="Lesson groups">
+    <a data-group="0" href="?pattern=UX359"><span>01</span>Build the workflow</a>
+    <a data-group="1" href="?pattern=UX363"><span>02</span>Assign the team</a>
+    <a data-group="2" href="?pattern=UX370"><span>03</span>Review results</a>
+    <a data-group="3" href="?pattern=UX376"><span>04</span>Control changes</a>
+    <a data-group="4" href="?pattern=UX381"><span>05</span>Hand off work</a>
+  </nav>
+  <nav class="lab-tabs" aria-label="Radio lessons">
+    <a data-lesson="UX359" href="?pattern=UX359">Arrange steps</a>
+    <a data-lesson="UX360" href="?pattern=UX360">Route a clip</a>
+    <a data-lesson="UX361" href="?pattern=UX361">Policy template</a>
+    <a data-lesson="UX362" href="?pattern=UX362">Save a skill</a>
+    <a data-lesson="UX363" href="?pattern=UX363" hidden>Find a specialist</a>
+    <a data-lesson="UX364" href="?pattern=UX364" hidden>Supervisor</a>
+    <a data-lesson="UX365" href="?pattern=UX365" hidden>Reporting lines</a>
+    <a data-lesson="UX366" href="?pattern=UX366" hidden>Choose a worker</a>
+    <a data-lesson="UX367" href="?pattern=UX367" hidden>Trace the route</a>
+    <a data-lesson="UX368" href="?pattern=UX368" hidden>Team desk</a>
+    <a data-lesson="UX369" href="?pattern=UX369" hidden>Presence</a>
+    <a data-lesson="UX370" href="?pattern=UX370" hidden>Join branches</a>
+    <a data-lesson="UX371" href="?pattern=UX371" hidden>Combine slices</a>
+    <a data-lesson="UX372" href="?pattern=UX372" hidden>Compare takes</a>
+    <a data-lesson="UX373" href="?pattern=UX373" hidden>Judge a pair</a>
+    <a data-lesson="UX374" href="?pattern=UX374" hidden>Critique</a>
+    <a data-lesson="UX375" href="?pattern=UX375" hidden>Revision loop</a>
+    <a data-lesson="UX502" href="?pattern=UX502" hidden>Opposing views</a>
+    <a data-lesson="UX376" href="?pattern=UX376" hidden>Plan and act</a>
+    <a data-lesson="UX377" href="?pattern=UX377" hidden>Pipeline</a>
+    <a data-lesson="UX378" href="?pattern=UX378" hidden>One writer</a>
+    <a data-lesson="UX379" href="?pattern=UX379" hidden>Separate drafts</a>
+    <a data-lesson="UX380" href="?pattern=UX380" hidden>Overlapping edits</a>
+    <a data-lesson="UX381" href="?pattern=UX381" hidden>Brief</a>
+    <a data-lesson="UX382" href="?pattern=UX382" hidden>Timeline</a>
+    <a data-lesson="UX383" href="?pattern=UX383" hidden>Messages</a>
+    <a data-lesson="UX384" href="?pattern=UX384" hidden>Fallback</a>
+    <a data-lesson="UX385" href="?pattern=UX385" hidden>Versions</a>
+    <a data-lesson="UX515" href="?pattern=UX515" hidden>Action catalog</a>
+  </nav>
+  <label class="pick">Lesson<select id="lesson">
+    <optgroup label="Build the workflow"><option value="UX359">UX359 · Arrange steps</option><option value="UX360">UX360 · Route a clip</option><option value="UX361">UX361 · Policy template</option><option value="UX362">UX362 · Save a skill</option></optgroup>
+    <optgroup label="Assign the team"><option value="UX363">UX363 · Find a specialist</option><option value="UX364">UX364 · Supervisor</option><option value="UX365">UX365 · Reporting lines</option><option value="UX366">UX366 · Choose a worker</option><option value="UX367">UX367 · Trace the route</option><option value="UX368">UX368 · Team desk</option><option value="UX369">UX369 · Presence</option></optgroup>
+    <optgroup label="Review results"><option value="UX370">UX370 · Join branches</option><option value="UX371">UX371 · Combine slices</option><option value="UX372">UX372 · Compare takes</option><option value="UX373">UX373 · Judge a pair</option><option value="UX374">UX374 · Critique</option><option value="UX375">UX375 · Revision loop</option><option value="UX502">UX502 · Opposing views</option></optgroup>
+    <optgroup label="Control changes"><option value="UX376">UX376 · Plan and act</option><option value="UX377">UX377 · Pipeline</option><option value="UX378">UX378 · One writer</option><option value="UX379">UX379 · Separate drafts</option><option value="UX380">UX380 · Overlapping edits</option></optgroup>
+    <optgroup label="Hand off work"><option value="UX381">UX381 · Brief</option><option value="UX382">UX382 · Timeline</option><option value="UX383">UX383 · Messages</option><option value="UX384">UX384 · Fallback</option><option value="UX385">UX385 · Versions</option><option value="UX515">UX515 · Action catalog</option></optgroup>
+  </select></label>
+  <section aria-labelledby="case-title" class="scenario">
+    <h2 class="visually" id="case-title">Compare production decisions</h2>
+    <div id="runtime"></div>
+    <noscript><p>Enable JavaScript to try the examples. The written guidance is available below.</p></noscript>
+    <details class="event-log"><summary>Review history <span id="step-count">0</span></summary>
+      <ol id="events"></ol></details>
+    <div class="lab-foot"><span>Simulation · Fictional shows</span><span id="host-version"></span></div>
+  </section>
+  <a class="coverage-link" data-catalog href="../../coverage/index.html">Web coverage for all 557 patterns →</a>
+  @@notes@@
+  <section class="code-area" id="reuse" aria-label="Reusable agent coordination controls">
+    <div class="code-head"><div><h2>Use these components</h2>
+      <p>Reuse your design system or try the 29 portable controls. Supply your own task state, permissions and receipts.</p></div>
+      <div class="lab-downloads"><a data-catalog class="button primary" href="../../downloads/radio-components.zip" download>↓ Components</a>
+      <a data-catalog class="button" href="../../downloads/radio-examples.zip" download>↓ Example apps</a></div>
+    </div>
+    @@examples@@
+    <p class="fine">These examples run without live agents or broadcasts. Check the actual work and permissions in your own test environment.</p>
+    <a href="@@assets@@notices.txt">Third-party notices</a>
+  </section>
+</div>

@@ -1,0 +1,51 @@
+.radio-lab .lab-tabs{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:0 6px;padding:6px 0;border-top:1px solid var(--line)}
+.radio-lab .lab-tabs a{justify-content:center;border-radius:5px}
+.radio-lab .lab-tabs a:hover,.radio-lab .lab-tabs a[aria-current]{background:var(--tint)}
+.radio-lab .lab-tabs a[aria-current]::after{left:14px;right:14px;bottom:0;height:3px}
+.radio-lab .lab-tabs a{font-size:14px;min-height:34px;white-space:nowrap}
+.radio-lab .pick{display:none}
+.radio-lab radio-controls,.radio-lab .instruction,.radio-lab .controls label{display:flex;align-items:center}
+.radio-lab radio-controls{gap:12px;grid-column:1/-1;justify-content:space-between;padding:17px 0}
+.radio-lab .instruction{gap:13px;font-size:15px;line-height:1.5}
+.radio-lab .instruction span{flex:none;white-space:nowrap;font:650 13px ui-monospace,monospace;color:var(--blue);border-radius:5px;background:var(--tint);padding:6px 8px}
+.radio-lab .instruction strong{font-weight:570}
+.radio-lab .controls label,.radio-lab .pick{gap:8px;color:var(--dim);font-weight:590;font-size:14px}
+.radio-lab .controls select,.radio-lab .pick select{font:inherit;font-weight:540;min-height:40px;color:var(--ink);background:var(--box);border:1px solid var(--border);border-radius:7px;padding:6px 10px}
+.radio-lab .controls{flex-shrink:0}
+.radio-lab .controls .button{font-size:14px;min-height:40px}
+.radio-lab select:focus-visible{outline:3px solid var(--focus);outline-offset:3px}
+.radio-lab .coverage-link{display:inline-block;font-weight:570;font-size:14px;margin-top:16px}
+.radio-inline{--ux-subtle:var(--subtle);--ux-error:var(--warn);--ux-link:var(--blue)}
+@media(max-width:1100px){
+ .radio-lab .lab-tabs{display:none}
+ .radio-lab .pick{display:flex;align-items:center;border-block-end:1px solid var(--line);padding:0 0 16px}
+ .radio-lab .pick select{max-width:100%;min-width:0}
+}
+@media(max-width:900px){
+ .radio-lab radio-controls{flex-direction:column;align-items:start}
+}
+@media(max-width:735px){
+ .radio-lab .instruction{align-items:baseline;gap:8px;font-size:14px}
+ .radio-lab .instruction span{font-size:12px}
+ .radio-lab .pick select{flex:1}
+ .radio-lab radio-controls{padding-bottom:0}
+ .radio-lab .controls{width:100%}
+ .radio-lab .controls label{margin-right:auto;gap:4px}
+ .radio-lab .controls select{padding-inline:4px;font-size:13px}
+ .radio-lab .controls .button{padding-inline:7px;font-size:13px}
+}
+
+@media(max-width:370px){.radio-lab .controls{gap:6px;flex-wrap:wrap}.radio-lab .controls label{font-size:13px}}
+
+.radio-lab .lab-tabs[hidden],.radio-lab [data-lesson][hidden]{display:none}
+.radio-lab .lab-tabs.collections{border-top:0;background:var(--subtle);border-radius:8px;padding:4px}
+.radio-lab .collections a{font-size:14px;font-weight:620;gap:8px}
+.radio-lab .collections span{font:600 11px ui-monospace,monospace;color:var(--dim)}
+.radio-lab .collections a[aria-current]{color:var(--ink);background:var(--box);box-shadow:0 1px 3px #0518291a}
+.radio-lab .collections a[aria-current]::after{display:none}
+.radio-lab .lab-tabs:not(.collections){border-top:0;display:flex}
+.radio-lab .lab-tabs:not(.collections) a{flex:1}
+@media(max-width:1100px){.radio-lab .lab-tabs:not(.collections){display:none}}
+.radio-lab .lab-tabs a{min-height:42px}
+.radio-lab .lab-intro{margin-bottom:12px}
+@media(max-width:1100px){.radio-lab .collections{display:none}}

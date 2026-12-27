@@ -43,5 +43,59 @@
   ],
   "cases": [],
   "sites": 2,
-  "sources": 2
+  "sources": 2,
+  "aliases": [
+    "show the limits of a delegated role"
+  ],
+  "related": [
+    "UX364",
+    "UX366",
+    "UX378"
+  ],
+  "guidance": "Show the reporting line in text and visually. Effective scope is limited by the whole chain, including any narrower role in the middle.",
+  "failures": [
+    {
+      "name": "Child inherits every capability",
+      "impact": "A narrow assignment can acquire unrelated publishing rights.",
+      "detect": "Compare the assistant’s requested scope against each parent’s permitted actions.",
+      "exception": "A separately authorized assignment may have different scope.",
+      "repair": "Limit the displayed roles to the intersection of confirmed scopes.",
+      "test": "Ask for publishing through an edit-only parent and verify it is excluded.",
+      "areas": [
+        "Security",
+        "Autonomous agent behavior"
+      ],
+      "severity": "high"
+    },
+    {
+      "name": "Unlabeled reporting tree",
+      "impact": "A user cannot identify who is accountable for a worker.",
+      "detect": "Read the hierarchy without visual position or connecting lines.",
+      "exception": "A flat roster may have no manager relationships.",
+      "repair": "Name each parent and task in an ordered text alternative.",
+      "test": "Detach a parent. Confirm the orphan is identified and waits for review.",
+      "areas": [
+        "Accessibility",
+        "Trust"
+      ],
+      "severity": "medium"
+    }
+  ],
+  "web": {
+    "lesson": "Reporting lines",
+    "purpose": "Show the reporting line in text and visually.",
+    "component": "ux-agent-tree",
+    "states": [
+      "Studio team",
+      "Trace the reporting line",
+      "Scope confirmed"
+    ],
+    "keyboard": "Use Tab to reach Expand team. Choose with Enter or Space. Press Escape where Cancel is available. Announce changes and keep focus with the selected show.",
+    "exceptions": "A separately authorized assignment may have different scope.",
+    "steps": [
+      "Trace which tasks the assistant can inherit from the producer.",
+      "With Harbor selected, choose Expand team → Check assigned scope.",
+      "Request publishing or remove the parent. Neither action should expand the assistant’s role."
+    ]
+  }
 }

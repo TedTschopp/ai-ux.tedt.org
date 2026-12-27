@@ -164,7 +164,7 @@ def sources(data):
 def learn():
     return f'''<div class="reading lesson">{back('../')}<span class="kicker">Guided comparisons</span><h1>When does approval expire?</h1>
 <p class="lead">A writing assistant prepares an email for Ava. You approve it. Before delivery, someone changes the recipient to Jay. What happens next?</p>
-<p><a class="button primary" href="approval/index.html?pattern=UX508">{I("CirclePlay")} Compare approval decisions</a> <a class="button" href="privacy/index.html">Try privacy choices</a> <a class="button" href="permissions/index.html">Limit permissions</a> <a class="button" href="evidence/index.html">Inspect a claim</a> <a class="button" href="recovery/index.html">Recover an order</a> <a class="button" href="sharing/index.html">Share a trip plan</a> <a class="button" href="studio/index.html">Organize a photo library</a> <a class="button" href="press/index.html">Run a print desk</a> <a class="button" href="field/index.html">Get help with a field note</a> <a class="button" href="museum/index.html">Check a museum label</a> <a class="button" href="sky/index.html">Plan a stargazing night</a> <a class="button" href="workshop/index.html">Visit the workshop</a></p>
+<p><a class="button primary" href="approval/index.html?pattern=UX508">{I("CirclePlay")} Compare approval decisions</a> <a class="button" href="privacy/index.html">Try privacy choices</a> <a class="button" href="permissions/index.html">Limit permissions</a> <a class="button" href="evidence/index.html">Inspect a claim</a> <a class="button" href="recovery/index.html">Recover an order</a> <a class="button" href="sharing/index.html">Share a trip plan</a> <a class="button" href="studio/index.html">Organize a photo library</a> <a class="button" href="press/index.html">Run a print desk</a> <a class="button" href="field/index.html">Get help with a field note</a> <a class="button" href="museum/index.html">Check a museum label</a> <a class="button" href="sky/index.html">Plan a stargazing night</a> <a class="button" href="workshop/index.html">Visit the workshop</a> <a class="button" href="radio/index.html">Produce a radio show</a></p>
 <div class="comparison">
 <article class="wrong"><h2>{I("TriangleExclamation")} Stale approval</h2>
 <p>The assistant delivers the email to Jay. Your earlier decision applied to a different person. The message has now reached someone you never approved.</p>
@@ -213,6 +213,9 @@ def learn():
 <hr><span class="kicker">Sign-in and security</span><h2>Which workshop will open?</h2>
 <p>Switch between two fictional workshops. Follow a delayed sign-in, return to a saved draft, or inspect a warning without opening a destination.</p>
 <div class="lesslinks"><a href="workshop/index.html?pattern=UX285">Check the member</a><a href="workshop/index.html?pattern=UX297">Leave a shared screen</a><a href="workshop/index.html?pattern=UX302">Return from a warning</a></div>
+<hr><span class="kicker">Agent coordination</span><h2>Who owns the next edit?</h2>
+<p>Plan a radio segment with two teams. Check where tasks go, compare competing edits and find out who can change the show.</p>
+<div class="lesslinks"><a href="radio/index.html?pattern=UX359">Arrange the workflow</a><a href="radio/index.html?pattern=UX370">Wait for captions</a><a href="radio/index.html?pattern=UX380">Check conflicting edits</a></div>
 <p><a class="button primary" href="../agents/index.html">Review an app with a coding agent {I("ArrowRight")}</a></p></div>'''
 
 def agents(data):
@@ -236,6 +239,7 @@ python3 scripts/find.py UX176</code></pre>
 <p><a href="../learn/museum/index.html">Check a museum label</a> explores 25 evidence and trust patterns. Download the <a href="../downloads/museum-examples.zip">example apps</a> or <a href="../downloads/museum-components.zip">portable controls</a> to test a disputed claim, changed revision or incomplete report.</p>
 <p><a href="../learn/sky/index.html">Plan a stargazing night</a> covers all 22 context and personalization patterns. Use the <a href="../downloads/sky-examples.zip">example apps</a> and <a href="../downloads/sky-components.zip">portable controls</a> to check what survives a new chat, a change of project or a transfer.</p>
 <p><a href="../learn/workshop/index.html">Visit the workshop</a> covers all 20 sign-in and security patterns. Use the <a href="../downloads/workshop-examples.zip">example apps</a> and <a href="../downloads/workshop-components.zip">portable controls</a> to try an expired sign-in link, a shared terminal timeout or a late reply after a policy change. Treat UX295 as a detection target only. Offer a supported recovery method such as UX294.</p>
+<p><a href="../learn/radio/index.html">Produce a radio show</a> covers all 29 agent coordination patterns. Use the <a href="../downloads/radio-examples.zip">example apps</a> and <a href="../downloads/radio-components.zip">portable controls</a> to trace ownership, hold incomplete returns and test handoffs with fictional data.</p>
 <p>Keep the intentionally broken examples out of production. The agent should identify local implementations and say which checks it actually ran.</p></article>
 <aside class="aside"><h2>Agent resources</h2>
 <a href="../coverage/index.html">Web coverage</a><a href="../coverage.json">Coverage JSON</a>

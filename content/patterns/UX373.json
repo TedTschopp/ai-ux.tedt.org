@@ -25,5 +25,59 @@
   ],
   "cases": [],
   "sites": 2,
-  "sources": 2
+  "sources": 2,
+  "aliases": [
+    "compare two candidates and explain ties"
+  ],
+  "related": [
+    "UX372",
+    "UX374",
+    "UX502"
+  ],
+  "guidance": "Name the criterion, show comparable evidence and explain who advances. Keep ties and missing evidence open for review.",
+  "failures": [
+    {
+      "name": "Position bias in a bracket",
+      "impact": "The first option advances even if it misses the stated criterion.",
+      "detect": "Swap two candidates while keeping their durations fixed.",
+      "exception": "A fixed seed may legitimately determine presentation order.",
+      "repair": "Compare the actual measurements and explain the winning value.",
+      "test": "Reverse the candidates and confirm the shorter take still advances.",
+      "areas": [
+        "Trust",
+        "Autonomous agent behavior"
+      ],
+      "severity": "medium"
+    },
+    {
+      "name": "A tie has no visible state",
+      "impact": "Missing or equal evidence produces a misleading selection.",
+      "detect": "Try equal measurements and one missing duration.",
+      "exception": "A documented secondary criterion can break a tie.",
+      "repair": "Show a tie or missing measurement in text and ask for review.",
+      "test": "Compare equal durations and then remove one. Verify neither produces a winner.",
+      "areas": [
+        "Accessibility",
+        "Trust"
+      ],
+      "severity": "medium"
+    }
+  ],
+  "web": {
+    "lesson": "Judge a pair",
+    "purpose": "Name the criterion, show comparable evidence and explain who advances.",
+    "component": "ux-pair-review",
+    "states": [
+      "Two introductions",
+      "Shorter intro wins",
+      "Take B advances"
+    ],
+    "keyboard": "Use Tab to reach Compare durations. Choose with Enter or Space. Press Escape where Cancel is available. Announce changes and keep focus with the selected show.",
+    "exceptions": "A fixed seed may legitimately determine presentation order.",
+    "steps": [
+      "Choose the shorter intro under a stated timing rule.",
+      "With Harbor selected, choose Compare durations → Judge this pair.",
+      "Make the durations equal or remove a measurement. Neither case should produce a winner."
+    ]
+  }
 }

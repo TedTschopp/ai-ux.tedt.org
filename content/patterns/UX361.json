@@ -16,5 +16,59 @@
   ],
   "cases": [],
   "sites": 1,
-  "sources": 1
+  "sources": 1,
+  "aliases": [
+    "apply a workflow policy without inheriting grants"
+  ],
+  "related": [
+    "UX359",
+    "UX362",
+    "UX515"
+  ],
+  "guidance": "Show policy version, scope and inherited constraints before reuse. Ask for a current decision on any new grant.",
+  "failures": [
+    {
+      "name": "Borrowed permission",
+      "impact": "Copying an old plan can expose material to another team.",
+      "detect": "Compare the copied rule set with the source grants and recipient scope.",
+      "exception": "An explicit organization-wide policy can apply to both teams.",
+      "repair": "Copy constraints only and require fresh evidence of authority.",
+      "test": "Copy the template to another station. Check that no original grants survive.",
+      "areas": [
+        "Security",
+        "Consent"
+      ],
+      "severity": "high"
+    },
+    {
+      "name": "Archived rules appear current",
+      "impact": "A job can run under a withdrawn approval policy.",
+      "detect": "Inspect the version and status the editor uses on apply.",
+      "exception": "A read-only historical view can display old policies.",
+      "repair": "Show the active version and hold retired selections for review.",
+      "test": "Archive the selected version while the editor is open and try applying it.",
+      "areas": [
+        "Autonomous agent behavior",
+        "Trust"
+      ],
+      "severity": "medium"
+    }
+  ],
+  "web": {
+    "lesson": "Policy template",
+    "purpose": "Show policy version, scope and inherited constraints before reuse.",
+    "component": "ux-policy-template",
+    "states": [
+      "Station rules",
+      "Check template scope",
+      "Rules copied"
+    ],
+    "keyboard": "Use Tab to reach Inspect template. Choose with Enter or Space. Press Escape where Cancel is available. Announce changes and keep focus with the selected show.",
+    "exceptions": "An explicit organization-wide policy can apply to both teams.",
+    "steps": [
+      "Copy the station’s review policy into a new show.",
+      "With Harbor selected, choose Inspect template → Apply rules.",
+      "Try an archived template or a different station. Neither should copy prior permission."
+    ]
+  }
 }

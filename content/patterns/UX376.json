@@ -34,5 +34,59 @@
   ],
   "cases": [],
   "sites": 2,
-  "sources": 2
+  "sources": 2,
+  "aliases": [
+    "replan from the latest observation"
+  ],
+  "related": [
+    "UX360",
+    "UX375",
+    "UX377"
+  ],
+  "guidance": "Show the observable result of each action and its effect on the next step. Keep incomplete work pending when evidence is unavailable.",
+  "failures": [
+    {
+      "name": "Plan ignores observations",
+      "impact": "The next action proceeds even when the previous result changes the task.",
+      "detect": "Return a gap in the recording and inspect the next step.",
+      "exception": "An unrelated step may safely proceed in parallel.",
+      "repair": "Route the next dependent action from the latest observation.",
+      "test": "Simulate a gap and confirm repair replaces the review step.",
+      "areas": [
+        "Autonomous agent behavior",
+        "Trust"
+      ],
+      "severity": "medium"
+    },
+    {
+      "name": "Missing result treated as success",
+      "impact": "An unchecked recording can advance to review.",
+      "detect": "Suppress the observation and inspect what runs next.",
+      "exception": "Acknowledged background work may still show a pending status.",
+      "repair": "Distinguish pending, failed and observed results before advancing.",
+      "test": "Remove the observation. The next step must wait.",
+      "areas": [
+        "Autonomous agent behavior",
+        "Trust"
+      ],
+      "severity": "medium"
+    }
+  ],
+  "web": {
+    "lesson": "Plan and act",
+    "purpose": "Show the observable result of each action and its effect on the next step.",
+    "component": "ux-observation-step",
+    "states": [
+      "Edit plan",
+      "Check the last result",
+      "Ready for review"
+    ],
+    "keyboard": "Use Tab to reach Inspect the plan. Choose with Enter or Space. Press Escape where Cancel is available. Announce changes and keep focus with the selected show.",
+    "exceptions": "An unrelated step may safely proceed in parallel.",
+    "steps": [
+      "Choose the next edit after listening for a gap in a clip.",
+      "With Harbor selected, choose Inspect the plan → Read observation.",
+      "Find a gap and watch the plan change. Lose the observation and check that the next step waits."
+    ]
+  }
 }

@@ -25,5 +25,59 @@
   ],
   "cases": [],
   "sites": 2,
-  "sources": 2
+  "sources": 2,
+  "aliases": [
+    "explain a workflow branch from clip length"
+  ],
+  "related": [
+    "UX359",
+    "UX363",
+    "UX376"
+  ],
+  "guidance": "Show the input, the condition and the chosen branch. Route unknown values to a visible review instead of assuming they pass.",
+  "failures": [
+    {
+      "name": "Invisible threshold",
+      "impact": "An editor cannot explain or reproduce the route taken.",
+      "detect": "Compare branches for inputs on both sides of the time limit.",
+      "exception": "A single fixed path has no branch to explain.",
+      "repair": "Display the observed duration, comparison and resulting path together.",
+      "test": "Check 20, 30 and 45 seconds against the same limit.",
+      "areas": [
+        "Trust",
+        "Autonomous agent behavior"
+      ],
+      "severity": "medium"
+    },
+    {
+      "name": "Missing value treated as zero",
+      "impact": "An unmeasured clip can pass the length check.",
+      "detect": "Remove duration and watch for automatic acceptance.",
+      "exception": "A measured zero-length clip can legitimately carry zero.",
+      "repair": "Route absent and invalid measurements to an explicit waiting state.",
+      "test": "Remove duration and verify that neither branch runs.",
+      "areas": [
+        "Autonomous agent behavior",
+        "Trust"
+      ],
+      "severity": "medium"
+    }
+  ],
+  "web": {
+    "lesson": "Route a clip",
+    "purpose": "Show the input, the condition and the chosen branch.",
+    "component": "ux-branch-choice",
+    "states": [
+      "Clip received",
+      "Check the 30-second rule",
+      "Sent to trimming"
+    ],
+    "keyboard": "Use Tab to reach Inspect duration. Choose with Enter or Space. Press Escape where Cancel is available. Announce changes and keep focus with the selected show.",
+    "exceptions": "A single fixed path has no branch to explain.",
+    "steps": [
+      "Decide where a 45-second clip belongs using a 30-second limit.",
+      "With Harbor selected, choose Inspect duration → Choose route.",
+      "Shorten the clip to 20 seconds. Then remove its duration and check that the decision waits."
+    ]
+  }
 }

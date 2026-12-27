@@ -52,5 +52,59 @@
   ],
   "cases": [],
   "sites": 4,
-  "sources": 4
+  "sources": 4,
+  "aliases": [
+    "supervisor handles a blocked specialist"
+  ],
+  "related": [
+    "UX363",
+    "UX365",
+    "UX375"
+  ],
+  "guidance": "Require a returned result and its evidence before closing delegated work. Show the lead’s intervention when progress stops.",
+  "failures": [
+    {
+      "name": "Delegation marked complete",
+      "impact": "The lead can close an assignment before work comes back.",
+      "detect": "Review the status transition after assignment and before a reply.",
+      "exception": "A queue receipt can confirm dispatch alone.",
+      "repair": "Keep the job open until the lead checks the expected result.",
+      "test": "Delay the worker response and confirm the job stays open.",
+      "areas": [
+        "Trust",
+        "Autonomous agent behavior"
+      ],
+      "severity": "medium"
+    },
+    {
+      "name": "Blocked work concealed",
+      "impact": "An editor using a keyboard cannot locate the intervention needed.",
+      "detect": "Simulate a blocked return and look for an announced reason and next action.",
+      "exception": "A passive archive can show past errors without controls.",
+      "repair": "Expose the blocker and a reachable route back to the lead.",
+      "test": "Remove the evidence and verify the intervention is available by keyboard.",
+      "areas": [
+        "Accessibility",
+        "Autonomous agent behavior"
+      ],
+      "severity": "medium"
+    }
+  ],
+  "web": {
+    "lesson": "Supervisor",
+    "purpose": "Require a returned result and its evidence before closing delegated work.",
+    "component": "ux-producer-review",
+    "states": [
+      "Lead on duty",
+      "Inspect the result",
+      "Work accepted"
+    ],
+    "keyboard": "Use Tab to reach Read worker report. Choose with Enter or Space. Press Escape where Cancel is available. Announce changes and keep focus with the selected show.",
+    "exceptions": "A queue receipt can confirm dispatch alone.",
+    "steps": [
+      "Have the lead check the editor’s result before closing the job.",
+      "With Harbor selected, choose Read worker report → Review return.",
+      "Block the editor or withhold its evidence. The supervisor should keep the assignment open."
+    ]
+  }
 }

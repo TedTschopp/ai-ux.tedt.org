@@ -1,0 +1,29 @@
+<!doctype html><html lang="en"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Check who can edit the show</title>
+<style>body{margin:2rem auto;padding:0 1rem;max-width:32rem;font:1rem/1.5 system-ui;color:#152c42}h1{font-size:1.5rem}</style>
+<main><h1>Check who can edit the show</h1><p>Try confirming the change. Reload and change the script revision before confirming to see an outdated reply. This example uses fictional service results.</p>
+<ux-single-editor></ux-single-editor><p role="status" id="receipt"></p></main>
+<script type="module">
+import './controls.js';
+import {createRadio,singleEditor} from './state.js';
+const ui=document.querySelector('ux-single-editor'),host=createRadio('UX378');
+let current={show:'Harbor',request:'edit',writer:'Jo',revision:'r3',suggestion:'move-intro'};
+const receipt={...current,actor:'Jo',status:'confirmed',savedRevision:'r4'};
+function show(message,done=false){
+ ui.model=host.present(current.show,{title:message,lines:[{name:'Writer',status:current.writer},{name:'Current',status:current.revision},{name:'Edit to',status:'r3'}],
+ actions:done?[]:[{key:'apply',label:'Check receipt'},{key:'change',label:'Change revision'}]});
+}
+ui.addEventListener('ux-radio',event=>{
+ const decision=host.accept(event.detail);
+ if(!decision)return;
+ if(decision.action==='change'){
+  current={...current,revision:'r5'};show('The script changed during review');return;
+ }
+ const saved=singleEditor(current,receipt);
+ if(saved)current={...current,revision:receipt.savedRevision};
+ document.querySelector('#receipt').textContent=saved?'Edit confirmed.':'Review required. Nothing changed.';
+ show(saved?'Intro moved':'Check the latest revision',true);
+});
+show('Did Jo move the intro before the interview?');
+</script></html>

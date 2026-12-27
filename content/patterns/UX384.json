@@ -34,5 +34,59 @@
   ],
   "cases": [],
   "sites": 1,
-  "sources": 1
+  "sources": 1,
+  "aliases": [
+    "show model fallback and its data limits"
+  ],
+  "related": [
+    "UX366",
+    "UX385",
+    "UX515"
+  ],
+  "guidance": "Describe the selected model, fallback reason and impact. Recheck the destination and permitted data before allowing a backup route.",
+  "failures": [
+    {
+      "name": "Unapproved fallback destination",
+      "impact": "A restricted recording may be routed outside its permitted scope.",
+      "detect": "Simulate an outage and inspect the backup’s approved destinations.",
+      "exception": "A preauthorized backup may accept the same material.",
+      "repair": "Recheck destination and data scope before switching providers.",
+      "test": "Block the backup. No model should receive the request.",
+      "areas": [
+        "Privacy",
+        "Consent"
+      ],
+      "severity": "high"
+    },
+    {
+      "name": "Quiet quality change",
+      "impact": "An editor expects speaker labels that the fallback cannot produce.",
+      "detect": "Compare visible capabilities before and after an outage.",
+      "exception": "A transparent replica with equal behavior may use the same capability label.",
+      "repair": "Name the fallback, show what changed and allow review.",
+      "test": "Simulate an outage. Check that missing speaker labels are explained.",
+      "areas": [
+        "Trust",
+        "Autonomous agent behavior"
+      ],
+      "severity": "medium"
+    }
+  ],
+  "web": {
+    "lesson": "Fallback",
+    "purpose": "Describe the selected model, fallback reason and impact.",
+    "component": "ux-model-fallback",
+    "states": [
+      "Caption request",
+      "Review fallback scope",
+      "Primary selected"
+    ],
+    "keyboard": "Use Tab to reach Review model options. Choose with Enter or Space. Press Escape where Cancel is available. Announce changes and keep focus with the selected show.",
+    "exceptions": "A preauthorized backup may accept the same material.",
+    "steps": [
+      "Choose a permitted backup when a caption model stops responding.",
+      "With Harbor selected, choose Review model options → Use available model.",
+      "Simulate an outage and read the quality change. Block the backup and confirm that nothing was sent."
+    ]
+  }
 }

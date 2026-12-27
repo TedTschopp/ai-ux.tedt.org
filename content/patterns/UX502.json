@@ -25,5 +25,59 @@
   ],
   "cases": [],
   "sites": 2,
-  "sources": 2
+  "sources": 2,
+  "aliases": [
+    "keep dissenting proposals for human review"
+  ],
+  "related": [
+    "UX372",
+    "UX373",
+    "UX374"
+  ],
+  "guidance": "Represent opposing proposals with their supporting observations and tradeoffs. Keep the decision with the designated reviewer.",
+  "failures": [
+    {
+      "name": "Dissent removed from the summary",
+      "impact": "A reviewer mistakes a single proposal for agreement.",
+      "detect": "Withdraw one argument and examine the attribution on the remaining one.",
+      "exception": "An explicitly single-author proposal can stand alone.",
+      "repair": "Retain both positions or identify which one is absent.",
+      "test": "Remove the recorded option and confirm consensus is never implied.",
+      "areas": [
+        "Trust",
+        "Consent"
+      ],
+      "severity": "high"
+    },
+    {
+      "name": "Debate treated as permission",
+      "impact": "A majority opinion can bypass the producer’s decision.",
+      "detect": "Check whether forwarding arguments also records approval.",
+      "exception": "A documented voting policy can delegate a specific decision.",
+      "repair": "Keep the choice pending until the designated reviewer responds.",
+      "test": "Request more evidence and confirm no proposal is applied.",
+      "areas": [
+        "Autonomous agent behavior",
+        "Consent"
+      ],
+      "severity": "high"
+    }
+  ],
+  "web": {
+    "lesson": "Opposing views",
+    "purpose": "Represent opposing proposals with their supporting observations and tradeoffs.",
+    "component": "ux-proposal-review",
+    "states": [
+      "Editorial choice",
+      "Compare the arguments",
+      "Both views retained"
+    ],
+    "keyboard": "Use Tab to reach Hear both views. Choose with Enter or Space. Press Escape where Cancel is available. Announce changes and keep focus with the selected show.",
+    "exceptions": "An explicitly single-author proposal can stand alone.",
+    "steps": [
+      "Weigh a live guest against a recorded interview for the show.",
+      "With Harbor selected, choose Hear both views → Send to reviewer.",
+      "Withdraw one view. Then request evidence and verify that no choice was approved automatically."
+    ]
+  }
 }

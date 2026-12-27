@@ -25,5 +25,59 @@
   ],
   "cases": [],
   "sites": 1,
-  "sources": 1
+  "sources": 1,
+  "aliases": [
+    "pair agent replies with the original request"
+  ],
+  "related": [
+    "UX368",
+    "UX381",
+    "UX382"
+  ],
+  "guidance": "Show who asked, who answered and which request the response addresses. Keep unmatched messages separate and private context out of the thread.",
+  "failures": [
+    {
+      "name": "Most recent message treated as the answer",
+      "impact": "An unrelated reply may expose material or mislead the producer.",
+      "detect": "Insert a later reply for another request and compare the text shown.",
+      "exception": "A chronological inbox can include unrelated messages when clearly separated.",
+      "repair": "Match request, participants and assignment before attaching a reply.",
+      "test": "Append a different conversation and confirm the original response is unchanged.",
+      "areas": [
+        "Trust",
+        "Privacy"
+      ],
+      "severity": "high"
+    },
+    {
+      "name": "No reply shown as agreement",
+      "impact": "A pending request appears settled to the next worker.",
+      "detect": "Withdraw the matching reply and inspect the status.",
+      "exception": "A one-way notice may never require a reply.",
+      "repair": "Show the sender, requested action and unanswered state explicitly.",
+      "test": "Remove the matching response and verify the request stays open.",
+      "areas": [
+        "Accessibility",
+        "Trust"
+      ],
+      "severity": "medium"
+    }
+  ],
+  "web": {
+    "lesson": "Messages",
+    "purpose": "Show who asked, who answered and which request the response addresses.",
+    "component": "ux-reply-thread",
+    "states": [
+      "Editor messages",
+      "Follow the request ID",
+      "Reply matched"
+    ],
+    "keyboard": "Use Tab to reach Inspect exchange. Choose with Enter or Space. Press Escape where Cancel is available. Announce changes and keep focus with the selected show.",
+    "exceptions": "A chronological inbox can include unrelated messages when clearly separated.",
+    "steps": [
+      "Find the response to a timing question among unrelated replies.",
+      "With Harbor selected, choose Inspect exchange → Find the reply.",
+      "Add a newer but unrelated response. Withdraw the matching reply and check for an unanswered question."
+    ]
+  }
 }

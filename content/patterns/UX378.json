@@ -16,5 +16,59 @@
   ],
   "cases": [],
   "sites": 1,
-  "sources": 1
+  "sources": 1,
+  "aliases": [
+    "let advisers suggest but only one writer apply edits"
+  ],
+  "related": [
+    "UX365",
+    "UX379",
+    "UX380"
+  ],
+  "guidance": "Identify the current writer and separate suggestions from applied changes. Require an up-to-date host decision before representing a write as complete.",
+  "failures": [
+    {
+      "name": "Every adviser can write",
+      "impact": "One suggestion can overwrite a producer’s decision.",
+      "detect": "Compare the current actor and designated writer at apply time.",
+      "exception": "Multiple people may propose edits without write access.",
+      "repair": "Require a host-confirmed assignment to the current writer.",
+      "test": "Try applying as the adviser and verify the shared draft is unchanged.",
+      "areas": [
+        "Security",
+        "Autonomous agent behavior"
+      ],
+      "severity": "high"
+    },
+    {
+      "name": "Revoked writer still appears active",
+      "impact": "A former owner can appear to commit a late change.",
+      "detect": "Transfer ownership during review and inspect the old confirmation.",
+      "exception": "A past edit can still show the former owner in history.",
+      "repair": "Check the latest owner and revision before updating the summary.",
+      "test": "Switch owner and deliver the old reply. Verify zero accepted writes.",
+      "areas": [
+        "Trust",
+        "Autonomous agent behavior"
+      ],
+      "severity": "medium"
+    }
+  ],
+  "web": {
+    "lesson": "One writer",
+    "purpose": "Identify the current writer and separate suggestions from applied changes.",
+    "component": "ux-single-editor",
+    "states": [
+      "Two contributors",
+      "Check write ownership",
+      "Producer applied edit"
+    ],
+    "keyboard": "Use Tab to reach Review suggestion. Choose with Enter or Space. Press Escape where Cancel is available. Announce changes and keep focus with the selected show.",
+    "exceptions": "Multiple people may propose edits without write access.",
+    "steps": [
+      "Let the producer apply a suggested change to the rundown.",
+      "With Harbor selected, choose Review suggestion → Try the edit.",
+      "Act as the adviser or reassign ownership. An earlier writer should lose the ability to apply the suggestion."
+    ]
+  }
 }

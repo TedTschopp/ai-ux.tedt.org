@@ -25,5 +25,59 @@
   ],
   "cases": [],
   "sites": 1,
-  "sources": 1
+  "sources": 1,
+  "aliases": [
+    "detect overlapping edits before merge"
+  ],
+  "related": [
+    "UX370",
+    "UX378",
+    "UX379"
+  ],
+  "guidance": "Compare the same base revision and identify the affected field and editors. Keep both values until someone resolves an overlap.",
+  "failures": [
+    {
+      "name": "Last edit silently wins",
+      "impact": "One editor’s work disappears without a resolution step.",
+      "detect": "Edit the same line in two branches and inspect the combined view.",
+      "exception": "A documented append-only update can preserve both inputs.",
+      "repair": "Identify shared fields and retain both versions for resolution.",
+      "test": "Change the same line twice. Confirm both editors and the conflict remain visible.",
+      "areas": [
+        "Trust",
+        "Autonomous agent behavior"
+      ],
+      "severity": "medium"
+    },
+    {
+      "name": "Different baselines appear conflict-free",
+      "impact": "A clean badge can be read as permission to merge outdated work.",
+      "detect": "Compare changes made against different source revisions.",
+      "exception": "Cross-version diffs can be informative when clearly labeled.",
+      "repair": "Announce a baseline mismatch before computing overlap.",
+      "test": "Change the baseline and confirm the view asks for a fresh comparison.",
+      "areas": [
+        "Accessibility",
+        "Trust"
+      ],
+      "severity": "medium"
+    }
+  ],
+  "web": {
+    "lesson": "Overlapping edits",
+    "purpose": "Compare the same base revision and identify the affected field and editors.",
+    "component": "ux-edit-conflict",
+    "states": [
+      "Two edit lists",
+      "Compare changed lines",
+      "No overlap"
+    ],
+    "keyboard": "Use Tab to reach Compare edits. Choose with Enter or Space. Press Escape where Cancel is available. Announce changes and keep focus with the selected show.",
+    "exceptions": "A documented append-only update can preserve both inputs.",
+    "steps": [
+      "Check which lines two editors changed before combining their drafts.",
+      "With Harbor selected, choose Compare edits → Check for overlap.",
+      "Move both edits onto the same line, then change the baseline. Distinguish a real conflict from an outdated comparison."
+    ]
+  }
 }

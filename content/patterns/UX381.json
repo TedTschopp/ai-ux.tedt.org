@@ -52,5 +52,59 @@
   ],
   "cases": [],
   "sites": 4,
-  "sources": 5
+  "sources": 5,
+  "aliases": [
+    "share a minimal handoff brief with evidence"
+  ],
+  "related": [
+    "UX363",
+    "UX382",
+    "UX383"
+  ],
+  "guidance": "Pass only the goal, decision, necessary evidence and remaining work to the intended recipient. Explain what is missing before transfer.",
+  "failures": [
+    {
+      "name": "Entire session forwarded",
+      "impact": "A recipient receives guest details unrelated to the next task.",
+      "detect": "Compare the intended brief with the prepared fields.",
+      "exception": "A restricted archival transfer can have a separate purpose.",
+      "repair": "Build the brief from an explicit list of necessary fields.",
+      "test": "Include a private note and confirm it is absent from the prepared brief.",
+      "areas": [
+        "Privacy",
+        "Consent"
+      ],
+      "severity": "high"
+    },
+    {
+      "name": "Claim detached from evidence",
+      "impact": "The next editor cannot reconstruct why a choice was made.",
+      "detect": "Remove a required citation and look for a ready label.",
+      "exception": "An open brainstorming question may have no supporting evidence yet.",
+      "repair": "Distinguish decisions from open questions and flag missing support.",
+      "test": "Remove the source and confirm preparation waits for evidence.",
+      "areas": [
+        "Trust",
+        "Autonomous agent behavior"
+      ],
+      "severity": "medium"
+    }
+  ],
+  "web": {
+    "lesson": "Brief",
+    "purpose": "Pass only the goal, decision, necessary evidence and remaining work to the intended recipient.",
+    "component": "ux-handoff-packet",
+    "states": [
+      "Changing shifts",
+      "Review the brief",
+      "Brief prepared"
+    ],
+    "keyboard": "Use Tab to reach Preview brief. Choose with Enter or Space. Press Escape where Cancel is available. Announce changes and keep focus with the selected show.",
+    "exceptions": "A restricted archival transfer can have a separate purpose.",
+    "steps": [
+      "Pass the goal, source and unresolved question to the next editor.",
+      "With Harbor selected, choose Preview brief → Prepare handoff.",
+      "Include a private note and check the outgoing fields. Removing the source should hold the brief."
+    ]
+  }
 }

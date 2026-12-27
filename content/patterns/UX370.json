@@ -163,5 +163,59 @@
     }
   ],
   "sites": 3,
-  "sources": 3
+  "sources": 3,
+  "aliases": [
+    "wait for required branches before merging work"
+  ],
+  "related": [
+    "UX371",
+    "UX372",
+    "UX380"
+  ],
+  "guidance": "Label each branch and keep partial results intact. Require all expected outputs from this run before declaring the package ready.",
+  "failures": [
+    {
+      "name": "First branch ends the job",
+      "impact": "The package omits required captions.",
+      "detect": "Hold one required return while the script finishes.",
+      "exception": "An explicitly optional branch may finish later.",
+      "repair": "Represent every required branch and wait for its current result.",
+      "test": "Delay captions. Confirm the script remains available but the package is incomplete.",
+      "areas": [
+        "Autonomous agent behavior",
+        "Trust"
+      ],
+      "severity": "medium"
+    },
+    {
+      "name": "One failure clears successful work",
+      "impact": "The producer must repeat work and cannot tell what failed.",
+      "detect": "Fail one branch after another has completed.",
+      "exception": "A documented atomic operation can roll back all outputs.",
+      "repair": "Keep useful results visible and name the branch that needs attention.",
+      "test": "Fail the captions and verify the completed script remains accessible.",
+      "areas": [
+        "Accessibility",
+        "Autonomous agent behavior"
+      ],
+      "severity": "medium"
+    }
+  ],
+  "web": {
+    "lesson": "Join branches",
+    "purpose": "Label each branch and keep partial results intact.",
+    "component": "ux-parallel-join",
+    "states": [
+      "Parallel work",
+      "Two required returns",
+      "Package complete"
+    ],
+    "keyboard": "Use Tab to reach Inspect branches. Choose with Enter or Space. Press Escape where Cancel is available. Announce changes and keep focus with the selected show.",
+    "exceptions": "An explicitly optional branch may finish later.",
+    "steps": [
+      "Collect a script and captions that finish at different times.",
+      "With Harbor selected, choose Inspect branches → Collect both.",
+      "Delay or fail the captions. The script should remain available while the package stays incomplete."
+    ]
+  }
 }

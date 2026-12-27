@@ -16,5 +16,59 @@
   ],
   "cases": [],
   "sites": 1,
-  "sources": 1
+  "sources": 1,
+  "aliases": [
+    "aggregate partitions without counting a duplicate"
+  ],
+  "related": [
+    "UX370",
+    "UX377",
+    "UX380"
+  ],
+  "guidance": "Track expected partition IDs, report coverage and reject conflicting or missing results. A repeated response must not inflate totals.",
+  "failures": [
+    {
+      "name": "Retry inflates totals",
+      "impact": "Repeated sections produce misleading coverage and line counts.",
+      "detect": "Submit the same partition identifier and value twice.",
+      "exception": "Equal values in different partitions can be legitimate.",
+      "repair": "Deduplicate by partition and separate conflicting returns from repeats.",
+      "test": "Resend slice two. Confirm the total remains six.",
+      "areas": [
+        "Trust",
+        "Autonomous agent behavior"
+      ],
+      "severity": "medium"
+    },
+    {
+      "name": "Partial count shown as final",
+      "impact": "Missing sections can escape review.",
+      "detect": "Remove the last expected slice and inspect the completion summary.",
+      "exception": "A running subtotal may be shown when labeled partial.",
+      "repair": "Compare received IDs with the expected set and expose the missing slice.",
+      "test": "Omit the third section and verify that the subtotal is marked incomplete.",
+      "areas": [
+        "Autonomous agent behavior",
+        "Trust"
+      ],
+      "severity": "medium"
+    }
+  ],
+  "web": {
+    "lesson": "Combine slices",
+    "purpose": "Track expected partition IDs, report coverage and reject conflicting or missing results.",
+    "component": "ux-slice-count",
+    "states": [
+      "Split transcript",
+      "Inspect slice IDs",
+      "Six lines counted"
+    ],
+    "keyboard": "Use Tab to reach Review slices. Choose with Enter or Space. Press Escape where Cancel is available. Announce changes and keep focus with the selected show.",
+    "exceptions": "Equal values in different partitions can be legitimate.",
+    "steps": [
+      "Count three transcript sections once each across retries.",
+      "With Harbor selected, choose Review slices → Combine sections.",
+      "Repeat the second slice. Then remove the last one and check that the partial count stays visible."
+    ]
+  }
 }

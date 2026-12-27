@@ -43,5 +43,59 @@
   ],
   "cases": [],
   "sites": 4,
-  "sources": 4
+  "sources": 4,
+  "aliases": [
+    "compare independent agent results before choosing"
+  ],
+  "related": [
+    "UX370",
+    "UX373",
+    "UX502"
+  ],
+  "guidance": "Keep drafts independent and label authors and differences. Make selection explicit and preserve both candidates until the user discards one.",
+  "failures": [
+    {
+      "name": "Arrival order decides the winner",
+      "impact": "An arbitrary response replaces the editor’s choice.",
+      "detect": "Reverse the order of two replies without changing their content.",
+      "exception": "A user may have chosen an explicit first-valid-result rule.",
+      "repair": "Select by stable take ID and require an explicit choice.",
+      "test": "Select B, then reorder results. The selected text must still belong to B.",
+      "areas": [
+        "Consent",
+        "Autonomous agent behavior"
+      ],
+      "severity": "high"
+    },
+    {
+      "name": "Deferred option disappears",
+      "impact": "Returning later leaves the editor with only the default draft.",
+      "detect": "Defer the choice and inspect retained alternatives.",
+      "exception": "The user can deliberately discard an unwanted take.",
+      "repair": "Keep both labeled drafts until a separate discard action.",
+      "test": "Defer, reopen review and confirm both takes remain available.",
+      "areas": [
+        "Accessibility",
+        "Trust"
+      ],
+      "severity": "medium"
+    }
+  ],
+  "web": {
+    "lesson": "Compare takes",
+    "purpose": "Keep drafts independent and label authors and differences.",
+    "component": "ux-take-selection",
+    "states": [
+      "Two writers",
+      "Compare opening lines",
+      "Take A selected"
+    ],
+    "keyboard": "Use Tab to reach Read both takes. Choose with Enter or Space. Press Escape where Cancel is available. Announce changes and keep focus with the selected show.",
+    "exceptions": "A user may have chosen an explicit first-valid-result rule.",
+    "steps": [
+      "Pick an opening line from two separately written takes.",
+      "With Harbor selected, choose Read both takes → Keep selection.",
+      "Choose B or defer. The alternative should stay available without silently replacing the selection."
+    ]
+  }
 }

@@ -52,5 +52,59 @@
   ],
   "cases": [],
   "sites": 3,
-  "sources": 3
+  "sources": 3,
+  "aliases": [
+    "read an orchestration diagram without color"
+  ],
+  "related": [
+    "UX359",
+    "UX365",
+    "UX377"
+  ],
+  "guidance": "Give each connection a direction and a text equivalent. Identify missing inputs and unexpected cycles before offering a run.",
+  "failures": [
+    {
+      "name": "Color-only dependency map",
+      "impact": "Relationships disappear for people who cannot use the diagram.",
+      "detect": "Read the view as a list and try to reconstruct the predecessor of each step.",
+      "exception": "A decorative overview may duplicate an equivalent text list.",
+      "repair": "Provide ordered labels, directions and a named start and end.",
+      "test": "Hide the decorative diagram. Verify the source, edit and review remain traceable.",
+      "areas": [
+        "Accessibility",
+        "Trust"
+      ],
+      "severity": "medium"
+    },
+    {
+      "name": "Broken path looks runnable",
+      "impact": "A missing input or circular path can stall an unattended job.",
+      "detect": "Remove a required edge or link a node back to itself.",
+      "exception": "A bounded retry loop may be deliberate and labeled.",
+      "repair": "Detect missing dependencies separately from cycles and explain the stop.",
+      "test": "Try both invalid paths and verify that starting remains unavailable.",
+      "areas": [
+        "Autonomous agent behavior",
+        "Trust"
+      ],
+      "severity": "medium"
+    }
+  ],
+  "web": {
+    "lesson": "Trace the route",
+    "purpose": "Give each connection a direction and a text equivalent.",
+    "component": "ux-dependency-map",
+    "states": [
+      "Three linked stages",
+      "Follow the connections",
+      "Path complete"
+    ],
+    "keyboard": "Use Tab to reach Trace inputs. Choose with Enter or Space. Press Escape where Cancel is available. Announce changes and keep focus with the selected show.",
+    "exceptions": "A decorative overview may duplicate an equivalent text list.",
+    "steps": [
+      "Trace the path from a recording through edits to review.",
+      "With Harbor selected, choose Trace inputs → Check path.",
+      "Loop the last step to an earlier one. Then remove the source and check for a different explanation."
+    ]
+  }
 }

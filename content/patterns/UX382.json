@@ -52,5 +52,59 @@
   ],
   "cases": [],
   "sites": 1,
-  "sources": 1
+  "sources": 1,
+  "aliases": [
+    "show ownership before and after handoff acceptance"
+  ],
+  "related": [
+    "UX369",
+    "UX381",
+    "UX383"
+  ],
+  "guidance": "Distinguish an offered handoff from a completed one. Order the events, show what moved and retain the previous owner until acceptance.",
+  "failures": [
+    {
+      "name": "Offer shown as acceptance",
+      "impact": "Responsibility can appear to transfer to someone who never accepted.",
+      "detect": "Inspect the owner immediately after an offer.",
+      "exception": "An explicit automatic assignment policy may take effect on dispatch.",
+      "repair": "Retain the existing owner until acceptance is confirmed.",
+      "test": "Keep the offer pending and check that the original producer remains assigned.",
+      "areas": [
+        "Autonomous agent behavior",
+        "Trust"
+      ],
+      "severity": "medium"
+    },
+    {
+      "name": "Decline erased from history",
+      "impact": "The next shift cannot tell why the job returned to the producer.",
+      "detect": "Decline a handoff and read the timeline without relying on colors.",
+      "exception": "A condensed current-owner label may omit history if a full log is available.",
+      "repair": "List the offer, response, material and owner in order.",
+      "test": "Decline the offer. Check the textual sequence and final owner.",
+      "areas": [
+        "Accessibility",
+        "Trust"
+      ],
+      "severity": "medium"
+    }
+  ],
+  "web": {
+    "lesson": "Timeline",
+    "purpose": "Distinguish an offered handoff from a completed one.",
+    "component": "ux-ownership-trail",
+    "states": [
+      "Shift change",
+      "Trace the offer",
+      "New owner confirmed"
+    ],
+    "keyboard": "Use Tab to reach Review events. Choose with Enter or Space. Press Escape where Cancel is available. Announce changes and keep focus with the selected show.",
+    "exceptions": "An explicit automatic assignment policy may take effect on dispatch.",
+    "steps": [
+      "Identify the owner after offering the script to the next shift.",
+      "With Harbor selected, choose Review events → Check acceptance.",
+      "Leave the offer open or decline it. The original producer should remain responsible."
+    ]
+  }
 }

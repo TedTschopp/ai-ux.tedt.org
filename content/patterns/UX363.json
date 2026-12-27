@@ -79,5 +79,59 @@
   ],
   "cases": [],
   "sites": 5,
-  "sources": 5
+  "sources": 5,
+  "aliases": [
+    "route work to a specialist with one owner"
+  ],
+  "related": [
+    "UX364",
+    "UX366",
+    "UX381"
+  ],
+  "guidance": "Match the task to one named skill, limit the handoff to what it needs and keep an accountable owner when a specialist is unavailable.",
+  "failures": [
+    {
+      "name": "Broadcast to every specialist",
+      "impact": "Unrelated workers receive recordings outside their assignment.",
+      "detect": "Inspect recipients for a task that needs only one skill.",
+      "exception": "An authorized parallel review may need several specialists.",
+      "repair": "Match the task to a qualified worker and disclose what it receives.",
+      "test": "Route captions and verify the audio repair worker receives no payload.",
+      "areas": [
+        "Privacy",
+        "Autonomous agent behavior"
+      ],
+      "severity": "high"
+    },
+    {
+      "name": "Owner vanishes during routing",
+      "impact": "A failed handoff leaves no one responsible for following up.",
+      "detect": "Disable the selected specialist and inspect the owner field.",
+      "exception": "An unassigned intake queue may have a named team owner.",
+      "repair": "Retain the producer until another owner accepts responsibility.",
+      "test": "Make the specialist unavailable and confirm the producer can retry.",
+      "areas": [
+        "Trust",
+        "Autonomous agent behavior"
+      ],
+      "severity": "medium"
+    }
+  ],
+  "web": {
+    "lesson": "Find a specialist",
+    "purpose": "Match the task to one named skill, limit the handoff to what it needs and keep an accountable owner when a specialist is unavailable..",
+    "component": "ux-specialist-route",
+    "states": [
+      "New assignment",
+      "Match the skill",
+      "Specialist assigned"
+    ],
+    "keyboard": "Use Tab to reach Inspect request. Choose with Enter or Space. Press Escape where Cancel is available. Announce changes and keep focus with the selected show.",
+    "exceptions": "An authorized parallel review may need several specialists.",
+    "steps": [
+      "Route a noisy recording while keeping the producer responsible.",
+      "With Harbor selected, choose Inspect request → Assign specialist.",
+      "Switch to captions, then make that worker unavailable. The producer should keep the task."
+    ]
+  }
 }

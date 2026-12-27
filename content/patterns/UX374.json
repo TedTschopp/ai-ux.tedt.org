@@ -25,5 +25,59 @@
   ],
   "cases": [],
   "sites": 1,
-  "sources": 1
+  "sources": 1,
+  "aliases": [
+    "distinguish an independent critique from self review"
+  ],
+  "related": [
+    "UX373",
+    "UX375",
+    "UX502"
+  ],
+  "guidance": "Tie a critique to its reviewer and exact draft. Preserve the proposed change separately until the writer accepts it.",
+  "failures": [
+    {
+      "name": "Author counted as independent reviewer",
+      "impact": "One person’s judgment is presented as corroboration.",
+      "detect": "Compare reviewer and author IDs rather than display names.",
+      "exception": "A clearly identified self-check can be useful before independent review.",
+      "repair": "Require a distinct reviewer when independence is claimed.",
+      "test": "Choose the author as reviewer and confirm the critique is held.",
+      "areas": [
+        "Trust",
+        "Autonomous agent behavior"
+      ],
+      "severity": "medium"
+    },
+    {
+      "name": "Comment silently changes the draft",
+      "impact": "The author loses control over which corrections are applied.",
+      "detect": "Compare the draft before and after recording feedback.",
+      "exception": "A previously authorized automatic formatting pass can edit directly.",
+      "repair": "Keep feedback separate and bind it to the revision inspected.",
+      "test": "Change the draft during review. Confirm no old suggestion applies.",
+      "areas": [
+        "Autonomous agent behavior",
+        "Consent"
+      ],
+      "severity": "high"
+    }
+  ],
+  "web": {
+    "lesson": "Critique",
+    "purpose": "Tie a critique to its reviewer and exact draft.",
+    "component": "ux-independent-editor",
+    "states": [
+      "Draft ready",
+      "Compare reviewer and author",
+      "Critique recorded"
+    ],
+    "keyboard": "Use Tab to reach Check reviewer. Choose with Enter or Space. Press Escape where Cancel is available. Announce changes and keep focus with the selected show.",
+    "exceptions": "A clearly identified self-check can be useful before independent review.",
+    "steps": [
+      "Ask a second editor to flag an unsupported date in a draft.",
+      "With Harbor selected, choose Check reviewer → Record critique.",
+      "Select the author as reviewer or change the draft after review. Prior feedback cannot certify the edit."
+    ]
+  }
 }

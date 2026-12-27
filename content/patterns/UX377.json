@@ -43,5 +43,59 @@
   ],
   "cases": [],
   "sites": 3,
-  "sources": 3
+  "sources": 3,
+  "aliases": [
+    "check the version consumed by a downstream stage"
+  ],
+  "related": [
+    "UX367",
+    "UX371",
+    "UX376"
+  ],
+  "guidance": "Show the input version and output for each stage. Continue only from a successful result that matches the expected predecessor.",
+  "failures": [
+    {
+      "name": "Downstream step consumes an old draft",
+      "impact": "Captions no longer match the selected edit.",
+      "detect": "Change the upstream revision after a cached result arrives.",
+      "exception": "A pinned historical preview may use a prior version.",
+      "repair": "Display the expected and received revisions and stop incompatible work.",
+      "test": "Use an older edit and check that captioning does not start.",
+      "areas": [
+        "Trust",
+        "Autonomous agent behavior"
+      ],
+      "severity": "medium"
+    },
+    {
+      "name": "Failed predecessor skipped",
+      "impact": "A blank result appears downstream without an actionable reason.",
+      "detect": "Fail the first stage and follow the pipeline using the keyboard.",
+      "exception": "An optional stage may be skipped under a named policy.",
+      "repair": "Name the failed predecessor and offer a route back to that stage.",
+      "test": "Fail transcription and check that the waiting reason identifies transcription.",
+      "areas": [
+        "Accessibility",
+        "Autonomous agent behavior"
+      ],
+      "severity": "medium"
+    }
+  ],
+  "web": {
+    "lesson": "Pipeline",
+    "purpose": "Show the input version and output for each stage.",
+    "component": "ux-stage-chain",
+    "states": [
+      "Production pipeline",
+      "Check the handoff",
+      "Captions prepared"
+    ],
+    "keyboard": "Use Tab to reach Inspect stages. Choose with Enter or Space. Press Escape where Cancel is available. Announce changes and keep focus with the selected show.",
+    "exceptions": "A pinned historical preview may use a prior version.",
+    "steps": [
+      "Follow a transcript through editing and captioning.",
+      "With Harbor selected, choose Inspect stages → Prepare captions.",
+      "Try a previous revision or a failed transcript. Captioning should wait for the current output."
+    ]
+  }
 }
