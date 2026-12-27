@@ -4,7 +4,7 @@ Voice and multimodal interaction
 
 Offer only a few relevant choices at a time. Narrow the next question based on the answer.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX321/) · [JSON](https://ai-ux.tedt.org/patterns/UX321/index.json) · Release 0.17.0+ff690125b1ce
+[Canonical page](https://ai-ux.tedt.org/patterns/UX321/) · [JSON](https://ai-ux.tedt.org/patterns/UX321/index.json) · Release 0.18.0+d56f1839e513
 
 Reference.
 

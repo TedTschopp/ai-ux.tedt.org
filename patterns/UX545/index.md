@@ -4,7 +4,7 @@ Interface components
 
 Align repeated tiles or metrics in columns so readers can scan and compare similarly structured items.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX545/) · [JSON](https://ai-ux.tedt.org/patterns/UX545/index.json) · Release 0.17.0+ff690125b1ce
+[Canonical page](https://ai-ux.tedt.org/patterns/UX545/) · [JSON](https://ai-ux.tedt.org/patterns/UX545/index.json) · Release 0.18.0+d56f1839e513
 
 Reference.
 

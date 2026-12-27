@@ -4,7 +4,7 @@ Data and consent
 
 Retired approach. Use UX270 instead. Historical description — An archived example treats behavior as agreement without a separate affirmative choice. IF documents why it retired the approach.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX283/) · [JSON](https://ai-ux.tedt.org/patterns/UX283/index.json) · Release 0.17.0+ff690125b1ce
+[Canonical page](https://ai-ux.tedt.org/patterns/UX283/) · [JSON](https://ai-ux.tedt.org/patterns/UX283/index.json) · Release 0.18.0+d56f1839e513
 
 Reference with illustration.
 

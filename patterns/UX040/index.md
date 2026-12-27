@@ -4,7 +4,7 @@ Conversation and navigation
 
 Collect quick reactions on a particular message without requiring a written reply.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX040/) · [JSON](https://ai-ux.tedt.org/patterns/UX040/index.json) · Release 0.17.0+ff690125b1ce
+[Canonical page](https://ai-ux.tedt.org/patterns/UX040/) · [JSON](https://ai-ux.tedt.org/patterns/UX040/index.json) · Release 0.18.0+d56f1839e513
 
 Reference.
 

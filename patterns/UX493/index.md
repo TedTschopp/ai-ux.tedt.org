@@ -4,7 +4,7 @@ Design system workflows
 
 Compare an implementation against the design system and route deviations to someone who can confirm, fix or dismiss them.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX493/) · [JSON](https://ai-ux.tedt.org/patterns/UX493/index.json) · Release 0.17.0+ff690125b1ce
+[Canonical page](https://ai-ux.tedt.org/patterns/UX493/) · [JSON](https://ai-ux.tedt.org/patterns/UX493/index.json) · Release 0.18.0+d56f1839e513
 
 Reference.
 

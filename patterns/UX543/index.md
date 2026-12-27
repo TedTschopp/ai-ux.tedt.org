@@ -4,7 +4,7 @@ Interface components
 
 Place content on each side of a device hinge and keep text and controls away from the fold.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX543/) · [JSON](https://ai-ux.tedt.org/patterns/UX543/index.json) · Release 0.17.0+ff690125b1ce
+[Canonical page](https://ai-ux.tedt.org/patterns/UX543/) · [JSON](https://ai-ux.tedt.org/patterns/UX543/index.json) · Release 0.18.0+d56f1839e513
 
 Reference.
 

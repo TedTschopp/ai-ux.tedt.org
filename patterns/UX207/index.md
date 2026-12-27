@@ -4,7 +4,7 @@ Progress and monitoring
 
 Record the sequence of events, who initiated each change, when it happened and its outcome.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX207/) · [JSON](https://ai-ux.tedt.org/patterns/UX207/index.json) · Release 0.17.0+ff690125b1ce
+[Canonical page](https://ai-ux.tedt.org/patterns/UX207/) · [JSON](https://ai-ux.tedt.org/patterns/UX207/index.json) · Release 0.18.0+d56f1839e513
 
 Reference.
 

@@ -4,7 +4,7 @@ Agent coordination
 
 Assign a separate reviewer to challenge a draft or propose corrections before the author revises it.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX374/) · [JSON](https://ai-ux.tedt.org/patterns/UX374/index.json) · Release 0.17.0+ff690125b1ce
+[Canonical page](https://ai-ux.tedt.org/patterns/UX374/) · [JSON](https://ai-ux.tedt.org/patterns/UX374/index.json) · Release 0.18.0+d56f1839e513
 
 Reference.
 

@@ -4,7 +4,7 @@ Interface components
 
 Use an image, initials or a fallback mark to identify a person. Add presence or group indicators where useful.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX537/) · [JSON](https://ai-ux.tedt.org/patterns/UX537/index.json) · Release 0.17.0+ff690125b1ce
+[Canonical page](https://ai-ux.tedt.org/patterns/UX537/) · [JSON](https://ai-ux.tedt.org/patterns/UX537/index.json) · Release 0.18.0+d56f1839e513
 
 Reference.
 

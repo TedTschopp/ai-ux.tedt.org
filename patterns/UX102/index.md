@@ -4,7 +4,7 @@ Results and editing
 
 Let users request a table, outline, image or other format appropriate to the next task.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX102/) · [JSON](https://ai-ux.tedt.org/patterns/UX102/index.json) · Release 0.17.0+ff690125b1ce
+[Canonical page](https://ai-ux.tedt.org/patterns/UX102/) · [JSON](https://ai-ux.tedt.org/patterns/UX102/index.json) · Release 0.18.0+d56f1839e513
 
 Reference.
 

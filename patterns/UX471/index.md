@@ -4,7 +4,7 @@ Data visualization
 
 Show how a measure changes over time and let readers inspect a particular point.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX471/) · [JSON](https://ai-ux.tedt.org/patterns/UX471/index.json) · Release 0.17.0+ff690125b1ce
+[Canonical page](https://ai-ux.tedt.org/patterns/UX471/) · [JSON](https://ai-ux.tedt.org/patterns/UX471/index.json) · Release 0.18.0+d56f1839e513
 
 Reference.
 

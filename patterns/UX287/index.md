@@ -4,7 +4,7 @@ Sign-in and security
 
 Use an existing account at another provider to sign into a service.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX287/) · [JSON](https://ai-ux.tedt.org/patterns/UX287/index.json) · Release 0.17.0+ff690125b1ce
+[Canonical page](https://ai-ux.tedt.org/patterns/UX287/) · [JSON](https://ai-ux.tedt.org/patterns/UX287/index.json) · Release 0.18.0+d56f1839e513
 
 Reference.
 

@@ -4,7 +4,7 @@ Progress and monitoring
 
 Show the task about to start and provide an explicit control that changes to a running state once activated.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX194/) · [JSON](https://ai-ux.tedt.org/patterns/UX194/index.json) · Release 0.17.0+ff690125b1ce
+[Canonical page](https://ai-ux.tedt.org/patterns/UX194/) · [JSON](https://ai-ux.tedt.org/patterns/UX194/index.json) · Release 0.18.0+d56f1839e513
 
 Reference.
 

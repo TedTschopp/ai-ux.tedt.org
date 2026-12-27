@@ -4,7 +4,7 @@ Context and personalization
 
 Combine current records and activity from several people or agents into one workspace with shared reference material.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX097/) · [JSON](https://ai-ux.tedt.org/patterns/UX097/index.json) · Release 0.17.0+ff690125b1ce
+[Canonical page](https://ai-ux.tedt.org/patterns/UX097/) · [JSON](https://ai-ux.tedt.org/patterns/UX097/index.json) · Release 0.18.0+d56f1839e513
 
 Reference.
 

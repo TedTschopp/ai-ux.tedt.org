@@ -4,7 +4,7 @@ Delegation and permissions
 
 Hold a submitted action briefly and offer cancellation while the external change is still pending.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX175/) · [JSON](https://ai-ux.tedt.org/patterns/UX175/index.json) · Release 0.17.0+ff690125b1ce
+[Canonical page](https://ai-ux.tedt.org/patterns/UX175/) · [JSON](https://ai-ux.tedt.org/patterns/UX175/index.json) · Release 0.18.0+d56f1839e513
 
 Reference.
 

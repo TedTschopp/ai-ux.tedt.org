@@ -4,7 +4,7 @@ Operations and diagnostics
 
 Display possible states and the transitions between them. Indicate where the run is now and which route it took.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX398/) · [JSON](https://ai-ux.tedt.org/patterns/UX398/index.json) · Release 0.17.0+ff690125b1ce
+[Canonical page](https://ai-ux.tedt.org/patterns/UX398/) · [JSON](https://ai-ux.tedt.org/patterns/UX398/index.json) · Release 0.18.0+d56f1839e513
 
 Reference.
 

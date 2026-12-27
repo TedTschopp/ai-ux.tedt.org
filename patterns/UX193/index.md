@@ -4,7 +4,7 @@ Delegation and permissions
 
 Accept a correction during a run and let the person choose whether it changes current work or waits for the next step.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX193/) · [JSON](https://ai-ux.tedt.org/patterns/UX193/index.json) · Release 0.17.0+ff690125b1ce
+[Canonical page](https://ai-ux.tedt.org/patterns/UX193/) · [JSON](https://ai-ux.tedt.org/patterns/UX193/index.json) · Release 0.18.0+d56f1839e513
 
 Reference.
 

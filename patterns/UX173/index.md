@@ -4,7 +4,7 @@ Delegation and permissions
 
 Say what can be undone and what will be permanent before the user commits to an action.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX173/) · [JSON](https://ai-ux.tedt.org/patterns/UX173/index.json) · Release 0.17.0+ff690125b1ce
+[Canonical page](https://ai-ux.tedt.org/patterns/UX173/) · [JSON](https://ai-ux.tedt.org/patterns/UX173/index.json) · Release 0.18.0+d56f1839e513
 
 Reference.
 

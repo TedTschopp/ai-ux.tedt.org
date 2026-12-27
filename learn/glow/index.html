@@ -1,0 +1,201 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Light a night garden · AI-UX · Ted Tschopp</title>
+<meta name="description" content="Explore interaction patterns, product examples and design guidance for AI applications.">
+<meta name="color-scheme" content="light dark"><meta name="referrer" content="no-referrer">
+<link rel="canonical" href="https://ai-ux.tedt.org/learn/glow/"><link rel="icon" href="../../assets/favicon.svg">
+<link rel="stylesheet" href="../../assets/header/embed.css"><link rel="stylesheet" href="../../assets/ui.css">
+<script defer src="https://tedt.org/assets/global-header/v1/header.js"></script><script defer src="../../assets/ui.js"></script><link rel="stylesheet" href="../../assets/glow/approval.css"><script defer src="../../assets/glow/load.js"></script></head>
+<body data-root="../../"><a class="skip" href="#main">Skip to content</a>
+<tedt-global-header site="ai-ux" section="tools"><nav class="tedt-header-fallback" aria-label="Primary"><a href="https://tedt.org/">Ted Tschopp</a><a href="../../index.html">Tools</a><a href="../../learn/index.html">Learn</a><a href="../../agents/index.html">AI Library</a></nav></tedt-global-header>
+<div class="local"><div class="wrap subnav"><a href="../../index.html" class="brand" aria-label="AI-UX home"><span class="mark" aria-hidden="true"><i></i><i></i><i></i></span>AI-UX</a>
+<nav aria-label="AI-UX"><a  href="../../index.html">Patterns</a><a aria-current="page" href="../../learn/index.html">Learn</a><a  href="../../sources/index.html">Sources</a><a  href="../../agents/index.html">For agents</a></nav><div class="actions"><a class="saved" href="../../index.html?saved=1" data-saved><svg class="ico" width="16" height="16" viewBox="0 0 384 512" aria-hidden="true" focusable="false"><path fill="currentColor" d="M0 64C0 28.7 28.7 0 64 0L320 0c35.3 0 64 28.7 64 64l0 417.1c0 25.6-28.5 40.8-49.8 26.6L192 412.8 49.8 507.7C28.5 521.9 0 506.6 0 481.1L0 64zM64 48c-8.8 0-16 7.2-16 16l0 387.2 117.4-78.2c16.1-10.7 37.1-10.7 53.2 0L336 451.2 336 64c0-8.8-7.2-16-16-16L64 48z"/></svg> Saved <span data-count>0</span></a>
+<a class="button primary skill" href="../../downloads/ai-ux.zip" download><svg class="ico" width="16" height="16" viewBox="0 0 448 512" aria-hidden="true" focusable="false"><path fill="currentColor" d="M256 32c0-17.7-14.3-32-32-32s-32 14.3-32 32l0 210.7-41.4-41.4c-12.5-12.5-32.8-12.5-45.3 0s-12.5 32.8 0 45.3l96 96c12.5 12.5 32.8 12.5 45.3 0l96-96c12.5-12.5 12.5-32.8 0-45.3s-32.8-12.5-45.3 0L256 242.7 256 32zM64 320c-35.3 0-64 28.7-64 64l0 32c0 35.3 28.7 64 64 64l320 0c35.3 0 64-28.7 64-64l0-32c0-35.3-28.7-64-64-64l-46.9 0-56.6 56.6c-31.2 31.2-81.9 31.2-113.1 0L110.9 320 64 320zm304 56a24 24 0 1 1 0 48 24 24 0 1 1 0-48z"/></svg> <span>Download skill</span></a></div></div></div>
+<main id="main" tabindex="-1" class="wrap"><div class="approval-lab glow-lab">
+  <div class="lab-intro">
+    <div><div class="lab-crumb"><a data-catalog href="../index.html">← Learn</a><span>Interactive comparison</span></div>
+    <h1>Light a night garden<span class="period">.</span></h1>
+    <p>Visit two fictional gardens after dark. Try an action on either side to compare the results. The controls inside each illustration work independently.</p></div>
+    <label class="run-label">Run with
+      <select id="framework"><option value="javascript">Plain JavaScript</option><option value="react">React</option><option value="angular">Angular</option><option value="vue">Vue</option></select>
+    </label>
+  </div>
+  <nav class="lab-tabs collections" aria-label="Lesson groups">
+    <a data-group="0" href="?pattern=UX474"><span>01</span>Scene and type</a>
+    <a data-group="1" href="?pattern=UX477"><span>02</span>Changing content</a>
+    <a data-group="2" href="?pattern=UX516"><span>03</span>Layered controls</a>
+  </nav>
+  <nav class="lab-tabs" aria-label="Visual feedback lessons">
+    <a data-lesson="UX474" href="?pattern=UX474">Backdrop</a>
+    <a data-lesson="UX475" href="?pattern=UX475">View change</a>
+    <a data-lesson="UX476" href="?pattern=UX476">Gradient type</a>
+    <a data-lesson="UX477" href="?pattern=UX477" hidden>Number change</a>
+    <a data-lesson="UX478" href="?pattern=UX478" hidden>Text reveal</a>
+    <a data-lesson="UX479" href="?pattern=UX479" hidden>Pointer card</a>
+    <a data-lesson="UX516" href="?pattern=UX516" hidden>Floating controls</a>
+    <a data-lesson="UX538" href="?pattern=UX538" hidden>Scroll edge</a>
+    <a data-lesson="UX539" href="?pattern=UX539" hidden>Opacity</a>
+  </nav>
+  <label class="pick">Lesson<select id="lesson">
+    <optgroup label="Scene and type"><option value="UX474">Backdrop</option><option value="UX475">View change</option><option value="UX476">Gradient type</option></optgroup>
+    <optgroup label="Changing content"><option value="UX477">Number change</option><option value="UX478">Text reveal</option><option value="UX479">Pointer card</option></optgroup>
+    <optgroup label="Layered controls"><option value="UX516">Floating controls</option><option value="UX538">Scroll edge</option><option value="UX539">Opacity</option></optgroup>
+  </select></label>
+  <section aria-labelledby="case-title" class="scenario">
+    <h2 class="visually" id="case-title">Compare visual feedback</h2>
+    <div id="runtime"></div>
+    <noscript><p>Enable JavaScript to try the examples. The written guidance is available below.</p></noscript>
+    <details class="event-log"><summary>Action history <span id="step-count">0</span></summary>
+      <ol id="events"></ol></details>
+    <div class="lab-foot"><span>Simulation · Fictional gardens</span><span id="host-version"></span></div>
+  </section>
+  <a class="coverage-link" data-catalog href="../../coverage/index.html">Web coverage for all 557 patterns →</a>
+  <section class="lab-note" data-details="UX474">
+<div><h2>Backdrop</h2><p>Put decorative motion behind a stable reading surface. Start still, offer a pause control and honor reduced motion even after playback starts.</p>
+<a href="../../patterns/UX474/index.html">UX474 · Animated backdrop <svg class="ico" width="16" height="16" viewBox="0 0 512 512" aria-hidden="true" focusable="false"><path fill="currentColor" d="M502.6 278.6c12.5-12.5 12.5-32.8 0-45.3l-160-160c-12.5-12.5-32.8-12.5-45.3 0s-12.5 32.8 0 45.3L402.7 224 32 224c-17.7 0-32 14.3-32 32s14.3 32 32 32l370.7 0-105.4 105.4c-12.5 12.5-12.5 32.8 0 45.3s32.8 12.5 45.3 0l160-160z"/></svg></a></div>
+<div><h3>Try this sequence</h3><ol><li>Play the garden lights. Try pausing them without leaving the visit details.</li><li>With Iris selected, choose Play lights → Check playback.</li><li>Choose Reduce motion while the lights are running. The sign stays readable. Hide the page to test suspension.</li></ol></div></section><section class="lab-note" data-details="UX475" hidden>
+<div><h2>View change</h2><p>Update the destination before animating the change. Keep a stable return control and discard completions from earlier views.</p>
+<a href="../../patterns/UX475/index.html">UX475 · Transition between views <svg class="ico" width="16" height="16" viewBox="0 0 512 512" aria-hidden="true" focusable="false"><path fill="currentColor" d="M502.6 278.6c12.5-12.5 12.5-32.8 0-45.3l-160-160c-12.5-12.5-32.8-12.5-45.3 0s-12.5 32.8 0 45.3L402.7 224 32 224c-17.7 0-32 14.3-32 32s14.3 32 32 32l370.7 0-105.4 105.4c-12.5 12.5-12.5 32.8 0 45.3s32.8 12.5 45.3 0l160-160z"/></svg></a></div>
+<div><h3>Try this sequence</h3><ol><li>Open a garden stop, then return while the first view is still arriving.</li><li>With Iris selected, choose Open the stop → Check the view.</li><li>Return before it opens, then check the view. The map should remain current when the late detail arrives.</li></ol></div></section><section class="lab-note" data-details="UX476" hidden>
+<div><h2>Gradient type</h2><p>Emphasize a short phrase while retaining solid, selectable text. Use a solid fallback when clipping or color support is uncertain.</p>
+<a href="../../patterns/UX476/index.html">UX476 · Gradient text emphasis <svg class="ico" width="16" height="16" viewBox="0 0 512 512" aria-hidden="true" focusable="false"><path fill="currentColor" d="M502.6 278.6c12.5-12.5 12.5-32.8 0-45.3l-160-160c-12.5-12.5-32.8-12.5-45.3 0s-12.5 32.8 0 45.3L402.7 224 32 224c-17.7 0-32 14.3-32 32s14.3 32 32 32l370.7 0-105.4 105.4c-12.5 12.5-12.5 32.8 0 45.3s32.8 12.5 45.3 0l160-160z"/></svg></a></div>
+<div><h3>Try this sequence</h3><ol><li>Read the opening time with the color treatment enabled and disabled.</li><li>With Iris selected, choose Color the title → Check the words.</li><li>Remove text clipping. The fallback keeps the words and the time visible. Compare system colors too.</li></ol></div></section><section class="lab-note" data-details="UX477" hidden>
+<div><h2>Number change</h2><p>Show the confirmed total and the signed change. Keep any interpolated numbers decorative and reject older revisions.</p>
+<a href="../../patterns/UX477/index.html">UX477 · Animated number change <svg class="ico" width="16" height="16" viewBox="0 0 512 512" aria-hidden="true" focusable="false"><path fill="currentColor" d="M502.6 278.6c12.5-12.5 12.5-32.8 0-45.3l-160-160c-12.5-12.5-32.8-12.5-45.3 0s-12.5 32.8 0 45.3L402.7 224 32 224c-17.7 0-32 14.3-32 32s14.3 32 32 32l370.7 0-105.4 105.4c-12.5 12.5-12.5 32.8 0 45.3s32.8 12.5 45.3 0l160-160z"/></svg></a></div>
+<div><h3>Try this sequence</h3><ol><li>Update the lantern count. Check which number reaches the announcement and the saved record.</li><li>With Iris selected, choose Update the count → Check the total.</li><li>Deliver the older count after the update. Then try a confirmed zero and compare the signed changes.</li></ol></div></section><section class="lab-note" data-details="UX478" hidden>
+<div><h2>Text reveal</h2><p>Make the complete message available immediately. Stage a visual copy only and let people skip straight to the end.</p>
+<a href="../../patterns/UX478/index.html">UX478 · Progressive text reveal <svg class="ico" width="16" height="16" viewBox="0 0 512 512" aria-hidden="true" focusable="false"><path fill="currentColor" d="M502.6 278.6c12.5-12.5 12.5-32.8 0-45.3l-160-160c-12.5-12.5-32.8-12.5-45.3 0s-12.5 32.8 0 45.3L402.7 224 32 224c-17.7 0-32 14.3-32 32s14.3 32 32 32l370.7 0-105.4 105.4c-12.5 12.5-12.5 32.8 0 45.3s32.8 12.5 45.3 0l160-160z"/></svg></a></div>
+<div><h3>Try this sequence</h3><ol><li>Reveal a garden message. Read the final instruction without waiting for the last word.</li><li>With Iris selected, choose Reveal message → Check the ending.</li><li>Replace the message during the reveal. Only the new instruction should remain. Show all now bypasses the sequence.</li></ol></div></section><section class="lab-note" data-details="UX479" hidden>
+<div><h2>Pointer card</h2><p>Use shallow tilt as optional decoration. Keep the hit target fixed and give touch and keyboard users the same action.</p>
+<a href="../../patterns/UX479/index.html">UX479 · Pointer-responsive card <svg class="ico" width="16" height="16" viewBox="0 0 512 512" aria-hidden="true" focusable="false"><path fill="currentColor" d="M502.6 278.6c12.5-12.5 12.5-32.8 0-45.3l-160-160c-12.5-12.5-32.8-12.5-45.3 0s-12.5 32.8 0 45.3L402.7 224 32 224c-17.7 0-32 14.3-32 32s14.3 32 32 32l370.7 0-105.4 105.4c-12.5 12.5-12.5 32.8 0 45.3s32.8 12.5 45.3 0l160-160z"/></svg></a></div>
+<div><h3>Try this sequence</h3><ol><li>Move a pointer across the postcard. Open its notes with a tap or the keyboard.</li><li>With Iris selected, choose Inspect postcard → Check access.</li><li>Try touch only, then open the note. Leave the card and confirm it returns to rest without activating anything.</li></ol></div></section><section class="lab-note" data-details="UX516" hidden>
+<div><h2>Floating controls</h2><p>Put floating controls on a dependable surface. Preserve labels, focus and boundaries when the scenery changes or blur is unavailable.</p>
+<a href="../../patterns/UX516/index.html">UX516 · Translucent controls <svg class="ico" width="16" height="16" viewBox="0 0 512 512" aria-hidden="true" focusable="false"><path fill="currentColor" d="M502.6 278.6c12.5-12.5 12.5-32.8 0-45.3l-160-160c-12.5-12.5-32.8-12.5-45.3 0s-12.5 32.8 0 45.3L402.7 224 32 224c-17.7 0-32 14.3-32 32s14.3 32 32 32l370.7 0-105.4 105.4c-12.5 12.5-12.5 32.8 0 45.3s32.8 12.5 45.3 0l160-160z"/></svg></a></div>
+<div><h3>Try this sequence</h3><ol><li>Switch the sky behind the floating controls. Read the selected scene without relying on tint.</li><li>With Iris selected, choose Change the light → Check the toolbar.</li><li>Disable blur, then check the toolbar. Switch between both skies with the buttons inside the example.</li></ol></div></section><section class="lab-note" data-details="UX538" hidden>
+<div><h2>Scroll edge</h2><p>Separate a sticky bar from moving rows only when content passes underneath it. Reserve enough space for each focused row.</p>
+<a href="../../patterns/UX538/index.html">UX538 · Scroll-edge separation <svg class="ico" width="16" height="16" viewBox="0 0 512 512" aria-hidden="true" focusable="false"><path fill="currentColor" d="M502.6 278.6c12.5-12.5 12.5-32.8 0-45.3l-160-160c-12.5-12.5-32.8-12.5-45.3 0s-12.5 32.8 0 45.3L402.7 224 32 224c-17.7 0-32 14.3-32 32s14.3 32 32 32l370.7 0-105.4 105.4c-12.5 12.5-12.5 32.8 0 45.3s32.8 12.5 45.3 0l160-160z"/></svg></a></div>
+<div><h3>Try this sequence</h3><ol><li>Scroll the garden schedule, then return to the top. Watch where the fixed bar ends.</li><li>With Iris selected, choose Scroll the list → Check separation.</li><li>Return to the top or use a short list. The divider should clear. Use the schedule itself to test scrolling by keyboard.</li></ol></div></section><section class="lab-note" data-details="UX539" hidden>
+<div><h2>Opacity</h2><p>Let visitors preview a bounded opacity range with the keyboard or touch. Separate a draft from a confirmed preference and honor a solid surface request.</p>
+<a href="../../patterns/UX539/index.html">UX539 · Transparency adjustment <svg class="ico" width="16" height="16" viewBox="0 0 512 512" aria-hidden="true" focusable="false"><path fill="currentColor" d="M502.6 278.6c12.5-12.5 12.5-32.8 0-45.3l-160-160c-12.5-12.5-32.8-12.5-45.3 0s-12.5 32.8 0 45.3L402.7 224 32 224c-17.7 0-32 14.3-32 32s14.3 32 32 32l370.7 0-105.4 105.4c-12.5 12.5-12.5 32.8 0 45.3s32.8 12.5 45.3 0l160-160z"/></svg></a></div>
+<div><h3>Try this sequence</h3><ol><li>Adjust the sign opacity. Compare a preview with the value retained after cancellation.</li><li>With Iris selected, choose Preview opacity → Cancel the preview.</li><li>Require solid panels before canceling. Use Apply this setting in another run to keep the preview locally for this garden.</li></ol></div></section>
+  <section class="code-area" id="reuse" aria-label="Reusable visual controls">
+    <div class="code-head"><div><h2>Use these components</h2>
+      <p>Keep your design system and reuse the motion, contrast and preference logic. Each pattern also has a portable web component.</p></div>
+      <div class="lab-downloads"><a data-catalog class="button primary" href="../../downloads/glow-components.zip" download>↓ Components</a>
+      <a data-catalog class="button" href="../../downloads/glow-examples.zip" download>↓ Example apps</a></div>
+    </div>
+    <details data-host-code="javascript"><summary>View the running host code</summary>
+<div class="code-top"><span>examples/javascript.js</span><button class="button" data-copy-source="src-javascript">Select code</button></div>
+<pre tabindex="0"><code id="src-javascript">import {session,start} from &#x27;../lab/ui.js&#x27;;
+const host=session(),root=document.querySelector(&#x27;#runtime&#x27;);
+const toolbar=document.createElement(&#x27;glow-controls&#x27;);
+root.append(toolbar);
+const panels=[&#x27;bad&#x27;,&#x27;good&#x27;].map(side=&gt;{
+ const panel=document.createElement(&#x27;glow-panel&#x27;);
+ panel.dataset.side=side;root.append(panel);return panel;
+});
+function render(v){
+ toolbar.view=v;
+ for(const panel of panels){
+  panel.view=v;
+  if(v.closed){panel.replaceChildren();continue}
+  if(!panel.firstElementChild)panel.append(document.createElement(v.tag));
+  panel.firstElementChild.model=v[panel.dataset.side];
+ }
+}
+root.addEventListener(&#x27;ux-glow&#x27;,e=&gt;{
+ const side=e.target.closest(&#x27;glow-panel&#x27;)?.dataset.side||e.detail.side;
+ render(host.dispatch({...e.detail,side}));
+});
+render(host.view());
+start(&#x27;javascript&#x27;,&#x27;Browser APIs&#x27;);
+</code></pre></details><details data-host-code="react" hidden><summary>View the running host code</summary>
+<div class="code-top"><span>examples/react.jsx</span><button class="button" data-copy-source="src-react">Select code</button></div>
+<pre tabindex="0"><code id="src-react">import React,{useState} from &#x27;react&#x27;;
+import {createRoot} from &#x27;react-dom/client&#x27;;
+import {session,start} from &#x27;../lab/ui.js&#x27;;
+function GlowExample(){
+ const [host]=useState(session);
+ const [v,setView]=useState(()=&gt;host.view());
+ const act=side=&gt;event=&gt;setView(host.dispatch({...event.detail,side:side||event.detail.side}));
+ const Control=v.tag;
+ return &lt;&gt;
+   &lt;glow-controls view={v} onux-glow={act()}/&gt;
+   {[&#x27;bad&#x27;,&#x27;good&#x27;].map(side=&gt;
+    &lt;glow-panel key={side} data-side={side} view={v} onux-glow={act(side)}&gt;
+     {!v.closed&amp;&amp;&lt;Control model={v[side]}/&gt;}
+    &lt;/glow-panel&gt;)}
+ &lt;/&gt;;
+}
+createRoot(document.getElementById(&#x27;runtime&#x27;)).render(&lt;GlowExample/&gt;);
+start(&#x27;react&#x27;,&#x27;React &#x27;+React.version);
+</code></pre></details><details data-host-code="angular" hidden><summary>View the running host code</summary>
+<div class="code-top"><span>examples/angular.ts</span><button class="button" data-copy-source="src-angular">Select code</button></div>
+<pre tabindex="0"><code id="src-angular">import {Component,CUSTOM_ELEMENTS_SCHEMA,signal,VERSION,provideZonelessChangeDetection} from &#x27;@angular/core&#x27;;
+import {bootstrapApplication} from &#x27;@angular/platform-browser&#x27;;
+import {session,start} from &#x27;../lab/ui.js&#x27;;
+
+@Component({
+ standalone:true,selector:&#x27;#runtime&#x27;,schemas:[CUSTOM_ELEMENTS_SCHEMA],
+ template:`
+   &lt;glow-controls [view]=&quot;view()&quot; (ux-glow)=&quot;act($event)&quot;&gt;&lt;/glow-controls&gt;
+   @for(side of sides;track side){
+     &lt;glow-panel [attr.data-side]=&quot;side&quot; [view]=&quot;view()&quot; (ux-glow)=&quot;act($event,side)&quot;&gt;
+       @if(!view().closed){
+          @switch(view().id){
+            @case (&quot;UX474&quot;) { &lt;ux-ambient-layer [model]=&quot;view()[side]&quot;&gt;&lt;/ux-ambient-layer&gt; }
+            @case (&quot;UX475&quot;) { &lt;ux-view-shift [model]=&quot;view()[side]&quot;&gt;&lt;/ux-view-shift&gt; }
+            @case (&quot;UX476&quot;) { &lt;ux-accent-heading [model]=&quot;view()[side]&quot;&gt;&lt;/ux-accent-heading&gt; }
+            @case (&quot;UX477&quot;) { &lt;ux-value-change [model]=&quot;view()[side]&quot;&gt;&lt;/ux-value-change&gt; }
+            @case (&quot;UX478&quot;) { &lt;ux-phrase-reveal [model]=&quot;view()[side]&quot;&gt;&lt;/ux-phrase-reveal&gt; }
+            @case (&quot;UX479&quot;) { &lt;ux-tilt-preview [model]=&quot;view()[side]&quot;&gt;&lt;/ux-tilt-preview&gt; }
+            @case (&quot;UX516&quot;) { &lt;ux-floating-tools [model]=&quot;view()[side]&quot;&gt;&lt;/ux-floating-tools&gt; }
+            @case (&quot;UX538&quot;) { &lt;ux-scroll-edge [model]=&quot;view()[side]&quot;&gt;&lt;/ux-scroll-edge&gt; }
+            @case (&quot;UX539&quot;) { &lt;ux-surface-opacity [model]=&quot;view()[side]&quot;&gt;&lt;/ux-surface-opacity&gt; }
+          }
+       }
+     &lt;/glow-panel&gt;
+   }`
+})
+class GlowExample{
+ private host=session();
+ readonly sides=[&#x27;bad&#x27;,&#x27;good&#x27;] as const;
+ readonly view=signal(this.host.view());
+ act(event:Event,side?:string){
+   const detail=(event as CustomEvent).detail;
+   this.view.set(this.host.dispatch({...detail,side:side||detail.side}));
+ }
+}
+bootstrapApplication(GlowExample,{providers:[provideZonelessChangeDetection()]})
+ .then(()=&gt;start(&#x27;angular&#x27;,&#x27;Angular &#x27;+VERSION.full));
+</code></pre></details><details data-host-code="vue" hidden><summary>View the running host code</summary>
+<div class="code-top"><span>examples/vue.js</span><button class="button" data-copy-source="src-vue">Select code</button></div>
+<pre tabindex="0"><code id="src-vue">import {createApp,h,shallowRef,version} from &#x27;vue&#x27;;
+import {session,start} from &#x27;../lab/ui.js&#x27;;
+createApp({
+ setup(){
+  const host=session(),view=shallowRef(host.view());
+  const act=side=&gt;event=&gt;{
+    const detail=event.detail;
+    view.value=host.dispatch({...detail,side:side||detail.side});
+  };
+  return ()=&gt;{
+   const v=view.value;
+   return [h(&#x27;glow-controls&#x27;,{view:v,onUxGlow:act()}),
+    ...[&#x27;bad&#x27;,&#x27;good&#x27;].map(side=&gt;h(&#x27;glow-panel&#x27;,
+      {key:side,&#x27;data-side&#x27;:side,view:v,onUxGlow:act(side)},
+      v.closed?[]:[h(v.tag,{model:v[side]})]))];
+  };
+ }
+}).mount(&#x27;#runtime&#x27;);
+start(&#x27;vue&#x27;,&#x27;Vue &#x27;+version);
+</code></pre></details>
+    <p class="fine">Motion starts with your input. The illustrations on the left show common failures without requiring rapid motion or flashing. Settings are local to each lesson.</p>
+    <a href="../../assets/glow/notices.txt">Third-party notices</a>
+  </section>
+</div>
+</main>
+<footer><div class="wrap foot"><span>AI-UX &nbsp; / &nbsp; <a href="https://tedt.org/">Ted Tschopp</a></span>
+<a href="../../sources/index.html">Sources</a><a href="../../patterns.json" download>JSON index</a><a href="../../llms.txt">llms.txt</a>
+<span class="version">v0.18.0+d56f1839e513</span></div></footer>
+<div class="toast" role="status" aria-live="polite"></div></body></html>

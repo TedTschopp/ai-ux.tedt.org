@@ -4,7 +4,7 @@ Voice and multimodal interaction
 
 Keep the assistant’s personality recognizable while adapting phrasing to the situation and the user’s mood.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX332/) · [JSON](https://ai-ux.tedt.org/patterns/UX332/index.json) · Release 0.17.0+ff690125b1ce
+[Canonical page](https://ai-ux.tedt.org/patterns/UX332/) · [JSON](https://ai-ux.tedt.org/patterns/UX332/index.json) · Release 0.18.0+d56f1839e513
 
 Reference.
 

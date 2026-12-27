@@ -4,7 +4,7 @@ Delegation and permissions
 
 Show on whose behalf an agent acts, which permissions it holds and what service will accept that authority.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX160/) · [JSON](https://ai-ux.tedt.org/patterns/UX160/index.json) · Release 0.17.0+ff690125b1ce
+[Canonical page](https://ai-ux.tedt.org/patterns/UX160/) · [JSON](https://ai-ux.tedt.org/patterns/UX160/index.json) · Release 0.18.0+d56f1839e513
 
 Reference.
 
