@@ -4,7 +4,7 @@ Data and consent
 
 Adapt what information is available to the current activity or environment and show when access changes.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX279/) · [JSON](https://ai-ux.tedt.org/patterns/UX279/index.json) · Release 0.15.0+d90a73be19c8
+[Canonical page](https://ai-ux.tedt.org/patterns/UX279/) · [JSON](https://ai-ux.tedt.org/patterns/UX279/index.json) · Release 0.16.0+b1d2ac5adae0
 
 Reference.
 

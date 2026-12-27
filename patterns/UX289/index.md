@@ -4,7 +4,7 @@ Sign-in and security
 
 Connect a mailed document to an online record using a printed code the recipient can enter or scan.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX289/) · [JSON](https://ai-ux.tedt.org/patterns/UX289/index.json) · Release 0.15.0+d90a73be19c8
+[Canonical page](https://ai-ux.tedt.org/patterns/UX289/) · [JSON](https://ai-ux.tedt.org/patterns/UX289/index.json) · Release 0.16.0+b1d2ac5adae0
 
 Reference.
 

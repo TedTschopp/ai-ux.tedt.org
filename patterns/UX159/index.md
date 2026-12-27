@@ -4,7 +4,7 @@ Delegation and permissions
 
 Describe inputs, units and prerequisites at the point where an action is selected, before attempting it.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX159/) · [JSON](https://ai-ux.tedt.org/patterns/UX159/index.json) · Release 0.15.0+d90a73be19c8
+[Canonical page](https://ai-ux.tedt.org/patterns/UX159/) · [JSON](https://ai-ux.tedt.org/patterns/UX159/index.json) · Release 0.16.0+b1d2ac5adae0
 
 Reference.
 

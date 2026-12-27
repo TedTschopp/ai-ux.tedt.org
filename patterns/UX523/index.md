@@ -4,7 +4,7 @@ Interface components
 
 Keep playback controls next to navigation so a person can pause or resume media while browsing other sections.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX523/) · [JSON](https://ai-ux.tedt.org/patterns/UX523/index.json) · Release 0.15.0+d90a73be19c8
+[Canonical page](https://ai-ux.tedt.org/patterns/UX523/) · [JSON](https://ai-ux.tedt.org/patterns/UX523/index.json) · Release 0.16.0+b1d2ac5adae0
 
 Reference.
 

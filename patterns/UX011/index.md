@@ -4,7 +4,7 @@ Discovery and onboarding
 
 Offer a tip near an unfamiliar control at the moment it becomes useful. Let experienced users dismiss it.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX011/) · [JSON](https://ai-ux.tedt.org/patterns/UX011/index.json) · Release 0.15.0+d90a73be19c8
+[Canonical page](https://ai-ux.tedt.org/patterns/UX011/) · [JSON](https://ai-ux.tedt.org/patterns/UX011/index.json) · Release 0.16.0+b1d2ac5adae0
 
 Reference.
 

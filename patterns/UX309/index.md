@@ -4,7 +4,7 @@ Voice and multimodal interaction
 
 Condense an audio recording into key points that can be scanned without replaying the whole session.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX309/) · [JSON](https://ai-ux.tedt.org/patterns/UX309/index.json) · Release 0.15.0+d90a73be19c8
+[Canonical page](https://ai-ux.tedt.org/patterns/UX309/) · [JSON](https://ai-ux.tedt.org/patterns/UX309/index.json) · Release 0.16.0+b1d2ac5adae0
 
 Reference.
 

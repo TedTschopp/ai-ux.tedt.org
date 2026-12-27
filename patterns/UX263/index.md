@@ -4,7 +4,7 @@ Feedback and recovery
 
 Transfer a task to a person with relevant history and tell the user who will respond and what happens next.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX263/) · [JSON](https://ai-ux.tedt.org/patterns/UX263/index.json) · Release 0.15.0+d90a73be19c8
+[Canonical page](https://ai-ux.tedt.org/patterns/UX263/) · [JSON](https://ai-ux.tedt.org/patterns/UX263/index.json) · Release 0.16.0+b1d2ac5adae0
 
 Reference.
 

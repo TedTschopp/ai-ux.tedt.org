@@ -4,7 +4,7 @@ Voice and multimodal interaction
 
 Translate an ongoing spoken exchange and keep turns associated with their speakers.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX336/) · [JSON](https://ai-ux.tedt.org/patterns/UX336/index.json) · Release 0.15.0+d90a73be19c8
+[Canonical page](https://ai-ux.tedt.org/patterns/UX336/) · [JSON](https://ai-ux.tedt.org/patterns/UX336/index.json) · Release 0.16.0+b1d2ac5adae0
 
 Reference.
 

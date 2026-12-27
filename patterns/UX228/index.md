@@ -4,7 +4,7 @@ Evidence and trust
 
 Offer inspectable credentials for an AI system or component so interested parties can check its origin.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX228/) · [JSON](https://ai-ux.tedt.org/patterns/UX228/index.json) · Release 0.15.0+d90a73be19c8
+[Canonical page](https://ai-ux.tedt.org/patterns/UX228/) · [JSON](https://ai-ux.tedt.org/patterns/UX228/index.json) · Release 0.16.0+b1d2ac5adae0
 
 Reference.
 

@@ -4,7 +4,7 @@ Conversation and navigation
 
 Keep help nearby in a compact widget that expands when needed and returns space to the primary task afterward.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX022/) · [JSON](https://ai-ux.tedt.org/patterns/UX022/index.json) · Release 0.15.0+d90a73be19c8
+[Canonical page](https://ai-ux.tedt.org/patterns/UX022/) · [JSON](https://ai-ux.tedt.org/patterns/UX022/index.json) · Release 0.16.0+b1d2ac5adae0
 
 Reference.
 

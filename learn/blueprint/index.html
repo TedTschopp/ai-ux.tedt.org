@@ -1,0 +1,218 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Design a train timetable · AI-UX · Ted Tschopp</title>
+<meta name="description" content="Explore interaction patterns, product examples and design guidance for AI applications.">
+<meta name="color-scheme" content="light dark"><meta name="referrer" content="no-referrer">
+<link rel="canonical" href="https://ai-ux.tedt.org/learn/blueprint/"><link rel="icon" href="../../assets/favicon.svg">
+<link rel="stylesheet" href="../../assets/header/embed.css"><link rel="stylesheet" href="../../assets/ui.css">
+<script defer src="https://tedt.org/assets/global-header/v1/header.js"></script><script defer src="../../assets/ui.js"></script><link rel="stylesheet" href="../../assets/blueprint/approval.css"><script defer src="../../assets/blueprint/load.js"></script></head>
+<body data-root="../../"><a class="skip" href="#main">Skip to content</a>
+<tedt-global-header site="ai-ux" section="tools"><nav class="tedt-header-fallback" aria-label="Primary"><a href="https://tedt.org/">Ted Tschopp</a><a href="../../index.html">Tools</a><a href="../../learn/index.html">Learn</a><a href="../../agents/index.html">AI Library</a></nav></tedt-global-header>
+<div class="local"><div class="wrap subnav"><a href="../../index.html" class="brand" aria-label="AI-UX home"><span class="mark" aria-hidden="true"><i></i><i></i><i></i></span>AI-UX</a>
+<nav aria-label="AI-UX"><a  href="../../index.html">Patterns</a><a aria-current="page" href="../../learn/index.html">Learn</a><a  href="../../sources/index.html">Sources</a><a  href="../../agents/index.html">For agents</a></nav><div class="actions"><a class="saved" href="../../index.html?saved=1" data-saved><svg class="ico" width="16" height="16" viewBox="0 0 384 512" aria-hidden="true" focusable="false"><path fill="currentColor" d="M0 64C0 28.7 28.7 0 64 0L320 0c35.3 0 64 28.7 64 64l0 417.1c0 25.6-28.5 40.8-49.8 26.6L192 412.8 49.8 507.7C28.5 521.9 0 506.6 0 481.1L0 64zM64 48c-8.8 0-16 7.2-16 16l0 387.2 117.4-78.2c16.1-10.7 37.1-10.7 53.2 0L336 451.2 336 64c0-8.8-7.2-16-16-16L64 48z"/></svg> Saved <span data-count>0</span></a>
+<a class="button primary skill" href="../../downloads/ai-ux.zip" download><svg class="ico" width="16" height="16" viewBox="0 0 448 512" aria-hidden="true" focusable="false"><path fill="currentColor" d="M256 32c0-17.7-14.3-32-32-32s-32 14.3-32 32l0 210.7-41.4-41.4c-12.5-12.5-32.8-12.5-45.3 0s-12.5 32.8 0 45.3l96 96c12.5 12.5 32.8 12.5 45.3 0l96-96c12.5-12.5 12.5-32.8 0-45.3s-32.8-12.5-45.3 0L256 242.7 256 32zM64 320c-35.3 0-64 28.7-64 64l0 32c0 35.3 28.7 64 64 64l320 0c35.3 0 64-28.7 64-64l0-32c0-35.3-28.7-64-64-64l-46.9 0-56.6 56.6c-31.2 31.2-81.9 31.2-113.1 0L110.9 320 64 320zm304 56a24 24 0 1 1 0 48 24 24 0 1 1 0-48z"/></svg> <span>Download skill</span></a></div></div></div>
+<main id="main" tabindex="-1" class="wrap"><div class="approval-lab blueprint-lab">
+  <div class="lab-intro">
+    <div><div class="lab-crumb"><a data-catalog href="../index.html">← Learn</a><span>Interactive comparison</span></div>
+    <h1>Design a train timetable<span class="period">.</span></h1>
+    <p>Choose a button kit, sketch a trip and compare the finished screen with its design. Try either panel to see how one decision changes both versions.</p></div>
+    <label class="run-label">Run with
+      <select id="framework"><option value="javascript">Plain JavaScript</option><option value="react">React</option><option value="angular">Angular</option><option value="vue">Vue</option></select>
+    </label>
+  </div>
+  <nav class="lab-tabs collections" aria-label="Lesson groups">
+    <a data-group="0" href="?pattern=UX490"><span>01</span>Choose the system</a>
+    <a data-group="1" href="?pattern=UX551"><span>02</span>Sketch the journey</a>
+    <a data-group="2" href="?pattern=UX493"><span>03</span>Review the design</a>
+    <a data-group="3" href="?pattern=UX494"><span>04</span>Hand off the work</a>
+  </nav>
+  <nav class="lab-tabs" aria-label="Blueprint lessons">
+    <a data-lesson="UX490" href="?pattern=UX490">Choose a kit</a>
+    <a data-lesson="UX491" href="?pattern=UX491">Specify a button</a>
+    <a data-lesson="UX492" href="?pattern=UX492">Limit generation</a>
+    <a data-lesson="UX551" href="?pattern=UX551" hidden>Placeholders</a>
+    <a data-lesson="UX553" href="?pattern=UX553" hidden>Link notes</a>
+    <a data-lesson="UX554" href="?pattern=UX554" hidden>Trace a flow</a>
+    <a data-lesson="UX496" href="?pattern=UX496" hidden>Compare branches</a>
+    <a data-lesson="UX493" href="?pattern=UX493" hidden>Check drift</a>
+    <a data-lesson="UX498" href="?pattern=UX498" hidden>Editor checks</a>
+    <a data-lesson="UX497" href="?pattern=UX497" hidden>Local critique</a>
+    <a data-lesson="UX494" href="?pattern=UX494" hidden>Request a change</a>
+    <a data-lesson="UX495" href="?pattern=UX495" hidden>Compare code</a>
+  </nav>
+  <label class="pick">Lesson<select id="lesson">
+    <optgroup label="Choose the system"><option value="UX490">Choose a kit</option><option value="UX491">Specify a button</option><option value="UX492">Limit generation</option></optgroup>
+    <optgroup label="Sketch the journey"><option value="UX551">Placeholders</option><option value="UX553">Link notes</option><option value="UX554">Trace a flow</option><option value="UX496">Compare branches</option></optgroup>
+    <optgroup label="Review the design"><option value="UX493">Check drift</option><option value="UX498">Editor checks</option><option value="UX497">Local critique</option></optgroup>
+    <optgroup label="Hand off the work"><option value="UX494">Request a change</option><option value="UX495">Compare code</option></optgroup>
+  </select></label>
+  <section aria-labelledby="case-title" class="scenario">
+    <h2 class="visually" id="case-title">Compare design decisions</h2>
+    <div id="runtime"></div>
+    <noscript><p>Enable JavaScript to try the examples. The written guidance is available below.</p></noscript>
+    <details class="event-log"><summary>Review history <span id="step-count">0</span></summary>
+      <ol id="events"></ol></details>
+    <div class="lab-foot"><span>Simulation · Fictional routes</span><span id="host-version"></span></div>
+  </section>
+  <a class="coverage-link" data-catalog href="../../coverage/index.html">Web coverage for all 557 patterns →</a>
+  <section class="lab-note" data-details="UX490">
+<div><h2>Choose a kit</h2><p>Bind generation to a chosen library and an explicit revision. Preview upgrades separately and leave the current version active until the change is approved.</p>
+<a href="../../patterns/UX490/index.html">UX490 · Design system selection <svg class="ico" width="16" height="16" viewBox="0 0 512 512" aria-hidden="true" focusable="false"><path fill="currentColor" d="M502.6 278.6c12.5-12.5 12.5-32.8 0-45.3l-160-160c-12.5-12.5-32.8-12.5-45.3 0s-12.5 32.8 0 45.3L402.7 224 32 224c-17.7 0-32 14.3-32 32s14.3 32 32 32l370.7 0-105.4 105.4c-12.5 12.5-12.5 32.8 0 45.3s32.8 12.5 45.3 0l160-160z"/></svg></a></div>
+<div><h3>Try this sequence</h3><ol><li>Choose a button library for a train timetable. Preview an update without changing the active kit.</li><li>With Coast selected, choose Compare kits → Choose Rail 2.1.</li><li>Preview Rail 2.2. Check that its round button stays in the preview and the generator still uses Rail 2.1.</li></ol></div></section><section class="lab-note" data-details="UX491" hidden>
+<div><h2>Specify a button</h2><p>Keep appearance, accessible name, behavior and limits in one versioned component specification. Require each platform to implement the same intent with its own controls.</p>
+<a href="../../patterns/UX491/index.html">UX491 · Single component specification <svg class="ico" width="16" height="16" viewBox="0 0 512 512" aria-hidden="true" focusable="false"><path fill="currentColor" d="M502.6 278.6c12.5-12.5 12.5-32.8 0-45.3l-160-160c-12.5-12.5-32.8-12.5-45.3 0s-12.5 32.8 0 45.3L402.7 224 32 224c-17.7 0-32 14.3-32 32s14.3 32 32 32l370.7 0-105.4 105.4c-12.5 12.5-12.5 32.8 0 45.3s32.8 12.5 45.3 0l160-160z"/></svg></a></div>
+<div><h3>Try this sequence</h3><ol><li>Inspect the Save trip button in its idle, busy and offline states before handing it to a developer.</li><li>With Coast selected, choose Inspect button → Check busy state.</li><li>Remove the busy behavior. A missing duplicate-tap rule should block a complete handoff.</li></ol></div></section><section class="lab-note" data-details="UX492" hidden>
+<div><h2>Limit generation</h2><p>Give the generator an explicit list of approved controls, tokens and allowed operations. Preserve supported parts and flag missing pieces before expanding the system.</p>
+<a href="../../patterns/UX492/index.html">UX492 · Constrained prototyping <svg class="ico" width="16" height="16" viewBox="0 0 512 512" aria-hidden="true" focusable="false"><path fill="currentColor" d="M502.6 278.6c12.5-12.5 12.5-32.8 0-45.3l-160-160c-12.5-12.5-32.8-12.5-45.3 0s-12.5 32.8 0 45.3L402.7 224 32 224c-17.7 0-32 14.3-32 32s14.3 32 32 32l370.7 0-105.4 105.4c-12.5 12.5-12.5 32.8 0 45.3s32.8 12.5 45.3 0l160-160z"/></svg></a></div>
+<div><h3>Try this sequence</h3><ol><li>Build a local departure card with one approved button and one spacing token.</li><li>With Coast selected, choose See constraints → Build local draft.</li><li>Request a platform badge missing from Rail. Keep the approved parts and raise one gap.</li></ol></div></section><section class="lab-note" data-details="UX551" hidden>
+<div><h2>Placeholders</h2><p>Mark placeholders inside a device frame and test them with varied content lengths. Keep the reading order and primary action available before final copy arrives.</p>
+<a href="../../patterns/UX551/index.html">UX551 · Wireframe placeholders <svg class="ico" width="16" height="16" viewBox="0 0 512 512" aria-hidden="true" focusable="false"><path fill="currentColor" d="M502.6 278.6c12.5-12.5 12.5-32.8 0-45.3l-160-160c-12.5-12.5-32.8-12.5-45.3 0s-12.5 32.8 0 45.3L402.7 224 32 224c-17.7 0-32 14.3-32 32s14.3 32 32 32l370.7 0-105.4 105.4c-12.5 12.5-12.5 32.8 0 45.3s32.8 12.5 45.3 0l160-160z"/></svg></a></div>
+<div><h3>Try this sequence</h3><ol><li>Check that a narrow train card still shows the station and Save trip after text wraps.</li><li>With Coast selected, choose Open phone frame → Check layout.</li><li>Try the longer name. The station should wrap above the action, with no missing words.</li></ol></div></section><section class="lab-note" data-details="UX553" hidden>
+<div><h2>Link notes</h2><p>Connect each numbered note to a stable control ID and revision. Show the active target with text and a visible outline and retain open questions after edits.</p>
+<a href="../../patterns/UX553/index.html">UX553 · Annotated wireframes <svg class="ico" width="16" height="16" viewBox="0 0 512 512" aria-hidden="true" focusable="false"><path fill="currentColor" d="M502.6 278.6c12.5-12.5 12.5-32.8 0-45.3l-160-160c-12.5-12.5-32.8-12.5-45.3 0s-12.5 32.8 0 45.3L402.7 224 32 224c-17.7 0-32 14.3-32 32s14.3 32 32 32l370.7 0-105.4 105.4c-12.5 12.5-12.5 32.8 0 45.3s32.8 12.5 45.3 0l160-160z"/></svg></a></div>
+<div><h3>Try this sequence</h3><ol><li>Follow note 2 to Save trip and see what still needs a decision.</li><li>With Coast selected, choose Open notes → Follow note 2.</li><li>Move the button. Note 2 should follow the control instead of landing on the station name.</li></ol></div></section><section class="lab-note" data-details="UX554" hidden>
+<div><h2>Trace a flow</h2><p>Label each transition with its trigger and destination. Include an accessible alternative for gestures and show recovery routes.</p>
+<a href="../../patterns/UX554/index.html">UX554 · User flow diagram <svg class="ico" width="16" height="16" viewBox="0 0 512 512" aria-hidden="true" focusable="false"><path fill="currentColor" d="M502.6 278.6c12.5-12.5 12.5-32.8 0-45.3l-160-160c-12.5-12.5-32.8-12.5-45.3 0s-12.5 32.8 0 45.3L402.7 224 32 224c-17.7 0-32 14.3-32 32s14.3 32 32 32l370.7 0-105.4 105.4c-12.5 12.5-12.5 32.8 0 45.3s32.8 12.5 45.3 0l160-160z"/></svg></a></div>
+<div><h3>Try this sequence</h3><ol><li>Trace how a traveler opens a train, saves it or returns to departures.</li><li>With Coast selected, choose See screens → Trace save.</li><li>Go offline. The flow should stop with a retry option and keep the selected train.</li></ol></div></section><section class="lab-note" data-details="UX496" hidden>
+<div><h2>Compare branches</h2><p>Keep a common baseline with separate named alternatives. Show a comparison before choosing one and flag a changed baseline before merging.</p>
+<a href="../../patterns/UX496/index.html">UX496 · Branching prototypes <svg class="ico" width="16" height="16" viewBox="0 0 512 512" aria-hidden="true" focusable="false"><path fill="currentColor" d="M502.6 278.6c12.5-12.5 12.5-32.8 0-45.3l-160-160c-12.5-12.5-32.8-12.5-45.3 0s-12.5 32.8 0 45.3L402.7 224 32 224c-17.7 0-32 14.3-32 32s14.3 32 32 32l370.7 0-105.4 105.4c-12.5 12.5-12.5 32.8 0 45.3s32.8 12.5 45.3 0l160-160z"/></svg></a></div>
+<div><h3>Try this sequence</h3><ol><li>Compare a compact card with a detailed card without replacing the shared draft.</li><li>With Coast selected, choose Fork two layouts → Compare A and B.</li><li>Move the shared design forward by one revision. Compare the branches but hold any merge.</li></ol></div></section><section class="lab-note" data-details="UX493" hidden>
+<div><h2>Check drift</h2><p>Match a deviation to the current design token and any scoped exception. Correct reproducible defects in scope and send uncertain findings to the named reviewer.</p>
+<a href="../../patterns/UX493/index.html">UX493 · Design drift review <svg class="ico" width="16" height="16" viewBox="0 0 512 512" aria-hidden="true" focusable="false"><path fill="currentColor" d="M502.6 278.6c12.5-12.5 12.5-32.8 0-45.3l-160-160c-12.5-12.5-32.8-12.5-45.3 0s-12.5 32.8 0 45.3L402.7 224 32 224c-17.7 0-32 14.3-32 32s14.3 32 32 32l370.7 0-105.4 105.4c-12.5 12.5-12.5 32.8 0 45.3s32.8 12.5 45.3 0l160-160z"/></svg></a></div>
+<div><h3>Try this sequence</h3><ol><li>Check a 12 px gap against the 16 px Rail rule, then try a documented exception.</li><li>With Coast selected, choose Inspect gap → Apply confirmed fix.</li><li>Use the approved compact variant. The reviewer should preserve its documented 12 px spacing.</li></ol></div></section><section class="lab-note" data-details="UX498" hidden>
+<div><h2>Editor checks</h2><p>Surface a rule next to the affected control with a reason and an actionable fix. Drop stale findings when the edited component changes.</p>
+<a href="../../patterns/UX498/index.html">UX498 · Design rules in the editor <svg class="ico" width="16" height="16" viewBox="0 0 512 512" aria-hidden="true" focusable="false"><path fill="currentColor" d="M502.6 278.6c12.5-12.5 12.5-32.8 0-45.3l-160-160c-12.5-12.5-32.8-12.5-45.3 0s-12.5 32.8 0 45.3L402.7 224 32 224c-17.7 0-32 14.3-32 32s14.3 32 32 32l370.7 0-105.4 105.4c-12.5 12.5-12.5 32.8 0 45.3s32.8 12.5 45.3 0l160-160z"/></svg></a></div>
+<div><h3>Try this sequence</h3><ol><li>Fix a missing button name in the editor, then test an outdated suggestion.</li><li>With Coast selected, choose Inspect editor → Add button name.</li><li>Switch to a new edit before applying the suggestion. The editor must preserve the new label.</li></ol></div></section><section class="lab-note" data-details="UX497" hidden>
+<div><h2>Local critique</h2><p>Require evidence of on-device execution and local storage before processing private designs. If either cannot be verified, keep the draft private and offer a manual review.</p>
+<a href="../../patterns/UX497/index.html">UX497 · Local design review <svg class="ico" width="16" height="16" viewBox="0 0 512 512" aria-hidden="true" focusable="false"><path fill="currentColor" d="M502.6 278.6c12.5-12.5 12.5-32.8 0-45.3l-160-160c-12.5-12.5-32.8-12.5-45.3 0s-12.5 32.8 0 45.3L402.7 224 32 224c-17.7 0-32 14.3-32 32s14.3 32 32 32l370.7 0-105.4 105.4c-12.5 12.5-12.5 32.8 0 45.3s32.8 12.5 45.3 0l160-160z"/></svg></a></div>
+<div><h3>Try this sequence</h3><ol><li>Check whether a private timetable draft may be reviewed on this device.</li><li>With Coast selected, choose Inspect route → Run local check.</li><li>Make the local model unavailable. A private review should pause without sending the mockup elsewhere.</li></ol></div></section><section class="lab-note" data-details="UX494" hidden>
+<div><h2>Request a change</h2><p>Gather examples under one tracked request. Separate submitting evidence from a maintainer’s decision and a later library release.</p>
+<a href="../../patterns/UX494/index.html">UX494 · Design system change requests <svg class="ico" width="16" height="16" viewBox="0 0 512 512" aria-hidden="true" focusable="false"><path fill="currentColor" d="M502.6 278.6c12.5-12.5 12.5-32.8 0-45.3l-160-160c-12.5-12.5-32.8-12.5-45.3 0s-12.5 32.8 0 45.3L402.7 224 32 224c-17.7 0-32 14.3-32 32s14.3 32 32 32l370.7 0-105.4 105.4c-12.5 12.5-12.5 32.8 0 45.3s32.8 12.5 45.3 0l160-160z"/></svg></a></div>
+<div><h3>Try this sequence</h3><ol><li>Collect two requests for a platform badge and route them to the library owner.</li><li>With Coast selected, choose Review requests → Submit for review.</li><li>Repeat the first report. The owner should see one distinct example and the published kit should stay unchanged.</li></ol></div></section><section class="lab-note" data-details="UX495" hidden>
+<div><h2>Compare code</h2><p>Carry component IDs, versions, intent and states into the handoff. Compare rendered behavior with the approved design before accepting the result.</p>
+<a href="../../patterns/UX495/index.html">UX495 · Design to code handoff <svg class="ico" width="16" height="16" viewBox="0 0 512 512" aria-hidden="true" focusable="false"><path fill="currentColor" d="M502.6 278.6c12.5-12.5 12.5-32.8 0-45.3l-160-160c-12.5-12.5-32.8-12.5-45.3 0s-12.5 32.8 0 45.3L402.7 224 32 224c-17.7 0-32 14.3-32 32s14.3 32 32 32l370.7 0-105.4 105.4c-12.5 12.5-12.5 32.8 0 45.3s32.8 12.5 45.3 0l160-160z"/></svg></a></div>
+<div><h3>Try this sequence</h3><ol><li>Compare a coded Save trip button with its reference, including how a second click behaves.</li><li>With Coast selected, choose See handoff → Compare implementation.</li><li>Allow duplicate saves. Even when the buttons look identical, the failed behavior check should block acceptance.</li></ol></div></section>
+  <section class="code-area" id="reuse" aria-label="Reusable design review controls">
+    <div class="code-head"><div><h2>Use these components</h2>
+      <p>Reuse your design system or try the 12 portable controls. Supply your own component IDs, revisions and test results.</p></div>
+      <div class="lab-downloads"><a data-catalog class="button primary" href="../../downloads/blueprint-components.zip" download>↓ Components</a>
+      <a data-catalog class="button" href="../../downloads/blueprint-examples.zip" download>↓ Example apps</a></div>
+    </div>
+    <details data-host-code="javascript"><summary>View the running host code</summary>
+<div class="code-top"><span>examples/javascript.js</span><button class="button" data-copy-source="src-javascript">Select code</button></div>
+<pre tabindex="0"><code id="src-javascript">import {session,start} from &#x27;../lab/ui.js&#x27;;
+const host=session(),root=document.querySelector(&#x27;#runtime&#x27;);
+const toolbar=document.createElement(&#x27;blueprint-controls&#x27;);
+root.append(toolbar);
+const panels=[&#x27;bad&#x27;,&#x27;good&#x27;].map(side=&gt;{
+ const panel=document.createElement(&#x27;blueprint-panel&#x27;);
+ panel.dataset.side=side;root.append(panel);return panel;
+});
+function render(v){
+ toolbar.view=v;
+ for(const panel of panels){
+  panel.view=v;
+  if(v.closed){panel.replaceChildren();continue}
+  if(!panel.firstElementChild)panel.append(document.createElement(v.tag));
+  panel.firstElementChild.model=v[panel.dataset.side];
+ }
+}
+root.addEventListener(&#x27;ux-blueprint&#x27;,e=&gt;{
+ const side=e.target.closest(&#x27;blueprint-panel&#x27;)?.dataset.side||e.detail.side;
+ render(host.dispatch({...e.detail,side}));
+});
+render(host.view());
+start(&#x27;javascript&#x27;,&#x27;Browser APIs&#x27;);
+</code></pre></details><details data-host-code="react" hidden><summary>View the running host code</summary>
+<div class="code-top"><span>examples/react.jsx</span><button class="button" data-copy-source="src-react">Select code</button></div>
+<pre tabindex="0"><code id="src-react">import React,{useState} from &#x27;react&#x27;;
+import {createRoot} from &#x27;react-dom/client&#x27;;
+import {session,start} from &#x27;../lab/ui.js&#x27;;
+function BlueprintExample(){
+ const [host]=useState(session);
+ const [v,setView]=useState(()=&gt;host.view());
+ const act=side=&gt;event=&gt;setView(host.dispatch({...event.detail,side:side||event.detail.side}));
+ const Control=v.tag;
+ return &lt;&gt;
+   &lt;blueprint-controls view={v} onux-blueprint={act()}/&gt;
+   {[&#x27;bad&#x27;,&#x27;good&#x27;].map(side=&gt;
+    &lt;blueprint-panel key={side} data-side={side} view={v} onux-blueprint={act(side)}&gt;
+     {!v.closed&amp;&amp;&lt;Control model={v[side]}/&gt;}
+    &lt;/blueprint-panel&gt;)}
+ &lt;/&gt;;
+}
+createRoot(document.getElementById(&#x27;runtime&#x27;)).render(&lt;BlueprintExample/&gt;);
+start(&#x27;react&#x27;,&#x27;React &#x27;+React.version);
+</code></pre></details><details data-host-code="angular" hidden><summary>View the running host code</summary>
+<div class="code-top"><span>examples/angular.ts</span><button class="button" data-copy-source="src-angular">Select code</button></div>
+<pre tabindex="0"><code id="src-angular">import {Component,CUSTOM_ELEMENTS_SCHEMA,signal,VERSION,provideZonelessChangeDetection} from &#x27;@angular/core&#x27;;
+import {bootstrapApplication} from &#x27;@angular/platform-browser&#x27;;
+import {session,start} from &#x27;../lab/ui.js&#x27;;
+
+@Component({
+ standalone:true,selector:&#x27;#runtime&#x27;,schemas:[CUSTOM_ELEMENTS_SCHEMA],
+ template:`
+   &lt;blueprint-controls [view]=&quot;view()&quot; (ux-blueprint)=&quot;act($event)&quot;&gt;&lt;/blueprint-controls&gt;
+   @for(side of sides;track side){
+     &lt;blueprint-panel [attr.data-side]=&quot;side&quot; [view]=&quot;view()&quot; (ux-blueprint)=&quot;act($event,side)&quot;&gt;
+       @if(!view().closed){
+          @switch(view().id){
+            @case (&quot;UX490&quot;) { &lt;ux-library-choice [model]=&quot;view()[side]&quot;&gt;&lt;/ux-library-choice&gt; }
+            @case (&quot;UX491&quot;) { &lt;ux-component-spec [model]=&quot;view()[side]&quot;&gt;&lt;/ux-component-spec&gt; }
+            @case (&quot;UX492&quot;) { &lt;ux-prototype-scope [model]=&quot;view()[side]&quot;&gt;&lt;/ux-prototype-scope&gt; }
+            @case (&quot;UX551&quot;) { &lt;ux-frame-fit [model]=&quot;view()[side]&quot;&gt;&lt;/ux-frame-fit&gt; }
+            @case (&quot;UX553&quot;) { &lt;ux-marker-target [model]=&quot;view()[side]&quot;&gt;&lt;/ux-marker-target&gt; }
+            @case (&quot;UX554&quot;) { &lt;ux-journey-path [model]=&quot;view()[side]&quot;&gt;&lt;/ux-journey-path&gt; }
+            @case (&quot;UX496&quot;) { &lt;ux-branch-preview [model]=&quot;view()[side]&quot;&gt;&lt;/ux-branch-preview&gt; }
+            @case (&quot;UX493&quot;) { &lt;ux-drift-decision [model]=&quot;view()[side]&quot;&gt;&lt;/ux-drift-decision&gt; }
+            @case (&quot;UX498&quot;) { &lt;ux-editor-finding [model]=&quot;view()[side]&quot;&gt;&lt;/ux-editor-finding&gt; }
+            @case (&quot;UX497&quot;) { &lt;ux-local-review [model]=&quot;view()[side]&quot;&gt;&lt;/ux-local-review&gt; }
+            @case (&quot;UX494&quot;) { &lt;ux-change-request [model]=&quot;view()[side]&quot;&gt;&lt;/ux-change-request&gt; }
+            @case (&quot;UX495&quot;) { &lt;ux-handoff-check [model]=&quot;view()[side]&quot;&gt;&lt;/ux-handoff-check&gt; }
+          }
+       }
+     &lt;/blueprint-panel&gt;
+   }`
+})
+class BlueprintExample{
+ private host=session();
+ readonly sides=[&#x27;bad&#x27;,&#x27;good&#x27;] as const;
+ readonly view=signal(this.host.view());
+ act(event:Event,side?:string){
+   const detail=(event as CustomEvent).detail;
+   this.view.set(this.host.dispatch({...detail,side:side||detail.side}));
+ }
+}
+bootstrapApplication(BlueprintExample,{providers:[provideZonelessChangeDetection()]})
+ .then(()=&gt;start(&#x27;angular&#x27;,&#x27;Angular &#x27;+VERSION.full));
+</code></pre></details><details data-host-code="vue" hidden><summary>View the running host code</summary>
+<div class="code-top"><span>examples/vue.js</span><button class="button" data-copy-source="src-vue">Select code</button></div>
+<pre tabindex="0"><code id="src-vue">import {createApp,h,shallowRef,version} from &#x27;vue&#x27;;
+import {session,start} from &#x27;../lab/ui.js&#x27;;
+createApp({
+ setup(){
+  const host=session(),view=shallowRef(host.view());
+  const act=side=&gt;event=&gt;{
+    const detail=event.detail;
+    view.value=host.dispatch({...detail,side:side||detail.side});
+  };
+  return ()=&gt;{
+   const v=view.value;
+   return [h(&#x27;blueprint-controls&#x27;,{view:v,onUxBlueprint:act()}),
+    ...[&#x27;bad&#x27;,&#x27;good&#x27;].map(side=&gt;h(&#x27;blueprint-panel&#x27;,
+      {key:side,&#x27;data-side&#x27;:side,view:v,onUxBlueprint:act(side)},
+      v.closed?[]:[h(v.tag,{model:v[side]})]))];
+  };
+ }
+}).mount(&#x27;#runtime&#x27;);
+start(&#x27;vue&#x27;,&#x27;Vue &#x27;+version);
+</code></pre></details>
+    <p class="fine">These examples run without a design service or model. Check permissions, local processing and actual component behavior in your own environment.</p>
+    <a href="../../assets/blueprint/notices.txt">Third-party notices</a>
+  </section>
+</div>
+</main>
+<footer><div class="wrap foot"><span>AI-UX &nbsp; / &nbsp; <a href="https://tedt.org/">Ted Tschopp</a></span>
+<a href="../../sources/index.html">Sources</a><a href="../../patterns.json" download>JSON index</a><a href="../../llms.txt">llms.txt</a>
+<span class="version">v0.16.0+b1d2ac5adae0</span></div></footer>
+<div class="toast" role="status" aria-live="polite"></div></body></html>

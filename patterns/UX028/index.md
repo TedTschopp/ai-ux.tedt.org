@@ -4,7 +4,7 @@ Conversation and navigation
 
 Bring frequently needed actions close to the object or task they affect, including keyboard shortcuts.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX028/) · [JSON](https://ai-ux.tedt.org/patterns/UX028/index.json) · Release 0.15.0+d90a73be19c8
+[Canonical page](https://ai-ux.tedt.org/patterns/UX028/) · [JSON](https://ai-ux.tedt.org/patterns/UX028/index.json) · Release 0.16.0+b1d2ac5adae0
 
 Reference.
 

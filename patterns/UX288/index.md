@@ -4,7 +4,7 @@ Sign-in and security
 
 Allow a new user to create a profile from an existing provider account and review the information transferred.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX288/) · [JSON](https://ai-ux.tedt.org/patterns/UX288/index.json) · Release 0.15.0+d90a73be19c8
+[Canonical page](https://ai-ux.tedt.org/patterns/UX288/) · [JSON](https://ai-ux.tedt.org/patterns/UX288/index.json) · Release 0.16.0+b1d2ac5adae0
 
 Reference.
 

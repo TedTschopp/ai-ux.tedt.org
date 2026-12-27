@@ -4,7 +4,7 @@ Search and understanding
 
 Retrieve results based on the meaning of a query, with evidence that helps explain why each match is relevant.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX146/) · [JSON](https://ai-ux.tedt.org/patterns/UX146/index.json) · Release 0.15.0+d90a73be19c8
+[Canonical page](https://ai-ux.tedt.org/patterns/UX146/) · [JSON](https://ai-ux.tedt.org/patterns/UX146/index.json) · Release 0.16.0+b1d2ac5adae0
 
 Reference.
 

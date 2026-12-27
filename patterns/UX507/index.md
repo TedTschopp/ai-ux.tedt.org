@@ -4,7 +4,7 @@ Delegation and permissions
 
 Put a time limit on standing permissions and return to a narrower setting when the term ends or performance slips.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX507/) · [JSON](https://ai-ux.tedt.org/patterns/UX507/index.json) · Release 0.15.0+d90a73be19c8
+[Canonical page](https://ai-ux.tedt.org/patterns/UX507/) · [JSON](https://ai-ux.tedt.org/patterns/UX507/index.json) · Release 0.16.0+b1d2ac5adae0
 
 Reference.
 

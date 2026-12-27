@@ -4,7 +4,7 @@ Delegation and permissions
 
 Centralize what agents can read, write or share. Show inherited roles and let an authorized user amend them.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX181/) · [JSON](https://ai-ux.tedt.org/patterns/UX181/index.json) · Release 0.15.0+d90a73be19c8
+[Canonical page](https://ai-ux.tedt.org/patterns/UX181/) · [JSON](https://ai-ux.tedt.org/patterns/UX181/index.json) · Release 0.16.0+b1d2ac5adae0
 
 Reference.
 

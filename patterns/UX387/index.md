@@ -4,7 +4,7 @@ Operations and diagnostics
 
 Combine an individual agent’s outcomes, activity, speed and cost so a supervisor can investigate changes.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX387/) · [JSON](https://ai-ux.tedt.org/patterns/UX387/index.json) · Release 0.15.0+d90a73be19c8
+[Canonical page](https://ai-ux.tedt.org/patterns/UX387/) · [JSON](https://ai-ux.tedt.org/patterns/UX387/index.json) · Release 0.16.0+b1d2ac5adae0
 
 Reference.
 

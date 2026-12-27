@@ -4,7 +4,7 @@ Interface components
 
 Link a visual color selector to a preview and an exact editable color value.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX461/) · [JSON](https://ai-ux.tedt.org/patterns/UX461/index.json) · Release 0.15.0+d90a73be19c8
+[Canonical page](https://ai-ux.tedt.org/patterns/UX461/) · [JSON](https://ai-ux.tedt.org/patterns/UX461/index.json) · Release 0.16.0+b1d2ac5adae0
 
 Reference.
 

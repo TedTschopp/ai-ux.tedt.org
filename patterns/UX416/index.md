@@ -4,7 +4,7 @@ Collaboration and knowledge
 
 Keep related web pages visible side by side so a reader can use position as a memory aid.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX416/) · [JSON](https://ai-ux.tedt.org/patterns/UX416/index.json) · Release 0.15.0+d90a73be19c8
+[Canonical page](https://ai-ux.tedt.org/patterns/UX416/) · [JSON](https://ai-ux.tedt.org/patterns/UX416/index.json) · Release 0.16.0+b1d2ac5adae0
 
 Reference.
 

@@ -4,7 +4,7 @@ Visual feedback
 
 Change a card’s tilt with pointer movement to suggest depth and interactivity.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX479/) · [JSON](https://ai-ux.tedt.org/patterns/UX479/index.json) · Release 0.15.0+d90a73be19c8
+[Canonical page](https://ai-ux.tedt.org/patterns/UX479/) · [JSON](https://ai-ux.tedt.org/patterns/UX479/index.json) · Release 0.16.0+b1d2ac5adae0
 
 Reference.
 
