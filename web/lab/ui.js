@@ -60,6 +60,9 @@ class LabControls extends HTMLElement {
     this.addEventListener('click',e=>{
       const b=e.target.closest('[data-do]');
       if(!b)return;
+      // A keyboard click can arrive without :focus-visible after a pointer reset.
+      // Remember the activating button only until its next view commits.
+      this.keyboardSource=e.detail===0 && b.matches(':focus') ? b : null;
       if(b.dataset.do==='focus'){
         get(runtime,'[data-side=bad] ux-approval-gate')?.shadowRoot.querySelector('button')?.focus();
       }else emit(this,b.dataset.do);
@@ -70,6 +73,8 @@ class LabControls extends HTMLElement {
   set view(v){
     if(!v)return;
     const last=this.pending;
+    const source=this.keyboardSource;
+    this.keyboardSource=null;
     this.pending=v;
     if(!this.firstElementChild)return;
     get(this,'.instruction').textContent=v.hint;
@@ -94,9 +99,11 @@ class LabControls extends HTMLElement {
         if(gate && this.pending===v){
           // Keep keyboard users on the new information. The next Tab reaches Decline.
           const summary=gate.shadowRoot.querySelector('ux-plan-change');
-          if(this.querySelector('button:focus-visible') && summary && !summary.hidden){
+          if(source?.matches(':focus') && summary && !summary.hidden){
             summary.tabIndex=-1;
             summary.focus({preventScroll:true});
+            summary.scrollIntoView({block:'center',inline:'nearest',behavior:'instant'});
+            return;
           }
           gate.scrollIntoView({block:'nearest',behavior:'instant'});
         }

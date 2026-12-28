@@ -12,7 +12,7 @@ const style=`
    border:1px solid var(--ux-outline,#abbcc3);border-radius:var(--ux-control-radius,7px);color:var(--ux-action,#084969);
    background:var(--ux-surface,#fff);cursor:pointer;padding:6px 11px;scroll-margin:110px 0;max-width:100%;overflow-wrap:anywhere}
  button:hover{border-color:currentColor}
- button:focus-visible,[tabindex]:focus-visible{outline:3px solid var(--ux-focus,#006a94);outline-offset:3px}
+ button:focus-visible,[tabindex]:focus-visible,.marker:focus,.source:focus{outline:3px solid var(--ux-focus,#006a94);outline-offset:3px}
  .marker{display:flex;align-items:center;margin-top:7px;gap:7px;background:var(--ux-subtle,#edf4f6);border:1px solid transparent}
  .number{font-variant-numeric:tabular-nums;font-weight:720}
  button[aria-expanded=true]{border-color:currentColor;background:var(--ux-hover,#f1f8fb)}
@@ -25,7 +25,7 @@ const style=`
  blockquote{border-inline-start:3px solid var(--ux-action,#084969);font-family:Georgia,serif;font-weight:400;font-size:17px;line-height:1.45;padding:2px 0 2px 13px;margin:12px 0}
  .return{font-size:13px;min-height:36px}
  @container(max-width:350px){.body{padding:13px}.claim{font-size:16px}.marker{font-size:13px}}
- @media(forced-colors:active){button:focus-visible,[tabindex]:focus-visible{outline-color:Highlight}.marker{border-color:ButtonText}}
+ @media(forced-colors:active){button:focus-visible,[tabindex]:focus-visible,.marker:focus,.source:focus{outline-color:Highlight}.marker{border-color:ButtonText}}
 `;
 function add(parent,type,cls,copy){
  const el=document.createElement(type);
@@ -35,7 +35,7 @@ function add(parent,type,cls,copy){
  return el;
 }
 export function focusVisible(target){
- target.focus({preventScroll:true});
+ target.focus({preventScroll:true,focusVisible:true});
  const adjust=()=>{
    if(!target.isConnected||!target.matches(':focus'))return;
    const box=target.getBoundingClientRect();

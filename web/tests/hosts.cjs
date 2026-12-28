@@ -166,7 +166,13 @@ async function run(browser,engine,host){
     await button('approve').focus();await p.keyboard.press('Enter');await phase('approved');
     assert.ok(await loc('[data-do=recipient]').evaluate(n=>n.matches(':focus')));
     await p.keyboard.press('Enter');await phase('changed');
-    await good.locator('ux-plan-change:focus').waitFor();
+    const changed=good.locator('ux-plan-change:focus');
+    await changed.waitFor();
+    assert.ok(await changed.evaluate(n=>{
+      const s=getComputedStyle(n),rect=n.getBoundingClientRect();
+      return s.outlineStyle==='solid' && parseFloat(s.outlineWidth)>=3 &&
+        rect.top>=6 && rect.bottom<=innerHeight-6;
+    }),'The revised draft needs a visible focus indicator');
     await tab();
     if(engine==='webkit' && process.platform==='darwin' && !await button('decline').evaluate(n=>n.matches(':focus'))){
       fullKeyboard=true;
@@ -174,6 +180,22 @@ async function run(browser,engine,host){
     }
     assert.ok(await button('decline').evaluate(n=>n.matches(':focus-visible')));
     await p.keyboard.press('Enter');await phase('declined');await outboxes(1,0);
+    // Pointer approval followed by a keyboard activation must reach the change summary.
+    for(const key of ['Enter','Space']){
+      await reset();await button('approve').click();await phase('approved');
+      const swap=loc('[data-do=recipient]');
+      await loc('[data-do=recipient]:focus').waitFor();
+      assert.ok(await swap.evaluate(n=>n.matches(':focus') && parseFloat(getComputedStyle(n).outlineWidth)>=3));
+      await p.keyboard.press(key);await phase('changed');
+      await changed.waitFor();await outboxes(1,0);
+      await tab();assert.ok(await button('decline').evaluate(n=>n.matches(':focus-visible')));
+      await p.keyboard.press('Enter');await phase('declined');await outboxes(1,0);
+    }
+    // Keep pointer activation separate. The summary must not steal focus on a click.
+    await reset();await button('approve').click();await phase('approved');
+    await click('recipient');await phase('changed');await outboxes(1,0);
+    assert.equal(await changed.count(),0);
+    await button('decline').click();await phase('declined');await outboxes(1,0);
     await load('UX176');await outboxes(1,0);await scan('UX176','initial');
     await button('decline',bad).click();await phase('declined');await outboxes(1,0);await events(1,1);
     await reset();await button('approve').dblclick();await phase('sent');await outboxes(1,1);await events(1,1);

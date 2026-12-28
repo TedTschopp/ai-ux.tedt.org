@@ -101,7 +101,7 @@ def records(folder=ROOT/'content/patterns'):
 def compile_data(rows):
     data=dict(schemaVersion=2,base=BASE,sources=list(SOURCES.values()),patterns=rows)
     key=hashlib.sha256(dump(data).encode()).hexdigest()[:12]
-    data['version']='0.18.0+'+key
+    data['version']='0.18.1+'+key
     return data
 
 def pack(path,files):

@@ -76,6 +76,15 @@ async function test(b,engine,host){
  };
  let option=false;
  const key=async(reverse=false)=>p.keyboard.press((option?'Alt+':'')+(reverse?'Shift+':'')+'Tab');
+ const visibleAfterClick=async el=>{
+  await el.waitFor();
+  await p.evaluate(()=>new Promise(done=>requestAnimationFrame(()=>requestAnimationFrame(()=>done()))));
+  assert.ok(await el.evaluate((n,header)=>{
+   const b=n.getBoundingClientRect(),s=getComputedStyle(n);
+   return n.matches(':focus')&&s.outlineStyle==='solid'&&parseFloat(s.outlineWidth)>=3&&
+    b.top>header&&b.bottom<innerHeight-6&&b.left>=6&&b.right<=innerWidth-6;
+  },catalog?76:6),'The pointer and Escape path must keep a visible focus outline');
+ };
  const focused=async el=>{
   await el.waitFor();
   // Check where keyboard focus actually settles after the controls resize.
@@ -140,6 +149,8 @@ async function test(b,engine,host){
    assert.equal(await good.locator('.verdict').textContent(),'Source unavailable');
    await marker('time').click();await wait({active:'time'});
    assert.match(await quote.textContent(),/West Pier/);
+   await visibleAfterClick(source);
+   await p.keyboard.press('Escape');await wait({phase:'ready'});await visibleAfterClick(marker('time'));
    await control('reset').click();await wait({index:0,phase:'ready'});
    assert.equal(await good.locator('.marker').count(),2);
    assert.equal(await loc('#events li').count(),1);
@@ -149,6 +160,8 @@ async function test(b,engine,host){
    assert.equal(await good.locator('.verdict').textContent(),'Supported');
    assert.match(await quote.textContent(),/West Pier.*June.*18:30/);
    await scan('UX232','direct');
+   await visibleAfterClick(source);
+   await p.keyboard.press('Escape');await wait({phase:'ready'});await visibleAfterClick(marker('time'));
    await next(1);await marker('time').click();await wait({active:'time',grade:'weak'});
    assert.match(await good.locator('.answer').textContent(),/one Saturday/);
    assert.match(await quote.textContent(),/I saw/);

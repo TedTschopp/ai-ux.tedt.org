@@ -109,6 +109,15 @@ async function test(b,engine,host){
  };
  let option=false;
  const key=async(reverse=false)=>p.keyboard.press((option?'Alt+':'')+(reverse?'Shift+':'')+'Tab');
+ const visibleAfterClick=async el=>{
+  await el.waitFor();
+  await p.evaluate(()=>new Promise(done=>requestAnimationFrame(()=>requestAnimationFrame(()=>done()))));
+  assert.ok(await el.evaluate((n,header)=>{
+   const b=n.getBoundingClientRect(),s=getComputedStyle(n);
+   return n.matches(':focus')&&s.outlineStyle==='solid'&&parseFloat(s.outlineWidth)>=3&&
+    b.top>header&&b.bottom<innerHeight-6&&b.left>=6&&b.right<=innerWidth-6;
+  },catalog?76:6),'The pointer and Escape path must keep a visible focus outline');
+ };
  const focused=async el=>{
   await el.waitFor();
   const info=await el.evaluate(n=>{
@@ -192,6 +201,12 @@ async function test(b,engine,host){
     if(id==='UX277'){
       await action('show').click();await wait({accepted:1});await action('hide').click();await wait({accepted:2});
       await action('copy').click();await wait({accepted:3});await hidden();
+      for(const copy of [false,true]){
+        await reset();await action('show').click();await wait({accepted:1});
+        if(copy){await action('copy').click();await wait({accepted:2})}
+        await p.keyboard.press('Escape');await wait({accepted:copy?3:2});
+        await hidden();await visibleAfterClick(action('show'));await checkClipboard();
+      }
     }else{
       await choice.focus();await p.keyboard.press('Space');await wait({accepted:1});await key();await focused(action('save'));
       await p.keyboard.press('Enter');await wait({phase:'receipt'});await focused(action('edit'));await result('On','On');

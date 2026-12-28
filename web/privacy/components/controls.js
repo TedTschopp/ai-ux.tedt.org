@@ -19,11 +19,11 @@ const css=`
   .primary{border-color:var(--ux-action,#00446f);background:var(--ux-action,#00446f);color:var(--ux-action-ink,white)}
   .primary:hover{background:var(--ux-action,#00446f);filter:brightness(1.12)}
   :is(input,button,[tabindex]){scroll-margin-block:100px}
-  :is(input,button,[tabindex]):focus-visible{outline:3px solid var(--ux-focus,#006d93);outline-offset:3px;box-shadow:0 0 0 3px var(--ux-surface,#fff)}
+  :is(input,button,[tabindex]):focus-visible,:host(ux-masked-value) button:focus{outline:3px solid var(--ux-focus,#006d93);outline-offset:3px;box-shadow:0 0 0 3px var(--ux-surface,#fff)}
   .value{display:flex;gap:10px;align-items:center;justify-content:space-between;flex-wrap:wrap;background:var(--ux-subtle,#f0f5f8);border-radius:8px;padding:12px 14px;margin-top:13px}
   .value span{font:650 clamp(15px,4cqw,19px)/1.45 ui-monospace,monospace;letter-spacing:.025em;overflow-wrap:anywhere}
   .pill{display:inline-block;color:var(--ux-muted,#435564);font-size:13px;font-weight:650;border:1px solid var(--ux-outline,#9ba9b1);border-radius:6px;padding:4px 9px;margin-top:12px}
-  @media(forced-colors:active){:focus-visible{outline-color:Highlight!important}.value,label{border:1px solid CanvasText}}
+  @media(forced-colors:active){:focus-visible,:host(ux-masked-value) button:focus{outline-color:Highlight!important}.value,label{border:1px solid CanvasText}}
 `;
 class PrivacyControl extends HTMLElement{
   #model;
@@ -108,8 +108,29 @@ export class MaskedValue extends PrivacyControl{
       <p><slot name="description">Only you see the revealed value. Copies stay masked.</slot></p></div>
       <div class="bar" part="actions"><span role="status" class="help"></span>
       <button type="button" part="primary" class="primary" data-action="copy"><slot name="copy">Copy masked</slot></button></div>`);
+    // Some browsers leave a clicked button unfocused. Keep Escape local to the
+    // private view, including after Copy, without taking over other controls.
+    for(const button of this.shadowRoot.querySelectorAll('button')){
+      button.addEventListener('click',e=>{
+        if(e.isTrusted&&e.detail===1&&!button.matches(':focus'))button.focus({preventScroll:true});
+      },{capture:true});
+    }
     this.addEventListener('keydown',e=>{
-      if(e.key==='Escape'&&this.model?.shown){e.preventDefault();this.request('hide');this.focusFirst()}
+      if(e.key==='Escape'&&this.model?.shown){
+        e.preventDefault();
+        this.request('hide');
+        const show=this.partNode('.value button');
+        show.focus({focusVisible:true,preventScroll:true});
+        // The masked label can wrap differently. Recheck after the host commits.
+        const revealControl=()=>{
+          if(!show.isConnected||!show.matches(':focus'))return;
+          const rect=show.getBoundingClientRect();
+          if(rect.top<100||rect.bottom>innerHeight-16){
+            show.scrollIntoView({block:'center',inline:'nearest',behavior:'instant'});
+          }
+        };
+        revealControl();requestAnimationFrame(revealControl);
+      }
     });
     this.onVisibility=()=>{if(this.ownerDocument.hidden&&this.model?.shown)this.request('hide')};
   }
