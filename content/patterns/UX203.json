@@ -61,5 +61,59 @@
   ],
   "cases": [],
   "sites": 4,
-  "sources": 4
+  "sources": 4,
+  "aliases": [
+    "match a live tool response to the right call attempt"
+  ],
+  "related": [
+    "UX197",
+    "UX204",
+    "UX510"
+  ],
+  "guidance": "Show a tool’s purpose, target and current attempt as it runs. Confirm success only after a matching result and keep failures actionable.",
+  "failures": [
+    {
+      "name": "Starting a tool marks its work successful",
+      "impact": "A person may act on data that never arrived.",
+      "detect": "Pause after dispatch and inspect status before any result, then deliver an error.",
+      "exception": "The receipt for a queued request may be acknowledged separately from the execution outcome.",
+      "repair": "Represent dispatch, acceptance and completion separately. Use the actual result before reporting success.",
+      "test": "Dispatch without a payload and then fail the call. No success message appears and retry is available.",
+      "areas": [
+        "Autonomous agent behavior",
+        "Trust"
+      ],
+      "severity": "high"
+    },
+    {
+      "name": "An old tool response completes the retry",
+      "impact": "The display may attribute stale data to a new tool invocation.",
+      "detect": "Retry a timed-out call, deliver the previous response late and compare the attempt IDs.",
+      "exception": "A tool may return the same cached data with an explicit confirmation for the new request.",
+      "repair": "Track scope, tool and attempt together. Ignore responses from an obsolete attempt.",
+      "test": "A first-attempt result arriving during attempt two cannot publish an output or end the second wait.",
+      "areas": [
+        "Autonomous agent behavior",
+        "Security"
+      ],
+      "severity": "high"
+    }
+  ],
+  "web": {
+    "lesson": "Live tool",
+    "purpose": "Show a tool’s purpose, target and current attempt as it runs.",
+    "component": "ux-tool-activity",
+    "states": [
+      "Check the photo index",
+      "Request in progress",
+      "Index failed"
+    ],
+    "keyboard": "Use Tab to reach Call photo index. Choose buttons with Enter or Space. Tab to Call photo index. After the error, listen for the new status and check that Retry is still reachable.",
+    "exceptions": "The receipt for a queued request may be acknowledged separately from the execution outcome.",
+    "steps": [
+      "Call the photo index. Return an error or let an old attempt finish late.",
+      "Blue Cay · Call photo index → Return error.",
+      "Start a retry and deliver the earlier response. The newer call remains pending."
+    ]
+  }
 }

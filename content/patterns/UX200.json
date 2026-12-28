@@ -51,5 +51,59 @@
     }
   ],
   "sites": 3,
-  "sources": 3
+  "sources": 3,
+  "aliases": [
+    "reserve photo slots without presenting fake values"
+  ],
+  "related": [
+    "UX201",
+    "UX525",
+    "UX199"
+  ],
+  "guidance": "Reserve the final layout for content arriving in parts. Hide decorative placeholders from assistive technology and keep each real item in its own slot.",
+  "failures": [
+    {
+      "name": "Guessed values masquerade as loaded content",
+      "impact": "Readers can copy a count or photo caption that the service never supplied.",
+      "detect": "Hold the second response and inspect the rendered text, accessible names and selectable items.",
+      "exception": "A deliberately labeled sample in a separate preview can use invented data.",
+      "repair": "Reserve space with inert shapes. Add names and controls only when a record has arrived.",
+      "test": "Load the first item. Exactly one photo has a name and the pending slot cannot be selected.",
+      "areas": [
+        "Accessibility",
+        "Trust"
+      ],
+      "severity": "medium"
+    },
+    {
+      "name": "An interrupted tile remains a skeleton forever",
+      "impact": "A person cannot distinguish slow work from a failed transfer.",
+      "detect": "Fail one request in a partially filled list and inspect its busy state and recovery path.",
+      "exception": "A pending retry with a bounded delay may briefly keep its placeholder if the delay is shown.",
+      "repair": "End the busy state for the failed slot, preserve other items and offer an item-level retry.",
+      "test": "The first tile remains visible, the second reports a failure and retry fills just that slot.",
+      "areas": [
+        "Accessibility",
+        "Autonomous agent behavior"
+      ],
+      "severity": "medium"
+    }
+  ],
+  "web": {
+    "lesson": "Skeleton",
+    "purpose": "Reserve the final layout for content arriving in parts.",
+    "component": "ux-loading-preview",
+    "states": [
+      "Loading two photos",
+      "One photo loaded",
+      "One photo unavailable"
+    ],
+    "keyboard": "Use Tab to reach Load first photo. Choose buttons with Enter or Space. Read the gallery with one photo loaded. Reach the failed slot’s retry action with Tab and inspect the existing photo again.",
+    "exceptions": "A deliberately labeled sample in a separate preview can use invented data.",
+    "steps": [
+      "Load the sample gallery one photo at a time. Finish loading or interrupt the last slot.",
+      "Blue Cay · Load first photo.",
+      "Interrupt the last photo. The first photo stays available and the empty slot explains how to recover."
+    ]
+  }
 }

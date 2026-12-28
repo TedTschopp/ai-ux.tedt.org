@@ -44,3 +44,5 @@ web/cycle/build/
 web/cycle/.angular/
 web/glow/build/
 web/glow/.angular/
+web/*/build/
+web/*/.angular/

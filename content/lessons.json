@@ -1,0 +1,45 @@
+{
+  "version": "0.19.1",
+  "series": [
+    {
+      "group": "reef",
+      "label": "Monitoring a run",
+      "title": "Run a reef survey",
+      "question": "What’s still running?",
+      "situation": "a fictional reef survey",
+      "description": "Follow a photo survey from start to finish. Change the plan, inspect a failed tool call and keep the unblocked work moving.",
+      "agents": "Check for duplicate starts, changing plans, missing evidence and premature completion. Use a fictional run and a simulated clock.",
+      "limits": "The survey, clock, queue and tool responses are simulated. Test the real events, assistive technology and timing in the target app.",
+      "ids": [
+        "UX194",
+        "UX195",
+        "UX196",
+        "UX197",
+        "UX198",
+        "UX199",
+        "UX200",
+        "UX201",
+        "UX202",
+        "UX525",
+        "UX203",
+        "UX204",
+        "UX509",
+        "UX510"
+      ],
+      "links": [
+        [
+          "UX194",
+          "Start a survey"
+        ],
+        [
+          "UX202",
+          "Revise an estimate"
+        ],
+        [
+          "UX510",
+          "Review a blocked step"
+        ]
+      ]
+    }
+  ]
+}

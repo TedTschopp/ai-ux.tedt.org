@@ -34,5 +34,59 @@
   ],
   "cases": [],
   "sites": 1,
-  "sources": 1
+  "sources": 1,
+  "aliases": [
+    "update a measured photo count when the total changes"
+  ],
+  "related": [
+    "UX196",
+    "UX201",
+    "UX202"
+  ],
+  "guidance": "Show a measured fraction when a reliable total exists. Count unique accepted units and explain revisions to the denominator.",
+  "failures": [
+    {
+      "name": "A repeated callback advances the progress bar",
+      "impact": "The job can appear complete while some items are missing.",
+      "detect": "Deliver two success callbacks for the same item and compare the displayed count with distinct completed IDs.",
+      "exception": "If each attempt is a billable unit, a meter labeled attempts may increase on retry.",
+      "repair": "Count accepted item IDs in the current run and ignore a duplicate completion.",
+      "test": "Two unique receipts and one replay leave the numerator at two.",
+      "areas": [
+        "Autonomous agent behavior",
+        "Trust"
+      ],
+      "severity": "medium"
+    },
+    {
+      "name": "The bar ignores newly discovered work",
+      "impact": "The visible completion fraction overstates how close the job is to finishing.",
+      "detect": "Add items after work starts and inspect the text, progress maximum and accessible value together.",
+      "exception": "A closed batch may keep its total if additional items enter a separate visible batch.",
+      "repair": "Update the denominator and label in the same render. Explain why the fraction moved backwards.",
+      "test": "Add four photos while two are complete. The new maximum rises by four and the numerator stays at two.",
+      "areas": [
+        "Accessibility",
+        "Trust"
+      ],
+      "severity": "medium"
+    }
+  ],
+  "web": {
+    "lesson": "Progress bar",
+    "purpose": "Show a measured fraction when a reliable total exists.",
+    "component": "ux-measured-progress",
+    "states": [
+      "Photo progress",
+      "Two photos matched",
+      "Duplicate ignored"
+    ],
+    "keyboard": "Use Tab to reach Match two photos. Choose buttons with Enter or Space. Read the progress label, value and maximum before and after increasing the total. Verify the same values in text.",
+    "exceptions": "If each attempt is a billable unit, a meter labeled attempts may increase on retry.",
+    "steps": [
+      "Mark two photos complete. Repeat a receipt or add another group of photos.",
+      "Blue Cay · Match two photos → Replay second receipt.",
+      "Replay the second receipt. Neither the count nor the fraction should change."
+    ]
+  }
 }

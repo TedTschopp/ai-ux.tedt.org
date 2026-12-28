@@ -32,9 +32,16 @@ def package(put,dest):
               'recovery':(WEB/'recovery',['components/state.js','components/controls.js','lab/clock.js','lab/recovery.css','tests/recovery.test.mjs']),
               'evidence':(WEB/'evidence',['components/state.js','components/controls.js','lab/evidence.css','tests/evidence.test.mjs']),
               'permissions':(WEB/'permissions',['components/state.js','components/controls.js','lab/permissions.css','tests/permissions.test.mjs'])}
+    # Standalone projects and portable controls must work outside this repo.
+    # Keep the interactive scenarios out of the production component archive.
+    support={'components/guard.js','components/view.js','lab/flow.js','lab/layout.js','tests/exercise.cjs','tests/contract.mjs'}
+    for name in catalog.SERIES:
+        families[name]=(WEB/name,['components/state.js','components/controls.js','lab/'+name+'.css','tests/'+name+'.test.mjs'])
     for group,(folder,names) in families.items():
         inputs={name:WEB/name for name in shared}
         inputs.update({name:folder/name for name in common+names})
+        if group in catalog.SERIES:
+            inputs.update({key:WEB/'shared'/key.rsplit('/',1)[1] for key in sorted(support)})
         if any(p.is_symlink() or not p.is_file() for p in inputs.values()):
             raise ValueError('Missing web files '+str([str(p) for p in inputs.values() if not p.is_file()]))
         built=folder/'build'
@@ -44,12 +51,24 @@ def package(put,dest):
             if name!='index.html':
                 put('assets/'+group+'/'+name,(built/name).read_bytes())
         files={name:p.read_bytes() for name,p in inputs.items()}
+        if group in catalog.SERIES:
+            for name,content in files.items():
+                if name.endswith(('.js','.cjs','.mjs')):
+                    files[name]=content.replace(b"'../../shared/",b"'./")
         reuse={name.removeprefix('components/'):b for name,b in files.items() if name.startswith('components/')}
         catalog.pack(dest/('downloads/'+group+'-components.zip'),reuse)
         catalog.pack(dest/('downloads/'+group+'-examples.zip'),{**files,**{'build/'+name:(built/name).read_bytes() for name in required}})
 
 def activity(row):
     key=row['id']
+    group=row.get('web',{}).get('group')
+    if group in catalog.SERIES:
+        intro=e(row['web']['steps'][0])
+        setting=e(catalog.SERIES[group]['situation'])
+        return f'''<div class="try-case {group}-inline" data-try="{key}"><div class="t-top"><strong>Try it</strong><button class="button" type="button" data-reset>Reset</button></div>
+<p>{intro} This is {setting}.</p><div class="try-inner"></div>
+<noscript>Enable JavaScript to try this example.</noscript>
+<div class="t-foot"><span data-outcome></span><a href="../../learn/{group}/index.html?pattern={key}">Compare both versions {icon("ArrowRight")}</a></div></div>'''
     if key in catalog.RECOVERY_IDS:
         prompt=e(row['web']['steps'][0])
         return f"""<div class="try-case recovery-inline" data-try="{key}"><div class="t-top"><strong>Try it</strong><button class="button" type="button" data-reset>Reset</button></div>

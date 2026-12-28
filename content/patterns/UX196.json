@@ -348,5 +348,59 @@
     }
   ],
   "sites": 5,
-  "sources": 5
+  "sources": 5,
+  "aliases": [
+    "show the current failed step and resume in place"
+  ],
+  "related": [
+    "UX195",
+    "UX525",
+    "UX510"
+  ],
+  "guidance": "Use an ordered tracker when the sequence matters. Show completed steps, the current operation and the next step in text.",
+  "failures": [
+    {
+      "name": "A failed step looks finished",
+      "impact": "A person may trust an output that was never checked.",
+      "detect": "Fail the current operation and inspect the active step, its accessible label and the following state.",
+      "exception": "A skipped optional stage can advance with a visible skip reason.",
+      "repair": "Keep the failed stage current and expose a retry. Advance only after success.",
+      "test": "Fail matching, assert that the report is waiting, retry and check that matching remains current.",
+      "areas": [
+        "Accessibility",
+        "Trust"
+      ],
+      "severity": "high"
+    },
+    {
+      "name": "Looking back rewinds the job",
+      "impact": "Reading an earlier step can unexpectedly rerun expensive work.",
+      "detect": "Open a past step and compare the selected detail with the execution cursor.",
+      "exception": "An explicit restart from a prior step can move the cursor after the cost and scope are confirmed.",
+      "repair": "Store viewed and running steps independently. Mark only the executing step as current.",
+      "test": "Open the import details. Matching must remain active with no additional import.",
+      "areas": [
+        "Accessibility",
+        "Autonomous agent behavior"
+      ],
+      "severity": "medium"
+    }
+  ],
+  "web": {
+    "lesson": "Steps",
+    "purpose": "Use an ordered tracker when the sequence matters.",
+    "component": "ux-step-tracker",
+    "states": [
+      "Importing photos",
+      "Matching photos",
+      "Retry matching"
+    ],
+    "keyboard": "Use Tab to reach Finish import. Choose buttons with Enter or Space. Tab to the failure control. Locate the one current step with a screen reader and follow Retry without jumping to the end.",
+    "exceptions": "A skipped optional stage can advance with a visible skip reason.",
+    "steps": [
+      "Advance to photo matching. Simulate a failed match or return to inspect the first step.",
+      "Blue Cay · Finish import → Fail matching.",
+      "Inspect a completed step. The active run stays on matching while you review the import."
+    ]
+  }
 }

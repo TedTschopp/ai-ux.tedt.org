@@ -25,5 +25,59 @@
   ],
   "cases": [],
   "sites": 2,
-  "sources": 2
+  "sources": 2,
+  "aliases": [
+    "prevent double starts while a job is still pending"
+  ],
+  "related": [
+    "UX195",
+    "UX197",
+    "UX198"
+  ],
+  "guidance": "Show the scope and offer one explicit start before a job begins. Show a pending receipt immediately and keep the final run identifier in view.",
+  "failures": [
+    {
+      "name": "A second press launches another job",
+      "impact": "One instruction can consume two sets of credits and produce competing outputs.",
+      "detect": "Activate Start twice before the first acknowledgement and count distinct accepted jobs for this request.",
+      "exception": "A separate user request with a fresh identifier can legitimately launch another job.",
+      "repair": "Latch the request synchronously, disable its original start and reuse its identity on retries. Enforce uniqueness in the service.",
+      "test": "Delay the acknowledgement, repeat the activation and verify that only one job exists.",
+      "areas": [
+        "Autonomous agent behavior",
+        "Trust"
+      ],
+      "severity": "high"
+    },
+    {
+      "name": "Another job’s receipt starts this timer",
+      "impact": "People can leave a survey they believe has already begun.",
+      "detect": "Start two runs and deliver the older receipt to the newly selected view first.",
+      "exception": "A shared activity feed may show a different run if the owner and job are explicit.",
+      "repair": "Match the receipt to the selected scope and request before changing pending to running.",
+      "test": "A stale receipt leaves the new request pending. Its own receipt advances it once.",
+      "areas": [
+        "Autonomous agent behavior",
+        "Trust"
+      ],
+      "severity": "high"
+    }
+  ],
+  "web": {
+    "lesson": "Start",
+    "purpose": "Show the scope and offer one explicit start before a job begins.",
+    "component": "ux-survey-start",
+    "states": [
+      "Review the survey",
+      "Waiting for receipt",
+      "One request"
+    ],
+    "keyboard": "Use Tab to reach Start survey. Choose buttons with Enter or Space. Focus Start survey and press Enter twice. Check the request count before and after the receipt.",
+    "exceptions": "A separate user request with a fresh identifier can legitimately launch another job.",
+    "steps": [
+      "Start the photo survey. Try starting it again before the receipt arrives.",
+      "Blue Cay · Start survey → Try a second start.",
+      "Delay the receipt, then deliver an old one. Only the matching receipt can confirm this run."
+    ]
+  }
 }

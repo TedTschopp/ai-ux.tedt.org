@@ -1,0 +1,56 @@
+<div class="approval-lab reef-lab">
+  <div class="lab-intro">
+    <div><div class="lab-crumb"><a data-catalog href="../index.html">← Learn</a><span>Interactive comparison</span></div>
+    <h1>Run a reef survey<span class="period">.</span></h1>
+    <p>Choose a reef and try the same action on either side. Compare what each panel tells you while a photo survey runs.</p></div>
+    <label class="run-label">Run with
+      <select id="framework"><option value="javascript">Plain JavaScript</option><option value="react">React</option><option value="angular">Angular</option><option value="vue">Vue</option></select>
+    </label>
+  </div>
+  <nav class="lab-tabs collections" aria-label="Lesson groups">
+    <a data-group="0" href="?pattern=UX194"><span>01</span>Plan the survey</a>
+    <a data-group="1" href="?pattern=UX198"><span>02</span>Show the wait</a>
+    <a data-group="2" href="?pattern=UX203"><span>03</span>Intervene</a>
+  </nav>
+  <nav class="lab-tabs" aria-label="Monitoring a run lessons">
+    <a data-lesson="UX194" href="?pattern=UX194">Start</a>
+    <a data-lesson="UX195" href="?pattern=UX195">Checklist</a>
+    <a data-lesson="UX196" href="?pattern=UX196">Steps</a>
+    <a data-lesson="UX197" href="?pattern=UX197">Workspace</a>
+    <a data-lesson="UX198" href="?pattern=UX198" hidden>Activity pill</a>
+    <a data-lesson="UX199" href="?pattern=UX199" hidden>Elapsed time</a>
+    <a data-lesson="UX200" href="?pattern=UX200" hidden>Skeleton</a>
+    <a data-lesson="UX201" href="?pattern=UX201" hidden>Spinner</a>
+    <a data-lesson="UX202" href="?pattern=UX202" hidden>Estimate</a>
+    <a data-lesson="UX525" href="?pattern=UX525" hidden>Progress bar</a>
+    <a data-lesson="UX203" href="?pattern=UX203" hidden>Live tool</a>
+    <a data-lesson="UX204" href="?pattern=UX204" hidden>Tool log</a>
+    <a data-lesson="UX509" href="?pattern=UX509" hidden>Instructions</a>
+    <a data-lesson="UX510" href="?pattern=UX510" hidden>Blocked step</a>
+  </nav>
+  <label class="pick">Lesson<select id="lesson">
+    <optgroup label="Plan the survey"><option value="UX194">Start</option><option value="UX195">Checklist</option><option value="UX196">Steps</option><option value="UX197">Workspace</option></optgroup>
+    <optgroup label="Show the wait"><option value="UX198">Activity pill</option><option value="UX199">Elapsed time</option><option value="UX200">Skeleton</option><option value="UX201">Spinner</option><option value="UX202">Estimate</option><option value="UX525">Progress bar</option></optgroup>
+    <optgroup label="Intervene"><option value="UX203">Live tool</option><option value="UX204">Tool log</option><option value="UX509">Instructions</option><option value="UX510">Blocked step</option></optgroup>
+  </select></label>
+  <section aria-labelledby="case-title" class="scenario">
+    <h2 class="visually" id="case-title">Compare monitoring a run</h2>
+    <div id="runtime"></div>
+    <noscript><p>Enable JavaScript to try the examples. The written guidance is available below.</p></noscript>
+    <details class="event-log"><summary>Action history <span id="step-count">0</span></summary>
+      <ol id="events"></ol></details>
+    <div class="lab-foot"><span>Simulation · Fictional reef surveys</span><span id="host-version"></span></div>
+  </section>
+  <a class="coverage-link" data-catalog href="../../coverage/index.html">Web coverage for all 557 patterns →</a>
+  @@notes@@
+  <section class="code-area" id="reuse" aria-label="Reusable controls">
+    <div class="code-head"><div><h2>Use these components</h2>
+      <p>Bind each update to a run, preserve the user’s place and use the controls with your own design tokens.</p></div>
+      <div class="lab-downloads"><a data-catalog class="button primary" href="../../downloads/reef-components.zip" download>↓ Components</a>
+      <a data-catalog class="button" href="../../downloads/reef-examples.zip" download>↓ Example apps</a></div>
+    </div>
+    @@examples@@
+    <p class="fine">You control the clock and the survey events. No photos leave your device, and no tools or services run in the background.</p>
+    <a href="@@assets@@notices.txt">Third-party notices</a>
+  </section>
+</div>

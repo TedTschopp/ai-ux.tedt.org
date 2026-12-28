@@ -70,5 +70,59 @@
   ],
   "cases": [],
   "sites": 3,
-  "sources": 3
+  "sources": 3,
+  "aliases": [
+    "open a compact running badge and pause its job"
+  ],
+  "related": [
+    "UX194",
+    "UX199",
+    "UX201"
+  ],
+  "guidance": "Use a compact status when people need to work elsewhere. Keep its label, disclosure and interruption control within keyboard reach.",
+  "failures": [
+    {
+      "name": "A status dot hides the interrupt control",
+      "impact": "A keyboard user may have to leave the current task to stop work.",
+      "detect": "Look for an accessible disclosure and try reaching the pause command without moving a pointer.",
+      "exception": "A passive status can omit controls if there is no operation the user can interrupt.",
+      "repair": "Use a named button with an expanded state and a reachable pause action. Report the acknowledged state.",
+      "test": "Activate the disclosure with Space and pause. The compact status now reads Paused.",
+      "areas": [
+        "Accessibility",
+        "Autonomous agent behavior"
+      ],
+      "severity": "medium"
+    },
+    {
+      "name": "A collapsed badge freezes its first label",
+      "impact": "People reopen the wrong task or assume a finished operation is still running.",
+      "detect": "Collapse the details, send a status event and inspect the visible and accessible summaries.",
+      "exception": "A fixed historical badge may retain its label if it includes a timestamp.",
+      "repair": "Update the compact summary from the live record independently of whether details are mounted.",
+      "test": "Collapse before the next step. The badge changes from matching to report preparation.",
+      "areas": [
+        "Accessibility",
+        "Trust"
+      ],
+      "severity": "medium"
+    }
+  ],
+  "web": {
+    "lesson": "Activity pill",
+    "purpose": "Use a compact status when people need to work elsewhere.",
+    "component": "ux-activity-pill",
+    "states": [
+      "Survey activity",
+      "Controls available",
+      "Pause confirmed"
+    ],
+    "keyboard": "Use Tab to reach Show details. Choose buttons with Enter or Space. Tab to Show details and press Space. Check expanded state, then return to the compact view and verify its updated label.",
+    "exceptions": "A passive status can omit controls if there is no operation the user can interrupt.",
+    "steps": [
+      "Expand the activity pill. Pause the survey or collapse the details while work continues.",
+      "Blue Cay · Show details → Pause survey.",
+      "Close the details during matching. The compact label should follow the next step."
+    ]
+  }
 }

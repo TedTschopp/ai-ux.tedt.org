@@ -43,5 +43,59 @@
   ],
   "cases": [],
   "sites": 3,
-  "sources": 3
+  "sources": 3,
+  "aliases": [
+    "keep finished items when an agent changes the plan"
+  ],
+  "related": [
+    "UX194",
+    "UX196",
+    "UX510"
+  ],
+  "guidance": "Track checklist items by stable identity as work changes. Explain the revision and distinguish completed, current and waiting tasks.",
+  "failures": [
+    {
+      "name": "A new step inherits a check mark",
+      "impact": "An unperformed inspection looks complete after the list changes.",
+      "detect": "Insert a task ahead of a completed item and compare the stored step IDs before and after.",
+      "exception": "An immutable sequence that cannot change order may use position to describe progress.",
+      "repair": "Retain outcomes by step ID and display each new item in its actual state.",
+      "test": "After insertion the new check waits and only the previously completed import is checked.",
+      "areas": [
+        "Autonomous agent behavior",
+        "Trust"
+      ],
+      "severity": "medium"
+    },
+    {
+      "name": "Canceled work inflates the completed count",
+      "impact": "Someone can sign off while the remaining work is still running.",
+      "detect": "Remove an unfinished item and inspect both the spoken total and the visible list.",
+      "exception": "A canceled item belongs in a historical log with a distinct outcome.",
+      "repair": "Recompute the active plan total from current membership. Announce removals separately.",
+      "test": "Remove the waiting item and confirm that the count of completed items does not increase.",
+      "areas": [
+        "Accessibility",
+        "Autonomous agent behavior"
+      ],
+      "severity": "medium"
+    }
+  ],
+  "web": {
+    "lesson": "Checklist",
+    "purpose": "Track checklist items by stable identity as work changes.",
+    "component": "ux-live-checklist",
+    "states": [
+      "Live plan",
+      "Import stays checked",
+      "One completed step"
+    ],
+    "keyboard": "Use Tab to reach Insert check. Choose buttons with Enter or Space. Use Tab to reach Insert check. After activation, read the active row and the completed photo step in order.",
+    "exceptions": "An immutable sequence that cannot change order may use position to describe progress.",
+    "steps": [
+      "Add a quality check to the live plan. See which task keeps its check mark.",
+      "Blue Cay · Insert check.",
+      "Drop the labeling step. A removed item must leave the count without becoming completed."
+    ]
+  }
 }

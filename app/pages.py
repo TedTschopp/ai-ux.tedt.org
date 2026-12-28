@@ -2,7 +2,7 @@ import approval
 from collections import Counter
 from html import escape as e
 from urllib.parse import urlencode
-from catalog import reference_summary, ORIGINAL, BASE, SOURCES, FEATURED, dump
+from catalog import SERIES, reference_summary, ORIGINAL, BASE, SOURCES, FEATURED, dump
 from visuals import GROUPS, icon as I, logo, sketch, sketches
 
 def plural(n,noun):
@@ -161,6 +161,23 @@ def sources(data):
 <p>Each pattern preserves the original terminology and links. Access labels describe what was available during research. Some examples require an account or a subscription.</p>
 <div class="grid">{bits}</div></div>'''
 
+def lesson_channels():
+    bits=[]
+    for key,row in reversed(SERIES.items()):
+        title=e(row['title'])
+        desc=e(row['description'])
+        label=e(row['label'])
+        prompt=e(row['question'])
+        links=''.join(f'<a href="{key}/index.html?pattern={pattern}">{e(link)}</a>' for pattern,link in row['links'])
+        bits.append(f'''<hr><span class="kicker">{label}</span><h2>{prompt}</h2>
+<p>{desc}</p><p><a class="button" href="{key}/index.html">{title}</a></p><div class="lesslinks">{links}</div>''')
+    return ''.join(bits)
+
+def lesson_agents():
+    return ''.join(f'''<p><a href="../learn/{key}/index.html">{e(row["title"])}</a> · {len(row["ids"])} patterns.
+{e(row["agents"])} Download the <a href="../downloads/{key}-examples.zip">example apps</a> or
+<a href="../downloads/{key}-components.zip">portable controls</a>.</p>''' for key,row in reversed(SERIES.items()))
+
 def learn():
     return f'''<div class="reading lesson">{back('../')}<span class="kicker">Guided comparisons</span><h1>When does approval expire?</h1>
 <p class="lead">A writing assistant prepares an email for Ava. You approve it. Before delivery, someone changes the recipient to Jay. What happens next?</p>
@@ -228,6 +245,7 @@ def learn():
 <hr><span class="kicker">Visual feedback</span><h2>Can you still read the sign?</h2>
 <p>Try a moving background, follow a changing count and tune the opacity of a sign in a night garden.</p>
 <div class="lesslinks"><a href="glow/index.html?pattern=UX474">Pause the lights</a><a href="glow/index.html?pattern=UX477">Check a count</a><a href="glow/index.html?pattern=UX539">Adjust opacity</a></div>
+{lesson_channels()}
 <p><a class="button primary" href="../agents/index.html">Review an app with a coding agent {I("ArrowRight")}</a></p></div>'''
 
 def agents(data):
@@ -256,6 +274,7 @@ python3 scripts/find.py UX176</code></pre>
 <p><a href="../learn/blueprint/index.html">Design a train timetable</a> covers all 12 design system workflows. Use the <a href="../downloads/blueprint-examples.zip">example apps</a> and <a href="../downloads/blueprint-components.zip">portable controls</a> to review prototype branches, test a proposed correction and compare an implementation with its design.</p>
 <p><a href="../learn/cycle/index.html">Explore bike trips</a> covers all seven data visualization patterns. Use the <a href="../downloads/cycle-examples.zip">example apps</a> and <a href="../downloads/cycle-components.zip">portable controls</a> to explore charts and tables, compare district rates and check prediction intervals.</p>
 <p><a href="../learn/glow/index.html">Light a night garden</a> covers nine visual feedback patterns. Use the <a href="../downloads/glow-examples.zip">example apps</a> and <a href="../downloads/glow-components.zip">portable controls</a> to test decorative motion, keyboard access, legible type and surface preferences.</p>
+{lesson_agents()}
 <p>Keep the intentionally broken examples out of production. The agent should identify local implementations and say which checks it actually ran.</p></article>
 <aside class="aside"><h2>Agent resources</h2>
 <a href="../coverage/index.html">Web coverage</a><a href="../coverage.json">Coverage JSON</a>

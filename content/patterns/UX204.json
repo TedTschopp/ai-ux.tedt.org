@@ -61,5 +61,59 @@
   ],
   "cases": [],
   "sites": 2,
-  "sources": 2
+  "sources": 2,
+  "aliases": [
+    "expand one tool call without revealing private arguments"
+  ],
+  "related": [
+    "UX197",
+    "UX203",
+    "UX510"
+  ],
+  "guidance": "Use a compact row per tool attempt with optional, safe input and result details. Keep errors visible before expansion and filter private fields before rendering.",
+  "failures": [
+    {
+      "name": "Expanding an action exposes a private argument",
+      "impact": "Logs can leak private details to a shared screen or copied support transcript.",
+      "detect": "Pass a synthetic private marker and inspect the expanded row, DOM, accessible text and exported fields.",
+      "exception": "Explicit access to a protected diagnostic view needs its own audience and redaction rules.",
+      "repair": "Build the normal projection from an allowlist of useful fields. Do not put hidden sensitive values in rendered markup.",
+      "test": "Expand the call using a synthetic marker. The normal row shows the site and count without the marker.",
+      "areas": [
+        "Privacy",
+        "Security"
+      ],
+      "severity": "high"
+    },
+    {
+      "name": "The wrong details stay open when rows reorder",
+      "impact": "A person may retry the wrong operation or misread the failure.",
+      "detect": "Expand a call, move a newer entry above it and compare row identity with parameters and results.",
+      "exception": "A separate inspector pinned to a named prior call may deliberately ignore selection changes.",
+      "repair": "Key the open disclosure by attempt ID and keep each outcome attached to its own summary.",
+      "test": "Insert a new call before the failed label attempt. Only that attempt’s error stays expanded.",
+      "areas": [
+        "Trust",
+        "Autonomous agent behavior"
+      ],
+      "severity": "medium"
+    }
+  ],
+  "web": {
+    "lesson": "Tool log",
+    "purpose": "Use a compact row per tool attempt with optional, safe input and result details.",
+    "component": "ux-call-log",
+    "states": [
+      "Two tool calls",
+      "Safe arguments",
+      "Labels stay open"
+    ],
+    "keyboard": "Use Tab to reach Open index. Choose buttons with Enter or Space. Toggle the named row with Space. Check the expanded state and press Escape to return when Cancel is offered.",
+    "exceptions": "Explicit access to a protected diagnostic view needs its own audience and redaction rules.",
+    "steps": [
+      "Open the index row. Inspect its arguments, then open the failed label call.",
+      "Blue Cay · Open index.",
+      "Inspect the failure after the log reorders. Match the attempt ID to the detail and check that private fields stay absent."
+    ]
+  }
 }

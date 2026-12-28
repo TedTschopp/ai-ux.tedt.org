@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Run a reef survey · Local example</title>
+<style>
+ body{max-width:36rem;margin:8vh auto;padding:0 1rem;font:16px/1.45 system-ui;color:#142c45;background:#f2f6fa}
+ h1{font-size:1.7rem}p{margin:1rem 0}main{--ux-action:#174b51;--ux-focus:#853700}
+</style>
+<main><h1>Run a reef survey</h1><p>Local simulation · Fictional reef surveys</p>
+<ux-survey-start></ux-survey-start></main>
+<script type="module">
+ import './controls.js';
+ import {createReef,receipt,startRun} from './state.js';
+ const node=document.querySelector('ux-survey-start');
+ const flow=createReef('UX194');
+ let item={id:'local',revision:1,status:'ready'};
+ function render(){
+  const pending=item.status==='pending',done=item.status==='running';
+  node.model=flow.present(item.id,{
+   title:done?'Survey running':pending?'Waiting for confirmation':'Review eight photos',
+   detail:done?'Run 9 started once.':pending?'Accept only the matching receipt.':'Only the current collection will be processed.',
+   label:'Local example',display:{ocean:true,caption:'One active collection'},
+   actions:done?[{key:'reset',label:'Start over'}]:pending?[{key:'receive',label:'Receive confirmation'},{key:'old',label:'Receive stale receipt'}]:[{key:'start',label:'Start survey'}]
+  });
+ }
+ node.addEventListener('ux-reef',e=>{
+  const command=flow.accept(e.detail);if(!command)return;
+  if(command.action==='start')item=startRun(item,'new');
+  else if(command.action==='reset')item={id:'local',revision:item.revision+1,status:'ready'};
+  else item=receipt(item,{...item,request:command.action==='old'?'prior':'new',run:'9'});
+  render();
+ });
+ render();
+</script>

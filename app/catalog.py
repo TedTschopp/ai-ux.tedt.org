@@ -30,7 +30,14 @@ BLUEPRINT_IDS=('UX490', 'UX491', 'UX492', 'UX551', 'UX553', 'UX554', 'UX496', 'U
 CYCLE_IDS=('UX468', 'UX469', 'UX470', 'UX471', 'UX472', 'UX473', 'UX484')
 GLOW_IDS=('UX474', 'UX475', 'UX476', 'UX477', 'UX478', 'UX479', 'UX516', 'UX538', 'UX539')
 GROUPS={'approval':APPROVAL_IDS,'privacy':PRIVACY_IDS,'permissions':PERMISSION_IDS,'evidence':EVIDENCE_IDS,'recovery':RECOVERY_IDS,'sharing':SHARING_IDS,'studio':STUDIO_IDS,'press':PRESS_IDS,'field':FIELD_IDS,'museum':MUSEUM_IDS,'sky':SKY_IDS,'workshop':WORKSHOP_IDS,'radio':RADIO_IDS,'market':MARKET_IDS,'blueprint':BLUEPRINT_IDS,'cycle':CYCLE_IDS,'glow':GLOW_IDS}
-WEB_IDS=APPROVAL_IDS+PRIVACY_IDS+PERMISSION_IDS+EVIDENCE_IDS+RECOVERY_IDS+SHARING_IDS+STUDIO_IDS+PRESS_IDS+FIELD_IDS+MUSEUM_IDS+SKY_IDS+WORKSHOP_IDS+RADIO_IDS+MARKET_IDS+BLUEPRINT_IDS+CYCLE_IDS+GLOW_IDS
+EXPANSION=json.loads((ROOT/'content/lessons.json').read_text(encoding='utf8'))
+SERIES={r['group']:r for r in EXPANSION['series']}
+if len(SERIES)!=len(EXPANSION['series']):raise ValueError('Repeated lesson group')
+for key,row in SERIES.items():
+    if key in GROUPS or not re.fullmatch('[a-z]+',key) or not row['ids']:raise ValueError('Invalid lesson group '+key)
+    GROUPS[key]=tuple(row['ids'])
+WEB_IDS=APPROVAL_IDS+PRIVACY_IDS+PERMISSION_IDS+EVIDENCE_IDS+RECOVERY_IDS+SHARING_IDS+STUDIO_IDS+PRESS_IDS+FIELD_IDS+MUSEUM_IDS+SKY_IDS+WORKSHOP_IDS+RADIO_IDS+MARKET_IDS+BLUEPRINT_IDS+CYCLE_IDS+GLOW_IDS+tuple(k for r in SERIES.values() for k in r['ids'])
+if len(set(WEB_IDS))!=len(WEB_IDS):raise ValueError('A pattern was assigned more than once')
 HOSTS=('Plain JavaScript','React','Angular','Vue')
 def dump(x):
     return json.dumps(x,ensure_ascii=False,sort_keys=True,separators=(',',':'))
@@ -90,6 +97,8 @@ def records(folder=ROOT/'content/patterns'):
             examples=[dict(r,source=SOURCES[r['src']]['short']) for r in cases],
             related=x.get('related',[]),guidance=x.get('guidance',''),discouraged=x.get('discouraged',False),
             failures=x.get('failures',[]),status=status,**web))
+    check(set(WEB_IDS)<=ids,'Unresolved pattern in a lesson')
+    check(len({r['web']['component'] for r in rows if r['status']['interactive']})==len(WEB_IDS),'Duplicate component tag')
     check(set(base)<=ids,'Missing original records')
     check(set(FEATURED)<=ids,'Missing featured record')
     for r in rows:
@@ -101,7 +110,7 @@ def records(folder=ROOT/'content/patterns'):
 def compile_data(rows):
     data=dict(schemaVersion=2,base=BASE,sources=list(SOURCES.values()),patterns=rows)
     key=hashlib.sha256(dump(data).encode()).hexdigest()[:12]
-    data['version']='0.18.1+'+key
+    data['version']=EXPANSION['version']+'+'+key
     return data
 
 def pack(path,files):
@@ -137,7 +146,7 @@ def markdown(r,data):
              ' → '.join(web['states']),web['keyboard'],web['exceptions'],
              ('## Correction only · use '+web['replacement'] if r['discouraged'] else '## Portable code'),f"[{web['component']}]({web['components']}) · [Host examples]({web['examples']})",
              'Web integrations tested with '+', '.join(web['hosts'])+'.',
-             ('These garden scenes are fictional. Verify motion settings, contrast and assistive technology behavior in the target environment.' if web['group']=='glow' else 'These figures are fictional. Verify units, source permissions, time windows and data quality in your own system.' if web['group']=='cycle' else 'These are private design examples. Verify project permissions, revisions and test results in your own environment.' if web['group']=='blueprint' else 'These are fictional purchases. Check real amounts, permissions and receipts in your test environment.' if web['group']=='market' else 'These are fictional production tasks. Verify real agent actions, authority and outcomes in a test environment.' if web['group']=='radio' else 'These are interface simulations. The identity provider and service must enforce the access decision.' if web['group']=='workshop' else 'The plans, accounts and memory stores are simulated. Verify actual retention and downstream inputs separately.' if web['group']=='sky' else 'The exhibits, scores, credentials and runs are simulated. Check real records and service outcomes separately.' if web['group']=='museum' else 'The field notes, people, devices and reports are simulated. Verify actual transfers and saved state in a test environment.' if web['group']=='field' else 'The print desk, jobs, helper, phone and timer are simulated. Check actual worker decisions and saved effects in a test environment.' if web['group']=='press' else 'The album, worker and clock are simulated. Test the real operation log and saved state in an isolated fixture.' if web['group']=='studio' else 'The browser simulates consent decisions. Inspect the actual recipient and enforce scope at delivery.' if web['group']=='sharing' else 'The browser simulates the service, speech and haptic cues. Verify actual effects on the target platform.' if web['group']=='recovery' else 'Fictional excerpts. Review claim scope and source material independently.' if web['group']=='evidence' else 'Browser simulation only. Check each request and prevent repeat effects at the service.' if web['group']=='permissions' else 'Browser simulation only. Enforce the saved preference and access controls in the service.' if web['group']=='privacy' else 'Browser simulation only. Check the current approved revision again in the service before acting.')]
+             (SERIES[web['group']]['limits'] if web['group'] in SERIES else 'These garden scenes are fictional. Verify motion settings, contrast and assistive technology behavior in the target environment.' if web['group']=='glow' else 'These figures are fictional. Verify units, source permissions, time windows and data quality in your own system.' if web['group']=='cycle' else 'These are private design examples. Verify project permissions, revisions and test results in your own environment.' if web['group']=='blueprint' else 'These are fictional purchases. Check real amounts, permissions and receipts in your test environment.' if web['group']=='market' else 'These are fictional production tasks. Verify real agent actions, authority and outcomes in a test environment.' if web['group']=='radio' else 'These are interface simulations. The identity provider and service must enforce the access decision.' if web['group']=='workshop' else 'The plans, accounts and memory stores are simulated. Verify actual retention and downstream inputs separately.' if web['group']=='sky' else 'The exhibits, scores, credentials and runs are simulated. Check real records and service outcomes separately.' if web['group']=='museum' else 'The field notes, people, devices and reports are simulated. Verify actual transfers and saved state in a test environment.' if web['group']=='field' else 'The print desk, jobs, helper, phone and timer are simulated. Check actual worker decisions and saved effects in a test environment.' if web['group']=='press' else 'The album, worker and clock are simulated. Test the real operation log and saved state in an isolated fixture.' if web['group']=='studio' else 'The browser simulates consent decisions. Inspect the actual recipient and enforce scope at delivery.' if web['group']=='sharing' else 'The browser simulates the service, speech and haptic cues. Verify actual effects on the target platform.' if web['group']=='recovery' else 'Fictional excerpts. Review claim scope and source material independently.' if web['group']=='evidence' else 'Browser simulation only. Check each request and prevent repeat effects at the service.' if web['group']=='permissions' else 'Browser simulation only. Enforce the saved preference and access controls in the service.' if web['group']=='privacy' else 'Browser simulation only. Check the current approved revision again in the service before acting.')]
     if r['discouraged']:listing.append('**Discouraged. Do not implement as a recommended pattern.**')
     if r['guidance']: listing+=['## Guidance',clean(r['guidance'])]
     for fail in r['failures']:

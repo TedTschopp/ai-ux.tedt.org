@@ -181,5 +181,60 @@
     }
   ],
   "sites": 2,
-  "sources": 2
+  "sources": 2,
+  "aliases": [
+    "inspect an output beside its original request and inputs"
+  ],
+  "related": [
+    "UX194",
+    "UX203",
+    "UX204"
+  ],
+  "guidance": "Keep the request, input revision, status and output together for a running task. Bind every pane to the same run and mark previews that precede an edit.",
+  "failures": [
+    {
+      "name": "A late response replaces the selected result",
+      "impact": "An output from another project may be exposed to the wrong viewer.",
+      "detect": "Select a different job before the previous response arrives. Check every pane against the active scope.",
+      "exception": "An explicitly labeled comparison may intentionally show two authorized runs together.",
+      "repair": "Gate every asynchronous pane by project, run and revision. Drop an unmatched response before rendering it.",
+      "test": "A result for the previous job arrives last. Every visible field still belongs to the selected run.",
+      "areas": [
+        "Trust",
+        "Security",
+        "Privacy"
+      ],
+      "severity": "high"
+    },
+    {
+      "name": "An old draft survives a changed input",
+      "impact": "Readers may cite a result produced from photos they removed.",
+      "detect": "Edit an input and check whether a draft is still represented as current.",
+      "exception": "A pinned earlier version can remain for comparison if its revision and status are explicit.",
+      "repair": "Invalidate the current output when materials change and show the prior result only as a marked snapshot.",
+      "test": "After a revision, the current pane reports waiting and the prior draft shows its original input version.",
+      "areas": [
+        "Trust",
+        "Autonomous agent behavior"
+      ],
+      "severity": "medium"
+    }
+  ],
+  "web": {
+    "lesson": "Workspace",
+    "purpose": "Keep the request, input revision, status and output together for a running task.",
+    "component": "ux-run-workspace",
+    "states": [
+      "Survey workspace",
+      "Reviewing inputs",
+      "Selected run intact"
+    ],
+    "keyboard": "Use Tab to reach Inspect inputs. Choose buttons with Enter or Space. Reach Inspect inputs with Tab. After a late result, verify that the request and the visible output still refer to the selected site.",
+    "exceptions": "An explicitly labeled comparison may intentionally show two authorized runs together.",
+    "steps": [
+      "Inspect the request and materials. Deliver an old result or change the photo set.",
+      "Blue Cay · Inspect inputs → Receive old result.",
+      "Change the photo set while an output is visible. Locate the old revision without mistaking it for a new result."
+    ]
+  }
 }

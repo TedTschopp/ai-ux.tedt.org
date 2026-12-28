@@ -1,5 +1,5 @@
 import {execFileSync} from 'node:child_process';
-import {existsSync,readFileSync,writeFileSync,mkdirSync,copyFileSync} from 'node:fs';
+import {readdirSync,existsSync,readFileSync,writeFileSync,mkdirSync,copyFileSync} from 'node:fs';
 import {build} from 'esbuild';
 import {transformAsync} from '@babel/core';
 import angularLinker from '@angular/compiler-cli/linker/babel';
@@ -18,10 +18,13 @@ const linker = {name:'angular-linker',setup(builder){
     return {contents:linked.code,loader:'js'};
   });
 }};
-for(const folder of ['.','privacy','permissions','evidence','recovery','sharing','studio','press','field','museum','sky','workshop','radio','market','blueprint','cycle','glow']){
+const folders=['.',...readdirSync('.',{withFileTypes:true})
+ .filter(item=>item.isDirectory()&&/^[a-z]+$/.test(item.name)&&existsSync(item.name+'/lab/lesson.html'))
+ .map(item=>item.name).sort()];
+for(const folder of folders){
  if(!existsSync(folder+'/lab/lesson.html'))continue;
  const prefix=folder==='.'?'':folder+'/';
- const group=['glow','cycle','blueprint','market','radio','workshop','sky','museum','field','press','studio','sharing','recovery','evidence','permissions','privacy'].find(key=>existsSync(prefix+'lab/'+key+'.css'))||'approval';
+ const group=folder!=='.'?folder:readdirSync('lab').find(n=>/^[a-z]+\.css$/.test(n)&&n!=='approval.css')?.slice(0,-4)||'approval';
  execFileSync(process.execPath,['node_modules/@angular/compiler-cli/bundles/src/bin/ngc.js','-p',prefix+'tsconfig.json'],{stdio:'inherit'});
  mkdirSync(prefix+'build',{recursive:true});
  await build({

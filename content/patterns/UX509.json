@@ -16,5 +16,60 @@
   ],
   "cases": [],
   "sites": 1,
-  "sources": 1
+  "sources": 1,
+  "aliases": [
+    "revise reorder or remove an unsent instruction"
+  ],
+  "related": [
+    "UX195",
+    "UX203",
+    "UX510"
+  ],
+  "guidance": "Keep queued instructions visible and editable until delivery. Check the item identity and revision again when applying a change and preserve a late draft separately.",
+  "failures": [
+    {
+      "name": "A late edit silently replaces a sent instruction",
+      "impact": "People believe they changed an action the agent has already received.",
+      "detect": "Open a pending instruction, deliver it in another session and attempt to save the older form.",
+      "exception": "A new follow-up message can supersede a prior instruction if its separate delivery is explicit.",
+      "repair": "Require the expected pending revision on save and keep any conflicting text in an unsent draft.",
+      "test": "Deliver first, then save the edit. History keeps the original text and no follow-up is sent.",
+      "areas": [
+        "Consent",
+        "Autonomous agent behavior"
+      ],
+      "severity": "high"
+    },
+    {
+      "name": "Moving a note changes its neighbor",
+      "impact": "A person may reorder or remove a different instruction from the one selected.",
+      "detect": "Reorder the queue with the keyboard and remove the moved item. Match stable item IDs after each action.",
+      "exception": "Automatic sorting is valid if priority is explained and no manual order is promised.",
+      "repair": "Address the instruction by ID. Offer keyboard move and remove commands with visible position feedback.",
+      "test": "Move the second note to the first position, then remove it. Only its original neighbor remains.",
+      "areas": [
+        "Accessibility",
+        "Autonomous agent behavior"
+      ],
+      "severity": "medium"
+    }
+  ],
+  "web": {
+    "lesson": "Instructions",
+    "purpose": "Keep queued instructions visible and editable until delivery.",
+    "component": "ux-pending-instructions",
+    "states": [
+      "Two waiting instructions",
+      "Edit the second note",
+      "Original delivered",
+      "Edit kept as draft"
+    ],
+    "keyboard": "Use Tab to reach Edit note. Choose buttons with Enter or Space. Use Tab to reach the note field, edit its text and use Move first. Verify that the keyboard alternative changes the right item and that Remove works without dragging.",
+    "exceptions": "A new follow-up message can supersede a prior instruction if its separate delivery is explicit.",
+    "steps": [
+      "Revise a queued note. Move it ahead of the next instruction or let the original leave first.",
+      "Blue Cay · Edit note → “Keep the edges” → Let original leave → Save late edit.",
+      "Let the original leave before saving. Keep the new text as a draft and check that the delivery history is unchanged."
+    ]
+  }
 }

@@ -43,5 +43,59 @@
   ],
   "cases": [],
   "sites": 2,
-  "sources": 2
+  "sources": 2,
+  "aliases": [
+    "explain a wait when the amount of work is unknown"
+  ],
+  "related": [
+    "UX198",
+    "UX199",
+    "UX525"
+  ],
+  "guidance": "Use an indeterminate indicator when a useful fraction is unavailable. Name the operation and replace the wait with a result or recovery action.",
+  "failures": [
+    {
+      "name": "A made-up percentage replaces an unknown total",
+      "impact": "False precision can pressure people to wait for a result that is no closer.",
+      "detect": "Withhold total work and inspect both the visual indicator and the exposed value.",
+      "exception": "A measured subset may have its own percentage when the subset is named.",
+      "repair": "Use an indeterminate progress element with a text label and no numeric value until a total is known.",
+      "test": "Without a total the label names the lookup and no percentage or value is exposed.",
+      "areas": [
+        "Accessibility",
+        "Trust"
+      ],
+      "severity": "medium"
+    },
+    {
+      "name": "The spinner outlives the request",
+      "impact": "A timed-out lookup appears to be making progress indefinitely.",
+      "detect": "End a request with an error and check for ongoing progress, animation and missing recovery controls.",
+      "exception": "Automatic retries can remain active for a stated interval if the user can cancel.",
+      "repair": "Stop the spinner on every terminal path and expose a clear retry scoped to this lookup.",
+      "test": "Time out, check that the progress element is gone, retry and confirm only one lookup starts.",
+      "areas": [
+        "Accessibility",
+        "Autonomous agent behavior"
+      ],
+      "severity": "medium"
+    }
+  ],
+  "web": {
+    "lesson": "Spinner",
+    "purpose": "Use an indeterminate indicator when a useful fraction is unavailable.",
+    "component": "ux-indeterminate-activity",
+    "states": [
+      "Check site depth",
+      "Total unknown",
+      "Depth lookup timed out"
+    ],
+    "keyboard": "Use Tab to reach Look up depth. Choose buttons with Enter or Space. Use the lookup without animation. Verify the progress label and reach Retry after a timeout.",
+    "exceptions": "A measured subset may have its own percentage when the subset is named.",
+    "steps": [
+      "Begin a depth lookup with an unknown workload. Inspect the wait or simulate a timeout.",
+      "Blue Cay · Look up depth.",
+      "Enable reduced motion. The static indicator and text should still identify what is happening."
+    ]
+  }
 }

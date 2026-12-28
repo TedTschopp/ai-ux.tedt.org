@@ -16,5 +16,58 @@
   ],
   "cases": [],
   "sites": 1,
-  "sources": 1
+  "sources": 1,
+  "aliases": [
+    "revise a finish estimate when the queue slows down"
+  ],
+  "related": [
+    "UX199",
+    "UX201",
+    "UX525"
+  ],
+  "guidance": "Offer a range when recent throughput can support a prediction. Refresh the range when conditions change and withdraw it when the evidence runs out.",
+  "failures": [
+    {
+      "name": "The original finish time survives a slowdown",
+      "impact": "People plan around a deadline that the job is likely to miss.",
+      "detect": "Reduce the measured processing rate while work remains and compare the estimate to remaining units.",
+      "exception": "A scheduled deadline belongs beside the estimate if the two have different labels.",
+      "repair": "Recalculate from the remaining work and current rate. Show the revised range and what changed.",
+      "test": "Halve the processing rate. Both ends of the remaining-time range should increase.",
+      "areas": [
+        "Trust"
+      ],
+      "severity": "medium"
+    },
+    {
+      "name": "Missing timing data is displayed as zero",
+      "impact": "People leave the page assuming a result is ready.",
+      "detect": "Remove the rate sample and compare remaining work with the displayed finish message.",
+      "exception": "Zero is appropriate after the final item has a confirmed outcome.",
+      "repair": "Represent unavailable rates explicitly and keep the active status separate from the estimate.",
+      "test": "With work outstanding and no valid sample, show that the estimate is unavailable and the job is running.",
+      "areas": [
+        "Accessibility",
+        "Trust"
+      ],
+      "severity": "medium"
+    }
+  ],
+  "web": {
+    "lesson": "Estimate",
+    "purpose": "Offer a range when recent throughput can support a prediction.",
+    "component": "ux-remaining-window",
+    "states": [
+      "Time remaining",
+      "Estimate revised",
+      "Estimate unavailable"
+    ],
+    "keyboard": "Use Tab to reach Slow queue. Choose buttons with Enter or Space. Focus Slow queue and read the revised range, its units and the reason for the change. Avoid announcements for every second.",
+    "exceptions": "A scheduled deadline belongs beside the estimate if the two have different labels.",
+    "steps": [
+      "Check the estimate, then slow the queue or take away its timing sample.",
+      "Blue Cay · Slow queue.",
+      "Remove the timing sample. The survey is still running even when no estimate is available."
+    ]
+  }
 }

@@ -1,6 +1,6 @@
 # AI-UX.tedt.org
 
-AI-UX is a searchable design pattern library for people and coding agents. The catalog includes 557 reference entries, 24 illustrations and 226 entries with review notes. All 226 have interactive comparisons. UX176, UX508 and UX555 cover approvals. UX270, UX283 and UX277 cover privacy. UX166 and UX178 cover permissions. UX230 and UX232 cover citations and evidence. UX253–UX259, UX319 and UX341 cover recovery and multimodal feedback. UX265–UX269, UX271–UX276 and UX280 cover sharing and consent. UX171–UX175, UX177, UX183–UX184 and UX187–UX192 cover supervision and recovery in the photo library. The [print desk](web/press/README.md) adds 21 comparisons, completing all 39 Delegation and permissions entries. [Field notes](web/field/README.md) adds 15 comparisons, completing Data and consent and Feedback and recovery. Treat UX283 and UX284 as retired examples and implement only their UX270 corrections. [Museum labels](web/museum/README.md) adds 25 comparisons and completes Evidence and trust. [Stargazing](web/sky/README.md) covers all 22 Context and personalization patterns. [Workshop access](web/workshop/README.md) covers all 20 Sign-in and security patterns. [Radio production](web/radio/README.md) covers all 29 Agent coordination patterns. [Shopping and payments](web/market/README.md) covers all 21 Shopping and payments patterns. [Design system workflows](web/blueprint/README.md) covers all 12 design system workflows. [Data visualization](web/cycle/README.md) covers all seven data visualization patterns. [Visual feedback](web/glow/README.md) covers nine visual feedback patterns. The other 331 entries remain references. See the [approval guide](web/README.md), [privacy guide](web/privacy/README.md), [permissions guide](web/permissions/README.md), [evidence guide](web/evidence/README.md), [recovery guide](web/recovery/README.md), [sharing guide](web/sharing/README.md) and [photo library guide](web/studio/README.md) for integration and testing instructions.
+AI-UX is a searchable design pattern library for people and coding agents. The catalog includes 557 reference entries, 24 illustrations and 240 entries with review notes. All 240 have interactive comparisons. UX176, UX508 and UX555 cover approvals. UX270, UX283 and UX277 cover privacy. UX166 and UX178 cover permissions. UX230 and UX232 cover citations and evidence. UX253–UX259, UX319 and UX341 cover recovery and multimodal feedback. UX265–UX269, UX271–UX276 and UX280 cover sharing and consent. UX171–UX175, UX177, UX183–UX184 and UX187–UX192 cover supervision and recovery in the photo library. The [print desk](web/press/README.md) adds 21 comparisons, completing all 39 Delegation and permissions entries. [Field notes](web/field/README.md) adds 15 comparisons, completing Data and consent and Feedback and recovery. Treat UX283 and UX284 as retired examples and implement only their UX270 corrections. [Museum labels](web/museum/README.md) adds 25 comparisons and completes Evidence and trust. [Stargazing](web/sky/README.md) covers all 22 Context and personalization patterns. [Workshop access](web/workshop/README.md) covers all 20 Sign-in and security patterns. [Radio production](web/radio/README.md) covers all 29 Agent coordination patterns. [Shopping and payments](web/market/README.md) covers all 21 Shopping and payments patterns. [Design system workflows](web/blueprint/README.md) covers all 12 design system workflows. [Data visualization](web/cycle/README.md) covers all seven data visualization patterns. [Visual feedback](web/glow/README.md) covers nine visual feedback patterns. [Monitoring a run](web/reef/README.md) adds 14 comparisons. The other 317 entries remain references. See the [approval guide](web/README.md), [privacy guide](web/privacy/README.md), [permissions guide](web/permissions/README.md), [evidence guide](web/evidence/README.md), [recovery guide](web/recovery/README.md), [sharing guide](web/sharing/README.md) and [photo library guide](web/studio/README.md) for integration and testing instructions.
 
 ## Local preview
 
@@ -38,82 +38,17 @@ The builder generates permanent pattern pages, Markdown, per-pattern JSON, the f
 
 The candidate uses the central TedT.org header and production indexing settings. The local preview keeps those assets local and blocks indexing. Never put a private preview on an unrestricted host. The read-only GitHub workflow checks builds and has no deployment step.
 
-For browser tests, keep the loopback server running in another terminal. Check the catalog, standalone examples, four integrations and the unpacked component starter. All decisions use fictional data.
+Run the portable tests, the scheduler checks, and the complete local browser review from the project root after building. The runner starts its own loopback server, checks the declared IDs against every browser report and fails if a group is missing. Use `--groups reef` for a partial review. Use `--jobs 2` to run two groups concurrently if resources allow.
 
 ```sh
 npm test --prefix web
-node --test web/privacy/tests/privacy.test.mjs
-node --test web/permissions/tests/permissions.test.mjs
-node --test web/evidence/tests/evidence.test.mjs
-node --test web/recovery/tests/recovery.test.mjs
-node --test web/sharing/tests/sharing.test.mjs
-node --test web/studio/tests/studio.test.mjs
-node --test web/press/tests/press.test.mjs
-node --test web/field/tests/field.test.mjs
-node --test web/museum/tests/museum.test.mjs
-node --test web/sky/tests/sky.test.mjs
-node --test web/workshop/tests/workshop.test.mjs
-node --test web/radio/tests/radio.test.mjs
-node --test web/market/tests/market.test.mjs
-node --test web/blueprint/tests/blueprint.test.mjs
-node --test web/cycle/tests/cycle.test.mjs
-node --test web/glow/tests/glow.test.mjs
+node --test web/*/tests/*.test.mjs
+python3 -m unittest discover -s tools
 web/node_modules/.bin/playwright install chromium webkit
-export NODE_PATH="$PWD/web/node_modules"
-node tests/browser.cjs
-node web/tests/hosts.cjs
-AIUX_BASE=http://127.0.0.1:8641/learn/approval/ node web/tests/hosts.cjs
-node tests/packages.cjs
-node tests/decisions.cjs
-node web/privacy/tests/hosts.cjs
-AIUX_BASE=http://127.0.0.1:8641/learn/privacy/ node web/privacy/tests/hosts.cjs
-node tests/privacy.cjs
-node web/permissions/tests/hosts.cjs
-AIUX_BASE=http://127.0.0.1:8641/learn/permissions/ node web/permissions/tests/hosts.cjs
-node tests/permissions.cjs
-node web/evidence/tests/hosts.cjs
-AIUX_BASE=http://127.0.0.1:8641/learn/evidence/ node web/evidence/tests/hosts.cjs
-node tests/evidence.cjs
-node web/recovery/tests/hosts.cjs
-AIUX_BASE=http://127.0.0.1:8641/learn/recovery/ node web/recovery/tests/hosts.cjs
-node tests/recovery.cjs
-node web/sharing/tests/hosts.cjs
-AIUX_BASE=http://127.0.0.1:8641/learn/sharing/ node web/sharing/tests/hosts.cjs
-node tests/sharing.cjs
-node web/studio/tests/hosts.cjs
-AIUX_BASE=http://127.0.0.1:8641/learn/studio/ node web/studio/tests/hosts.cjs
-node tests/studio.cjs
-node web/press/tests/hosts.cjs
-AIUX_BASE=http://127.0.0.1:8641/learn/press/ node web/press/tests/hosts.cjs
-node tests/press.cjs
-node web/field/tests/hosts.cjs
-AIUX_BASE=http://127.0.0.1:8641/learn/field/ node web/field/tests/hosts.cjs
-node tests/field.cjs
-node web/museum/tests/hosts.cjs
-AIUX_BASE=http://127.0.0.1:8641/learn/museum/ node web/museum/tests/hosts.cjs
-node tests/museum.cjs
-node web/sky/tests/hosts.cjs
-AIUX_BASE=http://127.0.0.1:8641/learn/sky/ node web/sky/tests/hosts.cjs
-node tests/sky.cjs
-node web/workshop/tests/hosts.cjs
-AIUX_BASE=http://127.0.0.1:8641/learn/workshop/ node web/workshop/tests/hosts.cjs
-node tests/workshop.cjs
-node web/radio/tests/hosts.cjs
-AIUX_BASE=http://127.0.0.1:8641/learn/radio/ node web/radio/tests/hosts.cjs
-node tests/radio.cjs
-node web/market/tests/hosts.cjs
-AIUX_BASE=http://127.0.0.1:8641/learn/market/ node web/market/tests/hosts.cjs
-node tests/market.cjs
-node web/blueprint/tests/hosts.cjs
-AIUX_BASE=http://127.0.0.1:8641/learn/blueprint/ node web/blueprint/tests/hosts.cjs
-node tests/blueprint.cjs
-node web/cycle/tests/hosts.cjs
-AIUX_BASE=http://127.0.0.1:8641/learn/cycle/ node web/cycle/tests/hosts.cjs
-node tests/cycle.cjs
-node web/glow/tests/hosts.cjs
-AIUX_BASE=http://127.0.0.1:8641/learn/glow/ node web/glow/tests/hosts.cjs
-node tests/glow.cjs
+python3 tools/web_review.py --output review/browser-summary.json
 ```
+
+The lesson register is `content/lessons.json`. Give a series a unique folder, pattern IDs, a fictional scenario, links and test guidance. Shared host controls, form behavior, event validation and browser checks live in `web/shared`. Only the safe view and guard modules accompany the production controls. Build each downloaded project from its own root to test that it works in isolation.
 
 The optional host rehearsal uses a separately built TedT.org site and the downloaded AI Library archive. Set `HEADER_TEST_BUILD` and `AGENT_ARCHIVE` to those paths before running `node tests/hosts.cjs`. Browser traffic stays on test fixtures.
 
