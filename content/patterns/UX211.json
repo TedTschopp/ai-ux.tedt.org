@@ -34,5 +34,58 @@
   ],
   "cases": [],
   "sites": 2,
-  "sources": 2
+  "sources": 2,
+  "aliases": [
+    "show decisions and changes since the last acknowledged visit"
+  ],
+  "related": [
+    "UX207",
+    "UX209",
+    "UX210"
+  ],
+  "guidance": "Use a catch-up summary after someone was away through several updates. Anchor the interval to their last acknowledged event and lead with unresolved decisions.",
+  "failures": [
+    {
+      "name": "The recap hides a decision under completed work",
+      "impact": "People may leave again without noticing that the next count needs their input.",
+      "detect": "Complete several jobs while one question remains open. Inspect the opening sentence of the recap.",
+      "exception": "A recap with no outstanding decision can begin with completed work.",
+      "repair": "Put the unresolved question and its next action first. Summarize finished activity separately.",
+      "test": "After two completions, the pending species choice is still the first item on return.",
+      "areas": [
+        "Accessibility",
+        "Autonomous agent behavior"
+      ],
+      "severity": "medium"
+    },
+    {
+      "name": "Opening a summary clears events that were never shown",
+      "impact": "A person misses a change that arrived during the review.",
+      "detect": "Append a new update after the recap renders but before acknowledgement, then return.",
+      "exception": "Instant read receipts can apply to messages that were individually presented under a known rule.",
+      "repair": "Acknowledge through the last displayed event only and keep later updates for the next visit.",
+      "test": "Acknowledge events four through six while seven arrives. The next recap includes seven.",
+      "areas": [
+        "Trust"
+      ],
+      "severity": "medium"
+    }
+  ],
+  "web": {
+    "lesson": "Catch-up",
+    "purpose": "Use a catch-up summary after someone was away through several updates.",
+    "component": "ux-return-summary",
+    "states": [
+      "Back at the reserve",
+      "Decision first",
+      "New note retained"
+    ],
+    "keyboard": "Use Tab to reach Open recap. Choose buttons with Enter or Space. Read the time range and decision first. Tab to Acknowledge, then come back and check for new events.",
+    "exceptions": "A recap with no outstanding decision can begin with completed work.",
+    "steps": [
+      "Return after a count finishes. Open the recap, check the outstanding decision and acknowledge what you saw.",
+      "Fen · Open recap.",
+      "Receive a late event during review. Acknowledging the visible recap must leave the unseen event unread."
+    ]
+  }
 }

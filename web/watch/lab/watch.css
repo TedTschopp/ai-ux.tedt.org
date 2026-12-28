@@ -1,0 +1,63 @@
+.watch-lab .lab-tabs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0 6px;padding:6px 0;border-top:1px solid var(--line)}
+.watch-lab .lab-tabs a{justify-content:center;border-radius:5px}
+.watch-lab .lab-tabs a:hover,.watch-lab .lab-tabs a[aria-current]{background:var(--tint)}
+.watch-lab .lab-tabs a[aria-current]::after{left:14px;right:14px;bottom:0;height:3px}
+.watch-lab .lab-tabs a{font-size:14px;min-height:34px;white-space:nowrap}
+.watch-lab .pick{display:none}
+.watch-lab watch-controls,.watch-lab .instruction,.watch-lab .controls label{display:flex;align-items:center}
+.watch-lab watch-controls{gap:12px;grid-column:1/-1;justify-content:space-between;padding:17px 0}
+.watch-lab .instruction{gap:13px;font-size:15px;line-height:1.5}
+.watch-lab .instruction span{flex:none;white-space:nowrap;font:650 13px ui-monospace,monospace;color:var(--blue);border-radius:5px;background:var(--tint);padding:6px 8px}
+.watch-lab .instruction strong{font-weight:570}
+.watch-lab .controls label,.watch-lab .pick{gap:8px;color:var(--dim);font-weight:590;font-size:14px}
+.watch-lab .controls select,.watch-lab .pick select{font:inherit;font-weight:540;min-height:40px;color:var(--ink);background:var(--box);border:1px solid var(--border);border-radius:7px;padding:6px 10px}
+.watch-lab .controls{flex-shrink:0}
+.watch-lab .controls .button{font-size:14px;min-height:40px}
+.watch-lab select:focus-visible{outline:3px solid var(--focus);outline-offset:3px}
+.watch-lab .coverage-link{display:inline-block;font-weight:570;font-size:14px;margin-top:16px}
+.watch-inline{--ux-subtle:var(--subtle);--ux-error:var(--warn);--ux-link:var(--blue)}
+@media(max-width:1100px){
+ .watch-lab .lab-tabs{display:none}
+ .watch-lab .pick{display:flex;align-items:center;border-block-end:1px solid var(--line);padding:0 0 16px}
+ .watch-lab .pick select{max-width:100%;min-width:0}
+}
+@media(max-width:900px){
+ .watch-lab watch-controls{flex-direction:column;align-items:start}
+}
+@media(max-width:735px){
+ .watch-lab .instruction{align-items:baseline;gap:8px;font-size:14px}
+ .watch-lab .instruction span{font-size:12px}
+ .watch-lab .pick select{flex:1}
+ .watch-lab watch-controls{padding-bottom:0}
+ .watch-lab .controls{width:100%}
+ .watch-lab .controls label{margin-right:auto;gap:4px}
+ .watch-lab .controls select{padding-inline:4px;font-size:13px}
+ .watch-lab .controls .button{padding-inline:7px;font-size:13px}
+}
+
+@media(max-width:370px){.watch-lab .controls{gap:6px;flex-wrap:wrap}.watch-lab .controls label{font-size:13px}}
+
+.watch-lab .lab-tabs[hidden],.watch-lab [data-lesson][hidden]{display:none}
+.watch-lab .lab-tabs.collections{border-top:0;background:var(--subtle);border-radius:8px;padding:4px}
+.watch-lab .collections a{font-size:14px;font-weight:620;gap:8px}
+.watch-lab .collections span{font:600 11px ui-monospace,monospace;color:var(--dim)}
+.watch-lab .collections a[aria-current]{color:var(--ink);background:var(--box);box-shadow:0 1px 3px #0518291a}
+.watch-lab .collections a[aria-current]::after{display:none}
+.watch-lab .lab-tabs:not(.collections){border-top:0;display:flex}
+.watch-lab .lab-tabs:not(.collections) a{flex:1}
+@media(max-width:1100px){.watch-lab .lab-tabs:not(.collections){display:none}}
+.watch-lab .lab-tabs a{min-height:42px}
+.watch-lab .lab-intro{margin-bottom:12px}
+@media(max-width:1100px){.watch-lab .collections{display:none}}
+.watch-lab .lab-tabs:not(.collections) a{white-space:normal;text-align:center;line-height:1.25;overflow-wrap:anywhere}
+.watch-inline [data-outcome]{color:var(--dim);font-size:14px}
+
+.watch-lab :is(.controls select,.run-label select,.pick select) {
+ height:44px;min-height:44px;appearance:none;-webkit-appearance:none;
+ padding-inline:11px 31px;background-image:linear-gradient(45deg,transparent 50%,currentColor 50%),linear-gradient(135deg,currentColor 50%,transparent 50%);
+ background-size:5px 5px,5px 5px;background-position:calc(100% - 16px) 51%,calc(100% - 11px) 51%;background-repeat:no-repeat
+}
+.watch-lab .controls .button{min-height:44px}
+@media(max-width:420px){.watch-lab .controls{flex-wrap:wrap}.watch-lab .run-label{width:100%;justify-content:space-between}.watch-lab .run-label select{flex:1;min-width:0}.watch-lab :is(.run-label,.pick) select{font-size:16px}}
+@media(forced-colors:active){.watch-lab :is(.controls select,.run-label select,.pick select){appearance:auto;background-image:none;padding-inline:6px}}
+@media(max-height:960px) and (min-width:920px){.watch-lab .lab-intro{padding-top:16px;margin-bottom:6px;padding-bottom:8px}.watch-lab watch-controls{padding:11px 0}}

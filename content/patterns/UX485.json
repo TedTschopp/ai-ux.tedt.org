@@ -34,5 +34,59 @@
   ],
   "cases": [],
   "sites": 2,
-  "sources": 2
+  "sources": 2,
+  "aliases": [
+    "group repeated sightings without silencing a priority alert"
+  ],
+  "related": [
+    "UX209",
+    "UX210",
+    "UX486"
+  ],
+  "guidance": "Use sensitivity controls when repeated observations can swamp a person’s attention. Group duplicates and explain which signals bypass the chosen threshold.",
+  "failures": [
+    {
+      "name": "An alert storm ignores a chosen threshold",
+      "impact": "People may mute every notification to escape repeated interruptions.",
+      "detect": "Select a higher threshold, replay three updates from the same flock and count separate notices.",
+      "exception": "Distinct events outside the grouping interval may each deserve a notice.",
+      "repair": "Apply the chosen threshold before notifying and combine related events within a stated window.",
+      "test": "Three qualifying updates for one flock produce one grouped notice with the total. Small flocks remain quiet.",
+      "areas": [
+        "Accessibility",
+        "Consent"
+      ],
+      "severity": "medium"
+    },
+    {
+      "name": "A low-noise setting hides a priority warning",
+      "impact": "Suppressing routine activity can also hide a blocked instrument.",
+      "detect": "Raise the ordinary threshold and then inject a designated priority event into a test sink.",
+      "exception": "A channel explicitly muted for every event can suppress warnings if a responsible fallback is defined.",
+      "repair": "Separate ordinary sensitivity from priority routes and show the exception before applying a change.",
+      "test": "A priority sensor warning appears once with its reason even when every small flock stays quiet.",
+      "areas": [
+        "Autonomous agent behavior",
+        "Trust"
+      ],
+      "severity": "medium"
+    }
+  ],
+  "web": {
+    "lesson": "Sensitivity",
+    "purpose": "Use sensitivity controls when repeated observations can swamp a person’s attention.",
+    "component": "ux-alert-threshold",
+    "states": [
+      "Minimum flock size",
+      "One grouped notice",
+      "Priority alert retained"
+    ],
+    "keyboard": "Use Tab to reach Apply and receive sightings. Choose buttons with Enter or Space. Change the minimum with arrow keys and inspect its text value. Confirm that one grouped notice identifies the number of sightings.",
+    "exceptions": "Distinct events outside the grouping interval may each deserve a notice.",
+    "steps": [
+      "Set a minimum flock size. Receive three related sightings and one priority warning.",
+      "Fen · “5” → Apply and receive sightings.",
+      "Raise the threshold and simulate an urgent equipment warning. Its priority rule should remain visible."
+    ]
+  }
 }

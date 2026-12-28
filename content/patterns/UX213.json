@@ -16,5 +16,59 @@
   ],
   "cases": [],
   "sites": 1,
-  "sources": 1
+  "sources": 1,
+  "aliases": [
+    "respect start and end boundaries of an overnight run window"
+  ],
+  "related": [
+    "UX212",
+    "UX214",
+    "UX486"
+  ],
+  "guidance": "Restrict starts to the permitted window when timing matters. Identify the zone, whether the end is inclusive and the next eligible time.",
+  "failures": [
+    {
+      "name": "A window across midnight rejects its second half",
+      "impact": "Work permitted in the early morning is incorrectly deferred for another day.",
+      "detect": "Evaluate a 22∶00–02∶00 rule at 00∶30 in the schedule’s zone.",
+      "exception": "A genuine split-day policy can exclude the early hours if those intervals are separately defined.",
+      "repair": "Normalize the local time and use a wraparound interval with the intended calendar and zone.",
+      "test": "At 00∶30 a window opened at 22∶00 remains eligible until 02∶00.",
+      "areas": [
+        "Autonomous agent behavior",
+        "Trust"
+      ],
+      "severity": "medium"
+    },
+    {
+      "name": "A job starts at the excluded end of a window",
+      "impact": "Work can run during a period reserved for another activity.",
+      "detect": "Inject an event at the exact end and compare both the visible decision and actual scheduler result.",
+      "exception": "A published inclusive endpoint is valid if neighboring windows do not overlap.",
+      "repair": "Use the same start-inclusive and end-exclusive rule in preview and dispatch. Show when the next window opens.",
+      "test": "At 02∶00 an overnight rule ending at 02∶00 rejects the start and identifies 22∶00 as the next opening.",
+      "areas": [
+        "Autonomous agent behavior",
+        "Security"
+      ],
+      "severity": "high"
+    }
+  ],
+  "web": {
+    "lesson": "Run window",
+    "purpose": "Restrict starts to the permitted window when timing matters.",
+    "component": "ux-execution-window",
+    "states": [
+      "Overnight window",
+      "Start permitted",
+      "Wait for opening"
+    ],
+    "keyboard": "Use Tab to reach Try 00∶30. Choose buttons with Enter or Space. Read the allowed range and its zone before selecting a sample time. Verify that the next eligible start is announced for a blocked time.",
+    "exceptions": "A genuine split-day policy can exclude the early hours if those intervals are separately defined.",
+    "steps": [
+      "Check whether a count may begin during an overnight window. Try just after midnight and at the exact end.",
+      "Fen · Try 00∶30.",
+      "Choose the closing instant. A half-open window should defer this start to the next opening."
+    ]
+  }
 }

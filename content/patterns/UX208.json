@@ -79,5 +79,59 @@
   ],
   "cases": [],
   "sites": 4,
-  "sources": 4
+  "sources": 4,
+  "aliases": [
+    "return to running work without losing its owner or controls"
+  ],
+  "related": [
+    "UX206",
+    "UX209",
+    "UX210"
+  ],
+  "guidance": "Keep background jobs discoverable beyond the page that started them. Bind status and available controls to the selected job and its owner.",
+  "failures": [
+    {
+      "name": "Changing pages makes a running job disappear",
+      "impact": "People may start a duplicate job when they cannot locate the first one.",
+      "detect": "Leave the launch view, change pages and look for the same job under its owner.",
+      "exception": "A clearly identified foreground-only task may stop when the user leaves with confirmation.",
+      "repair": "Read the task list from durable job records and provide a route back from the shared navigation.",
+      "test": "Leave and return. The same identifier, live status and owner are visible without another start.",
+      "areas": [
+        "Accessibility",
+        "Autonomous agent behavior"
+      ],
+      "severity": "medium"
+    },
+    {
+      "name": "Pause targets the new occupant of an old row",
+      "impact": "The user can stop a different person’s work.",
+      "detect": "Refresh and sort the list between focus and activation. Compare the requested ID with the selected name.",
+      "exception": "An explicit multi-job pause can affect every named item after review.",
+      "repair": "Use a stable job ID and fresh authorization at activation. Restore focus to the same job after sorting.",
+      "test": "Move the selected job to a different row, then pause it. The other job stays active.",
+      "areas": [
+        "Security",
+        "Autonomous agent behavior"
+      ],
+      "severity": "high"
+    }
+  ],
+  "web": {
+    "lesson": "Task list",
+    "purpose": "Keep background jobs discoverable beyond the page that started them.",
+    "component": "ux-background-list",
+    "states": [
+      "Field log",
+      "Background jobs",
+      "Same job restored"
+    ],
+    "keyboard": "Use Tab to reach Leave field log. Choose buttons with Enter or Space. Use Tab to leave the detail, return through the named task and verify the owner. After reordering, pause by name.",
+    "exceptions": "A clearly identified foreground-only task may stop when the user leaves with confirmation.",
+    "steps": [
+      "Leave the count screen. Return through the background list or pause a job after the list reorders.",
+      "Fen · Leave field log → Return to photo sort.",
+      "Reorder the list before pausing the photo sort. Check that the count keeps running under its original owner."
+    ]
+  }
 }

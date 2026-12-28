@@ -43,5 +43,59 @@
   ],
   "cases": [],
   "sites": 2,
-  "sources": 2
+  "sources": 2,
+  "aliases": [
+    "surface agent decisions ahead of routine status updates"
+  ],
+  "related": [
+    "UX208",
+    "UX210",
+    "UX211"
+  ],
+  "guidance": "Use a shared inbox for several agents when a person must distinguish requests from progress and completed work. Keep the owner, due time and current decision together.",
+  "failures": [
+    {
+      "name": "Routine progress buries the only decision",
+      "impact": "A blocked count can miss its deadline while low-priority updates fill the first screen.",
+      "detect": "Add several progress reports behind a pending review and inspect the first visible and first spoken row.",
+      "exception": "A chronological activity log may preserve time order if actionable requests have a separate entry point.",
+      "repair": "Group by required action before freshness and retain the owner and due time for each unresolved request.",
+      "test": "Add three progress messages. The same unresolved request is first with its original due time.",
+      "areas": [
+        "Accessibility",
+        "Autonomous agent behavior"
+      ],
+      "severity": "medium"
+    },
+    {
+      "name": "A reassigned request still accepts the old reviewer’s answer",
+      "impact": "A decision can be applied by someone who no longer owns it.",
+      "detect": "Transfer the review after opening the inbox and submit the older response against a fake service.",
+      "exception": "A delegated backup reviewer may respond if current policy explicitly grants that access.",
+      "repair": "Check the active assignee and request revision before accepting the decision. Refresh stale replies as drafts.",
+      "test": "Transfer the task, then answer the original form. It must leave the question open for its new owner.",
+      "areas": [
+        "Security",
+        "Autonomous agent behavior"
+      ],
+      "severity": "high"
+    }
+  ],
+  "web": {
+    "lesson": "Inbox",
+    "purpose": "Use a shared inbox for several agents when a person must distinguish requests from progress and completed work.",
+    "component": "ux-agent-inbox",
+    "states": [
+      "Calls for attention",
+      "Decision first",
+      "New owner must reply"
+    ],
+    "keyboard": "Use Tab to reach Add three updates. Choose buttons with Enter or Space. Move through the inbox in reading order. Verify the decision comes first and focus stays with that request after refresh.",
+    "exceptions": "A chronological activity log may preserve time order if actionable requests have a separate entry point.",
+    "steps": [
+      "Open the field team’s inbox. Add routine updates or answer the request after its owner changes.",
+      "Fen · Add three updates.",
+      "Change who owns the decision just before replying. A previous reviewer should no longer be able to resolve it."
+    ]
+  }
 }

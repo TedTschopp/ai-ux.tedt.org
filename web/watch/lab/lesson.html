@@ -1,0 +1,54 @@
+<div class="approval-lab watch-lab">
+  <div class="lab-intro">
+    <div><div class="lab-crumb"><a data-catalog href="../index.html">← Learn</a><span>Interactive comparison</span></div>
+    <h1>Manage a bird count<span class="period">.</span></h1>
+    <p>Use one of two sample reserves. Compare how each view handles the same sighting, request or schedule.</p></div>
+    <label class="run-label">Run with
+      <select id="framework"><option value="javascript">Plain JavaScript</option><option value="react">React</option><option value="angular">Angular</option><option value="vue">Vue</option></select>
+    </label>
+  </div>
+  <nav class="lab-tabs collections" aria-label="Lesson groups">
+    <a data-group="0" href="?pattern=UX205"><span>01</span>Follow the count</a>
+    <a data-group="1" href="?pattern=UX209"><span>02</span>Return to work</a>
+    <a data-group="2" href="?pattern=UX212"><span>03</span>Set a schedule</a>
+  </nav>
+  <nav class="lab-tabs" aria-label="Background tasks lessons">
+    <a data-lesson="UX205" href="?pattern=UX205">Evidence</a>
+    <a data-lesson="UX206" href="?pattern=UX206">Replay</a>
+    <a data-lesson="UX207" href="?pattern=UX207">History</a>
+    <a data-lesson="UX208" href="?pattern=UX208">Task list</a>
+    <a data-lesson="UX209" href="?pattern=UX209" hidden>Inbox</a>
+    <a data-lesson="UX210" href="?pattern=UX210" hidden>Completion alert</a>
+    <a data-lesson="UX211" href="?pattern=UX211" hidden>Catch-up</a>
+    <a data-lesson="UX485" href="?pattern=UX485" hidden>Sensitivity</a>
+    <a data-lesson="UX212" href="?pattern=UX212" hidden>Schedule</a>
+    <a data-lesson="UX213" href="?pattern=UX213" hidden>Run window</a>
+    <a data-lesson="UX214" href="?pattern=UX214" hidden>Capacity</a>
+    <a data-lesson="UX486" href="?pattern=UX486" hidden>Location rule</a>
+  </nav>
+  <label class="pick">Lesson<select id="lesson">
+    <optgroup label="Follow the count"><option value="UX205">Evidence</option><option value="UX206">Replay</option><option value="UX207">History</option><option value="UX208">Task list</option></optgroup>
+    <optgroup label="Return to work"><option value="UX209">Inbox</option><option value="UX210">Completion alert</option><option value="UX211">Catch-up</option><option value="UX485">Sensitivity</option></optgroup>
+    <optgroup label="Set a schedule"><option value="UX212">Schedule</option><option value="UX213">Run window</option><option value="UX214">Capacity</option><option value="UX486">Location rule</option></optgroup>
+  </select></label>
+  <section aria-labelledby="case-title" class="scenario">
+    <h2 class="visually" id="case-title">Compare background tasks</h2>
+    <div id="runtime"></div>
+    <noscript><p>Enable JavaScript to try the examples. The written guidance is available below.</p></noscript>
+    <details class="event-log"><summary>Action history <span id="step-count">0</span></summary>
+      <ol id="events"></ol></details>
+    <div class="lab-foot"><span>Simulation · Fictional nature reserves</span><span id="host-version"></span></div>
+  </section>
+  <a class="coverage-link" data-catalog href="../../coverage/index.html">Web coverage for all 557 patterns →</a>
+  @@notes@@
+  <section class="code-area" id="reuse" aria-label="Reusable controls">
+    <div class="code-head"><div><h2>Use these components</h2>
+      <p>Preserve the identity of the observation and its owner as people move between views. Use the controls with your own task service.</p></div>
+      <div class="lab-downloads"><a data-catalog class="button primary" href="../../downloads/watch-components.zip" download>↓ Components</a>
+      <a data-catalog class="button" href="../../downloads/watch-examples.zip" download>↓ Example apps</a></div>
+    </div>
+    @@examples@@
+    <p class="fine">Every sighting, alert, clock change and location event is simulated. The example never requests access to notifications or location.</p>
+    <a href="@@assets@@notices.txt">Third-party notices</a>
+  </section>
+</div>

@@ -67,5 +67,59 @@
     }
   ],
   "sites": 4,
-  "sources": 4
+  "sources": 4,
+  "aliases": [
+    "preview a recurring task and cancel its next occurrence"
+  ],
+  "related": [
+    "UX213",
+    "UX214",
+    "UX486"
+  ],
+  "guidance": "Use a recurring schedule for repeated work that can run without a person present. Show the time zone, repeat rule and next occurrence before saving.",
+  "failures": [
+    {
+      "name": "Changing a schedule creates a duplicate run",
+      "impact": "Two workers can start the same count and spend the allowance twice.",
+      "detect": "Edit the next start while a prior alarm is pending. Inspect the active trigger identifiers and times.",
+      "exception": "A second independent schedule is valid when it was explicitly created and named.",
+      "repair": "Replace the existing rule under one stable identity. Show the next start in the schedule’s declared zone.",
+      "test": "Change the hour and apply it once. Only one daily rule remains and the earlier trigger is obsolete.",
+      "areas": [
+        "Autonomous agent behavior",
+        "Consent"
+      ],
+      "severity": "medium"
+    },
+    {
+      "name": "A disabled schedule starts one more job",
+      "impact": "Background work continues after the person has withdrawn permission.",
+      "detect": "Turn off the schedule while one trigger is already queued and let that trigger reach the worker.",
+      "exception": "A job already in execution might need a separate Stop action with its state clearly shown.",
+      "repair": "Invalidate pending occurrences and recheck enablement and revision immediately before starting.",
+      "test": "Disable the rule, deliver its old occurrence and verify zero starts and no next run.",
+      "areas": [
+        "Autonomous agent behavior",
+        "Consent"
+      ],
+      "severity": "high"
+    }
+  ],
+  "web": {
+    "lesson": "Schedule",
+    "purpose": "Use a recurring schedule for repeated work that can run without a person present.",
+    "component": "ux-task-schedule",
+    "states": [
+      "Daily count",
+      "Review next start",
+      "One daily rule"
+    ],
+    "keyboard": "Use Tab to reach Preview change. Choose buttons with Enter or Space. Use the time selector with the keyboard, inspect the next occurrence and tab to Apply or Turn off. Verify the disabled state in text.",
+    "exceptions": "A second independent schedule is valid when it was explicitly created and named.",
+    "steps": [
+      "Move the morning count to a different hour. Preview the new time, then apply it or turn off the schedule.",
+      "Fen · “08∶00” → Preview change → Apply time.",
+      "Turn off the schedule before a queued event arrives. A stale trigger must leave the count stopped."
+    ]
+  }
 }

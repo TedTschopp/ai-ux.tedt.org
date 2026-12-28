@@ -95,7 +95,11 @@ module.exports=(group,ids,paths,starter)=>{
      }
      await root.locator('button[data-action="'+key+'"]').press('Enter');
     }
-    assert.equal(await root.locator('.title').innerText(),c[1]);
+    // Frameworks may render on the next frame after Enter. Verify the resulting
+    // state once it is visible and still require an exact title.
+    const title=root.locator('.title');
+    await title.filter({hasText:c[1]}).waitFor({state:'visible'});
+    assert.equal(await title.innerText(),c[1]);
    };
    for(const [width,theme] of [[1366,'light'],[390,'dark']]){
     await p.emulateMedia({colorScheme:theme});await p.setViewportSize({width,height:880});

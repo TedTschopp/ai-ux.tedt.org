@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Manage a bird count · Local example</title>
+<style>
+ body{max-width:36rem;margin:8vh auto;padding:0 1rem;font:16px/1.45 system-ui;color:#142c45;background:#f2f6fa}
+ h1{font-size:1.7rem}p{margin:1rem 0}main{--ux-action:#174b51;--ux-focus:#853700}
+</style>
+<main><h1>Manage a bird count</h1><p>Local simulation · Fictional nature reserves</p>
+<ux-research-trail></ux-research-trail></main>
+<script type="module">
+ import './controls.js';
+ import {createWatch,evidence} from './state.js';
+ const node=document.querySelector('ux-research-trail');
+ const flow=createWatch('UX205');
+ const claim={source:'H9',revision:1};
+ let observations=[];
+ function render(){
+  const row=evidence(claim,observations);
+  node.model=flow.present(claim.source,{
+   title:!row?'Count awaiting evidence':row.changed?'Correction linked':'Evidence attached',
+   detail:!row?'Check the note before sharing.':row.changed?'Review the new count before sharing.':'The count is tied to note '+row.id+'.',
+   label:'Local example',display:{frame:row?'Note '+row.id+' · v'+row.revision:'Heron count',
+    source:row?['Show evidence',row.value+' herons in the reeds.']:null,open:!!row?.changed},
+   actions:!row?[{key:'attach',label:'Attach evidence'}]:row.changed?[{key:'reset',label:'Start over'}]:[{key:'check',label:'Apply correction'}]
+  });
+ }
+ node.addEventListener('ux-watch',e=>{
+  const cmd=flow.accept(e.detail);if(!cmd)return;
+  if(cmd.action==='reset')observations=[];
+  else if(cmd.action==='attach')observations.push({id:'H9',revision:1,value:7});
+  else observations.push({id:'H9',revision:2,value:6});
+  render();
+ });
+ render();
+</script>

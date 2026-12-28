@@ -61,5 +61,59 @@
   ],
   "cases": [],
   "sites": 5,
-  "sources": 5
+  "sources": 5,
+  "aliases": [
+    "audit who changed a record and what actually succeeded"
+  ],
+  "related": [
+    "UX205",
+    "UX206",
+    "UX211"
+  ],
+  "guidance": "Use an activity history for changes whose actor, order or outcome matters. Record each event once with a stable identity and a clear result.",
+  "failures": [
+    {
+      "name": "A failed edit appears in history as a successful change",
+      "impact": "An investigator can blame the wrong person or use a value that was never saved.",
+      "detect": "Reject a staged update and compare its history entry with the actual stored count.",
+      "exception": "An attempted operation can appear in an audit history if its result is explicit.",
+      "repair": "Keep actor, timestamp and outcome on each event and derive current state from confirmed events.",
+      "test": "Reject the edit. The attempt is attributed to its actor and the confirmed count stays unchanged.",
+      "areas": [
+        "Security",
+        "Trust"
+      ],
+      "severity": "medium"
+    },
+    {
+      "name": "Delivery order rewrites the event sequence",
+      "impact": "An older acknowledgement can erase a newer change or invert responsibility.",
+      "detect": "Send the same two events in opposite orders with different sequence numbers and identical display times.",
+      "exception": "A log labeled arrival order may sort by receipt time if source chronology is available separately.",
+      "repair": "Order by the authoritative sequence and deduplicate by ID. Preserve both event time and actor.",
+      "test": "An older event arrives last. The newest confirmed state remains current and the history shows both events once.",
+      "areas": [
+        "Autonomous agent behavior",
+        "Trust"
+      ],
+      "severity": "medium"
+    }
+  ],
+  "web": {
+    "lesson": "History",
+    "purpose": "Use an activity history for changes whose actor, order or outcome matters.",
+    "component": "ux-event-history",
+    "states": [
+      "Count history",
+      "Rejected change logged",
+      "Latest count retained"
+    ],
+    "keyboard": "Use Tab to reach Reject a change. Choose buttons with Enter or Space. Read the event labels and times in sequence. After a late event arrives, check the current row and its actor without relying on color.",
+    "exceptions": "An attempted operation can appear in an audit history if its result is explicit.",
+    "steps": [
+      "Review two sightings with similar timestamps. Add a failed change or a late confirmation.",
+      "Fen · Reject a change.",
+      "Record a rejected correction. The event should remain visible without changing the last confirmed count."
+    ]
+  }
 }

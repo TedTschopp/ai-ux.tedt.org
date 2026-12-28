@@ -34,5 +34,59 @@
   ],
   "cases": [],
   "sites": 3,
-  "sources": 3
+  "sources": 3,
+  "aliases": [
+    "request one completion alert that opens the correct result"
+  ],
+  "related": [
+    "UX208",
+    "UX211",
+    "UX485"
+  ],
+  "guidance": "Offer a completion alert for long work that can finish while the user is away. Keep opt-in specific, reversible and linked to the correct result.",
+  "failures": [
+    {
+      "name": "An alert fires after the person opted out",
+      "impact": "Unexpected notifications can reveal private activity on a shared device.",
+      "detect": "Opt in, revoke the choice before completion and inspect the outgoing event queue using a test sink.",
+      "exception": "A mandatory operational notice may follow separate disclosed rules outside optional job updates.",
+      "repair": "Recheck consent at delivery and cancel pending messages when the choice is withdrawn.",
+      "test": "Complete the job after revocation. The alert sink stays empty and the result remains accessible.",
+      "areas": [
+        "Consent",
+        "Privacy"
+      ],
+      "severity": "high"
+    },
+    {
+      "name": "A completion alert opens the last viewed job",
+      "impact": "People may mistake an unrelated result for the completed assignment.",
+      "detect": "Leave two jobs active and follow the first job’s alert after opening the second.",
+      "exception": "A shared inbox is a reasonable fallback when the named result is no longer available and the reason is clear.",
+      "repair": "Deep-link by immutable job ID, deduplicate completion events and check current access on return.",
+      "test": "Complete the first job twice while a second is selected. One alert opens the first result.",
+      "areas": [
+        "Autonomous agent behavior",
+        "Trust"
+      ],
+      "severity": "medium"
+    }
+  ],
+  "web": {
+    "lesson": "Completion alert",
+    "purpose": "Offer a completion alert for long work that can finish while the user is away.",
+    "component": "ux-completion-notice",
+    "states": [
+      "One optional alert",
+      "Reading another job",
+      "Quiet completion"
+    ],
+    "keyboard": "Use Tab to reach Leave count. Choose buttons with Enter or Space. Use Space to change the notification choice and Tab to leave the count. Open the simulated alert or return through the task list.",
+    "exceptions": "A mandatory operational notice may follow separate disclosed rules outside optional job updates.",
+    "steps": [
+      "Choose whether to receive a completion alert. Leave the count, then finish it while another job is active.",
+      "Fen · “True” → Leave count → Turn off and finish.",
+      "Turn alerts off before the result arrives. Verify the result stays available without an alert."
+    ]
+  }
 }

@@ -16,5 +16,59 @@
   ],
   "cases": [],
   "sites": 1,
-  "sources": 1
+  "sources": 1,
+  "aliases": [
+    "fit a scheduled job under a shared hourly limit"
+  ],
+  "related": [
+    "UX212",
+    "UX213",
+    "UX208"
+  ],
+  "guidance": "Compare total scheduled demand with a shared limit before committing a time. Preview alternatives and check the selected slot again at reservation.",
+  "failures": [
+    {
+      "name": "The capacity chart counts only the new request",
+      "impact": "Several individually small jobs can overload the same time slot.",
+      "detect": "Schedule a two-unit count on top of three units already booked under a four-unit limit.",
+      "exception": "A display explicitly labeled incremental demand may omit existing work if the total is also shown.",
+      "repair": "Add existing and requested demand in the same unit before enabling a reservation. Offer an hour that fits.",
+      "test": "Three plus two exceeds four. The overloaded hour stays unbooked and the next valid hour is offered.",
+      "areas": [
+        "Autonomous agent behavior",
+        "Trust"
+      ],
+      "severity": "medium"
+    },
+    {
+      "name": "A preview consumes a slot after capacity changes",
+      "impact": "Two operators can both claim the last available capacity.",
+      "detect": "Select an available hour, book the remaining space from a second fixture and confirm the old preview.",
+      "exception": "A live reservation with a valid hold can guarantee a slot until its stated expiration.",
+      "repair": "Revalidate availability and revision atomically at booking. Preserve the proposal if the slot is gone.",
+      "test": "A concurrent reservation fills the hour. Confirmation offers another time and does not overbook.",
+      "areas": [
+        "Autonomous agent behavior",
+        "Security"
+      ],
+      "severity": "high"
+    }
+  ],
+  "web": {
+    "lesson": "Capacity",
+    "purpose": "Compare total scheduled demand with a shared limit before committing a time.",
+    "component": "ux-capacity-plan",
+    "states": [
+      "Choose a count time",
+      "Eight is over capacity",
+      "Reservation held back"
+    ],
+    "keyboard": "Use Tab to reach Try eight. Choose buttons with Enter or Space. Choose a time from the named options, read proposed usage and use the move action without dragging a bar. Check the revised hour in text.",
+    "exceptions": "A display explicitly labeled incremental demand may omit existing work if the total is also shown.",
+    "steps": [
+      "Place a two-unit count on the capacity chart. Test an overloaded slot or reserve the next available hour.",
+      "Fen · Try eight.",
+      "Add another booking between preview and confirmation. The old preview must not count as a reservation."
+    ]
+  }
 }

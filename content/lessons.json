@@ -1,5 +1,5 @@
 {
-  "version": "0.19.1",
+  "version": "0.20.1",
   "series": [
     {
       "group": "reef",
@@ -38,6 +38,44 @@
         [
           "UX510",
           "Review a blocked step"
+        ]
+      ]
+    },
+    {
+      "group": "watch",
+      "label": "Background tasks",
+      "title": "Manage a bird count",
+      "question": "What changed while you were away?",
+      "situation": "a fictional bird count",
+      "description": "Follow a bird count while the team works in the background. Replay an observation, catch up on decisions and plan a second count.",
+      "agents": "Trace task IDs through background changes and retries. Test quiet hours, conflicting schedules and permission changes without notifying or locating anyone.",
+      "limits": "Schedules, activity, location and notifications use local fixtures. Verify the real scheduler, time zone rules, device permissions and alert delivery separately.",
+      "ids": [
+        "UX205",
+        "UX206",
+        "UX207",
+        "UX208",
+        "UX209",
+        "UX210",
+        "UX211",
+        "UX485",
+        "UX212",
+        "UX213",
+        "UX214",
+        "UX486"
+      ],
+      "links": [
+        [
+          "UX205",
+          "Follow a finding"
+        ],
+        [
+          "UX211",
+          "Catch up"
+        ],
+        [
+          "UX214",
+          "Move a count"
         ]
       ]
     }

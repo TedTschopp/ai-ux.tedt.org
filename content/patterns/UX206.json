@@ -61,5 +61,59 @@
   ],
   "cases": [],
   "sites": 3,
-  "sources": 3
+  "sources": 3,
+  "aliases": [
+    "inspect an earlier screen without repeating live actions"
+  ],
+  "related": [
+    "UX205",
+    "UX207",
+    "UX208"
+  ],
+  "guidance": "Offer replay when people need to inspect earlier actions without disturbing live execution. Label past frames and expose the way back to the current state.",
+  "failures": [
+    {
+      "name": "Playing a recorded action repeats its effect",
+      "impact": "A replay can submit an observation twice or repeat a much more consequential action.",
+      "detect": "Replace the write endpoint with a counter and replay a recorded save without granting write access.",
+      "exception": "An explicitly authorized replay in a separate sandbox may execute actions against disposable state.",
+      "repair": "Render immutable snapshots in a read-only viewer and keep their controls separate from live commands.",
+      "test": "Step back past a save and forward through it. The live write counter stays constant.",
+      "areas": [
+        "Autonomous agent behavior",
+        "Security"
+      ],
+      "severity": "high"
+    },
+    {
+      "name": "A historical frame is indistinguishable from live work",
+      "impact": "A reviewer may react to an old error or miss a new one.",
+      "detect": "Pause playback, deliver a live event and inspect the timestamp, mode label and return control.",
+      "exception": "A standalone recording identified as archival does not need a connection to live state.",
+      "repair": "Separate the playback cursor from the live tail and label the frame and unread updates in text.",
+      "test": "Deliver a new event while paused. The chosen frame stays put, an update is indicated and Return live shows the latest frame.",
+      "areas": [
+        "Accessibility",
+        "Trust"
+      ],
+      "severity": "medium"
+    }
+  ],
+  "web": {
+    "lesson": "Replay",
+    "purpose": "Offer replay when people need to inspect earlier actions without disturbing live execution.",
+    "component": "ux-action-replay",
+    "states": [
+      "Live view",
+      "Reviewing the past",
+      "One live write"
+    ],
+    "keyboard": "Use Tab to reach Step back. Choose buttons with Enter or Space. Use keyboard controls to step back and return live. Confirm that no second observation is added when the trace moves.",
+    "exceptions": "An explicitly authorized replay in a separate sandbox may execute actions against disposable state.",
+    "steps": [
+      "Replay the previous observation. Return to live work or receive a newer sighting while paused.",
+      "Fen · Step back → Replay save.",
+      "Stay on an older frame and advance the live count. The replay remains still and offers a return to the latest frame."
+    ]
+  }
 }

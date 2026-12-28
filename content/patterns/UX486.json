@@ -16,5 +16,59 @@
   ],
   "cases": [],
   "sites": 1,
-  "sources": 1
+  "sources": 1,
+  "aliases": [
+    "allow one arrival event within a chosen area and revoke it"
+  ],
+  "related": [
+    "UX212",
+    "UX213",
+    "UX485"
+  ],
+  "guidance": "Use a location trigger only when crossing a selected boundary is meaningful and authorized. Explain the direction, area and action and keep the rule easy to disable.",
+  "failures": [
+    {
+      "name": "A location rule stays active after permission is withdrawn",
+      "impact": "An unwanted task can reveal a visit after tracking was turned off.",
+      "detect": "Revoke the simulated location permission between arming and arrival. Inspect pending commands and stored observations.",
+      "exception": "A purely manual check-in can continue without background location access when clearly separated.",
+      "repair": "Recheck the rule and current permission at the event boundary and invalidate queued triggers on revocation.",
+      "test": "Withdraw permission, then simulate arrival. No action starts or stores a location event.",
+      "areas": [
+        "Privacy",
+        "Consent"
+      ],
+      "severity": "high"
+    },
+    {
+      "name": "Each position sample counts as a fresh arrival",
+      "impact": "An ordinary pause inside a reserve can cause many duplicate tasks.",
+      "detect": "Send outside, inside, inside and outside samples for the same boundary and count starts.",
+      "exception": "An explicitly recurring presence check can report several samples if the interval and purpose are clear.",
+      "repair": "Track transitions for the selected area and direction. Suppress repeats until a verified exit resets the state.",
+      "test": "One entry and two inside samples yield one run. A different area cannot rearm the selected rule.",
+      "areas": [
+        "Autonomous agent behavior",
+        "Privacy"
+      ],
+      "severity": "medium"
+    }
+  ],
+  "web": {
+    "lesson": "Location rule",
+    "purpose": "Use a location trigger only when crossing a selected boundary is meaningful and authorized.",
+    "component": "ux-location-trigger",
+    "states": [
+      "Choose a boundary",
+      "Sample rule armed",
+      "Permission withdrawn"
+    ],
+    "keyboard": "Use Tab to reach Enable sample rule. Choose buttons with Enter or Space. Enable the sample rule by keyboard. Read the selected area and direction, then check the status after a simulated entry or revocation.",
+    "exceptions": "A purely manual check-in can continue without background location access when clearly separated.",
+    "steps": [
+      "Choose a reserve and enable an arrival rule. Simulate repeated arrival or withdraw permission before entry.",
+      "Fen · “arrival” → Enable sample rule → Revoke and cross.",
+      "Revoke permission before arrival. Check the local event counter without using the device’s actual location."
+    ]
+  }
 }
