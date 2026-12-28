@@ -34,5 +34,59 @@
   ],
   "cases": [],
   "sites": 3,
-  "sources": 3
+  "sources": 3,
+  "aliases": [
+    "check available credits after a concurrent hold"
+  ],
+  "related": [
+    "UX215",
+    "UX216",
+    "UX219"
+  ],
+  "guidance": "Place spendable credits and the current action cost together. Include outstanding holds and recheck the current account before the consuming action.",
+  "failures": [
+    {
+      "name": "A held balance can be spent a second time",
+      "impact": "Two sessions can jointly commit more than the account has.",
+      "detect": "Simulate a pending reservation elsewhere after the action became available.",
+      "exception": "Some services apply holds immediately to the displayed net balance. Avoid subtracting them twice.",
+      "repair": "Report available credits after unsettled holds and reserve atomically against the current revision.",
+      "test": "Reserve seven of ten credits elsewhere and try an eight-credit print. It remains unsubmitted.",
+      "areas": [
+        "Autonomous agent behavior",
+        "Trust"
+      ],
+      "severity": "high"
+    },
+    {
+      "name": "Offline mode silently reuses the last good balance",
+      "impact": "A cached display can look like permission to consume a resource.",
+      "detect": "Interrupt balance retrieval, then inspect the active action and the recorded start count.",
+      "exception": "A labeled historic balance can remain visible for comparison if it cannot authorize spending.",
+      "repair": "Mark availability unknown and provide a refresh action. Require a current response before sending the request.",
+      "test": "Lose the live balance and try to start. No work begins. Refresh restores the verified amount.",
+      "areas": [
+        "Consent",
+        "Trust"
+      ],
+      "severity": "medium"
+    }
+  ],
+  "web": {
+    "lesson": "Balance",
+    "purpose": "Place spendable credits and the current action cost together.",
+    "component": "ux-available-credits",
+    "states": [
+      "Print one image",
+      "Seven credits held",
+      "Hold respected"
+    ],
+    "keyboard": "Use Tab to reach Reserve seven elsewhere. Choose buttons with Enter or Space. Compare balance, holds and cost before invoking the action. Reach a recovery option when the balance is missing or too small.",
+    "exceptions": "Some services apply holds immediately to the displayed net balance. Avoid subtracting them twice.",
+    "steps": [
+      "Inspect the balance beside the print action. Reserve credits elsewhere or let the sample balance go offline.",
+      "Ridge · Reserve seven elsewhere → Try print · 8 credits.",
+      "Reserve units in another session, then try the original action. Count starts and inspect the recovery message."
+    ]
+  }
 }

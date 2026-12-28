@@ -43,5 +43,59 @@
   ],
   "cases": [],
   "sites": 3,
-  "sources": 3
+  "sources": 3,
+  "aliases": [
+    "track a live credit allowance without counting the same charge twice"
+  ],
+  "related": [
+    "UX217",
+    "UX218",
+    "UX219"
+  ],
+  "guidance": "Keep a live meter beside work that can consume a limited resource. Include the unit, the amount left and a way to stop before the next charge.",
+  "failures": [
+    {
+      "name": "Redelivery consumes the same allowance twice",
+      "impact": "A duplicate event can make a funded job look over budget.",
+      "detect": "Deliver an identical usage record twice with the same account and receipt ID.",
+      "exception": "Two adjacent exposures can cost the same amount while having distinct receipt IDs.",
+      "repair": "Reconcile unique receipts within the current account. Hold conflicting duplicates for review.",
+      "test": "Deliver one receipt twice. The used and available totals change once.",
+      "areas": [
+        "Autonomous agent behavior",
+        "Trust"
+      ],
+      "severity": "medium"
+    },
+    {
+      "name": "The next step runs through the displayed cap",
+      "impact": "An unattended run can exhaust an allowance before a person can stop it.",
+      "detect": "Start a step whose quoted cost exceeds the indicated balance and watch the dispatch counter.",
+      "exception": "An explicitly authorized overdraft may permit more work when its terms and limit are visible.",
+      "repair": "Check the remaining balance at dispatch. Pause before a step that cannot fit and offer a smaller scope.",
+      "test": "Request five credits with four available. No job starts until the scope fits.",
+      "areas": [
+        "Autonomous agent behavior",
+        "Consent"
+      ],
+      "severity": "high"
+    }
+  ],
+  "web": {
+    "lesson": "Live meter",
+    "purpose": "Keep a live meter beside work that can consume a limited resource.",
+    "component": "ux-credit-meter",
+    "states": [
+      "Ready for an exposure",
+      "Exposure processed",
+      "Receipt counted once"
+    ],
+    "keyboard": "Use Tab to reach Process one · 4 credits. Choose buttons with Enter or Space. Read the current value and remaining allowance in text. Confirm that Pause prevents another exposure and a duplicate receipt makes no extra announcement of consumption.",
+    "exceptions": "Two adjacent exposures can cost the same amount while having distinct receipt IDs.",
+    "steps": [
+      "Add an exposure. Deliver its receipt again or request work that would cross the remaining allowance.",
+      "Ridge · Process one · 4 credits → Repeat usage receipt.",
+      "Try the larger exposure at the limit. Verify that the meter stays put and the job offers a smaller run."
+    ]
+  }
 }

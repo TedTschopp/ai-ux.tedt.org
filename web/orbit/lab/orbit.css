@@ -1,0 +1,63 @@
+.orbit-lab .lab-tabs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0 6px;padding:6px 0;border-top:1px solid var(--line)}
+.orbit-lab .lab-tabs a{justify-content:center;border-radius:5px}
+.orbit-lab .lab-tabs a:hover,.orbit-lab .lab-tabs a[aria-current]{background:var(--tint)}
+.orbit-lab .lab-tabs a[aria-current]::after{left:14px;right:14px;bottom:0;height:3px}
+.orbit-lab .lab-tabs a{font-size:14px;min-height:34px;white-space:nowrap}
+.orbit-lab .pick{display:none}
+.orbit-lab orbit-controls,.orbit-lab .instruction,.orbit-lab .controls label{display:flex;align-items:center}
+.orbit-lab orbit-controls{gap:12px;grid-column:1/-1;justify-content:space-between;padding:17px 0}
+.orbit-lab .instruction{gap:13px;font-size:15px;line-height:1.5}
+.orbit-lab .instruction span{flex:none;white-space:nowrap;font:650 13px ui-monospace,monospace;color:var(--blue);border-radius:5px;background:var(--tint);padding:6px 8px}
+.orbit-lab .instruction strong{font-weight:570}
+.orbit-lab .controls label,.orbit-lab .pick{gap:8px;color:var(--dim);font-weight:590;font-size:14px}
+.orbit-lab .controls select,.orbit-lab .pick select{font:inherit;font-weight:540;min-height:40px;color:var(--ink);background:var(--box);border:1px solid var(--border);border-radius:7px;padding:6px 10px}
+.orbit-lab .controls{flex-shrink:0}
+.orbit-lab .controls .button{font-size:14px;min-height:40px}
+.orbit-lab select:focus-visible{outline:3px solid var(--focus);outline-offset:3px}
+.orbit-lab .coverage-link{display:inline-block;font-weight:570;font-size:14px;margin-top:16px}
+.orbit-inline{--ux-subtle:var(--subtle);--ux-error:var(--warn);--ux-link:var(--blue)}
+@media(max-width:1100px){
+ .orbit-lab .lab-tabs{display:none}
+ .orbit-lab .pick{display:flex;align-items:center;border-block-end:1px solid var(--line);padding:0 0 16px}
+ .orbit-lab .pick select{max-width:100%;min-width:0}
+}
+@media(max-width:900px){
+ .orbit-lab orbit-controls{flex-direction:column;align-items:start}
+}
+@media(max-width:735px){
+ .orbit-lab .instruction{align-items:baseline;gap:8px;font-size:14px}
+ .orbit-lab .instruction span{font-size:12px}
+ .orbit-lab .pick select{flex:1}
+ .orbit-lab orbit-controls{padding-bottom:0}
+ .orbit-lab .controls{width:100%}
+ .orbit-lab .controls label{margin-right:auto;gap:4px}
+ .orbit-lab .controls select{padding-inline:4px;font-size:13px}
+ .orbit-lab .controls .button{padding-inline:7px;font-size:13px}
+}
+
+@media(max-width:370px){.orbit-lab .controls{gap:6px;flex-wrap:wrap}.orbit-lab .controls label{font-size:13px}}
+
+.orbit-lab .lab-tabs[hidden],.orbit-lab [data-lesson][hidden]{display:none}
+.orbit-lab .lab-tabs.collections{border-top:0;background:var(--subtle);border-radius:8px;padding:4px}
+.orbit-lab .collections a{font-size:14px;font-weight:620;gap:8px}
+.orbit-lab .collections span{font:600 11px ui-monospace,monospace;color:var(--dim)}
+.orbit-lab .collections a[aria-current]{color:var(--ink);background:var(--box);box-shadow:0 1px 3px #0518291a}
+.orbit-lab .collections a[aria-current]::after{display:none}
+.orbit-lab .lab-tabs:not(.collections){border-top:0;display:flex}
+.orbit-lab .lab-tabs:not(.collections) a{flex:1}
+@media(max-width:1100px){.orbit-lab .lab-tabs:not(.collections){display:none}}
+.orbit-lab .lab-tabs a{min-height:42px}
+.orbit-lab .lab-intro{margin-bottom:12px}
+@media(max-width:1100px){.orbit-lab .collections{display:none}}
+.orbit-lab .lab-tabs:not(.collections) a{white-space:normal;text-align:center;line-height:1.25;overflow-wrap:anywhere}
+.orbit-inline [data-outcome]{color:var(--dim);font-size:14px}
+
+.orbit-lab :is(.controls select,.run-label select,.pick select) {
+ height:44px;min-height:44px;appearance:none;-webkit-appearance:none;
+ padding-inline:11px 31px;background-image:linear-gradient(45deg,transparent 50%,currentColor 50%),linear-gradient(135deg,currentColor 50%,transparent 50%);
+ background-size:5px 5px,5px 5px;background-position:calc(100% - 16px) 51%,calc(100% - 11px) 51%;background-repeat:no-repeat
+}
+.orbit-lab .controls .button{min-height:44px}
+@media(max-width:420px){.orbit-lab .controls{flex-wrap:wrap}.orbit-lab .run-label{width:100%;justify-content:space-between}.orbit-lab .run-label select{flex:1;min-width:0}.orbit-lab :is(.run-label,.pick) select{font-size:16px}}
+@media(forced-colors:active){.orbit-lab :is(.controls select,.run-label select,.pick select){appearance:auto;background-image:none;padding-inline:6px}}
+@media(max-height:960px) and (min-width:920px){.orbit-lab .lab-intro{padding-top:16px;margin-bottom:6px;padding-bottom:8px}.orbit-lab orbit-controls{padding:11px 0}}

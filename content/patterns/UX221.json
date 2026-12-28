@@ -34,5 +34,58 @@
   ],
   "cases": [],
   "sites": 2,
-  "sources": 2
+  "sources": 2,
+  "aliases": [
+    "flag when demand may exceed the remaining plan"
+  ],
+  "related": [
+    "UX220",
+    "UX215",
+    "UX219"
+  ],
+  "guidance": "Forecast demand from comparable completed periods when someone can still adjust the plan. Label the horizon, assumptions, observed range and remaining allowance.",
+  "failures": [
+    {
+      "name": "A missing night is treated as zero demand",
+      "impact": "Incomplete history can produce a reassuring projection just when review is needed.",
+      "detect": "Remove a recorded night and compare the projected average and history labels.",
+      "exception": "A confirmed idle night with measured zero usage belongs in the average.",
+      "repair": "Keep missing observations separate from measured zero. Explain the minimum history and wait for the required sample.",
+      "test": "Remove one of three observations. No projection is presented as supported by three nights.",
+      "areas": [
+        "Trust"
+      ],
+      "severity": "medium"
+    },
+    {
+      "name": "A single average conceals a likely shortfall",
+      "impact": "A plan can run out on a high-demand night even when average use fits.",
+      "detect": "Use a history with a low mean but a high recent peak and compare its range with the balance.",
+      "exception": "A genuinely fixed known schedule can support an exact total without a statistical range.",
+      "repair": "Show a bounded scenario from comparable history and flag when its upper demand exceeds the remaining credits.",
+      "test": "Use three, four and eight credits with eighteen left. Over three nights the upper scenario exceeds the allowance.",
+      "areas": [
+        "Autonomous agent behavior",
+        "Trust"
+      ],
+      "severity": "medium"
+    }
+  ],
+  "web": {
+    "lesson": "Forecast",
+    "purpose": "Forecast demand from comparable completed periods when someone can still adjust the plan.",
+    "component": "ux-resource-outlook",
+    "states": [
+      "Recent usage",
+      "More history needed",
+      "High demand exceeds plan"
+    ],
+    "keyboard": "Use Tab to reach Remove night two. Choose buttons with Enter or Space. Read the range and available credits as text. Check the warning at both ends of the range and ensure missing days have a spoken label.",
+    "exceptions": "A confirmed idle night with measured zero usage belongs in the average.",
+    "steps": [
+      "Compare the next three nights with the balance. Remove an observation or raise the measured consumption.",
+      "Ridge · Remove night two.",
+      "Withhold a night of history. The view should say why a forecast is unavailable and preserve the actual balance."
+    ]
+  }
 }

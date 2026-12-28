@@ -52,5 +52,59 @@
   ],
   "cases": [],
   "sites": 2,
-  "sources": 2
+  "sources": 2,
+  "aliases": [
+    "keep a usage chart and its throughput in the same scope"
+  ],
+  "related": [
+    "UX217",
+    "UX221",
+    "UX223"
+  ],
+  "guidance": "Use a resource dashboard to compare demand and output over consistent periods. Give every total, chart and table the same filters and generation date.",
+  "failures": [
+    {
+      "name": "The summary includes another telescope after filtering",
+      "impact": "A scoped chart can lead to the wrong conclusion about efficiency and may disclose unrelated totals.",
+      "detect": "Select one of two instruments with different totals and reconcile the chart, count and summary.",
+      "exception": "An authorized comparison can include another team if its scope is explicitly labeled.",
+      "repair": "Derive charts, counts and totals from one authorized filtered dataset. Label any independent benchmark.",
+      "test": "Filter to Ridge. Its hourly values add to the summary and the image count excludes Hill.",
+      "areas": [
+        "Trust",
+        "Privacy"
+      ],
+      "severity": "medium"
+    },
+    {
+      "name": "A slow response replaces the newer selection",
+      "impact": "The active filter can describe one project while the display shows another.",
+      "detect": "Return a previous request after the selected instrument has finished loading.",
+      "exception": "An earlier response may populate a properly isolated cache without changing the current view.",
+      "repair": "Match request scope and revision before painting data. Keep the most recent confirmed filter visible.",
+      "test": "Receive the all-instrument result last. The scoped chart and title remain paired.",
+      "areas": [
+        "Autonomous agent behavior",
+        "Trust"
+      ],
+      "severity": "medium"
+    }
+  ],
+  "web": {
+    "lesson": "Dashboard",
+    "purpose": "Use a resource dashboard to compare demand and output over consistent periods.",
+    "component": "ux-resource-trends",
+    "states": [
+      "Observatory usage",
+      "Scoped totals",
+      "Previous reply ignored"
+    ],
+    "keyboard": "Use Tab to reach Show only Ridge. Choose buttons with Enter or Space. Choose the filter using the keyboard. Confirm each time bucket has a text value and older results cannot move focus or replace current totals.",
+    "exceptions": "An authorized comparison can include another team if its scope is explicitly labeled.",
+    "steps": [
+      "Switch from the whole night to one telescope or receive an old report after narrowing the view.",
+      "Ridge · Show only Ridge.",
+      "Select one telescope and return a late reply for both. The credit total, image count and bars stay local to the selected telescope."
+    ]
+  }
 }

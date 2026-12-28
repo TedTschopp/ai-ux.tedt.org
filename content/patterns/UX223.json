@@ -16,5 +16,58 @@
   ],
   "cases": [],
   "sites": 1,
-  "sources": 1
+  "sources": 1,
+  "aliases": [
+    "compare a faster draft with the loss in resolution"
+  ],
+  "related": [
+    "UX216",
+    "UX220",
+    "UX222"
+  ],
+  "guidance": "Offer a specific performance improvement when a comparable measurement supports it. Explain the tradeoff, preserve the original choice and let the person test and reverse it.",
+  "failures": [
+    {
+      "name": "Advice changes the output before consent",
+      "impact": "A quick preview can replace the resolution required for a final print.",
+      "detect": "Open the suggestion and inspect the saved output settings before accepting anything.",
+      "exception": "A private temporary preview is appropriate when the original settings stay intact and the scope is clear.",
+      "repair": "Show the expected time and resolution loss side by side. Keep full quality until the person explicitly opts in.",
+      "test": "Decline the suggestion. The saved output stays at 4096 pixels and the example reports the original processing time.",
+      "areas": [
+        "Consent",
+        "Trust"
+      ],
+      "severity": "medium"
+    },
+    {
+      "name": "A performance claim comes from a different instrument",
+      "impact": "A promise about a faster workflow may be irrelevant to the current workload.",
+      "detect": "Change the telescope between measurement and recommendation and check what supports the time shown.",
+      "exception": "A labeled comparison can quote another instrument if it is clearly separate from the current estimate.",
+      "repair": "Match the device, operation and sample class before quoting timings. Offer a fresh measurement when the evidence differs.",
+      "test": "Switch the instrument in the timing record. No current speed estimate appears until a comparable sample is available.",
+      "areas": [
+        "Trust"
+      ],
+      "severity": "medium"
+    }
+  ],
+  "web": {
+    "lesson": "Performance tips",
+    "purpose": "Offer a specific performance improvement when a comparable measurement supports it.",
+    "component": "ux-quality-tradeoff",
+    "states": [
+      "Compare a preview",
+      "Full detail retained",
+      "Measure this instrument"
+    ],
+    "keyboard": "Use Tab to reach Keep original. Choose buttons with Enter or Space. Reach Keep original and Try preview as separate choices. Read elapsed time and output size before and after. Verify that undo restores the original settings.",
+    "exceptions": "A private temporary preview is appropriate when the original settings stay intact and the scope is clear.",
+    "steps": [
+      "Inspect a speed suggestion for a draft image. Keep full detail or test the smaller output and restore the original.",
+      "Ridge · Keep original.",
+      "Compare a similar job and then change instruments. Suppress the timing promise when its measurements no longer apply."
+    ]
+  }
 }

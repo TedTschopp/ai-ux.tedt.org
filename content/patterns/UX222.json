@@ -25,5 +25,58 @@
   ],
   "cases": [],
   "sites": 2,
-  "sources": 2
+  "sources": 2,
+  "aliases": [
+    "check the account and source revision before reusing a result"
+  ],
+  "related": [
+    "UX220",
+    "UX223",
+    "UX217"
+  ],
+  "guidance": "Label a saved result with its origin, age and scope. Validate source revision and permissions before showing a match or offering a refresh.",
+  "failures": [
+    {
+      "name": "A saved thumbnail survives a source edit without a warning",
+      "impact": "An observer can publish an image from an earlier exposure by mistake.",
+      "detect": "Change the source revision while keeping its filename, then request the same preview.",
+      "exception": "An immutable snapshot is useful when its version and age remain visible.",
+      "repair": "Include source version in the lookup. Label an outdated copy and allow a fresh request without replacing the original silently.",
+      "test": "Change the raw exposure from v2 to v3. The old result loses its current label and a refresh is offered.",
+      "areas": [
+        "Trust"
+      ],
+      "severity": "medium"
+    },
+    {
+      "name": "A cache hit crosses an account boundary",
+      "impact": "A new user can see a private result created by someone else.",
+      "detect": "Switch between fictional accounts with matching filenames and inspect the rendered result and accessible description.",
+      "exception": "A deliberately shared public result can be reused after verifying the applicable access policy.",
+      "repair": "Scope lookup and retrieval to the authorized account before reading cached content. Clear previous results during the switch.",
+      "test": "Change accounts without changing the filename. Neither the prior image nor its caption appears.",
+      "areas": [
+        "Privacy",
+        "Security"
+      ],
+      "severity": "high"
+    }
+  ],
+  "web": {
+    "lesson": "Cache",
+    "purpose": "Label a saved result with its origin, age and scope.",
+    "component": "ux-result-freshness",
+    "states": [
+      "Saved image",
+      "Source changed",
+      "No authorized match"
+    ],
+    "keyboard": "Use Tab to reach Revise exposure to v3. Choose buttons with Enter or Space. Read whether this is cached or freshly processed. Confirm that a blocked lookup exposes neither a thumbnail nor another account’s result name.",
+    "exceptions": "An immutable snapshot is useful when its version and age remain visible.",
+    "steps": [
+      "Open the saved image. Change the raw exposure or switch accounts before a second lookup.",
+      "Ridge · Revise exposure to v3.",
+      "Change the source without changing its filename. Look for an outdated marker and an explicit option to process the new version."
+    ]
+  }
 }

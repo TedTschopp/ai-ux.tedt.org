@@ -90,5 +90,58 @@
     }
   ],
   "sites": 2,
-  "sources": 2
+  "sources": 2,
+  "aliases": [
+    "separate charges for one image from the whole night"
+  ],
+  "related": [
+    "UX215",
+    "UX218",
+    "UX220"
+  ],
+  "guidance": "Break the cost of a request into named steps when people need to check a charge. Show its subtotal and the wider period separately.",
+  "failures": [
+    {
+      "name": "The period total is labeled as one request",
+      "impact": "People can dispute a correct charge or avoid a task that appears too expensive.",
+      "detect": "Compare a fresh run with a period that includes an earlier image.",
+      "exception": "A statement covering one request may legitimately show equal totals.",
+      "repair": "Group the ledger by job and calculate the period total separately with an explicit time range.",
+      "test": "Add an older run. Only the night total increases.",
+      "areas": [
+        "Trust"
+      ],
+      "severity": "medium"
+    },
+    {
+      "name": "A retried tool adds an extra line to the receipt",
+      "impact": "A single completed operation appears to have incurred two charges.",
+      "detect": "Repeat a confirmed tool receipt and reconcile the per-step sum against the balance.",
+      "exception": "Billable repeat attempts may be distinct when each has its own settled receipt.",
+      "repair": "Reconcile by settlement identifier in the correct account. Retain separate identifiers for real attempts.",
+      "test": "Replay the same calibration record. The line count, subtotal and period total remain stable.",
+      "areas": [
+        "Trust",
+        "Autonomous agent behavior"
+      ],
+      "severity": "medium"
+    }
+  ],
+  "web": {
+    "lesson": "Itemization",
+    "purpose": "Break the cost of a request into named steps when people need to check a charge.",
+    "component": "ux-usage-receipt",
+    "states": [
+      "Processing receipt",
+      "Earlier job separated",
+      "One calibration charge"
+    ],
+    "keyboard": "Use Tab to reach Include earlier job. Choose buttons with Enter or Space. Move through each step and its credit amount in reading order. Confirm that the period total has its own label and can be read without the chart.",
+    "exceptions": "A statement covering one request may legitimately show equal totals.",
+    "steps": [
+      "Open the itemized receipt. Include an earlier job or replay the last tool charge.",
+      "Ridge · Include earlier job.",
+      "Replay a single tools receipt. The matching charge should appear once even when another job used the same tool."
+    ]
+  }
 }

@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Plan a night of observations · Local example</title>
+<style>
+ body{max-width:36rem;margin:8vh auto;padding:0 1rem;font:16px/1.45 system-ui;color:#142c45;background:#f2f6fa}
+ h1{font-size:1.7rem}p{margin:1rem 0}main{--ux-action:#174b51;--ux-focus:#853700}
+</style>
+<main><h1>Plan a night of observations</h1><p>Local simulation · Fictional observatory</p>
+<ux-credit-meter></ux-credit-meter></main>
+<script type="module">
+ import './controls.js';
+ import {createOrbit,ledger,available} from './state.js';
+ const el=document.querySelector('ux-credit-meter');
+ const guard=createOrbit('UX215');
+ const charge={account:'local',job:'one',step:'Align',id:'c1',units:4};
+ let events=[];
+ function render(){
+  const {total}=ledger('local',events);
+  el.model=guard.present('local',{
+   title:events.length>1?'Duplicate ignored':events.length?'Exposure counted':'Sample balance',
+   detail:'Each unique receipt counts once.',display:{exposure:['Telescope','Exposure 4']},
+   metrics:[['Available',available(8,total)]],meter:['Credits used',total,8],
+   actions:events.length>1?[{key:'reset',label:'Start over'}]:events.length?[{key:'repeat',label:'Repeat receipt'}]:[{key:'add',label:'Add exposure'}]
+  });
+ }
+ el.addEventListener('ux-orbit',e=>{
+  const command=guard.accept(e.detail);if(!command)return;
+  if(command.action==='reset')events=[];
+  else events.push(charge);
+  render();
+ });
+ render();
+</script>

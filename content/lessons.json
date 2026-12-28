@@ -1,5 +1,5 @@
 {
-  "version": "0.20.1",
+  "version": "0.21.1",
   "series": [
     {
       "group": "reef",
@@ -76,6 +76,41 @@
         [
           "UX214",
           "Move a count"
+        ]
+      ]
+    },
+    {
+      "group": "orbit",
+      "label": "Usage and limits",
+      "title": "Plan a night of observations",
+      "question": "Can this run finish within the allowance?",
+      "situation": "a sample image-processing run",
+      "description": "Process a set of telescope images. Compare an estimate with a receipt, track the remaining credits and see what a faster preview leaves out.",
+      "agents": "Reconcile itemized credits, current balance, estimates and limits with local records. Test duplicate receipts, a competing reservation and outdated results before recommending a change.",
+      "limits": "Credit totals and performance estimates use fictional data. Confirm the real metering service, workload, charge rules and account boundaries separately.",
+      "ids": [
+        "UX215",
+        "UX216",
+        "UX217",
+        "UX218",
+        "UX219",
+        "UX220",
+        "UX221",
+        "UX222",
+        "UX223"
+      ],
+      "links": [
+        [
+          "UX215",
+          "Check live usage"
+        ],
+        [
+          "UX217",
+          "Read a receipt"
+        ],
+        [
+          "UX222",
+          "Check a cached result"
         ]
       ]
     }
