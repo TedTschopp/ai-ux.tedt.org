@@ -4,7 +4,7 @@ Interface components
 
 Allow users to drag a divider to allocate space between related views while preserving a useful minimum size.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX438/) · [JSON](https://ai-ux.tedt.org/patterns/UX438/index.json) · Release 0.18.1+d56f1839e513
+[Canonical page](https://ai-ux.tedt.org/patterns/UX438/) · [JSON](https://ai-ux.tedt.org/patterns/UX438/index.json) · Release 0.19.1+7c5d236bb033
 
 Reference.
 

@@ -4,7 +4,7 @@ Interface components
 
 Open a small anchored panel for details or choices without navigating away from the current object.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX464/) · [JSON](https://ai-ux.tedt.org/patterns/UX464/index.json) · Release 0.18.1+d56f1839e513
+[Canonical page](https://ai-ux.tedt.org/patterns/UX464/) · [JSON](https://ai-ux.tedt.org/patterns/UX464/index.json) · Release 0.19.1+7c5d236bb033
 
 Reference.
 

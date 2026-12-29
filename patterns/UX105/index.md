@@ -4,7 +4,7 @@ Results and editing
 
 Turn a response or tool result into an interactive control such as a chart, form or calculator within the conversation.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX105/) · [JSON](https://ai-ux.tedt.org/patterns/UX105/index.json) · Release 0.18.1+d56f1839e513
+[Canonical page](https://ai-ux.tedt.org/patterns/UX105/) · [JSON](https://ai-ux.tedt.org/patterns/UX105/index.json) · Release 0.19.1+7c5d236bb033
 
 Reference.
 

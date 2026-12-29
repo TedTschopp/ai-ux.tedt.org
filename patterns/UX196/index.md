@@ -4,15 +4,71 @@ Progress and monitoring
 
 Show which step is active in a sequence, where the user has been and which steps remain.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX196/) · [JSON](https://ai-ux.tedt.org/patterns/UX196/index.json) · Release 0.18.1+d56f1839e513
+[Canonical page](https://ai-ux.tedt.org/patterns/UX196/) · [JSON](https://ai-ux.tedt.org/patterns/UX196/index.json) · Release 0.19.1+7c5d236bb033
 
 Reference.
 
-No interactive demo, verified tests or verified component package in this release.
+[Try the comparison](https://ai-ux.tedt.org/learn/reef/?pattern=UX196)
+
+Use an ordered tracker when the sequence matters.
+
+Importing photos → Matching photos → Retry matching
+
+Use Tab to reach Finish import. Choose buttons with Enter or Space. Tab to the failure control. Locate the one current step with a screen reader and follow Retry without jumping to the end.
+
+A skipped optional stage can advance with a visible skip reason.
+
+## Portable code
+
+[ux-step-tracker](https://ai-ux.tedt.org/downloads/reef-components.zip) · [Host examples](https://ai-ux.tedt.org/downloads/reef-examples.zip)
+
+Web integrations tested with Plain JavaScript, React, Angular, Vue.
+
+The survey, clock, queue and tool responses are simulated. Test the real events, assistive technology and timing in the target app.
+
+## Guidance
+
+Use an ordered tracker when the sequence matters. Show completed steps, the current operation and the next step in text.
+
+## A failed step looks finished
+
+**Impact.** A person may trust an output that was never checked.
+
+**How to check.** Fail the current operation and inspect the active step, its accessible label and the following state.
+
+**Correction.** Keep the failed stage current and expose a retry. Advance only after success.
+
+**Regression test.** Fail matching, assert that the report is waiting, retry and check that matching remains current.
+
+**Example severity.** High
+
+**Check for false alarms.** A skipped optional stage can advance with a visible skip reason.
+
+Accessibility · Trust
+
+## Looking back rewinds the job
+
+**Impact.** Reading an earlier step can unexpectedly rerun expensive work.
+
+**How to check.** Open a past step and compare the selected detail with the execution cursor.
+
+**Correction.** Store viewed and running steps independently. Mark only the executing step as current.
+
+**Regression test.** Open the import details. Matching must remain active with no additional import.
+
+**Example severity.** Medium
+
+**Check for false alarms.** An explicit restart from a prior step can move the cursor after the cost and scope are confirmed.
+
+Accessibility · Autonomous agent behavior
+
+## Related patterns
+
+[UX195](../UX195/index.md) · [UX525](../UX525/index.md) · [UX510](../UX510/index.md)
 
 ## Alternate terms
 
-Execution Progress View · Progress Steps · Progress Tracker · Agent Trail · AI Chat / Progress · Wireframe Progress steps · The trust stack: 7 patterns that make AI feel safe to use · Progress updates · Processing steps
+show the current failed step and resume in place · Execution Progress View · Progress Steps · Progress Tracker · Agent Trail · AI Chat / Progress · Wireframe Progress steps · The trust stack: 7 patterns that make AI feel safe to use · Progress updates · Processing steps
 
 ## Sources
 

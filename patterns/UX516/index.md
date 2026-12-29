@@ -4,7 +4,7 @@ Visual feedback
 
 Use a translucent surface to distinguish floating controls from scrolling content. Maintain enough contrast for labels and icons.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX516/) · [JSON](https://ai-ux.tedt.org/patterns/UX516/index.json) · Release 0.18.1+d56f1839e513
+[Canonical page](https://ai-ux.tedt.org/patterns/UX516/) · [JSON](https://ai-ux.tedt.org/patterns/UX516/index.json) · Release 0.19.1+7c5d236bb033
 
 Reference.
 

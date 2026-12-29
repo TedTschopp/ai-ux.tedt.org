@@ -4,7 +4,7 @@ Progress and monitoring
 
 Warn as a request limit approaches and explain when the user can continue.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX219/) · [JSON](https://ai-ux.tedt.org/patterns/UX219/index.json) · Release 0.18.1+d56f1839e513
+[Canonical page](https://ai-ux.tedt.org/patterns/UX219/) · [JSON](https://ai-ux.tedt.org/patterns/UX219/index.json) · Release 0.19.1+7c5d236bb033
 
 Reference.
 

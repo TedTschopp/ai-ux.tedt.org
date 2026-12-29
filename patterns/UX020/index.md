@@ -4,7 +4,7 @@ Conversation and navigation
 
 Open a short exchange within a document or task so the person can ask a question without leaving the relevant material.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX020/) · [JSON](https://ai-ux.tedt.org/patterns/UX020/index.json) · Release 0.18.1+d56f1839e513
+[Canonical page](https://ai-ux.tedt.org/patterns/UX020/) · [JSON](https://ai-ux.tedt.org/patterns/UX020/index.json) · Release 0.19.1+7c5d236bb033
 
 Reference.
 

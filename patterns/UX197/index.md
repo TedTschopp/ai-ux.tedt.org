@@ -4,15 +4,71 @@ Progress and monitoring
 
 Place the request, materials, progress and output together so the user can inspect a job without leaving its context.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX197/) · [JSON](https://ai-ux.tedt.org/patterns/UX197/index.json) · Release 0.18.1+d56f1839e513
+[Canonical page](https://ai-ux.tedt.org/patterns/UX197/) · [JSON](https://ai-ux.tedt.org/patterns/UX197/index.json) · Release 0.19.1+7c5d236bb033
 
 Reference.
 
-No interactive demo, verified tests or verified component package in this release.
+[Try the comparison](https://ai-ux.tedt.org/learn/reef/?pattern=UX197)
+
+Keep the request, input revision, status and output together for a running task.
+
+Survey workspace → Reviewing inputs → Selected run intact
+
+Use Tab to reach Inspect inputs. Choose buttons with Enter or Space. Reach Inspect inputs with Tab. After a late result, verify that the request and the visible output still refer to the selected site.
+
+An explicitly labeled comparison may intentionally show two authorized runs together.
+
+## Portable code
+
+[ux-run-workspace](https://ai-ux.tedt.org/downloads/reef-components.zip) · [Host examples](https://ai-ux.tedt.org/downloads/reef-examples.zip)
+
+Web integrations tested with Plain JavaScript, React, Angular, Vue.
+
+The survey, clock, queue and tool responses are simulated. Test the real events, assistive technology and timing in the target app.
+
+## Guidance
+
+Keep the request, input revision, status and output together for a running task. Bind every pane to the same run and mark previews that precede an edit.
+
+## A late response replaces the selected result
+
+**Impact.** An output from another project may be exposed to the wrong viewer.
+
+**How to check.** Select a different job before the previous response arrives. Check every pane against the active scope.
+
+**Correction.** Gate every asynchronous pane by project, run and revision. Drop an unmatched response before rendering it.
+
+**Regression test.** A result for the previous job arrives last. Every visible field still belongs to the selected run.
+
+**Example severity.** High
+
+**Check for false alarms.** An explicitly labeled comparison may intentionally show two authorized runs together.
+
+Trust · Security · Privacy
+
+## An old draft survives a changed input
+
+**Impact.** Readers may cite a result produced from photos they removed.
+
+**How to check.** Edit an input and check whether a draft is still represented as current.
+
+**Correction.** Invalidate the current output when materials change and show the prior result only as a marked snapshot.
+
+**Regression test.** After a revision, the current pane reports waiting and the prior draft shows its original input version.
+
+**Example severity.** Medium
+
+**Check for false alarms.** A pinned earlier version can remain for comparison if its revision and status are explicit.
+
+Trust · Autonomous agent behavior
+
+## Related patterns
+
+[UX194](../UX194/index.md) · [UX203](../UX203/index.md) · [UX204](../UX204/index.md)
 
 ## Alternate terms
 
-Agent Workbench · Agent / Run Detail · AI Chat / Agent Run · AI Chat / Run · Agent UI in React: tasks, progress and human control · Agent observability
+inspect an output beside its original request and inputs · Agent Workbench · Agent / Run Detail · AI Chat / Agent Run · AI Chat / Run · Agent UI in React: tasks, progress and human control · Agent observability
 
 ## Sources
 

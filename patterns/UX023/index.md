@@ -4,7 +4,7 @@ Conversation and navigation
 
 Combine a prominent prompt field with recent activity, connected tools or suggested tasks on the starting screen.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX023/) · [JSON](https://ai-ux.tedt.org/patterns/UX023/index.json) · Release 0.18.1+d56f1839e513
+[Canonical page](https://ai-ux.tedt.org/patterns/UX023/) · [JSON](https://ai-ux.tedt.org/patterns/UX023/index.json) · Release 0.19.1+7c5d236bb033
 
 Reference.
 

@@ -4,7 +4,7 @@ Interface components
 
 Slide a secondary task up from the lower edge. Let the user expand the panel or return to the underlying screen.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX530/) · [JSON](https://ai-ux.tedt.org/patterns/UX530/index.json) · Release 0.18.1+d56f1839e513
+[Canonical page](https://ai-ux.tedt.org/patterns/UX530/) · [JSON](https://ai-ux.tedt.org/patterns/UX530/index.json) · Release 0.19.1+7c5d236bb033
 
 Reference.
 

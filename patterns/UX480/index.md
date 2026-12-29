@@ -4,7 +4,7 @@ Search and understanding
 
 Draw a boundary around each detected object and let the user inspect how reliable each detection is.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX480/) · [JSON](https://ai-ux.tedt.org/patterns/UX480/index.json) · Release 0.18.1+d56f1839e513
+[Canonical page](https://ai-ux.tedt.org/patterns/UX480/) · [JSON](https://ai-ux.tedt.org/patterns/UX480/index.json) · Release 0.19.1+7c5d236bb033
 
 Reference.
 

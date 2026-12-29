@@ -4,7 +4,7 @@ Progress and monitoring
 
 Keep running jobs accessible after the user leaves the original page, with state, owner and actions for each.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX208/) · [JSON](https://ai-ux.tedt.org/patterns/UX208/index.json) · Release 0.18.1+d56f1839e513
+[Canonical page](https://ai-ux.tedt.org/patterns/UX208/) · [JSON](https://ai-ux.tedt.org/patterns/UX208/index.json) · Release 0.19.1+7c5d236bb033
 
 Reference.
 

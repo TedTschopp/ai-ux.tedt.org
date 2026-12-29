@@ -4,7 +4,7 @@ Agent coordination
 
 Show the people or agents currently working on a shared object and where their attention is focused.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX369/) · [JSON](https://ai-ux.tedt.org/patterns/UX369/index.json) · Release 0.18.1+d56f1839e513
+[Canonical page](https://ai-ux.tedt.org/patterns/UX369/) · [JSON](https://ai-ux.tedt.org/patterns/UX369/index.json) · Release 0.19.1+7c5d236bb033
 
 Reference.
 

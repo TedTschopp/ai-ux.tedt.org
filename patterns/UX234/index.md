@@ -4,7 +4,7 @@ Evidence and trust
 
 Show uncertainty about a result using a meaningful label, range or calibrated indicator with an explanation of its scope.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX234/) · [JSON](https://ai-ux.tedt.org/patterns/UX234/index.json) · Release 0.18.1+d56f1839e513
+[Canonical page](https://ai-ux.tedt.org/patterns/UX234/) · [JSON](https://ai-ux.tedt.org/patterns/UX234/index.json) · Release 0.19.1+7c5d236bb033
 
 Reference.
 

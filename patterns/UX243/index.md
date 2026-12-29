@@ -4,7 +4,7 @@ Evidence and trust
 
 Show how well a system has performed on relevant tasks over time, including cases where its performance declined.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX243/) · [JSON](https://ai-ux.tedt.org/patterns/UX243/index.json) · Release 0.18.1+d56f1839e513
+[Canonical page](https://ai-ux.tedt.org/patterns/UX243/) · [JSON](https://ai-ux.tedt.org/patterns/UX243/index.json) · Release 0.19.1+7c5d236bb033
 
 Reference.
 

@@ -4,7 +4,7 @@ Results and editing
 
 Recover a description or editable settings from an example so the user can recreate or adapt its key traits.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX141/) · [JSON](https://ai-ux.tedt.org/patterns/UX141/index.json) · Release 0.18.1+d56f1839e513
+[Canonical page](https://ai-ux.tedt.org/patterns/UX141/) · [JSON](https://ai-ux.tedt.org/patterns/UX141/index.json) · Release 0.19.1+7c5d236bb033
 
 Reference.
 

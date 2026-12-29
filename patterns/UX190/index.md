@@ -4,7 +4,7 @@ Delegation and permissions
 
 Resume from an earlier state on a separate branch while preserving later attempts for comparison.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX190/) · [JSON](https://ai-ux.tedt.org/patterns/UX190/index.json) · Release 0.18.1+d56f1839e513
+[Canonical page](https://ai-ux.tedt.org/patterns/UX190/) · [JSON](https://ai-ux.tedt.org/patterns/UX190/index.json) · Release 0.19.1+7c5d236bb033
 
 Reference.
 

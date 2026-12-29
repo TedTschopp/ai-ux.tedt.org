@@ -4,7 +4,7 @@ Delegation and permissions
 
 Route uncertain or high-impact decisions to a human reviewer using a threshold visible to the team.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX177/) · [JSON](https://ai-ux.tedt.org/patterns/UX177/index.json) · Release 0.18.1+d56f1839e513
+[Canonical page](https://ai-ux.tedt.org/patterns/UX177/) · [JSON](https://ai-ux.tedt.org/patterns/UX177/index.json) · Release 0.19.1+7c5d236bb033
 
 Reference.
 

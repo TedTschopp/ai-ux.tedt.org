@@ -4,7 +4,7 @@ Data and consent
 
 Retired approach. Use UX270 instead. Historical description — An archived model lets individuals set terms for selling access to personal data. IF raises concerns about informed consent.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX284/) · [JSON](https://ai-ux.tedt.org/patterns/UX284/index.json) · Release 0.18.1+d56f1839e513
+[Canonical page](https://ai-ux.tedt.org/patterns/UX284/) · [JSON](https://ai-ux.tedt.org/patterns/UX284/index.json) · Release 0.19.1+7c5d236bb033
 
 Reference.
 

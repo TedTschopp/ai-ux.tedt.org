@@ -4,7 +4,7 @@ Design system workflows
 
 Maintain behavior, variants and constraints together so teams and agents can implement one design across platforms.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX491/) · [JSON](https://ai-ux.tedt.org/patterns/UX491/index.json) · Release 0.18.1+d56f1839e513
+[Canonical page](https://ai-ux.tedt.org/patterns/UX491/) · [JSON](https://ai-ux.tedt.org/patterns/UX491/index.json) · Release 0.19.1+7c5d236bb033
 
 Reference.
 

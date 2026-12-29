@@ -1,0 +1,226 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Run a reef survey · AI-UX · Ted Tschopp</title>
+<meta name="description" content="Explore interaction patterns, product examples and design guidance for AI applications.">
+<meta name="color-scheme" content="light dark"><meta name="referrer" content="no-referrer">
+<link rel="canonical" href="https://ai-ux.tedt.org/learn/reef/"><link rel="icon" href="../../assets/favicon.svg">
+<link rel="stylesheet" href="../../assets/header/embed.css"><link rel="stylesheet" href="../../assets/ui.css">
+<script defer src="https://tedt.org/assets/global-header/v1/header.js"></script><script defer src="../../assets/ui.js"></script><link rel="stylesheet" href="../../assets/reef/approval.css"><script defer src="../../assets/reef/load.js"></script></head>
+<body data-root="../../"><a class="skip" href="#main">Skip to content</a>
+<tedt-global-header site="ai-ux" section="tools"><nav class="tedt-header-fallback" aria-label="Primary"><a href="https://tedt.org/">Ted Tschopp</a><a href="../../index.html">Tools</a><a href="../../learn/index.html">Learn</a><a href="../../agents/index.html">AI Library</a></nav></tedt-global-header>
+<div class="local"><div class="wrap subnav"><a href="../../index.html" class="brand" aria-label="AI-UX home"><span class="mark" aria-hidden="true"><i></i><i></i><i></i></span>AI-UX</a>
+<nav aria-label="AI-UX"><a  href="../../index.html">Patterns</a><a aria-current="page" href="../../learn/index.html">Learn</a><a  href="../../sources/index.html">Sources</a><a  href="../../agents/index.html">For agents</a></nav><div class="actions"><a class="saved" href="../../index.html?saved=1" data-saved><svg class="ico" width="16" height="16" viewBox="0 0 384 512" aria-hidden="true" focusable="false"><path fill="currentColor" d="M0 64C0 28.7 28.7 0 64 0L320 0c35.3 0 64 28.7 64 64l0 417.1c0 25.6-28.5 40.8-49.8 26.6L192 412.8 49.8 507.7C28.5 521.9 0 506.6 0 481.1L0 64zM64 48c-8.8 0-16 7.2-16 16l0 387.2 117.4-78.2c16.1-10.7 37.1-10.7 53.2 0L336 451.2 336 64c0-8.8-7.2-16-16-16L64 48z"/></svg> Saved <span data-count>0</span></a>
+<a class="button primary skill" href="../../downloads/ai-ux.zip" download><svg class="ico" width="16" height="16" viewBox="0 0 448 512" aria-hidden="true" focusable="false"><path fill="currentColor" d="M256 32c0-17.7-14.3-32-32-32s-32 14.3-32 32l0 210.7-41.4-41.4c-12.5-12.5-32.8-12.5-45.3 0s-12.5 32.8 0 45.3l96 96c12.5 12.5 32.8 12.5 45.3 0l96-96c12.5-12.5 12.5-32.8 0-45.3s-32.8-12.5-45.3 0L256 242.7 256 32zM64 320c-35.3 0-64 28.7-64 64l0 32c0 35.3 28.7 64 64 64l320 0c35.3 0 64-28.7 64-64l0-32c0-35.3-28.7-64-64-64l-46.9 0-56.6 56.6c-31.2 31.2-81.9 31.2-113.1 0L110.9 320 64 320zm304 56a24 24 0 1 1 0 48 24 24 0 1 1 0-48z"/></svg> <span>Download skill</span></a></div></div></div>
+<main id="main" tabindex="-1" class="wrap"><div class="approval-lab reef-lab">
+  <div class="lab-intro">
+    <div><div class="lab-crumb"><a data-catalog href="../index.html">← Learn</a><span>Interactive comparison</span></div>
+    <h1>Run a reef survey<span class="period">.</span></h1>
+    <p>Choose a reef and try the same action on either side. Compare what each panel tells you while a photo survey runs.</p></div>
+    <label class="run-label">Run with
+      <select id="framework"><option value="javascript">Plain JavaScript</option><option value="react">React</option><option value="angular">Angular</option><option value="vue">Vue</option></select>
+    </label>
+  </div>
+  <nav class="lab-tabs collections" aria-label="Lesson groups">
+    <a data-group="0" href="?pattern=UX194"><span>01</span>Plan the survey</a>
+    <a data-group="1" href="?pattern=UX198"><span>02</span>Show the wait</a>
+    <a data-group="2" href="?pattern=UX203"><span>03</span>Intervene</a>
+  </nav>
+  <nav class="lab-tabs" aria-label="Monitoring a run lessons">
+    <a data-lesson="UX194" href="?pattern=UX194">Start</a>
+    <a data-lesson="UX195" href="?pattern=UX195">Checklist</a>
+    <a data-lesson="UX196" href="?pattern=UX196">Steps</a>
+    <a data-lesson="UX197" href="?pattern=UX197">Workspace</a>
+    <a data-lesson="UX198" href="?pattern=UX198" hidden>Activity pill</a>
+    <a data-lesson="UX199" href="?pattern=UX199" hidden>Elapsed time</a>
+    <a data-lesson="UX200" href="?pattern=UX200" hidden>Skeleton</a>
+    <a data-lesson="UX201" href="?pattern=UX201" hidden>Spinner</a>
+    <a data-lesson="UX202" href="?pattern=UX202" hidden>Estimate</a>
+    <a data-lesson="UX525" href="?pattern=UX525" hidden>Progress bar</a>
+    <a data-lesson="UX203" href="?pattern=UX203" hidden>Live tool</a>
+    <a data-lesson="UX204" href="?pattern=UX204" hidden>Tool log</a>
+    <a data-lesson="UX509" href="?pattern=UX509" hidden>Instructions</a>
+    <a data-lesson="UX510" href="?pattern=UX510" hidden>Blocked step</a>
+  </nav>
+  <label class="pick">Lesson<select id="lesson">
+    <optgroup label="Plan the survey"><option value="UX194">Start</option><option value="UX195">Checklist</option><option value="UX196">Steps</option><option value="UX197">Workspace</option></optgroup>
+    <optgroup label="Show the wait"><option value="UX198">Activity pill</option><option value="UX199">Elapsed time</option><option value="UX200">Skeleton</option><option value="UX201">Spinner</option><option value="UX202">Estimate</option><option value="UX525">Progress bar</option></optgroup>
+    <optgroup label="Intervene"><option value="UX203">Live tool</option><option value="UX204">Tool log</option><option value="UX509">Instructions</option><option value="UX510">Blocked step</option></optgroup>
+  </select></label>
+  <section aria-labelledby="case-title" class="scenario">
+    <h2 class="visually" id="case-title">Compare monitoring a run</h2>
+    <div id="runtime"></div>
+    <noscript><p>Enable JavaScript to try the examples. The written guidance is available below.</p></noscript>
+    <details class="event-log"><summary>Action history <span id="step-count">0</span></summary>
+      <ol id="events"></ol></details>
+    <div class="lab-foot"><span>Simulation · Fictional reef surveys</span><span id="host-version"></span></div>
+  </section>
+  <a class="coverage-link" data-catalog href="../../coverage/index.html">Web coverage for all 557 patterns →</a>
+  <section class="lab-note" data-details="UX194">
+<div><h2>Start</h2><p>Show the scope and offer one explicit start before a job begins. Show a pending receipt immediately and keep the final run identifier in view.</p>
+<a href="../../patterns/UX194/index.html">UX194 · Start a run <svg class="ico" width="16" height="16" viewBox="0 0 512 512" aria-hidden="true" focusable="false"><path fill="currentColor" d="M502.6 278.6c12.5-12.5 12.5-32.8 0-45.3l-160-160c-12.5-12.5-32.8-12.5-45.3 0s-12.5 32.8 0 45.3L402.7 224 32 224c-17.7 0-32 14.3-32 32s14.3 32 32 32l370.7 0-105.4 105.4c-12.5 12.5-12.5 32.8 0 45.3s32.8 12.5 45.3 0l160-160z"/></svg></a></div>
+<div><h3>Try this sequence</h3><ol><li>Start the photo survey. Try starting it again before the receipt arrives.</li><li>Blue Cay · Start survey → Try a second start.</li><li>Delay the receipt, then deliver an old one. Only the matching receipt can confirm this run.</li></ol></div></section><section class="lab-note" data-details="UX195" hidden>
+<div><h2>Checklist</h2><p>Track checklist items by stable identity as work changes. Explain the revision and distinguish completed, current and waiting tasks.</p>
+<a href="../../patterns/UX195/index.html">UX195 · Live plan checklist <svg class="ico" width="16" height="16" viewBox="0 0 512 512" aria-hidden="true" focusable="false"><path fill="currentColor" d="M502.6 278.6c12.5-12.5 12.5-32.8 0-45.3l-160-160c-12.5-12.5-32.8-12.5-45.3 0s-12.5 32.8 0 45.3L402.7 224 32 224c-17.7 0-32 14.3-32 32s14.3 32 32 32l370.7 0-105.4 105.4c-12.5 12.5-12.5 32.8 0 45.3s32.8 12.5 45.3 0l160-160z"/></svg></a></div>
+<div><h3>Try this sequence</h3><ol><li>Add a quality check to the live plan. See which task keeps its check mark.</li><li>Blue Cay · Insert check.</li><li>Drop the labeling step. A removed item must leave the count without becoming completed.</li></ol></div></section><section class="lab-note" data-details="UX196" hidden>
+<div><h2>Steps</h2><p>Use an ordered tracker when the sequence matters. Show completed steps, the current operation and the next step in text.</p>
+<a href="../../patterns/UX196/index.html">UX196 · Step progress <svg class="ico" width="16" height="16" viewBox="0 0 512 512" aria-hidden="true" focusable="false"><path fill="currentColor" d="M502.6 278.6c12.5-12.5 12.5-32.8 0-45.3l-160-160c-12.5-12.5-32.8-12.5-45.3 0s-12.5 32.8 0 45.3L402.7 224 32 224c-17.7 0-32 14.3-32 32s14.3 32 32 32l370.7 0-105.4 105.4c-12.5 12.5-12.5 32.8 0 45.3s32.8 12.5 45.3 0l160-160z"/></svg></a></div>
+<div><h3>Try this sequence</h3><ol><li>Advance to photo matching. Simulate a failed match or return to inspect the first step.</li><li>Blue Cay · Finish import → Fail matching.</li><li>Inspect a completed step. The active run stays on matching while you review the import.</li></ol></div></section><section class="lab-note" data-details="UX197" hidden>
+<div><h2>Workspace</h2><p>Keep the request, input revision, status and output together for a running task. Bind every pane to the same run and mark previews that precede an edit.</p>
+<a href="../../patterns/UX197/index.html">UX197 · Real-time run workspace <svg class="ico" width="16" height="16" viewBox="0 0 512 512" aria-hidden="true" focusable="false"><path fill="currentColor" d="M502.6 278.6c12.5-12.5 12.5-32.8 0-45.3l-160-160c-12.5-12.5-32.8-12.5-45.3 0s-12.5 32.8 0 45.3L402.7 224 32 224c-17.7 0-32 14.3-32 32s14.3 32 32 32l370.7 0-105.4 105.4c-12.5 12.5-12.5 32.8 0 45.3s32.8 12.5 45.3 0l160-160z"/></svg></a></div>
+<div><h3>Try this sequence</h3><ol><li>Inspect the request and materials. Deliver an old result or change the photo set.</li><li>Blue Cay · Inspect inputs → Receive old result.</li><li>Change the photo set while an output is visible. Locate the old revision without mistaking it for a new result.</li></ol></div></section><section class="lab-note" data-details="UX198" hidden>
+<div><h2>Activity pill</h2><p>Use a compact status when people need to work elsewhere. Keep its label, disclosure and interruption control within keyboard reach.</p>
+<a href="../../patterns/UX198/index.html">UX198 · Compact activity indicator <svg class="ico" width="16" height="16" viewBox="0 0 512 512" aria-hidden="true" focusable="false"><path fill="currentColor" d="M502.6 278.6c12.5-12.5 12.5-32.8 0-45.3l-160-160c-12.5-12.5-32.8-12.5-45.3 0s-12.5 32.8 0 45.3L402.7 224 32 224c-17.7 0-32 14.3-32 32s14.3 32 32 32l370.7 0-105.4 105.4c-12.5 12.5-12.5 32.8 0 45.3s32.8 12.5 45.3 0l160-160z"/></svg></a></div>
+<div><h3>Try this sequence</h3><ol><li>Expand the activity pill. Pause the survey or collapse the details while work continues.</li><li>Blue Cay · Show details → Pause survey.</li><li>Close the details during matching. The compact label should follow the next step.</li></ol></div></section><section class="lab-note" data-details="UX199" hidden>
+<div><h2>Elapsed time</h2><p>Show how long the current attempt has already taken. Base the elapsed duration on its start and freeze the value at completion.</p>
+<a href="../../patterns/UX199/index.html">UX199 · Wait state with elapsed time <svg class="ico" width="16" height="16" viewBox="0 0 512 512" aria-hidden="true" focusable="false"><path fill="currentColor" d="M502.6 278.6c12.5-12.5 12.5-32.8 0-45.3l-160-160c-12.5-12.5-32.8-12.5-45.3 0s-12.5 32.8 0 45.3L402.7 224 32 224c-17.7 0-32 14.3-32 32s14.3 32 32 32l370.7 0-105.4 105.4c-12.5 12.5-12.5 32.8 0 45.3s32.8 12.5 45.3 0l160-160z"/></svg></a></div>
+<div><h3>Try this sequence</h3><ol><li>Advance the sample clock, then reconnect or finish the lookup.</li><li>Blue Cay · Advance 12 seconds → Reconnect after 8 seconds.</li><li>Complete the request, then advance the clock. The elapsed time must stay fixed.</li></ol></div></section><section class="lab-note" data-details="UX200" hidden>
+<div><h2>Skeleton</h2><p>Reserve the final layout for content arriving in parts. Hide decorative placeholders from assistive technology and keep each real item in its own slot.</p>
+<a href="../../patterns/UX200/index.html">UX200 · Loading skeleton <svg class="ico" width="16" height="16" viewBox="0 0 512 512" aria-hidden="true" focusable="false"><path fill="currentColor" d="M502.6 278.6c12.5-12.5 12.5-32.8 0-45.3l-160-160c-12.5-12.5-32.8-12.5-45.3 0s-12.5 32.8 0 45.3L402.7 224 32 224c-17.7 0-32 14.3-32 32s14.3 32 32 32l370.7 0-105.4 105.4c-12.5 12.5-12.5 32.8 0 45.3s32.8 12.5 45.3 0l160-160z"/></svg></a></div>
+<div><h3>Try this sequence</h3><ol><li>Load the sample gallery one photo at a time. Finish loading or interrupt the last slot.</li><li>Blue Cay · Load first photo.</li><li>Interrupt the last photo. The first photo stays available and the empty slot explains how to recover.</li></ol></div></section><section class="lab-note" data-details="UX201" hidden>
+<div><h2>Spinner</h2><p>Use an indeterminate indicator when a useful fraction is unavailable. Name the operation and replace the wait with a result or recovery action.</p>
+<a href="../../patterns/UX201/index.html">UX201 · Indeterminate spinner <svg class="ico" width="16" height="16" viewBox="0 0 512 512" aria-hidden="true" focusable="false"><path fill="currentColor" d="M502.6 278.6c12.5-12.5 12.5-32.8 0-45.3l-160-160c-12.5-12.5-32.8-12.5-45.3 0s-12.5 32.8 0 45.3L402.7 224 32 224c-17.7 0-32 14.3-32 32s14.3 32 32 32l370.7 0-105.4 105.4c-12.5 12.5-12.5 32.8 0 45.3s32.8 12.5 45.3 0l160-160z"/></svg></a></div>
+<div><h3>Try this sequence</h3><ol><li>Begin a depth lookup with an unknown workload. Inspect the wait or simulate a timeout.</li><li>Blue Cay · Look up depth.</li><li>Enable reduced motion. The static indicator and text should still identify what is happening.</li></ol></div></section><section class="lab-note" data-details="UX202" hidden>
+<div><h2>Estimate</h2><p>Offer a range when recent throughput can support a prediction. Refresh the range when conditions change and withdraw it when the evidence runs out.</p>
+<a href="../../patterns/UX202/index.html">UX202 · Time remaining estimate <svg class="ico" width="16" height="16" viewBox="0 0 512 512" aria-hidden="true" focusable="false"><path fill="currentColor" d="M502.6 278.6c12.5-12.5 12.5-32.8 0-45.3l-160-160c-12.5-12.5-32.8-12.5-45.3 0s-12.5 32.8 0 45.3L402.7 224 32 224c-17.7 0-32 14.3-32 32s14.3 32 32 32l370.7 0-105.4 105.4c-12.5 12.5-12.5 32.8 0 45.3s32.8 12.5 45.3 0l160-160z"/></svg></a></div>
+<div><h3>Try this sequence</h3><ol><li>Check the estimate, then slow the queue or take away its timing sample.</li><li>Blue Cay · Slow queue.</li><li>Remove the timing sample. The survey is still running even when no estimate is available.</li></ol></div></section><section class="lab-note" data-details="UX525" hidden>
+<div><h2>Progress bar</h2><p>Show a measured fraction when a reliable total exists. Count unique accepted units and explain revisions to the denominator.</p>
+<a href="../../patterns/UX525/index.html">UX525 · Determinate progress <svg class="ico" width="16" height="16" viewBox="0 0 512 512" aria-hidden="true" focusable="false"><path fill="currentColor" d="M502.6 278.6c12.5-12.5 12.5-32.8 0-45.3l-160-160c-12.5-12.5-32.8-12.5-45.3 0s-12.5 32.8 0 45.3L402.7 224 32 224c-17.7 0-32 14.3-32 32s14.3 32 32 32l370.7 0-105.4 105.4c-12.5 12.5-12.5 32.8 0 45.3s32.8 12.5 45.3 0l160-160z"/></svg></a></div>
+<div><h3>Try this sequence</h3><ol><li>Mark two photos complete. Repeat a receipt or add another group of photos.</li><li>Blue Cay · Match two photos → Replay second receipt.</li><li>Replay the second receipt. Neither the count nor the fraction should change.</li></ol></div></section><section class="lab-note" data-details="UX203" hidden>
+<div><h2>Live tool</h2><p>Show a tool’s purpose, target and current attempt as it runs. Confirm success only after a matching result and keep failures actionable.</p>
+<a href="../../patterns/UX203/index.html">UX203 · Live tool activity <svg class="ico" width="16" height="16" viewBox="0 0 512 512" aria-hidden="true" focusable="false"><path fill="currentColor" d="M502.6 278.6c12.5-12.5 12.5-32.8 0-45.3l-160-160c-12.5-12.5-32.8-12.5-45.3 0s-12.5 32.8 0 45.3L402.7 224 32 224c-17.7 0-32 14.3-32 32s14.3 32 32 32l370.7 0-105.4 105.4c-12.5 12.5-12.5 32.8 0 45.3s32.8 12.5 45.3 0l160-160z"/></svg></a></div>
+<div><h3>Try this sequence</h3><ol><li>Call the photo index. Return an error or let an old attempt finish late.</li><li>Blue Cay · Call photo index → Return error.</li><li>Start a retry and deliver the earlier response. The newer call remains pending.</li></ol></div></section><section class="lab-note" data-details="UX204" hidden>
+<div><h2>Tool log</h2><p>Use a compact row per tool attempt with optional, safe input and result details. Keep errors visible before expansion and filter private fields before rendering.</p>
+<a href="../../patterns/UX204/index.html">UX204 · Expandable tool log <svg class="ico" width="16" height="16" viewBox="0 0 512 512" aria-hidden="true" focusable="false"><path fill="currentColor" d="M502.6 278.6c12.5-12.5 12.5-32.8 0-45.3l-160-160c-12.5-12.5-32.8-12.5-45.3 0s-12.5 32.8 0 45.3L402.7 224 32 224c-17.7 0-32 14.3-32 32s14.3 32 32 32l370.7 0-105.4 105.4c-12.5 12.5-12.5 32.8 0 45.3s32.8 12.5 45.3 0l160-160z"/></svg></a></div>
+<div><h3>Try this sequence</h3><ol><li>Open the index row. Inspect its arguments, then open the failed label call.</li><li>Blue Cay · Open index.</li><li>Inspect the failure after the log reorders. Match the attempt ID to the detail and check that private fields stay absent.</li></ol></div></section><section class="lab-note" data-details="UX509" hidden>
+<div><h2>Instructions</h2><p>Keep queued instructions visible and editable until delivery. Check the item identity and revision again when applying a change and preserve a late draft separately.</p>
+<a href="../../patterns/UX509/index.html">UX509 · Edit pending instructions <svg class="ico" width="16" height="16" viewBox="0 0 512 512" aria-hidden="true" focusable="false"><path fill="currentColor" d="M502.6 278.6c12.5-12.5 12.5-32.8 0-45.3l-160-160c-12.5-12.5-32.8-12.5-45.3 0s-12.5 32.8 0 45.3L402.7 224 32 224c-17.7 0-32 14.3-32 32s14.3 32 32 32l370.7 0-105.4 105.4c-12.5 12.5-12.5 32.8 0 45.3s32.8 12.5 45.3 0l160-160z"/></svg></a></div>
+<div><h3>Try this sequence</h3><ol><li>Revise a queued note. Move it ahead of the next instruction or let the original leave first.</li><li>Blue Cay · Edit note → “Keep the edges” → Let original leave → Save late edit.</li><li>Let the original leave before saving. Keep the new text as a draft and check that the delivery history is unchanged.</li></ol></div></section><section class="lab-note" data-details="UX510" hidden>
+<div><h2>Blocked step</h2><p>Pause work that depends on an unresolved decision. Identify what is blocked, explain who can resolve it and continue safe independent work.</p>
+<a href="../../patterns/UX510/index.html">UX510 · Partial blockage <svg class="ico" width="16" height="16" viewBox="0 0 512 512" aria-hidden="true" focusable="false"><path fill="currentColor" d="M502.6 278.6c12.5-12.5 12.5-32.8 0-45.3l-160-160c-12.5-12.5-32.8-12.5-45.3 0s-12.5 32.8 0 45.3L402.7 224 32 224c-17.7 0-32 14.3-32 32s14.3 32 32 32l370.7 0-105.4 105.4c-12.5 12.5-12.5 32.8 0 45.3s32.8 12.5 45.3 0l160-160z"/></svg></a></div>
+<div><h3>Try this sequence</h3><ol><li>Hold a species label for review. Keep sorting photos or try to finish without the decision.</li><li>Blue Cay · Sort photos.</li><li>Try to finalize the report before confirming the label. Then resolve the label and finish the report.</li></ol></div></section>
+  <section class="code-area" id="reuse" aria-label="Reusable controls">
+    <div class="code-head"><div><h2>Use these components</h2>
+      <p>Bind each update to a run, preserve the user’s place and use the controls with your own design tokens.</p></div>
+      <div class="lab-downloads"><a data-catalog class="button primary" href="../../downloads/reef-components.zip" download>↓ Components</a>
+      <a data-catalog class="button" href="../../downloads/reef-examples.zip" download>↓ Example apps</a></div>
+    </div>
+    <details data-host-code="javascript"><summary>View the running host code</summary>
+<div class="code-top"><span>examples/javascript.js</span><button class="button" data-copy-source="src-javascript">Select code</button></div>
+<pre tabindex="0"><code id="src-javascript">import {session,start} from &#x27;../lab/ui.js&#x27;;
+const host=session(),root=document.querySelector(&#x27;#runtime&#x27;);
+const toolbar=document.createElement(&#x27;reef-controls&#x27;);
+root.append(toolbar);
+const panels=[&#x27;bad&#x27;,&#x27;good&#x27;].map(side=&gt;{
+ const panel=document.createElement(&#x27;reef-panel&#x27;);
+ panel.dataset.side=side;root.append(panel);return panel;
+});
+function render(v){
+ toolbar.view=v;
+ for(const panel of panels){
+  panel.view=v;
+  if(v.closed){panel.replaceChildren();continue}
+  if(!panel.firstElementChild)panel.append(document.createElement(v.tag));
+  panel.firstElementChild.model=v[panel.dataset.side];
+ }
+}
+root.addEventListener(&#x27;ux-reef&#x27;,e=&gt;{
+ const side=e.target.closest(&#x27;reef-panel&#x27;)?.dataset.side||e.detail.side;
+ render(host.dispatch({...e.detail,side}));
+});
+render(host.view());
+start(&#x27;javascript&#x27;,&#x27;Browser APIs&#x27;);
+</code></pre></details><details data-host-code="react" hidden><summary>View the running host code</summary>
+<div class="code-top"><span>examples/react.jsx</span><button class="button" data-copy-source="src-react">Select code</button></div>
+<pre tabindex="0"><code id="src-react">import React,{useState} from &#x27;react&#x27;;
+import {createRoot} from &#x27;react-dom/client&#x27;;
+import {session,start} from &#x27;../lab/ui.js&#x27;;
+function ReefExample(){
+ const [host]=useState(session);
+ const [v,setView]=useState(()=&gt;host.view());
+ const act=side=&gt;event=&gt;setView(host.dispatch({...event.detail,side:side||event.detail.side}));
+ const Control=v.tag;
+ return &lt;&gt;
+   &lt;reef-controls view={v} onux-reef={act()}/&gt;
+   {[&#x27;bad&#x27;,&#x27;good&#x27;].map(side=&gt;
+    &lt;reef-panel key={side} data-side={side} view={v} onux-reef={act(side)}&gt;
+     {!v.closed&amp;&amp;&lt;Control model={v[side]}/&gt;}
+    &lt;/reef-panel&gt;)}
+ &lt;/&gt;;
+}
+createRoot(document.getElementById(&#x27;runtime&#x27;)).render(&lt;ReefExample/&gt;);
+start(&#x27;react&#x27;,&#x27;React &#x27;+React.version);
+</code></pre></details><details data-host-code="angular" hidden><summary>View the running host code</summary>
+<div class="code-top"><span>examples/angular.ts</span><button class="button" data-copy-source="src-angular">Select code</button></div>
+<pre tabindex="0"><code id="src-angular">import {Component,CUSTOM_ELEMENTS_SCHEMA,signal,VERSION,provideZonelessChangeDetection} from &#x27;@angular/core&#x27;;
+import {bootstrapApplication} from &#x27;@angular/platform-browser&#x27;;
+import {session,start} from &#x27;../lab/ui.js&#x27;;
+
+@Component({
+ standalone:true,selector:&#x27;#runtime&#x27;,schemas:[CUSTOM_ELEMENTS_SCHEMA],
+ template:`
+   &lt;reef-controls [view]=&quot;view()&quot; (ux-reef)=&quot;act($event)&quot;&gt;&lt;/reef-controls&gt;
+   @for(side of sides;track side){
+     &lt;reef-panel [attr.data-side]=&quot;side&quot; [view]=&quot;view()&quot; (ux-reef)=&quot;act($event,side)&quot;&gt;
+       @if(!view().closed){
+          @switch(view().id){
+            @case (&quot;UX194&quot;) { &lt;ux-survey-start [model]=&quot;view()[side]&quot;&gt;&lt;/ux-survey-start&gt; }
+            @case (&quot;UX195&quot;) { &lt;ux-live-checklist [model]=&quot;view()[side]&quot;&gt;&lt;/ux-live-checklist&gt; }
+            @case (&quot;UX196&quot;) { &lt;ux-step-tracker [model]=&quot;view()[side]&quot;&gt;&lt;/ux-step-tracker&gt; }
+            @case (&quot;UX197&quot;) { &lt;ux-run-workspace [model]=&quot;view()[side]&quot;&gt;&lt;/ux-run-workspace&gt; }
+            @case (&quot;UX198&quot;) { &lt;ux-activity-pill [model]=&quot;view()[side]&quot;&gt;&lt;/ux-activity-pill&gt; }
+            @case (&quot;UX199&quot;) { &lt;ux-elapsed-wait [model]=&quot;view()[side]&quot;&gt;&lt;/ux-elapsed-wait&gt; }
+            @case (&quot;UX200&quot;) { &lt;ux-loading-preview [model]=&quot;view()[side]&quot;&gt;&lt;/ux-loading-preview&gt; }
+            @case (&quot;UX201&quot;) { &lt;ux-indeterminate-activity [model]=&quot;view()[side]&quot;&gt;&lt;/ux-indeterminate-activity&gt; }
+            @case (&quot;UX202&quot;) { &lt;ux-remaining-window [model]=&quot;view()[side]&quot;&gt;&lt;/ux-remaining-window&gt; }
+            @case (&quot;UX525&quot;) { &lt;ux-measured-progress [model]=&quot;view()[side]&quot;&gt;&lt;/ux-measured-progress&gt; }
+            @case (&quot;UX203&quot;) { &lt;ux-tool-activity [model]=&quot;view()[side]&quot;&gt;&lt;/ux-tool-activity&gt; }
+            @case (&quot;UX204&quot;) { &lt;ux-call-log [model]=&quot;view()[side]&quot;&gt;&lt;/ux-call-log&gt; }
+            @case (&quot;UX509&quot;) { &lt;ux-pending-instructions [model]=&quot;view()[side]&quot;&gt;&lt;/ux-pending-instructions&gt; }
+            @case (&quot;UX510&quot;) { &lt;ux-partial-blockage [model]=&quot;view()[side]&quot;&gt;&lt;/ux-partial-blockage&gt; }
+          }
+       }
+     &lt;/reef-panel&gt;
+   }`
+})
+class ReefExample{
+ private host=session();
+ readonly sides=[&#x27;bad&#x27;,&#x27;good&#x27;] as const;
+ readonly view=signal(this.host.view());
+ act(event:Event,side?:string){
+   const detail=(event as CustomEvent).detail;
+   this.view.set(this.host.dispatch({...detail,side:side||detail.side}));
+ }
+}
+bootstrapApplication(ReefExample,{providers:[provideZonelessChangeDetection()]})
+ .then(()=&gt;start(&#x27;angular&#x27;,&#x27;Angular &#x27;+VERSION.full));
+</code></pre></details><details data-host-code="vue" hidden><summary>View the running host code</summary>
+<div class="code-top"><span>examples/vue.js</span><button class="button" data-copy-source="src-vue">Select code</button></div>
+<pre tabindex="0"><code id="src-vue">import {createApp,h,shallowRef,version} from &#x27;vue&#x27;;
+import {session,start} from &#x27;../lab/ui.js&#x27;;
+createApp({
+ setup(){
+  const host=session(),view=shallowRef(host.view());
+  const act=side=&gt;event=&gt;{
+    const detail=event.detail;
+    view.value=host.dispatch({...detail,side:side||detail.side});
+  };
+  return ()=&gt;{
+   const v=view.value;
+   return [h(&#x27;reef-controls&#x27;,{view:v,onUxReef:act()}),
+    ...[&#x27;bad&#x27;,&#x27;good&#x27;].map(side=&gt;h(&#x27;reef-panel&#x27;,
+      {key:side,&#x27;data-side&#x27;:side,view:v,onUxReef:act(side)},
+      v.closed?[]:[h(v.tag,{model:v[side]})]))];
+  };
+ }
+}).mount(&#x27;#runtime&#x27;);
+start(&#x27;vue&#x27;,&#x27;Vue &#x27;+version);
+</code></pre></details>
+    <p class="fine">You control the clock and the survey events. No photos leave your device, and no tools or services run in the background.</p>
+    <a href="../../assets/reef/notices.txt">Third-party notices</a>
+  </section>
+</div>
+</main>
+<footer><div class="wrap foot"><span>AI-UX &nbsp; / &nbsp; <a href="https://tedt.org/">Ted Tschopp</a></span>
+<a href="../../sources/index.html">Sources</a><a href="../../patterns.json" download>JSON index</a><a href="../../llms.txt">llms.txt</a>
+<span class="version">v0.19.1+7c5d236bb033</span></div></footer>
+<div class="toast" role="status" aria-live="polite"></div></body></html>

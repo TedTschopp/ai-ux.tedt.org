@@ -4,7 +4,7 @@ Sign-in and security
 
 Offer a way for correspondents to compare a short verification value through another channel. IF marks the word-matching variant as archived.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX303/) · [JSON](https://ai-ux.tedt.org/patterns/UX303/index.json) · Release 0.18.1+d56f1839e513
+[Canonical page](https://ai-ux.tedt.org/patterns/UX303/) · [JSON](https://ai-ux.tedt.org/patterns/UX303/index.json) · Release 0.19.1+7c5d236bb033
 
 Reference.
 

@@ -4,7 +4,7 @@ Interface components
 
 Give a frequent action, such as composing a message, a prominent button that remains available above the content.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX549/) · [JSON](https://ai-ux.tedt.org/patterns/UX549/index.json) · Release 0.18.1+d56f1839e513
+[Canonical page](https://ai-ux.tedt.org/patterns/UX549/) · [JSON](https://ai-ux.tedt.org/patterns/UX549/index.json) · Release 0.19.1+7c5d236bb033
 
 Reference.
 

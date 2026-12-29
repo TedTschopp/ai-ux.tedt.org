@@ -4,7 +4,7 @@ Operations and diagnostics
 
 Condense a job into its current task, duration and next handoff, with details one step away.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX394/) · [JSON](https://ai-ux.tedt.org/patterns/UX394/index.json) · Release 0.18.1+d56f1839e513
+[Canonical page](https://ai-ux.tedt.org/patterns/UX394/) · [JSON](https://ai-ux.tedt.org/patterns/UX394/index.json) · Release 0.19.1+7c5d236bb033
 
 Reference.
 
