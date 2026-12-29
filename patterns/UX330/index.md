@@ -4,7 +4,7 @@ Voice and multimodal interaction
 
 Offer control of voice characteristics or an authorized personal voice sample, with a preview before adoption.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX330/) · [JSON](https://ai-ux.tedt.org/patterns/UX330/index.json) · Release 0.18.0+d56f1839e513
+[Canonical page](https://ai-ux.tedt.org/patterns/UX330/) · [JSON](https://ai-ux.tedt.org/patterns/UX330/index.json) · Release 0.18.1+d56f1839e513
 
 Reference.
 

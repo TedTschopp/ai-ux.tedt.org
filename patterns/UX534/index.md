@@ -4,7 +4,7 @@ Interface components
 
 Expose a compact, frequently needed value or action on the device home screen without launching the full app.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX534/) · [JSON](https://ai-ux.tedt.org/patterns/UX534/index.json) · Release 0.18.0+d56f1839e513
+[Canonical page](https://ai-ux.tedt.org/patterns/UX534/) · [JSON](https://ai-ux.tedt.org/patterns/UX534/index.json) · Release 0.18.1+d56f1839e513
 
 Reference.
 

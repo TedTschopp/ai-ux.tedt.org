@@ -4,7 +4,7 @@ Collaboration and knowledge
 
 Give people flexible building blocks they can combine to make workflows for their own tasks.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX419/) · [JSON](https://ai-ux.tedt.org/patterns/UX419/index.json) · Release 0.18.0+d56f1839e513
+[Canonical page](https://ai-ux.tedt.org/patterns/UX419/) · [JSON](https://ai-ux.tedt.org/patterns/UX419/index.json) · Release 0.18.1+d56f1839e513
 
 Reference.
 

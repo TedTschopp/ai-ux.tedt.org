@@ -4,7 +4,7 @@ Context and personalization
 
 Show the documents, instructions and prior turns contributing to the current request.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX084/) · [JSON](https://ai-ux.tedt.org/patterns/UX084/index.json) · Release 0.18.0+d56f1839e513
+[Canonical page](https://ai-ux.tedt.org/patterns/UX084/) · [JSON](https://ai-ux.tedt.org/patterns/UX084/index.json) · Release 0.18.1+d56f1839e513
 
 Reference.
 

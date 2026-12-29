@@ -4,7 +4,7 @@ Results and editing
 
 Use a pannable, zoomable surface for arranging ideas, references and generated alternatives spatially.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX145/) · [JSON](https://ai-ux.tedt.org/patterns/UX145/index.json) · Release 0.18.0+d56f1839e513
+[Canonical page](https://ai-ux.tedt.org/patterns/UX145/) · [JSON](https://ai-ux.tedt.org/patterns/UX145/index.json) · Release 0.18.1+d56f1839e513
 
 Reference.
 

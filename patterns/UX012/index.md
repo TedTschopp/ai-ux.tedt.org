@@ -4,7 +4,7 @@ Discovery and onboarding
 
 Show the common choices first and reveal advanced settings when the user asks for them.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX012/) · [JSON](https://ai-ux.tedt.org/patterns/UX012/index.json) · Release 0.18.0+d56f1839e513
+[Canonical page](https://ai-ux.tedt.org/patterns/UX012/) · [JSON](https://ai-ux.tedt.org/patterns/UX012/index.json) · Release 0.18.1+d56f1839e513
 
 Reference.
 

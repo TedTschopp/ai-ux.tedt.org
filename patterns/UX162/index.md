@@ -4,7 +4,7 @@ Delegation and permissions
 
 Browse and compare agents available for installation, with enough information to assess their publisher and access needs.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX162/) · [JSON](https://ai-ux.tedt.org/patterns/UX162/index.json) · Release 0.18.0+d56f1839e513
+[Canonical page](https://ai-ux.tedt.org/patterns/UX162/) · [JSON](https://ai-ux.tedt.org/patterns/UX162/index.json) · Release 0.18.1+d56f1839e513
 
 Reference.
 

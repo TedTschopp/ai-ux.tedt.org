@@ -4,7 +4,7 @@ Delegation and permissions
 
 Assign a task to an agent alongside human teammates and show who owns the next step.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX164/) · [JSON](https://ai-ux.tedt.org/patterns/UX164/index.json) · Release 0.18.0+d56f1839e513
+[Canonical page](https://ai-ux.tedt.org/patterns/UX164/) · [JSON](https://ai-ux.tedt.org/patterns/UX164/index.json) · Release 0.18.1+d56f1839e513
 
 Reference.
 

@@ -4,7 +4,7 @@ Results and editing
 
 Combine information from several references into one account while preserving the relationship to each source.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX132/) · [JSON](https://ai-ux.tedt.org/patterns/UX132/index.json) · Release 0.18.0+d56f1839e513
+[Canonical page](https://ai-ux.tedt.org/patterns/UX132/) · [JSON](https://ai-ux.tedt.org/patterns/UX132/index.json) · Release 0.18.1+d56f1839e513
 
 Reference.
 

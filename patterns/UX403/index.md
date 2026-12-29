@@ -4,7 +4,7 @@ Operations and diagnostics
 
 Show both typical and unusually slow responses over a selected interval. Let users narrow the view to specific calls.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX403/) · [JSON](https://ai-ux.tedt.org/patterns/UX403/index.json) · Release 0.18.0+d56f1839e513
+[Canonical page](https://ai-ux.tedt.org/patterns/UX403/) · [JSON](https://ai-ux.tedt.org/patterns/UX403/index.json) · Release 0.18.1+d56f1839e513
 
 Reference.
 

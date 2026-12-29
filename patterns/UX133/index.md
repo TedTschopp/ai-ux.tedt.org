@@ -4,7 +4,7 @@ Results and editing
 
 Convert existing material into another medium, such as text to narration, while preserving intentional details.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX133/) · [JSON](https://ai-ux.tedt.org/patterns/UX133/index.json) · Release 0.18.0+d56f1839e513
+[Canonical page](https://ai-ux.tedt.org/patterns/UX133/) · [JSON](https://ai-ux.tedt.org/patterns/UX133/index.json) · Release 0.18.1+d56f1839e513
 
 Reference.
 

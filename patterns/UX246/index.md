@@ -4,7 +4,7 @@ Evidence and trust
 
 Distinguish who requested, authorized and performed an action in the record of a task.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX246/) · [JSON](https://ai-ux.tedt.org/patterns/UX246/index.json) · Release 0.18.0+d56f1839e513
+[Canonical page](https://ai-ux.tedt.org/patterns/UX246/) · [JSON](https://ai-ux.tedt.org/patterns/UX246/index.json) · Release 0.18.1+d56f1839e513
 
 Reference.
 

@@ -4,7 +4,7 @@ Evidence and trust
 
 Compare how a system treats different groups and make it possible to investigate gaps in the examples or evaluation data.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX244/) · [JSON](https://ai-ux.tedt.org/patterns/UX244/index.json) · Release 0.18.0+d56f1839e513
+[Canonical page](https://ai-ux.tedt.org/patterns/UX244/) · [JSON](https://ai-ux.tedt.org/patterns/UX244/index.json) · Release 0.18.1+d56f1839e513
 
 Reference.
 

@@ -1,5 +1,5 @@
 # AI-UX design patterns
-> 557 patterns by ID and user task. Catalog release 0.18.0+d56f1839e513. Resolve paths against the current origin.
+> 557 patterns by ID and user task. Catalog release 0.18.1+d56f1839e513. Resolve paths against the current origin.
 
 - [Catalog and original sources](./patterns.json)
 - [Instructions and installation](./agents/)

@@ -4,7 +4,7 @@ Progress and monitoring
 
 Give a realistic wait estimate and revise it when the expected finish changes.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX202/) · [JSON](https://ai-ux.tedt.org/patterns/UX202/index.json) · Release 0.18.0+d56f1839e513
+[Canonical page](https://ai-ux.tedt.org/patterns/UX202/) · [JSON](https://ai-ux.tedt.org/patterns/UX202/index.json) · Release 0.18.1+d56f1839e513
 
 Reference.
 

@@ -4,7 +4,7 @@ Prompts and inputs
 
 Accept an open request in the user’s own words and make submission and editing obvious.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX043/) · [JSON](https://ai-ux.tedt.org/patterns/UX043/index.json) · Release 0.18.0+d56f1839e513
+[Canonical page](https://ai-ux.tedt.org/patterns/UX043/) · [JSON](https://ai-ux.tedt.org/patterns/UX043/index.json) · Release 0.18.1+d56f1839e513
 
 Reference.
 

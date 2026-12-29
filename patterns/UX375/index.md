@@ -4,7 +4,7 @@ Agent coordination
 
 Check a result against the goal, correct identified flaws and show when the revision loop ends.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX375/) · [JSON](https://ai-ux.tedt.org/patterns/UX375/index.json) · Release 0.18.0+d56f1839e513
+[Canonical page](https://ai-ux.tedt.org/patterns/UX375/) · [JSON](https://ai-ux.tedt.org/patterns/UX375/index.json) · Release 0.18.1+d56f1839e513
 
 Reference.
 

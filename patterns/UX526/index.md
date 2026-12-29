@@ -4,7 +4,7 @@ Interface components
 
 Let users page horizontally through cards. Dots or a glimpse of the next card help convey position and direction.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX526/) · [JSON](https://ai-ux.tedt.org/patterns/UX526/index.json) · Release 0.18.0+d56f1839e513
+[Canonical page](https://ai-ux.tedt.org/patterns/UX526/) · [JSON](https://ai-ux.tedt.org/patterns/UX526/index.json) · Release 0.18.1+d56f1839e513
 
 Reference.
 

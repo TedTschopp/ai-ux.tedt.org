@@ -4,7 +4,7 @@ Progress and monitoring
 
 Reserve the expected content layout with placeholders that give way to real data as it arrives.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX200/) · [JSON](https://ai-ux.tedt.org/patterns/UX200/index.json) · Release 0.18.0+d56f1839e513
+[Canonical page](https://ai-ux.tedt.org/patterns/UX200/) · [JSON](https://ai-ux.tedt.org/patterns/UX200/index.json) · Release 0.18.1+d56f1839e513
 
 Reference.
 

@@ -4,7 +4,7 @@ Interface components
 
 Keep navigation and page content in stable regions, whether the workspace is flat, inset or divided into panels.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX436/) · [JSON](https://ai-ux.tedt.org/patterns/UX436/index.json) · Release 0.18.0+d56f1839e513
+[Canonical page](https://ai-ux.tedt.org/patterns/UX436/) · [JSON](https://ai-ux.tedt.org/patterns/UX436/index.json) · Release 0.18.1+d56f1839e513
 
 Reference.
 

@@ -25,7 +25,7 @@
   svg{flex:none}
   [hidden]{display:none!important}
   ux-plan-change:not([hidden]){margin-top:15px}
-  ux-plan-change:focus-visible{outline:3px solid var(--ux-focus,#006d93);outline-offset:3px}
+  ux-plan-change:focus{outline:3px solid var(--ux-focus,#006d93);outline-offset:3px}
   .bar{border-top:1px solid var(--ux-border,#c6cfd7);padding:15px clamp(16px,4cqw,24px);display:flex;align-items:center;justify-content:space-between;gap:12px 14px;flex-wrap:wrap}
   .status{font-size:.9em;font-weight:600;line-height:1.4}
   .status::before{content:"";display:inline-block;vertical-align:2px;width:7px;height:7px;background:var(--ux-status,#ae6416);border-radius:50%;margin-inline-end:7px}

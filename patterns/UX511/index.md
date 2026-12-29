@@ -4,7 +4,7 @@ Conversation and navigation
 
 Place a newly sent message in the thread immediately, with a distinct pending state until the server confirms receipt.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX511/) · [JSON](https://ai-ux.tedt.org/patterns/UX511/index.json) · Release 0.18.0+d56f1839e513
+[Canonical page](https://ai-ux.tedt.org/patterns/UX511/) · [JSON](https://ai-ux.tedt.org/patterns/UX511/index.json) · Release 0.18.1+d56f1839e513
 
 Reference.
 

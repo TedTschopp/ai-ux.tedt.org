@@ -4,7 +4,7 @@ Conversation and navigation
 
 Distinguish pending, streaming, complete and failed messages so the user knows when to respond.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX024/) · [JSON](https://ai-ux.tedt.org/patterns/UX024/index.json) · Release 0.18.0+d56f1839e513
+[Canonical page](https://ai-ux.tedt.org/patterns/UX024/) · [JSON](https://ai-ux.tedt.org/patterns/UX024/index.json) · Release 0.18.1+d56f1839e513
 
 Reference.
 

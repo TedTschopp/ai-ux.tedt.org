@@ -4,7 +4,7 @@ Results and editing
 
 Display how often a generated item was used, shared or revised so its author can evaluate its utility.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX120/) · [JSON](https://ai-ux.tedt.org/patterns/UX120/index.json) · Release 0.18.0+d56f1839e513
+[Canonical page](https://ai-ux.tedt.org/patterns/UX120/) · [JSON](https://ai-ux.tedt.org/patterns/UX120/index.json) · Release 0.18.1+d56f1839e513
 
 Reference.
 

@@ -55,6 +55,7 @@ lab-controls{grid-column:1/-1;justify-content:space-between;gap:12px;padding:19p
 .code-area pre{font-size:14px;line-height:1.55;max-height:430px;overflow:auto;padding:16px 20px;tab-size:2;margin:12px 0 20px;background:var(--subtle)}
 .code-area .fine,.code-area>a{font-size:14px;margin-bottom:14px}
 .approval-lab :is(button,a,summary,select){scroll-margin:98px 0}
+.approval-lab [data-do="recipient"]:focus{outline:3px solid var(--focus);outline-offset:3px}
 .code-top{justify-content:space-between;gap:6px;flex-wrap:wrap;font-size:14px;font-weight:600}
 @media(max-height:900px) and (min-width:951px){
   .lab-intro{padding:13px 0 10px}.lab-intro h1{font-size:40px}
