@@ -4,7 +4,7 @@ Feedback and recovery
 
 When reliable information is missing, say what cannot be established and offer a way to find out.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX262/) · [JSON](https://ai-ux.tedt.org/patterns/UX262/index.json) · Release 0.20.1+fab74ceb6932
+[Canonical page](https://ai-ux.tedt.org/patterns/UX262/) · [JSON](https://ai-ux.tedt.org/patterns/UX262/index.json) · Release 0.21.1+ae9ede444858
 
 Reference.
 

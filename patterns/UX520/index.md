@@ -4,7 +4,7 @@ Interface components
 
 Keep the main sections within reach at the bottom of the screen and visibly mark the selected destination.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX520/) · [JSON](https://ai-ux.tedt.org/patterns/UX520/index.json) · Release 0.20.1+fab74ceb6932
+[Canonical page](https://ai-ux.tedt.org/patterns/UX520/) · [JSON](https://ai-ux.tedt.org/patterns/UX520/index.json) · Release 0.21.1+ae9ede444858
 
 Reference.
 

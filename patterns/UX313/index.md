@@ -4,7 +4,7 @@ Voice and multimodal interaction
 
 Add spoken turns to a text conversation and keep the context available when the user changes modes.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX313/) · [JSON](https://ai-ux.tedt.org/patterns/UX313/index.json) · Release 0.20.1+fab74ceb6932
+[Canonical page](https://ai-ux.tedt.org/patterns/UX313/) · [JSON](https://ai-ux.tedt.org/patterns/UX313/index.json) · Release 0.21.1+ae9ede444858
 
 Reference.
 

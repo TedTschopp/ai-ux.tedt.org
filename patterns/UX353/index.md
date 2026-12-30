@@ -4,7 +4,7 @@ Shopping and payments
 
 Let shoppers track an item and receive a notification when the price reaches a chosen level.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX353/) · [JSON](https://ai-ux.tedt.org/patterns/UX353/index.json) · Release 0.20.1+fab74ceb6932
+[Canonical page](https://ai-ux.tedt.org/patterns/UX353/) · [JSON](https://ai-ux.tedt.org/patterns/UX353/index.json) · Release 0.21.1+ae9ede444858
 
 Reference.
 

@@ -4,7 +4,7 @@ Collaboration and knowledge
 
 Identify who a piece of writing is for so authors can choose the right assumptions, context and tone.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX422/) · [JSON](https://ai-ux.tedt.org/patterns/UX422/index.json) · Release 0.20.1+fab74ceb6932
+[Canonical page](https://ai-ux.tedt.org/patterns/UX422/) · [JSON](https://ai-ux.tedt.org/patterns/UX422/index.json) · Release 0.21.1+ae9ede444858
 
 Reference.
 

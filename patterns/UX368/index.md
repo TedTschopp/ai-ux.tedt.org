@@ -4,7 +4,7 @@ Agent coordination
 
 Display a team’s activity, messages and outputs around the common assignment so the user can coordinate the work.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX368/) · [JSON](https://ai-ux.tedt.org/patterns/UX368/index.json) · Release 0.20.1+fab74ceb6932
+[Canonical page](https://ai-ux.tedt.org/patterns/UX368/) · [JSON](https://ai-ux.tedt.org/patterns/UX368/index.json) · Release 0.21.1+ae9ede444858
 
 Reference.
 

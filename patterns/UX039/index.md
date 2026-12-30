@@ -4,7 +4,7 @@ Conversation and navigation
 
 Save a transcript in a portable format, with an explicit choice of scope and destination.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX039/) · [JSON](https://ai-ux.tedt.org/patterns/UX039/index.json) · Release 0.20.1+fab74ceb6932
+[Canonical page](https://ai-ux.tedt.org/patterns/UX039/) · [JSON](https://ai-ux.tedt.org/patterns/UX039/index.json) · Release 0.21.1+ae9ede444858
 
 Reference.
 

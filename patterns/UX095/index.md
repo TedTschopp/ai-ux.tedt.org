@@ -4,7 +4,7 @@ Context and personalization
 
 Adjust persistent style or character traits independently of the particular task being performed.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX095/) · [JSON](https://ai-ux.tedt.org/patterns/UX095/index.json) · Release 0.20.1+fab74ceb6932
+[Canonical page](https://ai-ux.tedt.org/patterns/UX095/) · [JSON](https://ai-ux.tedt.org/patterns/UX095/index.json) · Release 0.21.1+ae9ede444858
 
 Reference.
 

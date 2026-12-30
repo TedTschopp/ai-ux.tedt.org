@@ -4,7 +4,7 @@ Discovery and onboarding
 
 Rank items by their likely relevance to this person and show the signals that influenced a recommendation.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX018/) · [JSON](https://ai-ux.tedt.org/patterns/UX018/index.json) · Release 0.20.1+fab74ceb6932
+[Canonical page](https://ai-ux.tedt.org/patterns/UX018/) · [JSON](https://ai-ux.tedt.org/patterns/UX018/index.json) · Release 0.21.1+ae9ede444858
 
 Reference.
 

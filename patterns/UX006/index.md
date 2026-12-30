@@ -4,7 +4,7 @@ Discovery and onboarding
 
 Offer a short list of relevant first requests that users can choose or adapt instead of starting with an empty box.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX006/) · [JSON](https://ai-ux.tedt.org/patterns/UX006/index.json) · Release 0.20.1+fab74ceb6932
+[Canonical page](https://ai-ux.tedt.org/patterns/UX006/) · [JSON](https://ai-ux.tedt.org/patterns/UX006/index.json) · Release 0.21.1+ae9ede444858
 
 Reference.
 

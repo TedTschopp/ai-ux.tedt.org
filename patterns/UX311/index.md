@@ -4,7 +4,7 @@ Voice and multimodal interaction
 
 Use distinct recorded messages and responses so the speaker decides when each turn begins and ends.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX311/) · [JSON](https://ai-ux.tedt.org/patterns/UX311/index.json) · Release 0.20.1+fab74ceb6932
+[Canonical page](https://ai-ux.tedt.org/patterns/UX311/) · [JSON](https://ai-ux.tedt.org/patterns/UX311/index.json) · Release 0.21.1+ae9ede444858
 
 Reference.
 

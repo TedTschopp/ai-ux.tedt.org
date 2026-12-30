@@ -4,7 +4,7 @@ Progress and monitoring
 
 Summarize what changed during the user’s absence and put unresolved decisions first.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX211/) · [JSON](https://ai-ux.tedt.org/patterns/UX211/index.json) · Release 0.20.1+fab74ceb6932
+[Canonical page](https://ai-ux.tedt.org/patterns/UX211/) · [JSON](https://ai-ux.tedt.org/patterns/UX211/index.json) · Release 0.21.1+ae9ede444858
 
 Reference.
 

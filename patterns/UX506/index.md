@@ -4,7 +4,7 @@ Evidence and trust
 
 Preview the source and supporting excerpt on hover or focus before navigating away from an answer.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX506/) · [JSON](https://ai-ux.tedt.org/patterns/UX506/index.json) · Release 0.20.1+fab74ceb6932
+[Canonical page](https://ai-ux.tedt.org/patterns/UX506/) · [JSON](https://ai-ux.tedt.org/patterns/UX506/index.json) · Release 0.21.1+ae9ede444858
 
 Reference.
 

@@ -4,7 +4,7 @@ Prompts and inputs
 
 Generate a more specific version of an instruction for the author to review, edit or discard.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX047/) · [JSON](https://ai-ux.tedt.org/patterns/UX047/index.json) · Release 0.20.1+fab74ceb6932
+[Canonical page](https://ai-ux.tedt.org/patterns/UX047/) · [JSON](https://ai-ux.tedt.org/patterns/UX047/index.json) · Release 0.21.1+ae9ede444858
 
 Reference.
 

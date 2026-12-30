@@ -4,7 +4,7 @@ Results and editing
 
 Turn existing material into a different organization, such as a list, outline or table, retaining the original meaning.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX129/) · [JSON](https://ai-ux.tedt.org/patterns/UX129/index.json) · Release 0.20.1+fab74ceb6932
+[Canonical page](https://ai-ux.tedt.org/patterns/UX129/) · [JSON](https://ai-ux.tedt.org/patterns/UX129/index.json) · Release 0.21.1+ae9ede444858
 
 Reference.
 

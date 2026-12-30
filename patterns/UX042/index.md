@@ -4,7 +4,7 @@ Conversation and navigation
 
 Preserve conversational context when the assistant switches channels or specialists so the user can continue speaking naturally.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX042/) · [JSON](https://ai-ux.tedt.org/patterns/UX042/index.json) · Release 0.20.1+fab74ceb6932
+[Canonical page](https://ai-ux.tedt.org/patterns/UX042/) · [JSON](https://ai-ux.tedt.org/patterns/UX042/index.json) · Release 0.21.1+ae9ede444858
 
 Reference.
 

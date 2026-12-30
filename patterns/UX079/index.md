@@ -4,7 +4,7 @@ Prompts and inputs
 
 Organize instructions around roles, goals, constraints and expected format so a reusable request has clear boundaries.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX079/) · [JSON](https://ai-ux.tedt.org/patterns/UX079/index.json) · Release 0.20.1+fab74ceb6932
+[Canonical page](https://ai-ux.tedt.org/patterns/UX079/) · [JSON](https://ai-ux.tedt.org/patterns/UX079/index.json) · Release 0.21.1+ae9ede444858
 
 Reference.
 

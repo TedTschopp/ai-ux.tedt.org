@@ -4,7 +4,7 @@ Conversation and navigation
 
 Let a person retrieve, modify and rerun an earlier command without retyping it.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX041/) · [JSON](https://ai-ux.tedt.org/patterns/UX041/index.json) · Release 0.20.1+fab74ceb6932
+[Canonical page](https://ai-ux.tedt.org/patterns/UX041/) · [JSON](https://ai-ux.tedt.org/patterns/UX041/index.json) · Release 0.21.1+ae9ede444858
 
 Reference.
 

@@ -4,7 +4,7 @@ Shopping and payments
 
 Prefill relevant payment, address and delivery preferences while keeping each choice reviewable.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX357/) · [JSON](https://ai-ux.tedt.org/patterns/UX357/index.json) · Release 0.20.1+fab74ceb6932
+[Canonical page](https://ai-ux.tedt.org/patterns/UX357/) · [JSON](https://ai-ux.tedt.org/patterns/UX357/index.json) · Release 0.21.1+ae9ede444858
 
 Reference.
 

@@ -4,7 +4,7 @@ Voice and multimodal interaction
 
 Use pauses and other speech cues to determine when the speaker is done, allowing time for hesitation.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX318/) · [JSON](https://ai-ux.tedt.org/patterns/UX318/index.json) · Release 0.20.1+fab74ceb6932
+[Canonical page](https://ai-ux.tedt.org/patterns/UX318/) · [JSON](https://ai-ux.tedt.org/patterns/UX318/index.json) · Release 0.21.1+ae9ede444858
 
 Reference.
 

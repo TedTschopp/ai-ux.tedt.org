@@ -4,7 +4,7 @@ Progress and monitoring
 
 Group repeated notifications and let users adjust the threshold at which a monitoring event becomes an alert.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX485/) · [JSON](https://ai-ux.tedt.org/patterns/UX485/index.json) · Release 0.20.1+fab74ceb6932
+[Canonical page](https://ai-ux.tedt.org/patterns/UX485/) · [JSON](https://ai-ux.tedt.org/patterns/UX485/index.json) · Release 0.21.1+ae9ede444858
 
 Reference.
 

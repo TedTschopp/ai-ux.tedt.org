@@ -4,7 +4,7 @@ Interface components
 
 Reveal a richer preview near the object being inspected before the user opens the full record.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX465/) · [JSON](https://ai-ux.tedt.org/patterns/UX465/index.json) · Release 0.20.1+fab74ceb6932
+[Canonical page](https://ai-ux.tedt.org/patterns/UX465/) · [JSON](https://ai-ux.tedt.org/patterns/UX465/index.json) · Release 0.21.1+ae9ede444858
 
 Reference.
 

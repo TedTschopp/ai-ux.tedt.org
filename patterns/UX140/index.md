@@ -4,7 +4,7 @@ Results and editing
 
 Mark an unwanted object and preview how the system fills the gap from nearby visual context.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX140/) · [JSON](https://ai-ux.tedt.org/patterns/UX140/index.json) · Release 0.20.1+fab74ceb6932
+[Canonical page](https://ai-ux.tedt.org/patterns/UX140/) · [JSON](https://ai-ux.tedt.org/patterns/UX140/index.json) · Release 0.21.1+ae9ede444858
 
 Reference.
 

@@ -4,7 +4,7 @@ Conversation and navigation
 
 Open a searchable list of actions from the keyboard. A combined palette can also route a natural-language request to an assistant.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX025/) · [JSON](https://ai-ux.tedt.org/patterns/UX025/index.json) · Release 0.20.1+fab74ceb6932
+[Canonical page](https://ai-ux.tedt.org/patterns/UX025/) · [JSON](https://ai-ux.tedt.org/patterns/UX025/index.json) · Release 0.21.1+ae9ede444858
 
 Reference.
 

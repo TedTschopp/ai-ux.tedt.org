@@ -4,7 +4,7 @@ Shopping and payments
 
 Define how much an agent may spend, with which merchants and for how long, and expose the remaining allowance.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX347/) · [JSON](https://ai-ux.tedt.org/patterns/UX347/index.json) · Release 0.20.1+fab74ceb6932
+[Canonical page](https://ai-ux.tedt.org/patterns/UX347/) · [JSON](https://ai-ux.tedt.org/patterns/UX347/index.json) · Release 0.21.1+ae9ede444858
 
 Reference.
 

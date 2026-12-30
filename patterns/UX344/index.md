@@ -4,7 +4,7 @@ Shopping and payments
 
 Collect products from multiple sellers in a shared basket while retaining each seller’s delivery and return terms.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX344/) · [JSON](https://ai-ux.tedt.org/patterns/UX344/index.json) · Release 0.20.1+fab74ceb6932
+[Canonical page](https://ai-ux.tedt.org/patterns/UX344/) · [JSON](https://ai-ux.tedt.org/patterns/UX344/index.json) · Release 0.21.1+ae9ede444858
 
 Reference.
 

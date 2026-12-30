@@ -4,7 +4,7 @@ Discovery and onboarding
 
 Walk a new user through setup and a first useful result, showing progress and a clear finish.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX009/) · [JSON](https://ai-ux.tedt.org/patterns/UX009/index.json) · Release 0.20.1+fab74ceb6932
+[Canonical page](https://ai-ux.tedt.org/patterns/UX009/) · [JSON](https://ai-ux.tedt.org/patterns/UX009/index.json) · Release 0.21.1+ae9ede444858
 
 Reference.
 

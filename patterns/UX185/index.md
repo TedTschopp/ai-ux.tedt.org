@@ -4,7 +4,7 @@ Delegation and permissions
 
 Collect pending decisions in a dedicated queue with risk, context and the consequence of each choice.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX185/) · [JSON](https://ai-ux.tedt.org/patterns/UX185/index.json) · Release 0.20.1+fab74ceb6932
+[Canonical page](https://ai-ux.tedt.org/patterns/UX185/) · [JSON](https://ai-ux.tedt.org/patterns/UX185/index.json) · Release 0.21.1+ae9ede444858
 
 Reference.
 

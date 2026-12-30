@@ -4,7 +4,7 @@ Interface components
 
 Break a long collection into pages and show the visible range, total and navigation controls.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX442/) · [JSON](https://ai-ux.tedt.org/patterns/UX442/index.json) · Release 0.20.1+fab74ceb6932
+[Canonical page](https://ai-ux.tedt.org/patterns/UX442/) · [JSON](https://ai-ux.tedt.org/patterns/UX442/index.json) · Release 0.21.1+ae9ede444858
 
 Reference.
 

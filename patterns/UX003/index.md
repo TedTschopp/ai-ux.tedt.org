@@ -4,7 +4,7 @@ Discovery and onboarding
 
 Use a consistent name, color or avatar to distinguish machine contributions from people’s messages and edits.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX003/) · [JSON](https://ai-ux.tedt.org/patterns/UX003/index.json) · Release 0.20.1+fab74ceb6932
+[Canonical page](https://ai-ux.tedt.org/patterns/UX003/) · [JSON](https://ai-ux.tedt.org/patterns/UX003/index.json) · Release 0.21.1+ae9ede444858
 
 Reference.
 

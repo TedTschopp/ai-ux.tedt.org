@@ -4,7 +4,7 @@ Results and editing
 
 Let someone ask for a rewrite on selected text and decide whether to replace, insert or discard the suggestion.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX122/) · [JSON](https://ai-ux.tedt.org/patterns/UX122/index.json) · Release 0.20.1+fab74ceb6932
+[Canonical page](https://ai-ux.tedt.org/patterns/UX122/) · [JSON](https://ai-ux.tedt.org/patterns/UX122/index.json) · Release 0.21.1+ae9ede444858
 
 Reference.
 

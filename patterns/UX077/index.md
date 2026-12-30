@@ -4,7 +4,7 @@ Prompts and inputs
 
 Change formality, warmth or assertiveness with a slider or two-dimensional control and preview the effect.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX077/) · [JSON](https://ai-ux.tedt.org/patterns/UX077/index.json) · Release 0.20.1+fab74ceb6932
+[Canonical page](https://ai-ux.tedt.org/patterns/UX077/) · [JSON](https://ai-ux.tedt.org/patterns/UX077/index.json) · Release 0.21.1+ae9ede444858
 
 Reference.
 

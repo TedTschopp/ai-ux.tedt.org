@@ -4,7 +4,7 @@ Results and editing
 
 Show earlier states in sequence and let a reviewer inspect what changed between revisions.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX127/) · [JSON](https://ai-ux.tedt.org/patterns/UX127/index.json) · Release 0.20.1+fab74ceb6932
+[Canonical page](https://ai-ux.tedt.org/patterns/UX127/) · [JSON](https://ai-ux.tedt.org/patterns/UX127/index.json) · Release 0.21.1+ae9ede444858
 
 Reference.
 

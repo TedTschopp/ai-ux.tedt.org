@@ -4,7 +4,7 @@ Prompts and inputs
 
 List inferred choices for a user to verify or correct before the system proceeds.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX057/) · [JSON](https://ai-ux.tedt.org/patterns/UX057/index.json) · Release 0.20.1+fab74ceb6932
+[Canonical page](https://ai-ux.tedt.org/patterns/UX057/) · [JSON](https://ai-ux.tedt.org/patterns/UX057/index.json) · Release 0.21.1+ae9ede444858
 
 Reference.
 

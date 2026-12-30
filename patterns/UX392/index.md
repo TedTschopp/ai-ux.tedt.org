@@ -4,7 +4,7 @@ Operations and diagnostics
 
 Lay planned work out against dates, with a separate lane for each owner and an indication of delays.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX392/) · [JSON](https://ai-ux.tedt.org/patterns/UX392/index.json) · Release 0.20.1+fab74ceb6932
+[Canonical page](https://ai-ux.tedt.org/patterns/UX392/) · [JSON](https://ai-ux.tedt.org/patterns/UX392/index.json) · Release 0.21.1+ae9ede444858
 
 Reference.
 

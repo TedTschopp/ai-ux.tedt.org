@@ -4,7 +4,7 @@ Sign-in and security
 
 Send a short-lived link that returns the recipient to the intended session after identity verification.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX286/) · [JSON](https://ai-ux.tedt.org/patterns/UX286/index.json) · Release 0.20.1+fab74ceb6932
+[Canonical page](https://ai-ux.tedt.org/patterns/UX286/) · [JSON](https://ai-ux.tedt.org/patterns/UX286/index.json) · Release 0.21.1+ae9ede444858
 
 Reference.
 

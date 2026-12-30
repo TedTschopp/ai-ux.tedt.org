@@ -4,7 +4,7 @@ Data and consent
 
 Remind users of existing choices at meaningful intervals and give them a route to update them.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX272/) · [JSON](https://ai-ux.tedt.org/patterns/UX272/index.json) · Release 0.20.1+fab74ceb6932
+[Canonical page](https://ai-ux.tedt.org/patterns/UX272/) · [JSON](https://ai-ux.tedt.org/patterns/UX272/index.json) · Release 0.21.1+ae9ede444858
 
 Reference.
 

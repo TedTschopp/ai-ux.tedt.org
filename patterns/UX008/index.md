@@ -4,7 +4,7 @@ Discovery and onboarding
 
 Generate a sample prompt or variation on demand when someone wants to experiment without a specific goal.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX008/) · [JSON](https://ai-ux.tedt.org/patterns/UX008/index.json) · Release 0.20.1+fab74ceb6932
+[Canonical page](https://ai-ux.tedt.org/patterns/UX008/) · [JSON](https://ai-ux.tedt.org/patterns/UX008/index.json) · Release 0.21.1+ae9ede444858
 
 Reference.
 

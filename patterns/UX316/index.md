@@ -4,7 +4,7 @@ Voice and multimodal interaction
 
 Use a changing waveform, orb or cursor to distinguish listening, processing, speaking and idle states.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX316/) · [JSON](https://ai-ux.tedt.org/patterns/UX316/index.json) · Release 0.20.1+fab74ceb6932
+[Canonical page](https://ai-ux.tedt.org/patterns/UX316/) · [JSON](https://ai-ux.tedt.org/patterns/UX316/index.json) · Release 0.21.1+ae9ede444858
 
 Reference.
 

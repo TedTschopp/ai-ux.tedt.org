@@ -4,7 +4,7 @@ Shopping and payments
 
 Issue payment details restricted to a particular transaction and display the amount and allowed merchant.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX348/) · [JSON](https://ai-ux.tedt.org/patterns/UX348/index.json) · Release 0.20.1+fab74ceb6932
+[Canonical page](https://ai-ux.tedt.org/patterns/UX348/) · [JSON](https://ai-ux.tedt.org/patterns/UX348/index.json) · Release 0.21.1+ae9ede444858
 
 Reference.
 

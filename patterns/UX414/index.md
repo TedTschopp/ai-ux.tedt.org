@@ -4,7 +4,7 @@ Collaboration and knowledge
 
 Show changes chronologically with author, purpose and a way to inspect the affected files.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX414/) · [JSON](https://ai-ux.tedt.org/patterns/UX414/index.json) · Release 0.20.1+fab74ceb6932
+[Canonical page](https://ai-ux.tedt.org/patterns/UX414/) · [JSON](https://ai-ux.tedt.org/patterns/UX414/index.json) · Release 0.21.1+ae9ede444858
 
 Reference.
 

@@ -4,7 +4,7 @@ Prompts and inputs
 
 Suggest details that will improve a request, indicate missing constraints and let the user decide whether to revise it.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX046/) · [JSON](https://ai-ux.tedt.org/patterns/UX046/index.json) · Release 0.20.1+fab74ceb6932
+[Canonical page](https://ai-ux.tedt.org/patterns/UX046/) · [JSON](https://ai-ux.tedt.org/patterns/UX046/index.json) · Release 0.21.1+ae9ede444858
 
 Reference.
 

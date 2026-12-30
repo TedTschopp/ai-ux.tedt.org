@@ -4,7 +4,7 @@ Collaboration and knowledge
 
 Group cards by status or priority and let people move work between columns or inspect a single item.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX423/) · [JSON](https://ai-ux.tedt.org/patterns/UX423/index.json) · Release 0.20.1+fab74ceb6932
+[Canonical page](https://ai-ux.tedt.org/patterns/UX423/) · [JSON](https://ai-ux.tedt.org/patterns/UX423/index.json) · Release 0.21.1+ae9ede444858
 
 Reference.
 

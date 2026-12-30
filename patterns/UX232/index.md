@@ -4,7 +4,7 @@ Evidence and trust
 
 Show authorship, dates, data limitations or confidence in the underlying evidence alongside the claim.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX232/) · [JSON](https://ai-ux.tedt.org/patterns/UX232/index.json) · Release 0.20.1+fab74ceb6932
+[Canonical page](https://ai-ux.tedt.org/patterns/UX232/) · [JSON](https://ai-ux.tedt.org/patterns/UX232/index.json) · Release 0.21.1+ae9ede444858
 
 Reference with illustration.
 
