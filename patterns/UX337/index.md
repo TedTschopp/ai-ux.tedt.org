@@ -4,7 +4,7 @@ Voice and multimodal interaction
 
 Switch a passage between original and translated text without leaving the task.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX337/) · [JSON](https://ai-ux.tedt.org/patterns/UX337/index.json) · Release 0.19.1+7c5d236bb033
+[Canonical page](https://ai-ux.tedt.org/patterns/UX337/) · [JSON](https://ai-ux.tedt.org/patterns/UX337/index.json) · Release 0.20.1+fab74ceb6932
 
 Reference.
 

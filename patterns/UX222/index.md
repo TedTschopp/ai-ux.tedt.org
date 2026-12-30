@@ -4,7 +4,7 @@ Progress and monitoring
 
 Mark results reused from a prior request and explain whether the answer is still current.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX222/) · [JSON](https://ai-ux.tedt.org/patterns/UX222/index.json) · Release 0.19.1+7c5d236bb033
+[Canonical page](https://ai-ux.tedt.org/patterns/UX222/) · [JSON](https://ai-ux.tedt.org/patterns/UX222/index.json) · Release 0.20.1+fab74ceb6932
 
 Reference.
 

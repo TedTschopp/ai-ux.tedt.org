@@ -4,7 +4,7 @@ Evidence and trust
 
 Identify the parts a model generated, edited or checked and preserve authorship as the artifact changes.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX226/) · [JSON](https://ai-ux.tedt.org/patterns/UX226/index.json) · Release 0.19.1+7c5d236bb033
+[Canonical page](https://ai-ux.tedt.org/patterns/UX226/) · [JSON](https://ai-ux.tedt.org/patterns/UX226/index.json) · Release 0.20.1+fab74ceb6932
 
 Reference.
 

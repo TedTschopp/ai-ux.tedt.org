@@ -4,7 +4,7 @@ Agent coordination
 
 Show which model was selected, when a request fell back to another model and how that affected the outcome.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX384/) · [JSON](https://ai-ux.tedt.org/patterns/UX384/index.json) · Release 0.19.1+7c5d236bb033
+[Canonical page](https://ai-ux.tedt.org/patterns/UX384/) · [JSON](https://ai-ux.tedt.org/patterns/UX384/index.json) · Release 0.20.1+fab74ceb6932
 
 Reference.
 

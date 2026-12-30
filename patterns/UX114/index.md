@@ -4,7 +4,7 @@ Results and editing
 
 Keep previous attempts accessible as siblings that can be paged through without replacing the visible conversation.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX114/) · [JSON](https://ai-ux.tedt.org/patterns/UX114/index.json) · Release 0.19.1+7c5d236bb033
+[Canonical page](https://ai-ux.tedt.org/patterns/UX114/) · [JSON](https://ai-ux.tedt.org/patterns/UX114/index.json) · Release 0.20.1+fab74ceb6932
 
 Reference.
 

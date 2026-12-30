@@ -4,7 +4,7 @@ Operations and diagnostics
 
 Highlight which agents, categories or operations need attention because of policy risk or repeated exceptions.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX408/) · [JSON](https://ai-ux.tedt.org/patterns/UX408/index.json) · Release 0.19.1+7c5d236bb033
+[Canonical page](https://ai-ux.tedt.org/patterns/UX408/) · [JSON](https://ai-ux.tedt.org/patterns/UX408/index.json) · Release 0.20.1+fab74ceb6932
 
 Reference.
 

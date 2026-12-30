@@ -4,7 +4,7 @@ Discovery and onboarding
 
 Suggest an action based on the current task and explain why it appears now. Keep dismissal within reach.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX017/) · [JSON](https://ai-ux.tedt.org/patterns/UX017/index.json) · Release 0.19.1+7c5d236bb033
+[Canonical page](https://ai-ux.tedt.org/patterns/UX017/) · [JSON](https://ai-ux.tedt.org/patterns/UX017/index.json) · Release 0.20.1+fab74ceb6932
 
 Reference.
 

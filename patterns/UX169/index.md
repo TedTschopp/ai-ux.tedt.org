@@ -4,7 +4,7 @@ Delegation and permissions
 
 Let bounded tasks run without live oversight, with explicit stopping rules and a result to review later.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX169/) · [JSON](https://ai-ux.tedt.org/patterns/UX169/index.json) · Release 0.19.1+7c5d236bb033
+[Canonical page](https://ai-ux.tedt.org/patterns/UX169/) · [JSON](https://ai-ux.tedt.org/patterns/UX169/index.json) · Release 0.20.1+fab74ceb6932
 
 Reference.
 

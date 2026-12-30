@@ -4,7 +4,7 @@ Context and personalization
 
 Let users carry selected preferences or context into another product or account, with control over the information that travels.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX099/) · [JSON](https://ai-ux.tedt.org/patterns/UX099/index.json) · Release 0.19.1+7c5d236bb033
+[Canonical page](https://ai-ux.tedt.org/patterns/UX099/) · [JSON](https://ai-ux.tedt.org/patterns/UX099/index.json) · Release 0.20.1+fab74ceb6932
 
 Reference.
 

@@ -4,7 +4,7 @@ Context and personalization
 
 Link remembered facts to their sources and related concepts so users can trace why the system recalls them.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX092/) · [JSON](https://ai-ux.tedt.org/patterns/UX092/index.json) · Release 0.19.1+7c5d236bb033
+[Canonical page](https://ai-ux.tedt.org/patterns/UX092/) · [JSON](https://ai-ux.tedt.org/patterns/UX092/index.json) · Release 0.20.1+fab74ceb6932
 
 Reference.
 

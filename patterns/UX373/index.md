@@ -4,7 +4,7 @@ Agent coordination
 
 Compare two candidates at a time and expose which candidate advances and why.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX373/) · [JSON](https://ai-ux.tedt.org/patterns/UX373/index.json) · Release 0.19.1+7c5d236bb033
+[Canonical page](https://ai-ux.tedt.org/patterns/UX373/) · [JSON](https://ai-ux.tedt.org/patterns/UX373/index.json) · Release 0.20.1+fab74ceb6932
 
 Reference.
 

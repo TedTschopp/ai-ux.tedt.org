@@ -4,7 +4,7 @@ Discovery and onboarding
 
 Identify the agent, its role and its limits before someone gives it a job.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX004/) · [JSON](https://ai-ux.tedt.org/patterns/UX004/index.json) · Release 0.19.1+7c5d236bb033
+[Canonical page](https://ai-ux.tedt.org/patterns/UX004/) · [JSON](https://ai-ux.tedt.org/patterns/UX004/index.json) · Release 0.20.1+fab74ceb6932
 
 Reference.
 

@@ -4,7 +4,7 @@ Agent coordination
 
 Give separate agents opposing positions to explore before a reviewer evaluates the competing arguments.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX502/) · [JSON](https://ai-ux.tedt.org/patterns/UX502/index.json) · Release 0.19.1+7c5d236bb033
+[Canonical page](https://ai-ux.tedt.org/patterns/UX502/) · [JSON](https://ai-ux.tedt.org/patterns/UX502/index.json) · Release 0.20.1+fab74ceb6932
 
 Reference.
 

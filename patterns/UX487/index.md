@@ -4,7 +4,7 @@ Results and editing
 
 Turn a short brief into editable content. Keep the result separate from a final action such as publishing or sending.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX487/) · [JSON](https://ai-ux.tedt.org/patterns/UX487/index.json) · Release 0.19.1+7c5d236bb033
+[Canonical page](https://ai-ux.tedt.org/patterns/UX487/) · [JSON](https://ai-ux.tedt.org/patterns/UX487/index.json) · Release 0.20.1+fab74ceb6932
 
 Reference.
 

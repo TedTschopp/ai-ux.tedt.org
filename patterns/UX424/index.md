@@ -4,7 +4,7 @@ Collaboration and knowledge
 
 Show a project’s progress and participants in a compact card that expands to reveal individual tasks.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX424/) · [JSON](https://ai-ux.tedt.org/patterns/UX424/index.json) · Release 0.19.1+7c5d236bb033
+[Canonical page](https://ai-ux.tedt.org/patterns/UX424/) · [JSON](https://ai-ux.tedt.org/patterns/UX424/index.json) · Release 0.20.1+fab74ceb6932
 
 Reference.
 

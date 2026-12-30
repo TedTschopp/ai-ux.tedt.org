@@ -4,7 +4,7 @@ Design system workflows
 
 Connect numbered markers to explanatory notes, highlight the relevant control and record questions or unresolved details.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX553/) · [JSON](https://ai-ux.tedt.org/patterns/UX553/index.json) · Release 0.19.1+7c5d236bb033
+[Canonical page](https://ai-ux.tedt.org/patterns/UX553/) · [JSON](https://ai-ux.tedt.org/patterns/UX553/index.json) · Release 0.20.1+fab74ceb6932
 
 Reference.
 

@@ -4,7 +4,7 @@ Evidence and trust
 
 Summarize where sources or independent attempts agree and expose disagreements for review.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX237/) · [JSON](https://ai-ux.tedt.org/patterns/UX237/index.json) · Release 0.19.1+7c5d236bb033
+[Canonical page](https://ai-ux.tedt.org/patterns/UX237/) · [JSON](https://ai-ux.tedt.org/patterns/UX237/index.json) · Release 0.20.1+fab74ceb6932
 
 Reference.
 

@@ -4,7 +4,7 @@ Prompts and inputs
 
 Let people supply an image as the subject of a question or as a starting point for a transformation.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX061/) · [JSON](https://ai-ux.tedt.org/patterns/UX061/index.json) · Release 0.19.1+7c5d236bb033
+[Canonical page](https://ai-ux.tedt.org/patterns/UX061/) · [JSON](https://ai-ux.tedt.org/patterns/UX061/index.json) · Release 0.20.1+fab74ceb6932
 
 Reference with illustration.
 

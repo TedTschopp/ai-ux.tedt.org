@@ -4,7 +4,7 @@ Results and editing
 
 Publish or send a particular result with explicit visibility controls, independently of its surrounding conversation.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX119/) · [JSON](https://ai-ux.tedt.org/patterns/UX119/index.json) · Release 0.19.1+7c5d236bb033
+[Canonical page](https://ai-ux.tedt.org/patterns/UX119/) · [JSON](https://ai-ux.tedt.org/patterns/UX119/index.json) · Release 0.20.1+fab74ceb6932
 
 Reference.
 

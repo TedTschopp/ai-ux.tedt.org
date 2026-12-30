@@ -4,7 +4,7 @@ Prompts and inputs
 
 Show a file’s identity, contents or processing state and let people remove it before submission.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX063/) · [JSON](https://ai-ux.tedt.org/patterns/UX063/index.json) · Release 0.19.1+7c5d236bb033
+[Canonical page](https://ai-ux.tedt.org/patterns/UX063/) · [JSON](https://ai-ux.tedt.org/patterns/UX063/index.json) · Release 0.20.1+fab74ceb6932
 
 Reference.
 

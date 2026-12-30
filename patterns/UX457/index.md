@@ -4,7 +4,7 @@ Interface components
 
 Group secondary commands under a compact trigger and reveal them when requested.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX457/) · [JSON](https://ai-ux.tedt.org/patterns/UX457/index.json) · Release 0.19.1+7c5d236bb033
+[Canonical page](https://ai-ux.tedt.org/patterns/UX457/) · [JSON](https://ai-ux.tedt.org/patterns/UX457/index.json) · Release 0.20.1+fab74ceb6932
 
 Reference.
 

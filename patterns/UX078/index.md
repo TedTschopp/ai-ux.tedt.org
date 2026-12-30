@@ -4,7 +4,7 @@ Prompts and inputs
 
 Set persistent directions for how an assistant should act, separately from the request for one turn.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX078/) · [JSON](https://ai-ux.tedt.org/patterns/UX078/index.json) · Release 0.19.1+7c5d236bb033
+[Canonical page](https://ai-ux.tedt.org/patterns/UX078/) · [JSON](https://ai-ux.tedt.org/patterns/UX078/index.json) · Release 0.20.1+fab74ceb6932
 
 Reference.
 

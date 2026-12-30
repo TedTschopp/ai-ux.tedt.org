@@ -1,0 +1,216 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Manage a bird count · AI-UX · Ted Tschopp</title>
+<meta name="description" content="Explore interaction patterns, product examples and design guidance for AI applications.">
+<meta name="color-scheme" content="light dark"><meta name="referrer" content="no-referrer">
+<link rel="canonical" href="https://ai-ux.tedt.org/learn/watch/"><link rel="icon" href="../../assets/favicon.svg">
+<link rel="stylesheet" href="../../assets/header/embed.css"><link rel="stylesheet" href="../../assets/ui.css">
+<script defer src="https://tedt.org/assets/global-header/v1/header.js"></script><script defer src="../../assets/ui.js"></script><link rel="stylesheet" href="../../assets/watch/approval.css"><script defer src="../../assets/watch/load.js"></script></head>
+<body data-root="../../"><a class="skip" href="#main">Skip to content</a>
+<tedt-global-header site="ai-ux" section="tools"><nav class="tedt-header-fallback" aria-label="Primary"><a href="https://tedt.org/">Ted Tschopp</a><a href="../../index.html">Tools</a><a href="../../learn/index.html">Learn</a><a href="../../agents/index.html">AI Library</a></nav></tedt-global-header>
+<div class="local"><div class="wrap subnav"><a href="../../index.html" class="brand" aria-label="AI-UX home"><span class="mark" aria-hidden="true"><i></i><i></i><i></i></span>AI-UX</a>
+<nav aria-label="AI-UX"><a  href="../../index.html">Patterns</a><a aria-current="page" href="../../learn/index.html">Learn</a><a  href="../../sources/index.html">Sources</a><a  href="../../agents/index.html">For agents</a></nav><div class="actions"><a class="saved" href="../../index.html?saved=1" data-saved><svg class="ico" width="16" height="16" viewBox="0 0 384 512" aria-hidden="true" focusable="false"><path fill="currentColor" d="M0 64C0 28.7 28.7 0 64 0L320 0c35.3 0 64 28.7 64 64l0 417.1c0 25.6-28.5 40.8-49.8 26.6L192 412.8 49.8 507.7C28.5 521.9 0 506.6 0 481.1L0 64zM64 48c-8.8 0-16 7.2-16 16l0 387.2 117.4-78.2c16.1-10.7 37.1-10.7 53.2 0L336 451.2 336 64c0-8.8-7.2-16-16-16L64 48z"/></svg> Saved <span data-count>0</span></a>
+<a class="button primary skill" href="../../downloads/ai-ux.zip" download><svg class="ico" width="16" height="16" viewBox="0 0 448 512" aria-hidden="true" focusable="false"><path fill="currentColor" d="M256 32c0-17.7-14.3-32-32-32s-32 14.3-32 32l0 210.7-41.4-41.4c-12.5-12.5-32.8-12.5-45.3 0s-12.5 32.8 0 45.3l96 96c12.5 12.5 32.8 12.5 45.3 0l96-96c12.5-12.5 12.5-32.8 0-45.3s-32.8-12.5-45.3 0L256 242.7 256 32zM64 320c-35.3 0-64 28.7-64 64l0 32c0 35.3 28.7 64 64 64l320 0c35.3 0 64-28.7 64-64l0-32c0-35.3-28.7-64-64-64l-46.9 0-56.6 56.6c-31.2 31.2-81.9 31.2-113.1 0L110.9 320 64 320zm304 56a24 24 0 1 1 0 48 24 24 0 1 1 0-48z"/></svg> <span>Download skill</span></a></div></div></div>
+<main id="main" tabindex="-1" class="wrap"><div class="approval-lab watch-lab">
+  <div class="lab-intro">
+    <div><div class="lab-crumb"><a data-catalog href="../index.html">← Learn</a><span>Interactive comparison</span></div>
+    <h1>Manage a bird count<span class="period">.</span></h1>
+    <p>Use one of two sample reserves. Compare how each view handles the same sighting, request or schedule.</p></div>
+    <label class="run-label">Run with
+      <select id="framework"><option value="javascript">Plain JavaScript</option><option value="react">React</option><option value="angular">Angular</option><option value="vue">Vue</option></select>
+    </label>
+  </div>
+  <nav class="lab-tabs collections" aria-label="Lesson groups">
+    <a data-group="0" href="?pattern=UX205"><span>01</span>Follow the count</a>
+    <a data-group="1" href="?pattern=UX209"><span>02</span>Return to work</a>
+    <a data-group="2" href="?pattern=UX212"><span>03</span>Set a schedule</a>
+  </nav>
+  <nav class="lab-tabs" aria-label="Background tasks lessons">
+    <a data-lesson="UX205" href="?pattern=UX205">Evidence</a>
+    <a data-lesson="UX206" href="?pattern=UX206">Replay</a>
+    <a data-lesson="UX207" href="?pattern=UX207">History</a>
+    <a data-lesson="UX208" href="?pattern=UX208">Task list</a>
+    <a data-lesson="UX209" href="?pattern=UX209" hidden>Inbox</a>
+    <a data-lesson="UX210" href="?pattern=UX210" hidden>Completion alert</a>
+    <a data-lesson="UX211" href="?pattern=UX211" hidden>Catch-up</a>
+    <a data-lesson="UX485" href="?pattern=UX485" hidden>Sensitivity</a>
+    <a data-lesson="UX212" href="?pattern=UX212" hidden>Schedule</a>
+    <a data-lesson="UX213" href="?pattern=UX213" hidden>Run window</a>
+    <a data-lesson="UX214" href="?pattern=UX214" hidden>Capacity</a>
+    <a data-lesson="UX486" href="?pattern=UX486" hidden>Location rule</a>
+  </nav>
+  <label class="pick">Lesson<select id="lesson">
+    <optgroup label="Follow the count"><option value="UX205">Evidence</option><option value="UX206">Replay</option><option value="UX207">History</option><option value="UX208">Task list</option></optgroup>
+    <optgroup label="Return to work"><option value="UX209">Inbox</option><option value="UX210">Completion alert</option><option value="UX211">Catch-up</option><option value="UX485">Sensitivity</option></optgroup>
+    <optgroup label="Set a schedule"><option value="UX212">Schedule</option><option value="UX213">Run window</option><option value="UX214">Capacity</option><option value="UX486">Location rule</option></optgroup>
+  </select></label>
+  <section aria-labelledby="case-title" class="scenario">
+    <h2 class="visually" id="case-title">Compare background tasks</h2>
+    <div id="runtime"></div>
+    <noscript><p>Enable JavaScript to try the examples. The written guidance is available below.</p></noscript>
+    <details class="event-log"><summary>Action history <span id="step-count">0</span></summary>
+      <ol id="events"></ol></details>
+    <div class="lab-foot"><span>Simulation · Fictional nature reserves</span><span id="host-version"></span></div>
+  </section>
+  <a class="coverage-link" data-catalog href="../../coverage/index.html">Web coverage for all 557 patterns →</a>
+  <section class="lab-note" data-details="UX205">
+<div><h2>Evidence</h2><p>Use a research feed for work that is still collecting sources. Link each finding to its exact evidence and revisit any claim a correction changes.</p>
+<a href="../../patterns/UX205/index.html">UX205 · Research activity feed <svg class="ico" width="16" height="16" viewBox="0 0 512 512" aria-hidden="true" focusable="false"><path fill="currentColor" d="M502.6 278.6c12.5-12.5 12.5-32.8 0-45.3l-160-160c-12.5-12.5-32.8-12.5-45.3 0s-12.5 32.8 0 45.3L402.7 224 32 224c-17.7 0-32 14.3-32 32s14.3 32 32 32l370.7 0-105.4 105.4c-12.5 12.5-12.5 32.8 0 45.3s32.8 12.5 45.3 0l160-160z"/></svg></a></div>
+<div><h3>Try this sequence</h3><ol><li>Find the heron sighting. Open the observation and check what happens when its count changes.</li><li>Fen · Add tern sighting.</li><li>Apply a corrected count. Check the finding, source revision and report status together.</li></ol></div></section><section class="lab-note" data-details="UX206" hidden>
+<div><h2>Replay</h2><p>Offer replay when people need to inspect earlier actions without disturbing live execution. Label past frames and expose the way back to the current state.</p>
+<a href="../../patterns/UX206/index.html">UX206 · Watch and replay an agent <svg class="ico" width="16" height="16" viewBox="0 0 512 512" aria-hidden="true" focusable="false"><path fill="currentColor" d="M502.6 278.6c12.5-12.5 12.5-32.8 0-45.3l-160-160c-12.5-12.5-32.8-12.5-45.3 0s-12.5 32.8 0 45.3L402.7 224 32 224c-17.7 0-32 14.3-32 32s14.3 32 32 32l370.7 0-105.4 105.4c-12.5 12.5-12.5 32.8 0 45.3s32.8 12.5 45.3 0l160-160z"/></svg></a></div>
+<div><h3>Try this sequence</h3><ol><li>Replay the previous observation. Return to live work or receive a newer sighting while paused.</li><li>Fen · Step back → Replay save.</li><li>Stay on an older frame and advance the live count. The replay remains still and offers a return to the latest frame.</li></ol></div></section><section class="lab-note" data-details="UX207" hidden>
+<div><h2>History</h2><p>Use an activity history for changes whose actor, order or outcome matters. Record each event once with a stable identity and a clear result.</p>
+<a href="../../patterns/UX207/index.html">UX207 · Activity history <svg class="ico" width="16" height="16" viewBox="0 0 512 512" aria-hidden="true" focusable="false"><path fill="currentColor" d="M502.6 278.6c12.5-12.5 12.5-32.8 0-45.3l-160-160c-12.5-12.5-32.8-12.5-45.3 0s-12.5 32.8 0 45.3L402.7 224 32 224c-17.7 0-32 14.3-32 32s14.3 32 32 32l370.7 0-105.4 105.4c-12.5 12.5-12.5 32.8 0 45.3s32.8 12.5 45.3 0l160-160z"/></svg></a></div>
+<div><h3>Try this sequence</h3><ol><li>Review two sightings with similar timestamps. Add a failed change or a late confirmation.</li><li>Fen · Reject a change.</li><li>Record a rejected correction. The event should remain visible without changing the last confirmed count.</li></ol></div></section><section class="lab-note" data-details="UX208" hidden>
+<div><h2>Task list</h2><p>Keep background jobs discoverable beyond the page that started them. Bind status and available controls to the selected job and its owner.</p>
+<a href="../../patterns/UX208/index.html">UX208 · Live background task list <svg class="ico" width="16" height="16" viewBox="0 0 512 512" aria-hidden="true" focusable="false"><path fill="currentColor" d="M502.6 278.6c12.5-12.5 12.5-32.8 0-45.3l-160-160c-12.5-12.5-32.8-12.5-45.3 0s-12.5 32.8 0 45.3L402.7 224 32 224c-17.7 0-32 14.3-32 32s14.3 32 32 32l370.7 0-105.4 105.4c-12.5 12.5-12.5 32.8 0 45.3s32.8 12.5 45.3 0l160-160z"/></svg></a></div>
+<div><h3>Try this sequence</h3><ol><li>Leave the count screen. Return through the background list or pause a job after the list reorders.</li><li>Fen · Leave field log → Return to photo sort.</li><li>Reorder the list before pausing the photo sort. Check that the count keeps running under its original owner.</li></ol></div></section><section class="lab-note" data-details="UX209" hidden>
+<div><h2>Inbox</h2><p>Use a shared inbox for several agents when a person must distinguish requests from progress and completed work. Keep the owner, due time and current decision together.</p>
+<a href="../../patterns/UX209/index.html">UX209 · Agent inbox <svg class="ico" width="16" height="16" viewBox="0 0 512 512" aria-hidden="true" focusable="false"><path fill="currentColor" d="M502.6 278.6c12.5-12.5 12.5-32.8 0-45.3l-160-160c-12.5-12.5-32.8-12.5-45.3 0s-12.5 32.8 0 45.3L402.7 224 32 224c-17.7 0-32 14.3-32 32s14.3 32 32 32l370.7 0-105.4 105.4c-12.5 12.5-12.5 32.8 0 45.3s32.8 12.5 45.3 0l160-160z"/></svg></a></div>
+<div><h3>Try this sequence</h3><ol><li>Open the field team’s inbox. Add routine updates or answer the request after its owner changes.</li><li>Fen · Add three updates.</li><li>Change who owns the decision just before replying. A previous reviewer should no longer be able to resolve it.</li></ol></div></section><section class="lab-note" data-details="UX210" hidden>
+<div><h2>Completion alert</h2><p>Offer a completion alert for long work that can finish while the user is away. Keep opt-in specific, reversible and linked to the correct result.</p>
+<a href="../../patterns/UX210/index.html">UX210 · Notify when complete <svg class="ico" width="16" height="16" viewBox="0 0 512 512" aria-hidden="true" focusable="false"><path fill="currentColor" d="M502.6 278.6c12.5-12.5 12.5-32.8 0-45.3l-160-160c-12.5-12.5-32.8-12.5-45.3 0s-12.5 32.8 0 45.3L402.7 224 32 224c-17.7 0-32 14.3-32 32s14.3 32 32 32l370.7 0-105.4 105.4c-12.5 12.5-12.5 32.8 0 45.3s32.8 12.5 45.3 0l160-160z"/></svg></a></div>
+<div><h3>Try this sequence</h3><ol><li>Choose whether to receive a completion alert. Leave the count, then finish it while another job is active.</li><li>Fen · “True” → Leave count → Turn off and finish.</li><li>Turn alerts off before the result arrives. Verify the result stays available without an alert.</li></ol></div></section><section class="lab-note" data-details="UX211" hidden>
+<div><h2>Catch-up</h2><p>Use a catch-up summary after someone was away through several updates. Anchor the interval to their last acknowledged event and lead with unresolved decisions.</p>
+<a href="../../patterns/UX211/index.html">UX211 · Catch-up summary <svg class="ico" width="16" height="16" viewBox="0 0 512 512" aria-hidden="true" focusable="false"><path fill="currentColor" d="M502.6 278.6c12.5-12.5 12.5-32.8 0-45.3l-160-160c-12.5-12.5-32.8-12.5-45.3 0s-12.5 32.8 0 45.3L402.7 224 32 224c-17.7 0-32 14.3-32 32s14.3 32 32 32l370.7 0-105.4 105.4c-12.5 12.5-12.5 32.8 0 45.3s32.8 12.5 45.3 0l160-160z"/></svg></a></div>
+<div><h3>Try this sequence</h3><ol><li>Return after a count finishes. Open the recap, check the outstanding decision and acknowledge what you saw.</li><li>Fen · Open recap.</li><li>Receive a late event during review. Acknowledging the visible recap must leave the unseen event unread.</li></ol></div></section><section class="lab-note" data-details="UX485" hidden>
+<div><h2>Sensitivity</h2><p>Use sensitivity controls when repeated observations can swamp a person’s attention. Group duplicates and explain which signals bypass the chosen threshold.</p>
+<a href="../../patterns/UX485/index.html">UX485 · Alert sensitivity controls <svg class="ico" width="16" height="16" viewBox="0 0 512 512" aria-hidden="true" focusable="false"><path fill="currentColor" d="M502.6 278.6c12.5-12.5 12.5-32.8 0-45.3l-160-160c-12.5-12.5-32.8-12.5-45.3 0s-12.5 32.8 0 45.3L402.7 224 32 224c-17.7 0-32 14.3-32 32s14.3 32 32 32l370.7 0-105.4 105.4c-12.5 12.5-12.5 32.8 0 45.3s32.8 12.5 45.3 0l160-160z"/></svg></a></div>
+<div><h3>Try this sequence</h3><ol><li>Set a minimum flock size. Receive three related sightings and one priority warning.</li><li>Fen · “5” → Apply and receive sightings.</li><li>Raise the threshold and simulate an urgent equipment warning. Its priority rule should remain visible.</li></ol></div></section><section class="lab-note" data-details="UX212" hidden>
+<div><h2>Schedule</h2><p>Use a recurring schedule for repeated work that can run without a person present. Show the time zone, repeat rule and next occurrence before saving.</p>
+<a href="../../patterns/UX212/index.html">UX212 · Schedule a task <svg class="ico" width="16" height="16" viewBox="0 0 512 512" aria-hidden="true" focusable="false"><path fill="currentColor" d="M502.6 278.6c12.5-12.5 12.5-32.8 0-45.3l-160-160c-12.5-12.5-32.8-12.5-45.3 0s-12.5 32.8 0 45.3L402.7 224 32 224c-17.7 0-32 14.3-32 32s14.3 32 32 32l370.7 0-105.4 105.4c-12.5 12.5-12.5 32.8 0 45.3s32.8 12.5 45.3 0l160-160z"/></svg></a></div>
+<div><h3>Try this sequence</h3><ol><li>Move the morning count to a different hour. Preview the new time, then apply it or turn off the schedule.</li><li>Fen · “08∶00” → Preview change → Apply time.</li><li>Turn off the schedule before a queued event arrives. A stale trigger must leave the count stopped.</li></ol></div></section><section class="lab-note" data-details="UX213" hidden>
+<div><h2>Run window</h2><p>Restrict starts to the permitted window when timing matters. Identify the zone, whether the end is inclusive and the next eligible time.</p>
+<a href="../../patterns/UX213/index.html">UX213 · Run window <svg class="ico" width="16" height="16" viewBox="0 0 512 512" aria-hidden="true" focusable="false"><path fill="currentColor" d="M502.6 278.6c12.5-12.5 12.5-32.8 0-45.3l-160-160c-12.5-12.5-32.8-12.5-45.3 0s-12.5 32.8 0 45.3L402.7 224 32 224c-17.7 0-32 14.3-32 32s14.3 32 32 32l370.7 0-105.4 105.4c-12.5 12.5-12.5 32.8 0 45.3s32.8 12.5 45.3 0l160-160z"/></svg></a></div>
+<div><h3>Try this sequence</h3><ol><li>Check whether a count may begin during an overnight window. Try just after midnight and at the exact end.</li><li>Fen · Try 00∶30.</li><li>Choose the closing instant. A half-open window should defer this start to the next opening.</li></ol></div></section><section class="lab-note" data-details="UX214" hidden>
+<div><h2>Capacity</h2><p>Compare total scheduled demand with a shared limit before committing a time. Preview alternatives and check the selected slot again at reservation.</p>
+<a href="../../patterns/UX214/index.html">UX214 · Capacity-aware scheduling <svg class="ico" width="16" height="16" viewBox="0 0 512 512" aria-hidden="true" focusable="false"><path fill="currentColor" d="M502.6 278.6c12.5-12.5 12.5-32.8 0-45.3l-160-160c-12.5-12.5-32.8-12.5-45.3 0s-12.5 32.8 0 45.3L402.7 224 32 224c-17.7 0-32 14.3-32 32s14.3 32 32 32l370.7 0-105.4 105.4c-12.5 12.5-12.5 32.8 0 45.3s32.8 12.5 45.3 0l160-160z"/></svg></a></div>
+<div><h3>Try this sequence</h3><ol><li>Place a two-unit count on the capacity chart. Test an overloaded slot or reserve the next available hour.</li><li>Fen · Try eight.</li><li>Add another booking between preview and confirmation. The old preview must not count as a reservation.</li></ol></div></section><section class="lab-note" data-details="UX486" hidden>
+<div><h2>Location rule</h2><p>Use a location trigger only when crossing a selected boundary is meaningful and authorized. Explain the direction, area and action and keep the rule easy to disable.</p>
+<a href="../../patterns/UX486/index.html">UX486 · Location trigger <svg class="ico" width="16" height="16" viewBox="0 0 512 512" aria-hidden="true" focusable="false"><path fill="currentColor" d="M502.6 278.6c12.5-12.5 12.5-32.8 0-45.3l-160-160c-12.5-12.5-32.8-12.5-45.3 0s-12.5 32.8 0 45.3L402.7 224 32 224c-17.7 0-32 14.3-32 32s14.3 32 32 32l370.7 0-105.4 105.4c-12.5 12.5-12.5 32.8 0 45.3s32.8 12.5 45.3 0l160-160z"/></svg></a></div>
+<div><h3>Try this sequence</h3><ol><li>Choose a reserve and enable an arrival rule. Simulate repeated arrival or withdraw permission before entry.</li><li>Fen · “arrival” → Enable sample rule → Revoke and cross.</li><li>Revoke permission before arrival. Check the local event counter without using the device’s actual location.</li></ol></div></section>
+  <section class="code-area" id="reuse" aria-label="Reusable controls">
+    <div class="code-head"><div><h2>Use these components</h2>
+      <p>Preserve the identity of the observation and its owner as people move between views. Use the controls with your own task service.</p></div>
+      <div class="lab-downloads"><a data-catalog class="button primary" href="../../downloads/watch-components.zip" download>↓ Components</a>
+      <a data-catalog class="button" href="../../downloads/watch-examples.zip" download>↓ Example apps</a></div>
+    </div>
+    <details data-host-code="javascript"><summary>View the running host code</summary>
+<div class="code-top"><span>examples/javascript.js</span><button class="button" data-copy-source="src-javascript">Select code</button></div>
+<pre tabindex="0"><code id="src-javascript">import {session,start} from &#x27;../lab/ui.js&#x27;;
+const host=session(),root=document.querySelector(&#x27;#runtime&#x27;);
+const toolbar=document.createElement(&#x27;watch-controls&#x27;);
+root.append(toolbar);
+const panels=[&#x27;bad&#x27;,&#x27;good&#x27;].map(side=&gt;{
+ const panel=document.createElement(&#x27;watch-panel&#x27;);
+ panel.dataset.side=side;root.append(panel);return panel;
+});
+function render(v){
+ toolbar.view=v;
+ for(const panel of panels){
+  panel.view=v;
+  if(v.closed){panel.replaceChildren();continue}
+  if(!panel.firstElementChild)panel.append(document.createElement(v.tag));
+  panel.firstElementChild.model=v[panel.dataset.side];
+ }
+}
+root.addEventListener(&#x27;ux-watch&#x27;,e=&gt;{
+ const side=e.target.closest(&#x27;watch-panel&#x27;)?.dataset.side||e.detail.side;
+ render(host.dispatch({...e.detail,side}));
+});
+render(host.view());
+start(&#x27;javascript&#x27;,&#x27;Browser APIs&#x27;);
+</code></pre></details><details data-host-code="react" hidden><summary>View the running host code</summary>
+<div class="code-top"><span>examples/react.jsx</span><button class="button" data-copy-source="src-react">Select code</button></div>
+<pre tabindex="0"><code id="src-react">import React,{useState} from &#x27;react&#x27;;
+import {createRoot} from &#x27;react-dom/client&#x27;;
+import {session,start} from &#x27;../lab/ui.js&#x27;;
+function WatchExample(){
+ const [host]=useState(session);
+ const [v,setView]=useState(()=&gt;host.view());
+ const act=side=&gt;event=&gt;setView(host.dispatch({...event.detail,side:side||event.detail.side}));
+ const Control=v.tag;
+ return &lt;&gt;
+   &lt;watch-controls view={v} onux-watch={act()}/&gt;
+   {[&#x27;bad&#x27;,&#x27;good&#x27;].map(side=&gt;
+    &lt;watch-panel key={side} data-side={side} view={v} onux-watch={act(side)}&gt;
+     {!v.closed&amp;&amp;&lt;Control model={v[side]}/&gt;}
+    &lt;/watch-panel&gt;)}
+ &lt;/&gt;;
+}
+createRoot(document.getElementById(&#x27;runtime&#x27;)).render(&lt;WatchExample/&gt;);
+start(&#x27;react&#x27;,&#x27;React &#x27;+React.version);
+</code></pre></details><details data-host-code="angular" hidden><summary>View the running host code</summary>
+<div class="code-top"><span>examples/angular.ts</span><button class="button" data-copy-source="src-angular">Select code</button></div>
+<pre tabindex="0"><code id="src-angular">import {Component,CUSTOM_ELEMENTS_SCHEMA,signal,VERSION,provideZonelessChangeDetection} from &#x27;@angular/core&#x27;;
+import {bootstrapApplication} from &#x27;@angular/platform-browser&#x27;;
+import {session,start} from &#x27;../lab/ui.js&#x27;;
+
+@Component({
+ standalone:true,selector:&#x27;#runtime&#x27;,schemas:[CUSTOM_ELEMENTS_SCHEMA],
+ template:`
+   &lt;watch-controls [view]=&quot;view()&quot; (ux-watch)=&quot;act($event)&quot;&gt;&lt;/watch-controls&gt;
+   @for(side of sides;track side){
+     &lt;watch-panel [attr.data-side]=&quot;side&quot; [view]=&quot;view()&quot; (ux-watch)=&quot;act($event,side)&quot;&gt;
+       @if(!view().closed){
+          @switch(view().id){
+            @case (&quot;UX205&quot;) { &lt;ux-research-trail [model]=&quot;view()[side]&quot;&gt;&lt;/ux-research-trail&gt; }
+            @case (&quot;UX206&quot;) { &lt;ux-action-replay [model]=&quot;view()[side]&quot;&gt;&lt;/ux-action-replay&gt; }
+            @case (&quot;UX207&quot;) { &lt;ux-event-history [model]=&quot;view()[side]&quot;&gt;&lt;/ux-event-history&gt; }
+            @case (&quot;UX208&quot;) { &lt;ux-background-list [model]=&quot;view()[side]&quot;&gt;&lt;/ux-background-list&gt; }
+            @case (&quot;UX209&quot;) { &lt;ux-agent-inbox [model]=&quot;view()[side]&quot;&gt;&lt;/ux-agent-inbox&gt; }
+            @case (&quot;UX210&quot;) { &lt;ux-completion-notice [model]=&quot;view()[side]&quot;&gt;&lt;/ux-completion-notice&gt; }
+            @case (&quot;UX211&quot;) { &lt;ux-return-summary [model]=&quot;view()[side]&quot;&gt;&lt;/ux-return-summary&gt; }
+            @case (&quot;UX485&quot;) { &lt;ux-alert-threshold [model]=&quot;view()[side]&quot;&gt;&lt;/ux-alert-threshold&gt; }
+            @case (&quot;UX212&quot;) { &lt;ux-task-schedule [model]=&quot;view()[side]&quot;&gt;&lt;/ux-task-schedule&gt; }
+            @case (&quot;UX213&quot;) { &lt;ux-execution-window [model]=&quot;view()[side]&quot;&gt;&lt;/ux-execution-window&gt; }
+            @case (&quot;UX214&quot;) { &lt;ux-capacity-plan [model]=&quot;view()[side]&quot;&gt;&lt;/ux-capacity-plan&gt; }
+            @case (&quot;UX486&quot;) { &lt;ux-location-trigger [model]=&quot;view()[side]&quot;&gt;&lt;/ux-location-trigger&gt; }
+          }
+       }
+     &lt;/watch-panel&gt;
+   }`
+})
+class WatchExample{
+ private host=session();
+ readonly sides=[&#x27;bad&#x27;,&#x27;good&#x27;] as const;
+ readonly view=signal(this.host.view());
+ act(event:Event,side?:string){
+   const detail=(event as CustomEvent).detail;
+   this.view.set(this.host.dispatch({...detail,side:side||detail.side}));
+ }
+}
+bootstrapApplication(WatchExample,{providers:[provideZonelessChangeDetection()]})
+ .then(()=&gt;start(&#x27;angular&#x27;,&#x27;Angular &#x27;+VERSION.full));
+</code></pre></details><details data-host-code="vue" hidden><summary>View the running host code</summary>
+<div class="code-top"><span>examples/vue.js</span><button class="button" data-copy-source="src-vue">Select code</button></div>
+<pre tabindex="0"><code id="src-vue">import {createApp,h,shallowRef,version} from &#x27;vue&#x27;;
+import {session,start} from &#x27;../lab/ui.js&#x27;;
+createApp({
+ setup(){
+  const host=session(),view=shallowRef(host.view());
+  const act=side=&gt;event=&gt;{
+    const detail=event.detail;
+    view.value=host.dispatch({...detail,side:side||detail.side});
+  };
+  return ()=&gt;{
+   const v=view.value;
+   return [h(&#x27;watch-controls&#x27;,{view:v,onUxWatch:act()}),
+    ...[&#x27;bad&#x27;,&#x27;good&#x27;].map(side=&gt;h(&#x27;watch-panel&#x27;,
+      {key:side,&#x27;data-side&#x27;:side,view:v,onUxWatch:act(side)},
+      v.closed?[]:[h(v.tag,{model:v[side]})]))];
+  };
+ }
+}).mount(&#x27;#runtime&#x27;);
+start(&#x27;vue&#x27;,&#x27;Vue &#x27;+version);
+</code></pre></details>
+    <p class="fine">Every sighting, alert, clock change and location event is simulated. The example never requests access to notifications or location.</p>
+    <a href="../../assets/watch/notices.txt">Third-party notices</a>
+  </section>
+</div>
+</main>
+<footer><div class="wrap foot"><span>AI-UX &nbsp; / &nbsp; <a href="https://tedt.org/">Ted Tschopp</a></span>
+<a href="../../sources/index.html">Sources</a><a href="../../patterns.json" download>JSON index</a><a href="../../llms.txt">llms.txt</a>
+<span class="version">v0.20.1+fab74ceb6932</span></div></footer>
+<div class="toast" role="status" aria-live="polite"></div></body></html>

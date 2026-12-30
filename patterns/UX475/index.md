@@ -4,7 +4,7 @@ Visual feedback
 
 Animate the change between two views to help people follow what moved, appeared or disappeared.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX475/) · [JSON](https://ai-ux.tedt.org/patterns/UX475/index.json) · Release 0.19.1+7c5d236bb033
+[Canonical page](https://ai-ux.tedt.org/patterns/UX475/) · [JSON](https://ai-ux.tedt.org/patterns/UX475/index.json) · Release 0.20.1+fab74ceb6932
 
 Reference.
 

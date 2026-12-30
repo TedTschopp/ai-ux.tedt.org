@@ -4,7 +4,7 @@ Feedback and recovery
 
 Let the user identify a problem, supply a correction and understand how their input will be used.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX251/) · [JSON](https://ai-ux.tedt.org/patterns/UX251/index.json) · Release 0.19.1+7c5d236bb033
+[Canonical page](https://ai-ux.tedt.org/patterns/UX251/) · [JSON](https://ai-ux.tedt.org/patterns/UX251/index.json) · Release 0.20.1+fab74ceb6932
 
 Reference.
 

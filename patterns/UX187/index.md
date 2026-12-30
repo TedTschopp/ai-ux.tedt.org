@@ -4,7 +4,7 @@ Delegation and permissions
 
 Report what changed, the targets, completion state and any remaining work after an agent acts.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX187/) · [JSON](https://ai-ux.tedt.org/patterns/UX187/index.json) · Release 0.19.1+7c5d236bb033
+[Canonical page](https://ai-ux.tedt.org/patterns/UX187/) · [JSON](https://ai-ux.tedt.org/patterns/UX187/index.json) · Release 0.20.1+fab74ceb6932
 
 Reference.
 

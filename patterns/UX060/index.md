@@ -4,7 +4,7 @@ Prompts and inputs
 
 Combine text, images, files or speech in one request and show how the parts fit together.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX060/) · [JSON](https://ai-ux.tedt.org/patterns/UX060/index.json) · Release 0.19.1+7c5d236bb033
+[Canonical page](https://ai-ux.tedt.org/patterns/UX060/) · [JSON](https://ai-ux.tedt.org/patterns/UX060/index.json) · Release 0.20.1+fab74ceb6932
 
 Reference.
 

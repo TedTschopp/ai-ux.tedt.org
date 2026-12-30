@@ -4,7 +4,7 @@ Context and personalization
 
 Let users suspend new learning or reset learned preferences while keeping their explicit instructions separate.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX514/) · [JSON](https://ai-ux.tedt.org/patterns/UX514/index.json) · Release 0.19.1+7c5d236bb033
+[Canonical page](https://ai-ux.tedt.org/patterns/UX514/) · [JSON](https://ai-ux.tedt.org/patterns/UX514/index.json) · Release 0.20.1+fab74ceb6932
 
 Reference.
 

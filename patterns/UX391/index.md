@@ -4,7 +4,7 @@ Operations and diagnostics
 
 Highlight time lost waiting for human input and link delays to the decisions that blocked progress.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX391/) · [JSON](https://ai-ux.tedt.org/patterns/UX391/index.json) · Release 0.19.1+7c5d236bb033
+[Canonical page](https://ai-ux.tedt.org/patterns/UX391/) · [JSON](https://ai-ux.tedt.org/patterns/UX391/index.json) · Release 0.20.1+fab74ceb6932
 
 Reference.
 

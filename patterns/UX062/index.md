@@ -4,7 +4,7 @@ Prompts and inputs
 
 Let someone mark a region or element in a preview and attach a request to that precise selection.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX062/) · [JSON](https://ai-ux.tedt.org/patterns/UX062/index.json) · Release 0.19.1+7c5d236bb033
+[Canonical page](https://ai-ux.tedt.org/patterns/UX062/) · [JSON](https://ai-ux.tedt.org/patterns/UX062/index.json) · Release 0.20.1+fab74ceb6932
 
 Reference.
 

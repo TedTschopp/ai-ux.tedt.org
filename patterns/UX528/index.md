@@ -4,7 +4,7 @@ Interface components
 
 Offer compact, selectable filters close to the results. Make the active subset and removal control clear.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX528/) · [JSON](https://ai-ux.tedt.org/patterns/UX528/index.json) · Release 0.19.1+7c5d236bb033
+[Canonical page](https://ai-ux.tedt.org/patterns/UX528/) · [JSON](https://ai-ux.tedt.org/patterns/UX528/index.json) · Release 0.20.1+fab74ceb6932
 
 Reference.
 

@@ -4,7 +4,7 @@ Results and editing
 
 Increase image resolution while letting people compare the result against the original.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX138/) · [JSON](https://ai-ux.tedt.org/patterns/UX138/index.json) · Release 0.19.1+7c5d236bb033
+[Canonical page](https://ai-ux.tedt.org/patterns/UX138/) · [JSON](https://ai-ux.tedt.org/patterns/UX138/index.json) · Release 0.20.1+fab74ceb6932
 
 Reference.
 

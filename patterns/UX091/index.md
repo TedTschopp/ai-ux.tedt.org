@@ -4,7 +4,7 @@ Context and personalization
 
 List what the assistant remembers and let people correct, remove or add entries.
 
-[Canonical page](https://ai-ux.tedt.org/patterns/UX091/) · [JSON](https://ai-ux.tedt.org/patterns/UX091/index.json) · Release 0.19.1+7c5d236bb033
+[Canonical page](https://ai-ux.tedt.org/patterns/UX091/) · [JSON](https://ai-ux.tedt.org/patterns/UX091/index.json) · Release 0.20.1+fab74ceb6932
 
 Reference.
 
